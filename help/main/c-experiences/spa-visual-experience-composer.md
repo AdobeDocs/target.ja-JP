@@ -134,7 +134,7 @@ SPA VECは自動ターゲットをサポートしていませんが、at.js 2.x�
 | --- | --- |
 | [Analytics for Target（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md) | ○ |
 | [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md) | ○ |
-| [顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} | ○ |
+| [顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ja){target=_blank} | ○ |
 | [AEM エクスペリエンスフラグメント](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | ○ |
 
 ## サポートされる機能 {#supported-features}
