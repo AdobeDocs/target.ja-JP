@@ -1,8 +1,10 @@
 ---
 keywords: レポートソースとしてのAnalytics;a4t;A4T；要件
 description: Analytics for [!DNL Target] （A4T）を使用して、Adobe [!DNL Target]でAdobe Analytics ベースのアクティビティを作成するために必要なユーザーアカウント要件を設定する方法について説明します。
-title: A4Tに必要なユーザー権限の要件はどれですか？
+title: ユーザー権限の要件
 feature: Analytics for Target (A4T)
+role: Admin
+level: Intermediate
 solution: Target,Analytics
 exl-id: f56fc525-92da-4814-86c1-18b3a2765f37
 TQID: 'https://experienceleague.adobe.com/SGNIoARqe3yN4WvKF4JPIp0t0JCMiSgj--zrjt-ZXJQ'
@@ -25,54 +27,55 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '308'
-ht-degree: 36%
+source-wordcount: '375'
+ht-degree: 10%
 ---
-# ユーザー権限の要件
+# ユーザー権限の要件 {#a4t-permissions}
 
-（A4T）で [!DNL Adobe Analytics]のベースとなるアクティビティ[!DNL Adobe Target] を作成するためのユーザーアカウント要件に関する情報です。
+>[!BEGINSHADEBOX]
 
-[!DNL Analytics]アクティビティを定義するときは、レポートスイートを選択する前に、 [!DNL Analytics]ユーザーアカウントと[!DNL Target]ユーザーアカウントの両方が必要になります。
+**このページ：** [!DNL Adobe Target] （A4T）で[!DNL Adobe Analytics] ベースのアクティビティを作成するためのユーザーアカウント要件について説明します。
 
-次の節の説明に従って、ユーザーアカウントを設定する必要があります。
+>[!ENDSHADEBOX]
+
+[!DNL Target]で[!DNL Analytics] ベースのアクティビティを作成するには、[!DNL Analytics] ユーザーアカウントと[!DNL Target] ユーザーアカウントの両方が必要です。 [!DNL Analytics] アクティビティが定義されているときにレポートスイートを選択するには、両方のアカウントを設定する必要があります。 次の表に、要件と、その後のセクションの概要を示します。
+
+| 製品 | 要件 |
+|---|---|
+| [!DNL Adobe Experience Cloud] | [!DNL Analytics]と[!DNL Target] ユーザーアカウントはAdobe IDにリンクされており、ユーザーは[!DNL Analytics]と[!DNL Target]へのアクセス権を持つ1つ以上の[!DNL Experience Cloud] グループのメンバーです。 |
+| [!DNL Adobe Analytics] | ユーザーはレポートスイートにアクセスでき、アクセスは[!DNL Web Services Access] グループに付与されます。 |
+| [!DNL Adobe Target] | 追加の権限は必要ありません。 |
 
 ## Adobe Experience Cloud {#section_3931A2FAD38F4A4FA92CC77B92AF3F0D}
 
-[!DNL Adobe Experience Cloud] [Admin Console](https://adminconsole.adobe.com)で次のタスクを実行します。
+次のタスクは、ユーザーアカウントをリンクし、グループメンバーシップを設定します。 [!DNL Adobe Experience Cloud] [Admin Console](https://adminconsole.adobe.com)でそれらを記入してください。
 
-### ソリューションアカウントを Adobe ID にリンクします。
+### ソリューションアカウントをAdobe IDにリンクする
 
-あなたの[!DNL Analytics]および[!DNL Target]のユーザーアカウントは Adobe ID にリンクされている必要があります。
+[!DNL Analytics]と[!DNL Target]のユーザーアカウントは、Adobe IDにリンクする必要があります。
 
 詳しくは、[組織とアカウントリンク &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=ja)を参照してください。
 
 ### Experience Cloud グループのメンバーシップを設定します。
 
-あなたは[!DNL Analytics] と [!DNL Target]にアクセスできる 1 つ以上の[!DNL Experience Cloud]グループのメンバーでなければなりません。
+ユーザーは、[!DNL Analytics]および[!DNL Target]へのアクセス権を持つ1つ以上の[!DNL Experience Cloud] グループのメンバーである必要があります。
 
 詳しくは、[Experience Cloud ユーザーと製品の管理](https://experienceleague.adobe.com/ja/docs/core-services/interface/administration/admin-tool-experience-cloud)を参照してください。
 
 ## Adobe Analytics {#section_8F404FDE9A634534AB0AA4CB3075582B}
 
-特定のレポートスイートでA4Tを使用するには、そのレポートスイートにアクセスし、[!DNL Web Services Access] グループへのアクセス権を付与する必要があります。
+特定のレポートスイートでA4Tを使用するには、ユーザーがそのレポートスイートにアクセスできる必要があり、アクセス権は[!DNL Web Services Access] グループに付与されている必要があります。 次の手順では、レポートスイートのアクセスを確認し、グループアクセスを設定します。
 
-1. **[!UICONTROL Admin Console]**&#x200B;で、[!DNL Analytics]製品プロファイルをクリックし、**[!UICONTROL 権限]** タブをクリックします。
+1. **[!UICONTROL Admin Console]**&#x200B;で、**[!DNL Analytics]**&#x200B;製品プロファイルをクリックし、**[!UICONTROL 権限]** タブをクリックします。 このタブには、プロファイルがアクセスできるレポートスイートが一覧表示されます。
 
-   次に、プロファイルがアクセスできるレポートスイートを確認できます。
+1. [!DNL Target]で使用するレポートスイートが、ユーザーの製品プロファイルにリストされているレポートスイートのいずれかであることを確認します。
 
-1. [!DNL Target]でアクセス権を持つレポートスイートが、自分が属している製品プロファイルにリストされているレポートスイートのいずれかであることを確認します。
-
-   次の図は、すべてのレポートスイートにアクセスできる製品プロファイルの例です。
+   次の図は、すべてのレポートスイートにアクセスできる製品プロファイルを示しています。
 
    ![Admin Console権限タブ &#x200B;](/help/main/c-integrating-target-with-mac/a4t/assets/permissions-tab.png)
 
-1. [!UICONTROL Web サービス アクセス &#x200B;] グループへのアクセスを構成します。
+1. **[!UICONTROL Web サービス アクセス]** グループへのアクセスを構成します。 このアクセスは、[!DNL Target]のレポートソースとして[!DNL Analytics]を使用するために必要です。
 
-   [!DNL Target]のレポートソースとして[!DNL Analytics]を使用するには、[!DNL Analytics]の[!UICONTROL Web Services Access] グループへのアクセスが必要です。
-
-
-## アドビ [!DNL Target] {#section_26BA212D8D40443E9EE2AB327091425C}
-
-追加の権限は必要ありません。
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-account-reqs.md}}

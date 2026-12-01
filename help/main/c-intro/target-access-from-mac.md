@@ -3,6 +3,8 @@ keywords: Experience Cloud;新規登録;言語;デフォルトの UI 言語;デ�
 description: Adobe Experience Cloudから[!DNL Target]にアクセスする方法、デフォルトの組織を設定する方法、および[!DNL Target] UIとドキュメントの言語を変更する方法について説明します。
 title: Adobe Experience Cloudから[!DNL Target]にアクセスするにはどうすればよいですか？
 feature: Overview
+role: User
+level: Beginner
 exl-id: a5ac8d33-69c3-4e21-9f0f-baab430a6b76
 TQID: 'https://experienceleague.adobe.com/VieoyNb4CtBWO7peyZlJOxfFzTUbbHJvvrcg4yyfWis'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '370'
 ht-degree: 46%
@@ -91,3 +93,5 @@ ht-degree: 46%
 * 簡体字中国語
 * 繁体字中国語
 * 韓国語
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-access-from-mac.md}}

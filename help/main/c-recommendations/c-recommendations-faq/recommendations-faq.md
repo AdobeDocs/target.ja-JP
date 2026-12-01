@@ -4,6 +4,8 @@ description: '[!DNL Target Recommendations]件のアクティビティに関す�
 title: '[!DNL Recommendations]に関する質問と回答はどこにありますか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: aaa52923-1c2d-44ae-bd89-671329222077
 TQID: 'https://experienceleague.adobe.com/Hz37Dp21q-25Pj6mmbiaGqONY14eImVB9Ebz8VH9hMA'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 11%
@@ -355,3 +357,5 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 * 期限切れのエンティティは、フィードまたはAPIを通じて更新を受け取ってから60日後に正しく期限切れになります。 ただし、有効期限が切れたエンティティは、有効期限が切れた後に&#x200B;**[!UICONTROL カタログ検索]** インデックスから削除されません。 フィードまたはAPIを通じて削除されたエンティティは、現在、**[!UICONTROL カタログ検索]** インデックスからも削除されていません。 （IRI-857）
 * A/Bおよびエクスペリエンスのターゲット設定アクティビティの[!DNL Recommendations]件のオファーで、[!DNL Recommendations] トレイの視覚的なプレビューが表示されない。 （TGT-33426）
 * 条件リスト（カード）ビューに表示されるカスタム条件フィードのステータスは、10分ごとに更新され、まれに10分以上古くなることがあります。 カスタム条件の編集ビューに表示されるステータスはリアルタイムで取得され、常に最新の状態になります。 （TGT-35896、TGT-36173）
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: レコメンデーション
 description: '[!DNL Target] （A4T）のAnalyticsの実装要件と、この統合を実装する前に考慮すべき事項について説明します。'
-title: A4T を実装する前に知っておくべきこと
+title: at.jsでA4Tを実装する前に
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 1c98b20b-4dd1-4011-b0cd-5096471af095
 TQID: 'https://experienceleague.adobe.com/KtHxPpwI1XiyK-Wz8BegBgsBfdPpcW8f9v08jCgVv0k'
 product_v2:
@@ -37,103 +39,100 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '1034'
-ht-degree: 84%
+source-wordcount: '929'
+ht-degree: 13%
 ---
-# at.js を使用して Analytics for Target（A4T）を実装する前に
+# at.js を使用して Analytics for Target（A4T）を実装する前に {#before-implement-a4t}
 
-[!DNL Adobe Target]（A4T）のレポートソースとして [!DNL Adobe Analytics] を有効にすると、データ収集プロセスでいくつかの変更が発生します。
+>[!BEGINSHADEBOX]
 
-この統合の使用を決定する前に、以降の節を確認し、レポートプロセスへの影響を検討してください。
+**このページ：**&#x200B;では、at.jsで[!DNL Analytics for Target] （A4T）を実装する前に、ライブラリのバージョン、プロビジョニング手順、データ収集の変更を確認できます。
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] （A4T）のレポートソースとして[!DNL Adobe Analytics]を有効にすると、データ収集プロセスのいくつかの側面が変更されます。 次の節を確認すると、統合を使用するかどうかを決定し、レポート作成プロセスに対する影響を評価するのに役立ちます。
 
 >[!NOTE]
 >
->この記事は、at.js実装にのみ適用されます。 [!DNL Adobe Experience Platform Web SDK]を使用したTarget向け[!UICONTROL Analytics for Target] （A4T）の実装について詳しくは、[Target向けAdobe Analytics （A4T）のExperience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=ja){target=_blank}へのログインを参照してください。
+>このページは、at.js実装にのみ適用されます。 [!DNL Adobe Experience Platform Web SDK]を使用したTarget向け[!UICONTROL Analytics for Target] （A4T）の実装について詳しくは、[Target向けAdobe Analytics （A4T）のExperience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=ja){target=_blank}へのログインを参照してください。
 
 ## 実装の必要システム構成 {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
->[!IMPORTANT]
->
->A4T の使用を開始する前に、事前にアカウントで統合のプロビジョニングを依頼しておく必要があります。 プロビジョニングをリクエストするには、[Marketing Cloud統合プロビジョニングフォーム &#x200B;](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}を使用します。
+A4T統合には、次のライブラリバージョンまたはそれ以降のバージョンが必要です。 必要なバージョンは、リダイレクトオファーをA4Tで使用するかどうかに応じて異なり、行は操作の順序に従います。
 
-この A4T 統合では、A4T でリダイレクトオファーを使用するかどうかに応じて、次のバージョン以降のライブラリを実装する必要があります。
+| ライブラリ | リダイレクトオファーなし | リダイレクトオファーで |
+|---|---|---|
+| [!DNL Experience Cloud Visitor ID Service] （visitorAPI.js） | 1.8.0 | 2.3.0 |
+| [!DNL Adobe Target] （at.js） | 0.9.1 | 1.6.2 |
+| Adobe Analytics （appMeasurement.js） | 1.7.0 | 2.1 |
+
+at.js 1.8.0+ および at.js 2.x+ は、Adobe Audience Manager（AAM）パラメーターを渡す際、2.5.0 よりも古いバージョンの訪問者 API では動作しなくなりました。
 
 >[!NOTE]
 >
->次の要件は、A4T を実装するために必要な at.js の&#x200B;*最小*&#x200B;バージョンを表示します。 [!DNL Target] チームがサポートを提供しているのは、[!DNL at.js] の最新バージョンとその 1 つ前のバージョンの 2 つのみです。 必要に応じて [!DNL at.js] をアップグレードし、サポート対象のバージョンを使用するようにしてください。 各バージョンについて詳しくは、 [at.js のバージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。
+>リストされているバージョンは、A4Tの実装に必要な&#x200B;**最小** at.js バージョンです。 [!DNL Target] チームは、現在のバージョンと2番目の最新バージョンの2つのバージョンのみを[!DNL at.js]で管理しています。 サポートされているバージョンを実行するには、必要に応じて[!DNL at.js]をアップグレードします。 各バージョンについて詳しくは、[at.js バージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。
 
-### A4T でリダイレクトオファーを使用 *しない* 場合に必要な要件
+ライブラリのダウンロードとデプロイメントの手順は、[Analytics for Target Implementation](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)で確認できます。 [!DNL Platform Web SDK]を使用したA4Tの実装について詳しくは、[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank}を参照してください。
 
-この統合で、A4T でのリダイレクトオファーを使用しない場合は、次のバージョン以降のライブラリを実装する必要があります。 リストされている順序は、操作の順序です。
+## プロビジョニング {#provisioning}
 
-* [!DNL Experience Cloud Visitor ID Service]：visitorAPI.js バージョン 1.8.0
-* [!DNL Adobe Target]: at.js バージョン 0.9.1
-* Adobe Analytics：appMeasurement.js バージョン 1.7.0
+[!DNL Analytics]がレポートソースとして選択されている場合、統合は新しいアクティビティで有効になります。 このページで説明した実装の変更が行われた後も、既存のアクティビティは影響を受けません。
 
-[!DNL Platform Web SDK]を使用したA4Tの実装について詳しくは、[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank}を参照してください。
-
-### A4T でリダイレクトオファーを使用する場合に必要な要件
-
-A4T でリダイレクトオファーを使用する場合は、次のバージョン以降のライブラリを実装する必要があります。 リストされている順序は、操作の順序です。
-
-* [!DNL Experience Cloud Visitor ID Service]：visitorAPI.js バージョン 2.3.0
-
-  >[!NOTE]
-  >
-  >at.js 1.8.0+ および at.js 2.x+ は、Adobe Audience Manager（AAM）パラメーターを渡す際、2.5.0 よりも古いバージョンの訪問者 API では動作しなくなりました。
-
-* [!DNL Adobe Target]: at.js バージョン 1.6.2
-
-* Adobe Analytics：appMeasurement.js バージョン 2.1
-
-ダウンロードおよびデプロイメントの手順については、[Analytics for Target 実装](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)に記載されています。
-
-[!DNL Platform Web SDK]を使用したA4Tの実装について詳しくは、[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank}を参照してください。
-
-## 実装の前に知っておくべきこと {#section_50D49CC52E11414089C89FB67F9B88F5}
-
-* [!DNL Analytics] をレポートソースとして使用することを選択すると、新しいアクティビティで統合が有効になります。 この文書に書かれた実装の変更をおこなっても、既存のアクティビティは影響を受けません。
-* [!DNL Analytics] を [!DNL Target] のレポートソースとして設定するプロセスには、いくつかの実装ステップと、それに続くプロビジョニングのステップが含まれます。 実装前に、以下の手順をすべて読んでおくことをお勧めします。 これらの手順を完了すると、[!DNL Analytics] が有効になったときにレポートソースとして使用できるようになります。 プロビジョニングのプロセスには、最大で 5 営業日かかる場合があります。
-* [!DNL Visitor ID service] は、[!DNL Adobe Experience Cloud] をまたいで共有 [!DNL Visitor ID] を作成します。 [!DNL Target] mboxPC ID や [!DNL Audience Manager] UUID は置き換えませんが、[!DNL Analytics] が新しい訪問者を識別する方法を置き換えます。 適切に設定されている場合、[!DNL Analytics] の再訪問者も古い [!DNL Analytics] ID で識別される必要があります。 同様に、[!DNL Target] mboxPCid は元の状態のままなので、[!DNL Visitor ID service] にアップグレードしても [!DNL Target] 訪問者プロファイルデータは失われません。
-* [!DNL Visitor ID service] は、[!DNL Analytics] および [!DNL Target] ページコードの前に実行する必要があります。 他のすべての [!DNL Experience Cloud] ソリューションのタグの上に `VisitorAPI.js` が表示されていることを確認してください。
-
-## 遅延 {#section_9489BE6FD21641A4844E591711E3F813}
-
-この統合を有効にすると、[!DNL Analytics] で 5～10 分の待ち時間が追加で発生します。 この追加の待ち時間により、[!DNL Analytics] と [!DNL Target] のデータを同じヒットに格納できるため、ページおよびサイトセクションによってアクティビティを分類できるようになりました。
-
-この追加の待ち時間は、ライブストリームやリアルタイムレポートなど、すべての [!DNL Analytics] サービスおよびツールに反映され、以下のシナリオで適用されます。
-
-* ライブストリーム、リアルタイムのレポートと API リクエスト、トラフィック変数の現在のデータでは、追加のデータ ID が設定されたヒットのみが遅延します。
-* コンバージョン指標の現在のデータ、ファイナライズされたデータ、データフィードでは、すべてのヒットが追加で 5～7 分遅延します。
-
-この統合を完全に実装していなくても、[!DNL Experience Cloud] 訪問者 ID サービスを実装すると追加の待ち時間が発生します。
-
-## 追加の ID {#section_2C1F745A2B7D41FE9E30915539226E3A}
-
-コンテンツを配信したり目標指標を記録したりするために A4T アクティビティで使用されるすべての [!DNL Target] 呼び出しには、A4T が正しく機能するための補足 ID を共有する、対応する [!DNL Analytics] ヒットが必要です。
-
-[!DNL Analytics] および [!DNL Target] からのデータを含むヒットには、追加のデータ ID が含まれています。 この ID は、[Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=ja) で `sdid` パラメーターとして確認できます。 例えば、`sdid=2F3C18E511F618CC-45F83E994AEE93A0` のようになります。 この ID は、次の条件が満たされると常に生成されます。
-
-* 訪問者 ID サービスが導入されている
-
-[トラブルシューティング](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)を行う場合は、[!DNL Analytics] のヒットに追加の ID が存在することを確認してください。
-
-## クライアントサイド分析ログ {#client-side}
-
-at.js、[!DNL Experience Cloud Visitor ID Service] および appMeasurement.js がページ上にある場合、ページから正しい追加の ID が含まれている限り、[!DNL Analytics] および [!DNL Target] は、レポートおよび分析目的で、バックエンドでイベントを正しくスティッチします。 A4T が正しく機能するための、追加の操作を管理および実行する必要はありません。
-
-レポートの目的で、[!DNL Target] に関連する分析データをいつどのように [!DNL Analytics] に送信するかを、より詳細に制御したい場合があります。 内部目的で使用する社内分析ツールがある場合があります。 ただし、組織の他のメンバーがビジュアルレポートソースとして [!DNL Analytics] を引き続き使用できるように、社内の分析製品経由で [!DNL Analytics] に分析データを送信したい場合もあります。 詳しくは、*Analytics for Target 実装*&#x200B;の[ステップ 7：サイトのすべてのページから at.js を参照](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#step7)を参照してください。
-
-## 共有オーディエンス
-
-[Marketing Cloud統合プロビジョニングフォーム &#x200B;](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}に入力する際は、「[!UICONTROL &#x200B; プロビジョニングを要求している機能]?」の下にある「[!UICONTROL Shared Audiences]」オプションに関する次の重要な情報に注意してください。
-
-![リクエストフォーム](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
-
-[!UICONTROL Shared Audiences]をリクエストすると、[!UICONTROL Target]および[!UICONTROL Adobe Audience Manager] （AAM）が情報を共有できるようになります（この場合はオーディエンス）。
+[!DNL Analytics]を[!DNL Target]のレポートソースとして設定するには、いくつかの実装ステップと、その後のプロビジョニングステップが含まれます。 導入前にプロセス全体を読むことをお勧めします。 手順が完了したら、アカウントの統合が有効になると、[!DNL Analytics]をレポートソースとして使用できます。
 
 >[!IMPORTANT]
 >
->[!UICONTROL Target]とAAMの連携には追加費用が発生します。 AAMでの[!UICONTROL Target]呼び出しごとに請求されます。
+>A4Tを使用する前に、統合のアカウントをプロビジョニングする必要があります。 プロビジョニングをリクエストするには、[Marketing Cloud統合プロビジョニングフォーム &#x200B;](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}を使用します。 プロビジョニングのプロセスには、最大で 5 営業日かかる場合があります。
+
+### 共有オーディエンス {#shared-audiences}
+
+プロビジョニングフォームには、「[!UICONTROL &#x200B; プロビジョニングを要求している機能]?」の下の「**[!UICONTROL 共有オーディエンス]**」オプションが含まれています。 フォームに入力する前に、次の情報に注意してください。
+
+![リクエストフォーム](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
+
+**[!UICONTROL 共有オーディエンス]**&#x200B;をリクエストすると、[!UICONTROL Target]と[!UICONTROL Adobe Audience Manager] （AAM）が情報を共有できるようになります（この場合はオーディエンス）。
+
+>[!IMPORTANT]
+>
+>[!UICONTROL Target]とAAMの連携には追加費用が発生します。 AAMでの各[!UICONTROL Target]呼び出しには課金されます。
+
+## データ収集の変更 {#data-collection-changes}
+
+次の節では、統合が訪問者の識別、データ [!DNL Analytics]の待ち時間、およびA4Tが依存する補足IDにどのような影響を与えるかを説明します。
+
+### 訪問者 ID サービス {#visitor-id-service}
+
+[!DNL Visitor ID service] は、[!DNL Adobe Experience Cloud] をまたいで共有 [!DNL Visitor ID] を作成します。 [!DNL Target] mboxPC IDまたは[!DNL Audience Manager] UUIDは置き換えられませんが、[!DNL Analytics]が新規訪問者を識別する方法は置き換えられます。 サービスが正しく設定されると、再訪問[!DNL Analytics]人の訪問者も古い[!DNL Analytics] IDで識別されます。 また、[!DNL Target] mboxPCidは無傷のままであるため、[!DNL Visitor ID service]にアップグレードしても[!DNL Target]訪問者プロファイルデータが失われることはありません。
+
+[!DNL Visitor ID service]は、[!DNL Analytics]および[!DNL Target] ページコードの前に実行する必要があります。 他のすべての [!DNL Experience Cloud] ソリューションのタグの上に `VisitorAPI.js` が表示されていることを確認してください。
+
+### 遅延 {#section_9489BE6FD21641A4844E591711E3F813}
+
+統合が有効になると、[!DNL Analytics]の遅延がさらに5 ～ 10分増加します。 この増加により、[!DNL Analytics]と[!DNL Target]のデータを同じヒットに保存できるようになり、ページとサイトセクションごとにアクティビティを分類できます。
+
+この増加は、ライブストリームおよびリアルタイムレポートを含む[!DNL Analytics]のすべてのサービスとツールに反映され、次のシナリオに適用されます。
+
+* ライブストリーム、リアルタイムレポートおよびAPI リクエスト、およびトラフィック変数の現在のデータの場合、追加データ IDを持つヒットのみが遅延されます。
+* コンバージョン指標、最終版データ、データフィードに関する現在のデータでは、すべてのヒットが5～7分遅れます。
+
+統合が完全に実装されていない場合でも、[!DNL Experience Cloud]訪問者ID サービスが実装された後に、待ち時間の増加が開始されます。
+
+### 追加の ID {#section_2C1F745A2B7D41FE9E30915539226E3A}
+
+A4Tが正しく機能するためには、A4T アクティビティがコンテンツの配信または目標指標の記録に使用する[!DNL Target]呼び出しごとに、補足IDを共有する対応する[!DNL Analytics] ヒットが必要です。
+
+[!DNL Analytics]と[!DNL Target]の両方のデータを含むヒットには、追加のデータ IDが含まれます。 このIDは、[Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=ja)で`sdid` パラメーター（例：`sdid=2F3C18E511F618CC-45F83E994AEE93A0`）として表示されます。 IDは、次の条件を満たすたびに生成されます。
+
+* 訪問者ID サービスが実装されます。
+
+[&#x200B; トラブルシューティング &#x200B;](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)の場合、[!DNL Analytics]回のヒット時に補足IDが存在することを確認します。
+
+## クライアントサイド分析ログ {#client-side}
+
+at.jsで[!DNL Experience Cloud Visitor ID Service]とappMeasurement.jsがページ上にある場合、適切な補足IDがページから含まれている限り、[!DNL Analytics]と[!DNL Target]はレポートと分析のためにバックエンドでイベントを正しくステッチします。 A4Tが正しく機能するために追加の操作は必要ありません。
+
+場合によっては、[!DNL Target]に関連する分析データを[!DNL Analytics]に送信するタイミングと方法をより詳細に制御する必要があります。 例えば、社内分析ツールは内部目的で使用できますが、組織の他のメンバーが引き続き[!DNL Analytics]をビジュアルレポートソースとして使用できるように、そのツールを通じてデータを[!DNL Analytics]に送信する必要があります。 詳細については、*Analytics for Target Implementation*&#x200B;の[at.js](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277)の実装手順すべてのサイトページでat.jsを参照する手順を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

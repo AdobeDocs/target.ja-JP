@@ -4,6 +4,8 @@ description: '[!UICONTROL Adobe Target]の[!UICONTROL Automated Personalization]
 title: '[!UICONTROL Automated Personalization] アクティビティに関するFAQを見つけるにはどうすればよいですか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: 2bf62cc1-1781-4021-a400-2884e0bae893
 TQID: 'https://experienceleague.adobe.com/cYdFwvkJDlfGYdcxql9iWGwNiTed4Lb2kC7JdN7xgdo'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 13%
@@ -204,3 +206,5 @@ ht-degree: 13%
 **[!UICONTROL Automated Personalization]**&#x200B;のアクティビティは、セッションごとに1回評価されます。 特定のエクスペリエンスに適格なアクティブなセッションがあり、その後に新しいオファーが追加された場合、訪問者には、新しいコンテンツと以前に表示されたオファーが表示されます。 このような訪問者は、以前はこのような体験に適格であったため、セッション中にそのような体験を確認します。 ページ訪問時ごとにアクティビティを評価するには、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティタイプに変更します。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

@@ -3,6 +3,8 @@ keywords: target ユーザーインターフェイス；ユーザーインター
 description: ユーザーインターフェイスを理解し、[!DNL Target]を最大限に活用するための詳細な情報へのリンクを見つけましょう。
 title: '[!DNL Target] UIの使用方法を教えてください。'
 feature: Overview
+role: User
+level: Beginner
 exl-id: ce4c72b2-b635-406b-9830-650816445a64
 TQID: 'https://experienceleague.adobe.com/oO4N94r8-ZP3Et-P0b-31zl3apkEhqlJLJUUOQmFGAg'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 24%
@@ -225,3 +227,5 @@ ht-degree: 24%
 ## Visual Experience Composer（VEC）
 
 [!DNL Target] UIに加えて、VEC UIについても理解しておく必要があります。 詳しくは、[[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

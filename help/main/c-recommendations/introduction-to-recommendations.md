@@ -4,6 +4,8 @@ description: 以前のユーザーアクティビティやその他のアルゴ�
 title: レコメンデーションアクティビティとは？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: bc4d9a46-ea21-4687-b8a0-7f2e1dc33ebf
 TQID: 'https://experienceleague.adobe.com/6jmXI9CsdCnyyQrQXKzq5WF8OQPQSCbE2Zb8AnpUvks'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1633'
 ht-degree: 10%
@@ -147,3 +149,5 @@ ht-degree: 10%
 最後のステップは、オンラインビジネスルールを適用することです。これにより、訪問者がデジタルプロパティで何をしているのかに基づいて、ドメインに関する知識と現在のコンテキストでアルゴリズムを強化できます。
 
 ![&#x200B; オンラインビジネスルールのイラストレーション。 コンテンツ：以前に視聴した映画を除外し、同じ監督の映画を表示し、同じジャンルの映画を強化します。 製品：在庫切れの商品を除外し、価格が$5から$500の商品を表示し、同じブランドの商品を強化します。](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

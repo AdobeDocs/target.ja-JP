@@ -4,6 +4,7 @@ description: '[!DNL Adobe Admin Console]を使用して、[!DNL Adobe Target Sta
 title: '[!DNL Target Standard] アカウントのユーザーを追加して権限を管理するにはどうすればよいですか？'
 feature: Administration & Configuration
 role: Admin
+level: Beginner, Intermediate
 exl-id: 535c28c7-179d-4edc-b140-880b9dfe1d59
 TQID: https://experienceleague.adobe.com/DdNQ81TpmyIRuPkmy4OIOq43CXwaMtm-uH2HtPjdx10
 product_v2:
@@ -33,7 +34,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '930'
 ht-degree: 57%
@@ -140,3 +141,5 @@ ht-degree: 57%
 >[!DNL Target] [!UICONTROL 管理] メニューUI （旧称[!UICONTROL &#x200B; セットアップ &#x200B;]）は、パフォーマンスの向上、新機能のリリース時に必要なメンテナンス時間の短縮、製品全体でのユーザーエクスペリエンスの向上を目的として再設計されました。 次のビデオの情報は、一般的には正確ですが、オプションの場所が若干異なる場合があります。 更新されたビデオは間もなく投稿される予定です。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3421733?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-c-user-management-user-management.md}}

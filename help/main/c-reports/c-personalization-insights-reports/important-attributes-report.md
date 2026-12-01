@@ -4,6 +4,8 @@ description: パーソナライゼーションモデルに影響を与えた上�
 title: 重要な属性レポートとは何ですか？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Reports
+role: User
+level: Intermediate
 exl-id: c1069ca7-e221-4865-a82e-6cff5b4c0055
 TQID: 'https://experienceleague.adobe.com/4G8mYap2O5RW5wr9YvXEaHm2k-oNQVVCHyKv4ltaNHo'
 product_v2:
@@ -33,7 +35,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 3acd51a37f38ba67e60304fce606df948ecdd1f4
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1949'
 ht-degree: 56%
@@ -173,3 +175,5 @@ ht-degree: 56%
 次の問題は現在、[!DNL Target] エンジニアリングチームによって調査中です。
 
 * [!UICONTROL Automated Personalization] （AP）および[!UICONTROL 自動ターゲット &#x200B;] （AT）アクティビティの[!UICONTROL 重要な属性] レポートに[!DNL Adobe Experience Platform] セグメント名が表示されません。 （上位 3813 項目）
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-important-attributes-report.md}}

@@ -3,6 +3,8 @@ keywords: フォームベースの experience composer; フォームベースの
 description: Adobe [!DNL Target] フォームベースのExperience Composerを使用して、視覚的ではないエクスペリエンスを作成する方法を説明します。 VECが使用できない場合、または使用できない場合は、このコンポーザーを使用します。
 title: フォームベースのExperience Composerの使用方法を教えてください。
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 TQID: 'https://experienceleague.adobe.com/X67IwQIWaOUNZECFjyXCAFsxEr3-FunVIhlRugKsWm8'
 product_v2:
@@ -21,141 +23,134 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '990'
-ht-degree: 35%
+source-wordcount: '891'
+ht-degree: 4%
 ---
-# フォームベースの Experience Composer
+# フォームベースの Experience Composer {#form-experience-composer}
 
-[!DNL Adobe Target] [!UICONTROL &#x200B; フォームベースのExperience Composer]は、[!UICONTROL Visual Experience Composer] （VEC）が利用できないか、使用できない場合に[!UICONTROL A/B テスト &#x200B;]、[!UICONTROL Experience Targeting]、[!UICONTROL Automated Personalization]および[!UICONTROL Recommendations] アクティビティで使用するエクスペリエンスの作成に役立つ、非ビジュアル エクスペリエンスおよびオファー作成インターフェイスです。 たとえば、フォームベースのAdobe Experience Composerを使用して、電子メール、キオスク端末、音声アシスタントで配信するエクスペリエンスやオファーを作成することができます。
+>[!BEGINSHADEBOX]
 
-[!UICONTROL Recommendations] アクティビティを作成している場合、エクスペリエンスはありません。 条件およびデザインを選択します。 複数の基準またはデザインを選択した場合、[!UICONTROL Target]はエクスペリエンスを自動的に生成します。
+**このページ：** [!DNL Adobe Target] **[!UICONTROL フォームベースのExperience Composer]**&#x200B;を使用して、アクティビティのエクスペリエンスとオファーを作成する方法を説明します。
 
-1. 「**[!UICONTROL アクティビティを作成]**」をクリックし、作成するアクティビティのタイプを選択します。
+>[!ENDSHADEBOX]
 
-   [!UICONTROL &#x200B; フォームベースのExperience Composer]は、[!UICONTROL A/B テスト &#x200B;]、[!UICONTROL Experience Targeting]、[!UICONTROL Automated Personalization]、および[!UICONTROL Recommendations] アクティビティで利用できます。
+**[!UICONTROL フォームベースのExperience Composer]**&#x200B;は、アクティビティのエクスペリエンスとオファーを作成するための視覚的ではないインターフェイスです。 **[!UICONTROL Visual Experience Composer]** （VEC）が利用できない、または実用的ではない場合に&#x200B;**[!UICONTROL A/B テスト]**、**[!UICONTROL Experience Targeting]**、**[!UICONTROL Automated Personalization]**&#x200B;および&#x200B;**[!UICONTROL Recommendations]**&#x200B;のアクティビティに使用します。例えば、電子メール、キオスク、音声アシスタントでエクスペリエンスやオファーを配信します。
 
-1. 「[!UICONTROL &#x200B; アクティビティを作成]」ダイアログボックスから「**[!UICONTROL フォーム]**」を選択します。
+**[!UICONTROL Recommendations]** アクティビティには、エクスペリエンスが含まれていません。 基準とデザインを選択してください。 複数の基準またはデザインが選択されている場合、[!DNL Target]はエクスペリエンスを自動的に生成します。
 
-1. （条件付き）お客様が[Target Premiumのお客様](/help/main/c-intro/intro.md#premium)の場合、「**[!UICONTROL Workspaceを選択]**」ドロップダウンリストから「[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)」を選択します。
+## コンポーザーを開く
 
-   「[[!UICONTROL 職場を選択]](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)」オプションは[Target Premium](/help/main/c-intro/intro.md)機能であり、組織が[!UICONTROL Target Standard] ライセンスを持っている場合は表示されない可能性があります。
+アクティビティ作成ダイアログボックスから開始して、**[!UICONTROL フォームベースのExperience Composer]**&#x200B;を開きます。
+
+1. 「**[!UICONTROL アクティビティを作成]**」をクリックし、アクティビティタイプを選択します：**[!UICONTROL A/B テスト]**、**[!UICONTROL エクスペリエンスのターゲット設定]**、**[!UICONTROL Automated Personalization]**&#x200B;または&#x200B;**[!UICONTROL 推奨事項]**。
+
+1. **[!UICONTROL アクティビティを作成]** ダイアログボックスで、**[!UICONTROL フォーム]**&#x200B;を選択します。
+
+   ![](assets/form_1.png)
+
+1. （条件付き） [!DNL Target Premium]のお客様の場合、「**[!UICONTROL Workspaceを選択]**」ドロップダウンリストから「[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)」を選択します。
+
+   **[!UICONTROL Workspaceを選択]** オプションは[[!DNL Target Premium]](/help/main/c-intro/intro.md#premium)機能であり、[!DNL Target Standard] ライセンスで表示されない可能性があります。
 
 1. プロパティを選択します。
 
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-   [!UICONTROL &#x200B; フォームベースのExperience Composer]が開きます。
+   コンポーザーが開きます。 この画面は&#x200B;**[!UICONTROL Recommendations]** アクティビティとは異なります。このアクティビティの種類にはエクスペリエンスがないからです。
 
-   この画面は、[!UICONTROL Recommendations] アクティビティを作成している場合とは異なります。 [!UICONTROL Recommendations]のアクティビティには、エクスペリエンスが含まれていません。
+## アクティビティの設定
 
-1. &#x200B;
-   1. **[!UICONTROL 名前変更]** アイコン （![名前変更アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 名前変更]**&#x200B;をクリックし、アクティビティの名前を指定してから、**[!UICONTROL 保存]**&#x200B;をクリックします。
+各アクティビティには、名前、少なくとも1つの場所、およびそれに該当するオーディエンスが必要です。
 
-   アクティビティ名の先頭に次の文字を使用することはできません：
+1. **[!UICONTROL 名前変更]** アイコン （![名前変更アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 名前変更]**&#x200B;をクリックし、アクティビティの名前を入力してから、**[!UICONTROL 保存]**&#x200B;をクリックします。
 
-   | 文字 | 説明 |
-   |--- |--- |
-   | `=` | イコール |
-   | `+` | プラス |
-   | `-` | マイナス |
-   | `@` | アットマーク |
+   {{activity-name-rules}}
 
-   アクティビティ名に次の文字シーケンスを含めることはできません。
+1. **[!UICONTROL 場所を選択]** ドロップダウンから、使用可能な場所のリストから場所を選択します。
 
-   | 文字シーケンス | 説明 |
-   |--- |--- |
-   | ;= | セミコロン、次に等しい |
-   | ;+ | セミコロン、プラス |
-   | ;- | セミコロン、マイナス |
-   | ;@ | セミコロン、記号 |
-   | ,= | コンマ、次に等しい |
-   | ,+ | コンマ、プラス |
-   | ,- | コンマ、マイナス |
-   | ,@ | コンマ、記号 |
-   | `[`&quot; | 角括弧を開く、二重引用符 |
-   | &quot;`]` | 二重引用符、角括弧を閉じる |
-
-1. 場所を選択します。
-
-   「[!UICONTROL 場所を選択]」ボックスをクリックすると、使用可能な場所のリストが表示されます。 いずれかの場所を選択します。
-
-   ここに表示されていない場所を入力することもできます。 これは、mbox がまだページで作成または表示されていない場合に便利です。 場所の名前を入力します。 まだ存在していない場所を入力する場合は、注意が必要です。 mbox の呼び出し時に、スペルや大文字／小文字が一致していないと、アクティビティが配信されません。 手動で入力した場所は、使用可能な場所のリストに保存されます。 次回、手動で入力した場所を選択しようとすると、そのアクティビティの「[!UICONTROL 場所を選択]」ドロップダウンリストから使用できるようになります。
+   リストされていない場所も入力できます。例えば、mboxがまだページ上で作成または表示されていない場合などです。 場所の名前を慎重に入力します。スペルや大文字とmbox呼び出しが異なる場合、アクティビティは配信されません。 手動で入力した場所は、そのアクティビティの場所のリストに保存されるので、**[!UICONTROL 場所を選択]** ドロップダウンリストから再度選択できます。
 
    >[!NOTE]
    >
-   >アクティビティの作成中に手動で入力した場所を作成しても、新しい場所は自動的に作成されません。 場所の名前は、アクティビティのコンテキストでのみ保存されます。 場所は、コンテンツ配信コールがあるときに作成されます。 作成される場所の後に、利用可能な場所のドロップダウンリストからオーディエンスの作成など、他のアクティビティで使用できるようになります。
+   >手動で入力した場所は、アクティビティのコンテキストでのみ保存されます。 コンテンツ配信呼び出しが行われたときに作成されます。 その後、他のアクティビティ、オーディエンス、その他の場所のドロップダウンリストで使用できるようになります。
 
-1. 「**[!UICONTROL オーディエンスの絞り込みを追加]**」をクリックし、このアクティビティに1つ以上の[&#x200B; オーディエンス &#x200B;](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)を選択してから、**[!UICONTROL 完了]**&#x200B;をクリックします。
+   ![](assets/form_2.png)
 
-   [!UICONTROL &#x200B; フォームベースのExperience Composer]では、絞り込みが完全なオーディエンス機能に置き換えられています。 既存のアクティビティの絞り込みが[&#x200B; アクティビティのみのオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)に移行されました。
+1. 「**[!UICONTROL オーディエンスの絞り込みを追加]**」をクリックし、1つ以上の「[&#x200B; オーディエンス &#x200B;](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)」を選択してから、「**[!UICONTROL 完了]**」をクリックします。
 
-1. その場所に表示するコンテンツのタイプを選択します。
+   **[!UICONTROL フォームベースのExperience Composer]**&#x200B;では、すべてのオーディエンス機能が改良に置き換えられました。 既存のアクティビティの絞り込みが[&#x200B; アクティビティのみのオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)に移行されました。
 
-1. 選択したコンテンツタイプに対して、コンテンツを指定します。
+## 場所へのコンテンツの追加 {#add-content}
 
-   **HTML オファーの変更：** HTML オファーを選択します。
+「**[!UICONTROL コンテンツ]**」セクションの詳細メニュー（![詳細メニューアイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）から、場所で配信するコンテンツのタイプを選択し、そのコンテンツを指定します。 使用可能なオプションは、アクティビティタイプによって異なります。
 
-   **画像オファーの変更：** Target のコンテンツライブラリに保存された画像を選択します。
+![](assets/form_3.png)
 
-   また、画像にリンク（クリックスルー、宛先、ランディングなど）を追加することもできます。
+### 既存のコンテンツを選択
 
-   1. 「[!UICONTROL 画像オファーの変更]」をクリックします。
-   1. 希望する画像を選択してから、「[!UICONTROL リンクの編集]」をクリックします。
-   1. 希望する URL またはサイトのページを指定して、「[!UICONTROL 更新]」をクリックします。
+これらのオプションを使用して、[!DNL Target]に既に存在するコンテンツを配信します。
 
-   **JSON オファーの変更：** JSON オファーを選択します。
+* **[!UICONTROL HTML オファーの変更]**：既存のHTML オファーを選択します。
+* **[!UICONTROL JSON オファーの変更]**：既存のJSON オファーを選択します。
+* **[!UICONTROL 画像オファーを変更]**: [!DNL Target] コンテンツライブラリに保存されている画像を選択します。 画像へのリンク（クリックスルー、宛先、ランディングページなど）を追加するには：
 
-   **エクスペリエンスフラグメントの変更：** エクスペリエンスフラグメントを選択します。 詳しくは、[&#x200B; エクスペリエンスフラグメント &#x200B;](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)を参照してください。
+  1. 「**[!UICONTROL 画像オファーの変更]**」をクリックします。
+  1. 画像を選択し、**[!UICONTROL リンクを編集]**&#x200B;をクリックします。
+  1. URLを入力するか、サイトのページを選択し、**[!UICONTROL 更新]**&#x200B;をクリックします。
 
-   **リダイレクト オファーの変更：** リダイレクト オファーを選択します。 詳しくは、[&#x200B; リダイレクトオファーの作成](/help/main/c-experiences/c-manage-content/offer-redirect.md)を参照してください。
+* **[!UICONTROL エクスペリエンスフラグメントの変更]**: エクスペリエンスフラグメントを選択します。 [&#x200B; エクスペリエンスフラグメント &#x200B;](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)を参照してください。
+* **[!UICONTROL コンテンツフラグメントの変更]**: コンテンツフラグメントを選択します。 [&#x200B; コンテンツフラグメント &#x200B;](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)を参照してください。
+* **[!UICONTROL リダイレクトオファーの変更]**：既存のリダイレクトオファーを選択します。 [&#x200B; リダイレクトオファーの作成](/help/main/c-experiences/c-manage-content/offer-redirect.md)を参照してください。
+* **[!UICONTROL リモートオファーの変更]**：既存のリモートオファーを選択します。 [&#x200B; リモートオファーの作成](/help/main/c-experiences/c-manage-content/about-remote-offers.md)を参照してください。
 
-   **リモートオファーの変更：** リモートオファーを選択します。 詳しくは、[&#x200B; リモートオファーの作成](/help/main/c-experiences/c-manage-content/about-remote-offers.md)を参照してください。
+### 新しいコンテンツを作成
 
-   **HTML オファーを作成:**
+これらのオプションを使用して、場所の新しいコードオファーを作成します。
 
-   1. 「[!UICONTROL オファー]」をクリックしてから、「[!UICONTROL コードオファー]」タブを選択します。
-   1. [!UICONTROL Create] > [!UICONTROL HTML Offer]をクリックします。
-   1. オファー名を入力します。
-   1. 「コード」ボックスに HTML コードを入力するか貼り付けます。
-   1. 「[!UICONTROL Save]」をクリックします。
+**HTML オファーを作成：**
 
-   **JSON オファーの作成：**
+1. **[!UICONTROL コンテンツ]** セクションの詳細メニュー（![詳細メニューアイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）から、「**[!UICONTROL HTML オファーを作成]**」をクリックします。
+1. オファー名を入力します。
+1. HTML コードを&#x200B;**[!UICONTROL コード]** ボックスに入力するか、貼り付けます。
+1. 「**[!UICONTROL Save]**」をクリックします。
 
-   1. 「[!UICONTROL オファー]」をクリックしてから、「[!UICONTROL コードオファー]」タブを選択します。
-   1. [!UICONTROL 作成]／[!UICONTROL JSON オファー]をクリックします。
-   1. オファー名を入力します。
-   1. 「コード」ボックスに JSON コードを入力するか貼り付けます。
-   1. 「[!UICONTROL Save]」をクリックします。
+**JSON オファーを作成：**
 
-   **推奨事項を追加：**
+1. **[!UICONTROL コンテンツ]** セクションの詳細メニュー（![詳細メニューアイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）から、**[!UICONTROL JSON オファーの作成]**&#x200B;をクリックします。
 
-   Recommendations アクティビティの場合、「コンテンツ」ドロップダウンに「[!UICONTROL Recommendation]を追加」オプションが表示されます。 「**[!UICONTROL Recommendation を追加]**」をクリックして、ページタイプを選択します。 次に、[Recommendations アクティビティを作成する](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md)ためにインターフェイスで定義した通常の手順に従います。
+1. オファー名を入力します。
 
-   フォームベースの Experience Composer で Recommendations の条件を選択する際には、選択した条件カードへの直接リンクが追加されるようになったので、条件をすばやく容易に編集できます。
+1. **[!UICONTROL コード]** ボックスにJSON コードを入力または貼り付けます。
 
-   [!DNL Target]の3段階のガイド付きワークフローの[!UICONTROL &#x200B; ターゲティング &#x200B;] ページから：
+1. 「**[!UICONTROL Save]**」をクリックします。
 
-   **オファー決定を追加：**
+### レコメンデーションまたはオファー決定の追加
 
-   [!DNL Adobe Journey Optimizer] （AJO）で作成されたオファーを[!DNL Adobe Target] アクティビティに追加し、オファー決定機能を使用して、web サイトまたはモバイルサイトの訪問者に最適な動的なオファーとエクスペリエンスを提示します。 このオプションは、手動の[!UICONTROL A/B テスト &#x200B;]および[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティでのみ使用できます。
+* **[!UICONTROL Recommendation]**&#x200B;を追加：**[!UICONTROL Recommendations]**&#x200B;のアクティビティで使用できます。 ページタイプを選択し、インターフェイスの手順に従います。 選択した基準カードには、これらの基準を編集するための直接リンクも含まれています。 [Recommendations アクティビティの作成](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)を参照してください。
+* **[!UICONTROL オファー決定を追加]**: 3段階のガイド付きワークフローの&#x200B;**[!UICONTROL ターゲティング]** ページで、手動の&#x200B;**[!UICONTROL A/B テスト]**&#x200B;および&#x200B;**[!UICONTROL エクスペリエンス ターゲティング]** （XT）アクティビティでのみ使用できます。 [!DNL Adobe Journey Optimizer]で作成されたオファーをアクティビティに追加して、最適な動的オファーとエクスペリエンスをオファー決定機能で提供します。 [&#x200B; オファー決定の使用](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md)を参照してください。
 
-   詳しくは、[&#x200B; オファー決定の使用](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md)を参照してください。
+## アクティビティを完了
 
-1. （オプション、[!UICONTROL A/B テスト &#x200B;]、[!UICONTROL Automated Personalization]、[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] アクティビティの場合）このプロセスを繰り返して他の場所に移動するには、**[!UICONTROL 場所を追加]**&#x200B;をクリックし、場所と内容を設定します。
-1. 「**[!UICONTROL 次へ]**」をクリックし、アクティビティタイプの通常のアクティビティ作成手順を完了します。
+コンテンツを定義したら、必要に応じて場所を追加し、アクティビティワークフローを続行します。
 
-* [A/B テストの作成](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
-* [エクスペリエンスのターゲット設定アクティビティの作成](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
-* [レコメンデーションアクティビティの作成](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
+1. （オプション、**[!UICONTROL A/B テスト]**、**[!UICONTROL Automated Personalization]**、**[!UICONTROL エクスペリエンスのターゲット設定]** アクティビティの場合）その他の場所にコンテンツを配信するには、**[!UICONTROL 場所を追加]**&#x200B;をクリックし、場所とコンテンツを設定します。
+
+1. 「**[!UICONTROL 次へ]**」をクリックし、アクティビティタイプの残りの手順を完了します。
+
+   * [A/B テストの作成](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
+   * [エクスペリエンスのターゲット設定アクティビティの作成](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
+   * [レコメンデーションアクティビティの作成](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
 
 ## トレーニングビデオ：フォームベースのコンポーザー![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
 
-このビデオは、フォームベースのコンポーザーのデモを紹介します。
+このビデオでは、次のトピックについて説明します。
 
-* フォームベースの Experience Composer を使用したアクティビティの作成
-* フォームベースの Experience Composer と Visual Experience Composer のどちらを使用するかの理解
-* 場所のターゲット設定の調整
+* **[!UICONTROL フォームベースのExperience Composer]**&#x200B;でアクティビティを作成します。
+* **[!UICONTROL Visual Experience Composer]**&#x200B;の代わりに&#x200B;**[!UICONTROL フォームベースのExperience Composer]**&#x200B;を使用するタイミングについて説明します。
+* 絞り込みを使用して場所をターゲットにします。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507881?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

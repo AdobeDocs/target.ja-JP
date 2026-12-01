@@ -4,6 +4,8 @@ description: Adobe [!DNL Target] Recommendations デザインで、プロモー�
 title: レコメンデーションデザインにプロモーションを追加するにはどうすればよいですか？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: bd5e5e12-a712-4c4c-9cf8-6b0f4834067b
 TQID: 'https://experienceleague.adobe.com/tAfKOzwjnUJgypDh-4LdVukNlTVwMS4UkvcNmCaCV0E'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '695'
 ht-degree: 6%
@@ -87,3 +89,5 @@ ht-degree: 6%
 * **[!UICONTROL 属性で昇格]**&#x200B;および&#x200B;**[!UICONTROL コレクションを昇格]**: デフォルトの順序は、`entity.value`属性に基づいています（降順）。 注文のランダム化は適用できません。
 
 エンティティに`entity.value`属性がない場合（例えば、ビジネスが製品を販売していない場合）、公開日などの数値を`entity.value`属性に渡すことができます。 昇格されたアイテムは、最新の公開日に降順で並べられます。 `entity.value`属性はdouble タイプで、文字列を受け付けません。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-adding-promotions.md}}

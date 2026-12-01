@@ -3,6 +3,8 @@ keywords: 自動トラフィック配分;ターゲティング;カウントを�
 description: '[!DNL Adobe Target]で[!UICONTROL 自動配分] アクティビティを使用して、2つ以上のエクスペリエンスの中から勝者を特定し、自動的に勝者に多くのトラフィックを再配分する方法を説明します。'
 title: '[!UICONTROL 自動配分]アクティビティとは'
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 2d1ddd71-2ca6-4f00-9d0c-eb25ede8fdb8
 TQID: 'https://experienceleague.adobe.com/V5ZS2vBGVilH0-4bacB4x7iQi8M6qroLe3R9LNMoVEc'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 44%
@@ -307,3 +309,5 @@ A/B アクティビティの3段階のガイド付きワークフローを使用
 * 手動分割または自動トラフィック配分によるトラフィックの配分
 
 >[!VIDEO](https://video.tv.adobe.com/v/29958?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

@@ -4,6 +4,8 @@ description: '[!UICONTROL Traffic Estimator]を使用して、[!UICONTROL Automa
 title: '[!UICONTROL Automated Personalization] アクティビティを成功させるために必要なトラフィックの量を選択してください。'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: 11f9e239-700b-45cd-bf77-39f7f8967a2e
 TQID: 'https://experienceleague.adobe.com/rLjNgDlAWK-r9Zv7083vo-PdWTPy3aHGS4fXEGeTdnY'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 11%
@@ -87,3 +89,5 @@ ht-degree: 11%
    トラフィックが十分な場合は、**[!UICONTROL トラフィック]** アイコンに緑色のチェックが表示されます。 トラフィックが不十分な場合は、赤の警告ラベルが表示されます。
 
    十分なトラフィック メッセージを示す![&#x200B; トラフィック見積もり](assets/ap-est-yes.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-traffic-estimator.md}}

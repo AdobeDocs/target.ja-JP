@@ -4,6 +4,8 @@ description: '[!DNL Recommendations] アクティビティのコンテンツを�
 title: '[!DNL Recommendations]で[!UICONTROL 条件]を作成するにはどうすればよいですか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 3f4f59b2-6637-4c33-bf17-bff11bef7173
 TQID: 'https://experienceleague.adobe.com/r9FWgHWw6NX1CmhqI-7MLoamNFDepeCq1bpiJ8eyISM'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2840'
 ht-degree: 18%
@@ -283,3 +285,5 @@ ht-degree: 18%
 完了したら、**[!UICONTROL 作成]**&#x200B;をクリックします。
 
 新しい&#x200B;**[!UICONTROL Recommendations]** アクティビティを作成するか、既存のアクティビティを編集すると、デフォルトで「**[!UICONTROL 後で条件を保存]**」チェックボックスが選択されます。 他のアクティビティで条件を使用しないようにするには、保存する前にチェックボックスをオフにします。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-new-algorithm.md}}

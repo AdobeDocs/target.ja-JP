@@ -3,6 +3,8 @@ keywords: Traffic Estimator;Traffic Estimator;Estimator;Traffic;Confidence；統
 description: '[!DNL Adobe Target] [!UICONTROL 多変量テスト &#x200B;] アクティビティを成功させるために十分なトラフィックがあるかどうかを知らせるトラフィック見積もり機能の使用方法について説明します。'
 title: '[!UICONTROL 多変量テスト &#x200B;] （MVT）アクティビティに必要なトラフィックの量'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 2b32f4a7-b9b4-40bf-a17b-88225bc88787
 TQID: 'https://experienceleague.adobe.com/XHBXV7Jtvp87ve4NTd-016E2dFkHTbPu-8-nY8GE-VM'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '656'
 ht-degree: 8%
@@ -72,3 +74,5 @@ ht-degree: 8%
    * テスト期間を長くします。
 
 1. **[!UICONTROL Traffic Estimator]**&#x200B;で十分なトラフィックがあることが示されるまで数値を調整し、それに応じてテストを設計します。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-traffic-estimator.md}}

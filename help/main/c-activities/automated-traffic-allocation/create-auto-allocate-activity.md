@@ -3,6 +3,8 @@ keywords: 自動割り当てを作成；A/B テスト；自動割り当てアク
 description: '[!UICONTROL Visual Experience Composer] （VEC）を使用して[!UICONTROL 自動割り当て]A/B テスト アクティビティを作成する方法を説明します。'
 title: '[!UICONTROL 自動配分] アクティビティを作成するにはどうすればよいですか？'
 feature: Auto-Allocate
+role: User
+level: Intermediate
 exl-id: 30bc95e0-4f5e-4d1f-bad2-7b20b8f3c7d2
 TQID: 'https://experienceleague.adobe.com/dInypDH72qyoj5UygbEt-BWpq1gZkbxJiSXSheNPO54'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1172'
 ht-degree: 10%
@@ -172,3 +174,5 @@ ht-degree: 10%
 1. **[!UICONTROL 保存して閉じる]**&#x200B;または&#x200B;**[!UICONTROL 保存]**&#x200B;をクリックします。
 
 アクティビティを作成すると、「**[!UICONTROL 概要]**」タブに、アクティビティに関する情報（アクティビティの図を含む）が表示されます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-create-auto-allocate-activity.md}}

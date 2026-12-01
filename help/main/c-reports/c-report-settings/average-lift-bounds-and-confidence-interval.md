@@ -3,6 +3,8 @@ keywords: Target、レポート、レポート設定、environment、上昇率�
 description: データポイントとビジュアライゼーション表現を含むAdobe [!DNL Target] レポートを解釈して、アクティビティの上昇範囲と信頼性レベルを把握する方法について説明します。
 title: 平均上昇率、上昇率の境界および信頼区間を表示する方法を教えてください。
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 0453aec1-cca5-462c-8eed-0d40bb4cf323
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -21,7 +23,7 @@ ht-degree: 59%
 
 >[!NOTE]
 >
->この機能は、[!UICONTROL &#x200B; テーブル &#x200B;] ビューでレポートを表示する場合にのみ使用できます。 この機能は、Analytics をレポートソースに使用する（A4T）[アクティビティでは利用できません。](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)。
+>この機能は、[!UICONTROL &#x200B; テーブル &#x200B;] ビューでレポートを表示する場合にのみ使用できます。 この機能は、Analytics をレポートソースに使用する（A4T）[アクティビティでは利用できません。](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)。
 
 ## データの解釈 {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
@@ -121,3 +123,5 @@ ht-degree: 59%
 
 * アクティビティの訪問数または訪問者数が 30 に達していない。
 * [!UICONTROL 自動割り当て] アクティビティの場合、1つのエクスペリエンスが60%の信頼性に達するまで、上昇率の境界は表示されません。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

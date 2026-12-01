@@ -3,6 +3,8 @@ keywords: 多変量；mvt；プレビュー；エクスペリエンス
 description: '[!UICONTROL Visual Experience Composer] （VEC）を使用して、[!DNL Adobe Target]の[!UICONTROL 多変量テスト &#x200B;] （MVT）アクティビティで各エクスペリエンスをプレビューする方法について説明します。'
 title: '[!UICONTROL 多変量テスト &#x200B;] （MVT）のエクスペリエンスをプレビューするにはどうすればよいですか？'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 33c3ef24-eb58-437b-bae5-fdca25317c25
 TQID: 'https://experienceleague.adobe.com/IswPThtgoGod4lcCbHWbsSp6-cTzhI6hi0CvTZ1al9A'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '280'
 ht-degree: 6%
@@ -48,3 +50,5 @@ ht-degree: 6%
 >[!NOTE]
 >
 >多変量テストを作成する場合、分析にオフラインレポートを使用する必要があるという警告を確認した場合、テストから10%以上のエクスペリエンスを除外できます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-preview-experiences.md}}

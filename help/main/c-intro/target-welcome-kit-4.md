@@ -3,6 +3,8 @@ keywords: ウェルカムキット;Target ウェルカムキット;概要;概要
 description: テストとパーソナライゼーションの取り組みの一環としてAdobe [!DNL Target]を使用する方法について、アドビの専門家パネルでヒントをご確認ください。
 title: Target を使用する際のヒントとテクニックはどこで見つけることができますか？
 feature: Overview
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 86437ad1-83ea-4670-b503-6c3c1fff0c16
 TQID: 'https://experienceleague.adobe.com/c7wWYsy-0l8BCAlmPxtqthYjD1R6CiCsHEBrTYCjOR0'
 product_v2:
@@ -37,7 +39,7 @@ topic_v2:
     internal-label: Administration
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2987'
 ht-degree: 71%
@@ -228,3 +230,5 @@ QA パラメーターを使用するようアクティビティを設定する�
 * コンバージョンの動機を考慮する。
 * コンバージョン結果を解決する。
 * CTA が表示されていることを確認する。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-4.md}}

@@ -3,6 +3,8 @@ keywords: 混在コンテンツ;安全な;安全でない;chrome;トラブルシ
 description: '[!DNL Chrome]、[!DNL Firefox]および[!DNL Edge]で混在コンテンツを有効にする方法について説明します。'
 title: ブラウザーで混在したコンテンツを有効にする方法
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: a2209af6-65e5-427e-b2cb-53b803728ef3
 TQID: 'https://experienceleague.adobe.com/6Q1UvNmU-vSr9sp3pe2JN-wkjFUMWFxtPkgQegArrVw'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '624'
 ht-degree: 11%
@@ -92,3 +94,5 @@ ht-degree: 11%
 1. **[!UICONTROL 安全でないコンテンツ]**&#x200B;までスクロールして、クリックします。
 1. **[!UICONTROL 許可]**&#x200B;の横にある&#x200B;**[!UICONTROL 追加]**&#x200B;をクリックし、安全でないコンテンツを許可するサイトを入力してから、**[!UICONTROL 追加]**&#x200B;をクリックします。
 1. VEC ページをリロードします。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-mixed-content.md}}

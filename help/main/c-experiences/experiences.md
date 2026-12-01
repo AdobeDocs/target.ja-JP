@@ -3,6 +3,8 @@ keywords: experience;visual experience composer；強化されたexperience comp
 description: Adobe Experience Composer - Visual Experience Composer （VEC）、Form-Based Experience Composer、およびSingle Page Visual Experience Composerについて詳しく説明します。
 title: '[!DNL Target]が提供するExperience Composersはどれですか？'
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 83daca9f-c154-487e-83cd-e458d50cece2
 TQID: 'https://experienceleague.adobe.com/M6qSdXMgnhZjKOwvH6dMI35uetwpnt7oa9GmlrMkMjw'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5eb9c52c66c309a3db66cf01e01f6a3f09dc2ac5
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%
@@ -49,3 +51,5 @@ ht-degree: 28%
 | [Visual Experience Composer（VEC）](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) | VEC は [!DNL Adobe Target] の主要機能の 1 つです。 これは、マーケターやデザイナーが視覚的なインターフェイスを使用してコンテンツを制作および変更できるエディターです。 コードを直接編集することなく、多くのデザインを選択できます。 HTMLとJavaScriptは、コンポーザーで使用可能な編集オプションを使用して編集することもできます。 |
 | [フォームベースの Experience Composer](/help/main/c-experiences/form-experience-composer.md) | フォームベースの Experience Composer は、非視覚的なエクスペリエンス作成機能を提供します。 これにより、[!DNL Target Standard] A/B テスト、エクスペリエンスのターゲット設定、Automated Personalization、および[!DNL Recommendations] アクティビティを、Visual Experience Composerで動作しない電子メール、キオスクおよびその他の場所で配信できます。 |
 | [シングルページアプリケーション（SPA）Visual Experience Composer（VEC）](/help/main/c-experiences/spa-visual-experience-composer.md) | SPA向けVECは、マーケターが継続的な開発に依存することなく、SPA上でテストを作成し、コンテンツを個別にパーソナライズすることを可能にします。 ReactやAngularなどの一般的なフレームワークで、A/B テストおよびエクスペリエンスのターゲット設定（XT）アクティビティを作成するために使用できます。 |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-experiences.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: 概要およびリファレンス
-description: Adobe CampaignでAdobe [!DNL Target] を使用してメールコンテンツを最適化する方法を説明します。
-title: ' [!DNL Target] をAdobe Campaignと統合するにはどうすればよいですか？'
+description: Adobe [!DNL Target]とAdobe Campaignを使用してメールコンテンツを最適化する方法について説明します。
+title: Target と Adobe Campaign の統合
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 605b8fe4-e32f-43bc-9131-245008b655e1
 TQID: https://experienceleague.adobe.com/RMW9ijj8UqzrDr1-PKwwfw5aWfH4YmtSi1HR7rLDSZ4
 product_v2:
@@ -16,18 +18,22 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: 379
-ht-degree: 35%
-
+source-wordcount: '422'
+ht-degree: 29%
 ---
+# [!DNL Target]とAdobe Campaignの統合 {#campaign-target-integration}
 
-# [!DNL Target]とAdobe Campaignの統合
+>[!BEGINSHADEBOX]
 
-[!DNL Target]と[!DNL Adobe Campaign]を使用して、メールコンテンツを最適化します。
+**このページ：**&#x200B;では、[!DNL Target]と[!DNL Adobe Campaign]が連携してメールコンテンツを最適化する方法について説明します。これには、制限や、[!DNL Target]のオファーをメールに含める手順が含まれます。
 
-メールコンテンツを最適化するには、[!DNL Target]でリダイレクトオファーを作成し、[!DNL Adobe Campaign]を使用してメールオファーを管理します。 例えば、男性と女性の受信者に対して異なるオファーを表示できます。
+>[!ENDSHADEBOX]
+
+[!DNL Target] （[!DNL Adobe Campaign]付き）は、メールコンテンツを最適化します。 [!DNL Target]にリダイレクト オファーが作成され、[!DNL Adobe Campaign]がメール オファーを管理します。 例えば、男性と女性の受信者に対して、異なるオファーを表示できます。
+
+## 統合の仕組み {#how-it-works}
 
 電子メールを開いた際に、統合が実施されます。 お客様が電子メールを開くと、[!DNL Target]への呼び出しが行われ、コンテンツの動的バージョンが表示されます。 コンテンツは、すべてのブラウザーでサポートされる静的な画像で構成されます。 [!DNL Target]は、オーディエンスレベルまたはセッションレベルでオファーに対する反応を追跡し、そのデータは[!DNL Target]件のレポートで利用できます。
 
@@ -39,25 +45,28 @@ ht-degree: 35%
 * [!DNL Target]の訪問者IDに関連付けられているセグメント （法的承認が必要です）
 * [!DNL Campaign] データマートからのデータ
 
-いくつかの制限があります。
+両方のソリューションを使用して、統合のさまざまな部分を設定します。
 
-* 使用できるのは画像のみなので、コンテンツはパーソナライズできません。
-* トラッキングは[!DNL Adobe Campaign]で統合されていません。
-* 統一されたユーザーエクスペリエンスはありません。
-
-[!DNL Target]と[!DNL Campaign]の両方を使用して、統合の異なる部分を設定します。
-
-* 生のボックスと[!DNL Target]でのエクスペリエンス
+| 解決策 | 統合の一部 |
+|---|---|
+| [!DNL Target] | 生の箱と体験 |
+| [!DNL Campaign] | 配信 |
 
 >[!NOTE]
 >
 >rawboxと[!DNL Target]を使用する場合は、[Target に mbox 呼び出しを送信する権限のあるホストを指定する許可リストの作成](/help/main/administrating-target/hosts.md#allowlist)の重要なセキュリティ通知を参照してください。
 
-* [!DNL Campaign]の配信
+## 制限事項 {#limitations}
+
+統合には次の制限があります。
+
+* コンテンツは、画像しか使用できないため、パーソナライズできません。
+* トラッキングは[!DNL Adobe Campaign]で統合されていません。
+* 統合されたユーザーエクスペリエンスは存在しません。
 
 ## 始める前に {#section_FF19BF1BCA064260930BF6C141313B0E}
 
-[!DNL Adobe Campaign]を使用してターゲットメールのオファーを設定する前に、[!DNL Target]で次の設定を行ってください。
+[!DNL Adobe Campaign]を使用してターゲット電子メール オファーを設定する前に、[!DNL Target]で次の設定を行います。
 
 * 2つ以上の[!DNL Target] リダイレクト オファー
 
@@ -71,17 +80,28 @@ ht-degree: 35%
 
 ## [!DNL Adobe Campaign]件の電子メールに[!DNL Target]件のオファーを含める {#section_B201BBE27A704E18AF0D553F35695837}
 
+[!DNL Target]件のオファーが、[!DNL Adobe Target]様が提供する動的画像として[!DNL Adobe Campaign]のメールに含まれています。
+
 1. [!DNL Adobe Campaign]にメールを作成します。
+
 1. 電子メールのプロパティで、**[!UICONTROL 含める]**／**[!UICONTROL Adobe Target によって提供される動的画像]**&#x200B;をクリックします。
+
 1. 共有アセットからデフォルト画像を選択します。
+
 1. 場所（rawbox）を指定します。
+
 1. 受信者の性別など、その他の決定パラメーターを追加します。
+
 1. 各オファーに少なくとも 1 人の受信者を選択して（この場合、男性および女性）、電子メールをプレビューします。
-1. [!DNL Campaign]で、アクティビティとテナントの名前を制御するために使用している[!DNL Target] Edge サーバーを定義します。
+
+1. [!DNL Campaign]で、アクティビティとテナントの名前を制御するために使用する[!DNL Target] Edge サーバーを定義します。
+
 1. [!DNL Experience Cloud]のリソースにアクセスできるように、[!DNL Adobe Experience Cloud]に使用する外部アカウントを指定してください。
 
 詳しくは、[!DNL Adobe Campaign] ドキュメントを参照してください。
 
-## ビデオ：[!DNL Target]と[!DNL Campaign]の統合
+## ビデオ：[!DNL Target]と[!DNL Campaign]の統合 {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/3508007?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}

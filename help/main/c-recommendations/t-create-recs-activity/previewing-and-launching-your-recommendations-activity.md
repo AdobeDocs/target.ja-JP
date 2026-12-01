@@ -3,6 +3,8 @@ keywords: レコメンデーション；オファー；プレビュー；ロー�
 description: Adobe [!DNL Target] Recommendations アクティビティをプレビューして、アクティビティを開始する前に結果が使用可能であることを確認する方法を説明します。
 title: Recommendations アクティビティをプレビューして起動するにはどうすればよいですか？
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 60391778-4d48-4c41-a7c5-fedcfabf2530
 TQID: 'https://experienceleague.adobe.com/21swhpZie0QN09m0LB7VwVO-9U6GWxQ0kbthPlnns18'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -157,3 +159,5 @@ CSV ダウンロードファイルは、バックエンド条件の実行後に�
 1. 変更したアクティビティ（アクティビティ 2）を一時停止し、設定と基準を元のアクティビティ（アクティビティ 1）に切り替えます。
 1. 元のアクティビティ（アクティビティ 1）をプレビューし、結果が必要なものであることを確認します。
 1. 元のアクティビティ（アクティビティ 1）を再アクティブ化します。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-previewing-and-launching-your-recommendations-activity.md}}

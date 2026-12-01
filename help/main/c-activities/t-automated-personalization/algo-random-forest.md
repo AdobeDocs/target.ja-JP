@@ -4,6 +4,8 @@ description: '[!DNL Adobe Target]が[!UICONTROL Automated Personalization] （AP
 title: '[!DNL Target]はランダム フォレスト アルゴリズムをどのように使用しますか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Automated Personalization
+role: User
+level: Experienced
 exl-id: 07a89525-4071-4434-ac96-c59a4f4422ad
 TQID: 'https://experienceleague.adobe.com/Ui8E8CkiiJSdqim9fzIgPDdsKG1MMtuu3EUuAqgmm0M'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1312'
 ht-degree: 7%
@@ -98,3 +100,5 @@ ht-degree: 7%
 [!DNL Target]がパーソナライゼーションモデルを構築すると、アクティビティへの将来の訪問者のトレードオフに直面します。 現在のモデルに基づいてすべてのトラフィックをパーソナライズすることも、ランダムなオファーを提供することで、新規訪問者から学習を続けることもできます。 パーソナライゼーションアルゴリズムは、トラフィックのほとんどをパーソナライズしながら、常に訪問者の新しいトレンドを把握する必要があります。 マルチアームドバンディットは、[!DNL Target]がこの目標を達成する方法です。このモデルは、アクティビティのライフタイムを通じて学習を継続し、以前に学習したトレンドの過度な利用を防ぐために、常に小さなトラフィックを「消費」することを保証します。
 
 データサイエンスの世界では、マルチアームドバンディット問題は、それぞれ報酬の確率が未知の1つのアームドバンディットのコレクションが与えられる、探査と搾取のジレンマの典型的な例です。 重要なアイデアは、得られる総報酬が最大化されるように、成功の可能性が最も高い腕がプレーされる結果をもたらす戦略を開発することです。 マルチアームドバンディットは、オンラインモデルが構築された後、オンラインスコアリングシステムで使用されます。 このプロセスは、探索中のオンライン学習に役立ちます。 現在のマルチアームドアルゴリズムはイプシロン（ε）の欲張りアルゴリズムである。 このアルゴリズムでは、確率1 - εで、最適なアームが選択されます。 確率εでは、他の任意のアームがランダムに選択される。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-algo-random-forest.md}}

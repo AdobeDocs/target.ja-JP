@@ -4,6 +4,8 @@ description: ユーザーのプロファイル内の値に対して項目（エ�
 title: プロファイル属性のマッチング
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: d4b837af-771b-41b4-982b-f9f08e4753f2
 TQID: 'https://experienceleague.adobe.com/Gm91Mww5ylvNjUcmzp6KwxIG6LTibvI44LnW67KFzqk'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '503'
 ht-degree: 9%
@@ -79,3 +81,5 @@ web サイトでより多くの小規模なファンを表示することに基�
 web サイトでより多くのファンを表示することにもとづくレコメンデーション：
 
 ![大規模なファンのレコメンデーション &#x200B;](/help/main/c-recommendations/c-algorithms/assets/large-fans.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-profile-attribute-matching.md}}

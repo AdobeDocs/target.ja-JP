@@ -3,6 +3,8 @@ keywords: アクティビティ url;url；別のurl
 description: A/B、エクスペリエンスのターゲット設定、または多変量テスト アクティビティで[!UICONTROL &#x200B; アクティビティ URL]を設定して、テスト ページを定義し、正確なテスト デザインを確保する方法を説明します。
 title: A/B、エクスペリエンスのターゲット設定、または多変量テストアクティビティのアクティビティ URLは何ですか？
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aad553690f1f399177214c94a2276d038f46d9cb
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -76,3 +78,5 @@ VECが開いた後に別のページを表示するには：
 * カスタム
 
 追加のルールは、ANDまたはORを使用してアクティビティ URLに結合できます。 追加したすべてのルールは、AND を使用してお互いに評価されます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

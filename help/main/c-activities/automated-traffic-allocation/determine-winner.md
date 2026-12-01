@@ -3,6 +3,8 @@ keywords: 自動トラフィック配分;ターゲティング;勝者;統計的�
 description: 上昇率や信頼性などの主要指標に焦点を当てて、[!UICONTROL 自動配分]のA/B アクティビティの結果を解釈する方法について説明します。
 title: '[!UICONTROL 自動割り当て] レポートの解釈を行う方法を教えてください。'
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 4ed00eee-8939-4958-9be6-b45a8c08afbc
 TQID: 'https://experienceleague.adobe.com/o4mFGMk-M5QUvJ57kYnfjMPvVZL8l6YegJQSJyHjAxc'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1357'
 ht-degree: 19%
@@ -107,3 +109,5 @@ A/B アクティビティの終了時に、**[!UICONTROL 自動配分]**&#x200B;
 この制限と他の注意事項について詳しくは、[!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット &#x200B;] アクティビティ *の* A4T サポートの[自動配分](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)を参照してください。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-determine-winner.md}}

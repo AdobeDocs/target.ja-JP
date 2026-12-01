@@ -3,6 +3,8 @@ keywords: 複数ページ;遍歴のテスト;複数ページアクティビテ�
 description: Adobe [!DNL Target]で複数ページのアクティビティを作成する方法を説明します。複数ページにわたってストーリーを作成し、各ページに固有のデザインを作成できます。
 title: マルチページアクティビティの作成方法
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: d000cc73-4729-4ce0-ab30-756dd3ca8545
 TQID: 'https://experienceleague.adobe.com/ZFqgbNp-sLF-ahG-uXKvWY0XPcxO0oZScGkpNX8hDHY'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -58,3 +60,5 @@ ht-degree: 13%
    **[!UICONTROL ページを追加]** （![&#x200B; アイコンを追加](/help/main/assets/icons/Add.svg)）をクリックして追加ページを追加し、ページ名とURLを指定して、**[!UICONTROL 保存]**&#x200B;をクリックします。
 
 1. [!UICONTROL Visual Experience Composer]を使用して、各ページでのオファーの表示方法をデザインします。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

@@ -3,6 +3,8 @@ keywords: エクスペリエンステンプレート;カスタムコード;バ�
 description: Adobe Targetの一般的なマーケターのユースケースを実行するために使用される、設定可能な入力を含む事前にコード化されたサンプルであるエクスペリエンステンプレートの使用方法について説明します。
 title: Targetで使用できるエクスペリエンステンプレート？
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate
 exl-id: 83bee583-656f-47d4-8892-e41b6629696f
 TQID: 'https://experienceleague.adobe.com/0FXZ1swtrMyiz9mT8tvb9VIQxIIXsBrW0HelZ3sygm8'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '701'
 ht-degree: 21%
@@ -78,3 +80,5 @@ ht-degree: 21%
 [&#x200B; リボン エクスペリエンス テンプレート &#x200B;](https://github.com/Adobe-Marketing-Cloud/target-experience-templates/tree/master/ribbon)は、100%幅のリボンで、web ページの最上部に挿入されます。 通常、フラッシュセール、送料無料、安全または天気のイベント、または別の重要な発表を示すために使用されます。
 
 ![&#x200B; リボンテンプレート：ページ上部の全幅リボンとテキスト実行しているプロモーションを表示](assets/exp-template-ribbon.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-experience-templates.md}}

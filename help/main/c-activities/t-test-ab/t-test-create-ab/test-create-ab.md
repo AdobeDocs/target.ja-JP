@@ -3,6 +3,8 @@ keywords: A/B テストの作成、A/B アクティビティの作成、新し�
 description: '[!UICONTROL Visual Experience Composer] （VEC）を使用して、[!DNL Target]対応ページで直接A/B テスト アクティビティを作成します。'
 title: A/B テストの作成方法？
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 76002873-0b7c-44a8-8e89-8ad28b63eccb
 TQID: 'https://experienceleague.adobe.com/3oJeJ1q8KeFLZhUJseG6hOe6xJqH4CKILIUglcL7E3M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 10%
@@ -168,3 +170,5 @@ ht-degree: 10%
 1. **[!UICONTROL 保存して閉じる]**&#x200B;または&#x200B;**[!UICONTROL 保存]**&#x200B;をクリックします。
 
 アクティビティを作成すると、「**[!UICONTROL 概要]**」タブに、アクティビティに関する情報（アクティビティの図を含む）が表示されます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-test-create-ab.md}}

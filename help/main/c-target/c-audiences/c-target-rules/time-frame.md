@@ -3,6 +3,8 @@ keywords: time frame、start date、終了日、開始日/終了日、時間枠�
 description: 開始日と終了日を使用して、特定の時間枠でサイトにアクセスするユーザーをターゲットにする方法を説明します。
 title: 特定の時間にサイトにアクセスした訪問者をターゲットにできますか？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 814d545d-baee-4f8b-a2ed-ed68fceaeb7f
 TQID: https://experienceleague.adobe.com/EilEXJtLuzmytW8OmhGbhOTfsVxx4WuTKfT6zgmFYdc
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 454
-ht-degree: 24%
-
+source-wordcount: '456'
+ht-degree: 26%
 ---
-
 # [!UICONTROL 時間枠]
 
 開始日と終了日を[!DNL Adobe Target]に追加して、特定の時間枠でサイトにアクセスしたターゲットユーザーをターゲットにすることができます。 また、「週と日付の分割」オプションを設定して、オーディエンスのターゲット設定の繰り返しパターンを作成できます。
@@ -43,7 +43,7 @@ ht-degree: 24%
    >
    >次の点に留意してください。
    >
-   >* 開始日/終了日のタイムゾーンはGMT +/- NN:NNとして表示されます。ここで、NN:NNはGMTからのオフセットであり、訪問者のタイムゾーンではなくアカウントレベルのタイムゾーンを反映します。 例えば、カリフォルニア州のタイムゾーンはGMT -08:00と表示されます。
+   >* 開始日/終了日のタイムゾーンはGMT +/- NN:NNとして表示されます。ここで、NN:NNはGMTからのオフセットであり、訪問者のタイムゾーンではなくアカウントレベルのタイムゾーンを反映します。 例えば、カリフォルニアのタイムゾーンは、GMT -08:00 と表示されます。
    >
    >* [!DNL Target]時間のオーディエンスは、夏時間（DST）の変更を考慮しません。 DSTの変更を考慮して、オーディエンスを手動で再保存する必要があります。
 
@@ -73,3 +73,5 @@ ht-degree: 24%
 * オーディエンスカテゴリの定義
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

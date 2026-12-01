@@ -4,6 +4,8 @@ description: '[!DNL Target]配信API、rawbox テンプレート、およびダ�
 title: レコメンデーションとメールの統合方法
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: Developer
+level: Experienced
 exl-id: 08fcb507-2c91-444a-b8ac-26165e359f6f
 TQID: 'https://experienceleague.adobe.com/ZyeOl6ysM03a0mMiNgHuicOLPfgpXnrdqXJE1gHRRvE'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 27%
@@ -188,3 +190,5 @@ https://client_code.tt.omtrdc.net/m2/client_code/ubox/raw?mbox=mbox_name&mboxSes
 このオプションを使用すると、レコメンデーションサーバーは、複数のアルゴリズムとテンプレートの組み合わせをまたいで、レコメンデーションまたは分割トラフィックのパフォーマンスを直接追跡できません。 また、レコメンデーションは、訪問者プロファイルとは結び付けられません。
 
 ダウンロード API について詳しくは、[従来の API／ダウンロード](/help/main/assets/adobe-recommendations-classic.pdf)を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

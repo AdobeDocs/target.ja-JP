@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;エラー;落とし穴;ミス;落とし穴;有意性;勝
 description: '[!DNL Adobe Target]やその他のテストソリューションでA/B テストを実行する際に発生する最もよくある落とし穴と間違いを回避する方法について説明します。'
 title: 一般的な A/B テストのエラーを回避する方法を教えてください。
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: db085819-1a85-4936-bdc9-7501cf9b26ce
 TQID: 'https://experienceleague.adobe.com/w5ICZthuuhm1Czd2-xKv6Ud4CZR9rhSKNPCBgchB-QQ'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%
@@ -222,3 +224,5 @@ A/B テストでは、マーケティング担当者は、多くの場合、95�
 * テストが開始される前に、サンプルサイズ（訪問者数）を計算する。
 * 計算したサンプルサイズに到達するまで、テストの停止を待つ。
 * テスト後のセグメント化を行う際や複数の代替オファーを評価する際には、例えば、ボンフェローニ補正を使用して、信頼水準を調整する。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

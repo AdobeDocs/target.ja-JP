@@ -4,6 +4,8 @@ description: 潜在的なアイテムのプールを、ユーザーが操作し�
 title: エンティティ属性のマッチング
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: aadd3132-d590-4dc9-b01b-bedf41bc7441
 TQID: 'https://experienceleague.adobe.com/2cBSfWXS96u7iumehPd7enxPjQcebkQCdSBSHWOUcJg'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '505'
 ht-degree: 9%
@@ -91,3 +93,5 @@ And
 Static Filter
 IsHouseBrand - equals - true
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-entity-attribute-matching.md}}

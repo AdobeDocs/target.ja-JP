@@ -3,6 +3,8 @@ keywords: ターゲティング;エクスペリエンスのターゲット設定
 description: '[!DNL Adobe Target]の[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティを使用して、マーケターが定義した一連のルールと条件に基づいて、特定のオーディエンスにコンテンツを配信する方法を説明します。'
 title: '[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティとは何ですか？'
 feature: Experience Targeting
+role: User
+level: Beginner
 exl-id: 416d8941-d4de-487f-8fd2-27806b73a63c
 TQID: 'https://experienceleague.adobe.com/PCTBCP2tGaNZSIAScWLR84B6an42E-2PJ1Ijm0tHrn4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -57,3 +59,5 @@ ht-degree: 2%
 >[!VIDEO](https://video.tv.adobe.com/v/38305?captions=jpn)
 
 ビデオを視聴したら、[&#x200B; エクスペリエンスのターゲット設定アクティビティの作成](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)に進みます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}

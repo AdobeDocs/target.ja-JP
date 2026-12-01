@@ -3,6 +3,8 @@ keywords: qa;qa モード；アクティビティ qa;qa url;qa url；プレビ�
 description: Adobe [!DNL Target]のQA URLを使用して、変更のないプレビューリンク、オプションのオーディエンスターゲティング、ライブアクティビティデータからセグメント化されたままのQA レポートを使用して、簡単なエンドツーエンドのアクティビティ QAを実行する方法について説明します。
 title: QA アクティビティを実行するにはどうすればよいですか？
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -219,3 +221,5 @@ at.js 1.*x*&#x200B;をお持ちの場合、Safariまたはサードパーティ 
 | [!UICONTROL エクスペリエンスのターゲット設定]（XT） | ○ | ○ | ○ |
 | [!UICONTROL 多変量分析テスト] （MVT） | ○ | ○ | ○ |
 | [!UICONTROL レコメンデーション] | ○ | ○ | ○ |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

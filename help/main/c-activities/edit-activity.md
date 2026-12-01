@@ -3,6 +3,8 @@ keywords: アクティビティ；アクティビティの種類；アクティ�
 description: 既存のアクティビティを編集する様々な方法について説明します。
 title: アクティビティの編集方法
 feature: Activities
+role: User
+level: Beginner
 exl-id: 5f2a930a-9950-430e-a898-50af1f917ec1
 TQID: 'https://experienceleague.adobe.com/joqYeCK6Zy6Xz27eRKodA4M1kfPMi-AJu84wNXsGgQA'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '952'
 ht-degree: 14%
@@ -125,3 +127,5 @@ ht-degree: 14%
 * **[!UICONTROL Delete]**
 
 [!DNL Recommendations] アクティビティは直接編集できません。 編集するには、[!DNL Target Premium]を使用してアクティビティのコピーを作成し、新しいアクティビティを保存して、必要に応じて編集できます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-edit-activity.md}}

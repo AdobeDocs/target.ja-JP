@@ -3,9 +3,9 @@ user-guide-title: Adobe Target ビジネス実践者ガイド
 breadcrumb-title: Target ガイド
 user-guide-description: Web サイト、アプリ、ソーシャルチャネルをまたいで顧客体験をパーソナライズし、収益を増やす方法について説明します。
 feature-set: Target
-source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
+source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
 workflow-type: tm+mt
-source-wordcount: '1338'
+source-wordcount: '1334'
 ht-degree: 71%
 ---
 
@@ -87,8 +87,7 @@ ht-degree: 71%
     + [自動配分と自動ターゲットアクティビティに対する A4T のサポート](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)
     + [Analytics トラッキングサーバーの使用](c-integrating-target-with-mac/a4t/analytics-tracking-server.md)
     + [A4T レポート](c-integrating-target-with-mac/a4t/reporting.md)
-    + AnalyticsとTargetの統合（A4T）のトラブルシューティング {#troubleshoot-a4t}
-      + [A4T のトラブルシューティング](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
+    + [A4T のトラブルシューティング](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
     + A4T に関するよくある質問 {#a4t-faq}
       + [初期プロビジョニング - A4T FAQ](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-initial-provisioning.md)
       + [アクティビティの設定 - A4T FAQ](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-activity-setup.md)
@@ -111,11 +110,9 @@ ht-degree: 71%
       + {hide-from-toc}[web ページにコンポーネントを追加または非表示にする](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md)
   + Adobe TargetとAdobe Experience Managerの統合（AEM） {#aem}
-    + [Adobe TargetとAEMの連携の詳細](/help/main/c-integrating-target-with-mac/aem/aem-target-integration.md)
-    + エクスペリエンスフラグメントとコンテンツフラグメント {#fragments}
-      + [AEM エクスペリエンスフラグメントとコンテンツフラグメントの概要](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
-      + [AEM エクスペリエンスフラグメント](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
-      + [AEM コンテンツフラグメント](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
+    + [AEM エクスペリエンスフラグメントとコンテンツフラグメントの概要](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
+    + [AEM エクスペリエンスフラグメント](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
+    + [AEM コンテンツフラグメント](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
   + [Adobe TargetとAdobe Audience Managerの統合（AAM）](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md)
   + [Real-time Customer Data Platform との統合](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md)
   + [Target と Adobe Campaign の統合](c-integrating-target-with-mac/campaign-and-target.md)
@@ -252,7 +249,10 @@ ht-degree: 71%
     + [URL にリダイレクト](c-experiences/c-visual-experience-composer/redirect-offer.md)
     + [Visual Experience Composer 内で動作するカルーセルの作成](c-experiences/c-visual-experience-composer/vec-carousels.md)
   + [フォームベースの Experience Composer](c-experiences/form-experience-composer.md)
-  + [シングルページアプリケーション（SPA）Visual Experience Composer](c-experiences/spa-visual-experience-composer.md)
+  + シングルページアプリケーション（SPA）Visual Experience Composer {#spa-vec-group}
+    + [SPA Visual Experience Composerの基本を学ぶ](c-experiences/spa-visual-experience-composer.md)
+    + [SPA VECのビューの実装](c-experiences/spa-implement-views.md)
+    + [SPA VECの高度なトピック](c-experiences/spa-advanced-topics.md)
   + オファー {#offers}
     + [オファーの概要](c-experiences/c-manage-content/manage-content.md)
     + [オファーフォルダーの作成](c-experiences/c-manage-content/create-content-folder.md)
@@ -263,7 +263,6 @@ ht-degree: 71%
     + [ライブラリ内のコンテンツの操作](c-experiences/c-manage-content/assets-working.md)
     + [コンテンツの検索とフィルター](c-experiences/c-manage-content/filter-and-search-content.md)
     + [動的データをオファーに渡す](c-experiences/c-manage-content/passing-profile-attributes-to-the-html-offer.md)
-    + [AEM エクスペリエンスフラグメントとコンテンツフラグメント](c-experiences/c-manage-content/aem-experience-fragments.md)
 + レポート {#reports}
   + [レポートの基本を学ぶ](c-reports/reports.md)
   + レポート設定 {#settings}

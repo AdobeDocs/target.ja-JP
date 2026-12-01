@@ -3,6 +3,8 @@ keywords: ターゲティング；visual experience composer;vec;visual experien
 description: '[!UICONTROL Visual Experience Composer] （VEC）の問題のトラブルシューティング方法について説明します。'
 title: '[!UICONTROL Visual Experience Composer]に関連する問題のトラブルシューティング方法を教えてください。'
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -165,3 +167,5 @@ VECは`<iframe>`でweb ページを読み込み、ブラウザーの現在のセ
 ページの読み込み中にCSS ファイルが表示に影響するかどうかを確認します。 例えば、ページ本文の`overflow: hidden` プロパティは、スクロールの問題や、オーサリングメニューに影響を与えるトリガークリックイベントの原因になる可能性があります。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

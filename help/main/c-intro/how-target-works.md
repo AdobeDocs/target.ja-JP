@@ -3,6 +3,8 @@ keywords: Adobe Experience Platform Web SDK;aep web sdk;aep sdk;検索エンジ�
 description: JavaScript ライブラリ （AEP Web SDK at.js）、サーバーコールの使用戦略、使用状況、Adobe データセンター、SEO テスト、ボットなど、[!DNL Adobe Target]の仕組みについて説明します。
 title: '[!DNL Target]の仕組み'
 feature: Overview
+role: User, Developer
+level: Intermediate
 exl-id: 8a93e061-0be7-4ecc-b511-2210094547f2
 TQID: 'https://experienceleague.adobe.com/KZR3HivCPj0FVhB7fmt-WEjsniUsupTK1-52UqwtbKE'
 product_v2:
@@ -47,7 +49,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2289'
 ht-degree: 20%
@@ -290,3 +292,5 @@ Googleでは、テスト内のバリエーションは、多くの場合、検�
 `client_side` ログを使用する際の既知のボットトラフィックの場合、[!DNL Target]は次を返しません。
 
 * `tnta payload`
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-how-target-works.md}}

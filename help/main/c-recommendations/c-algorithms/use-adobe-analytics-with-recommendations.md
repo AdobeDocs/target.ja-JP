@@ -4,6 +4,8 @@ description: '[!DNL Adobe Analytics]を[!DNL Target Recommendations]の行動デ
 title: Adobe Analytics をレコメンデーションと併用する
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: d2b7e840-9546-4a8e-bec4-1ebea5a79672
 TQID: 'https://experienceleague.adobe.com/2ryixOT-YoKjDlMbqs8g2DJElNVmlCUFhbdZzpfSnNs'
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 374d176c5c40826d958a8b87d220422466433690
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '736'
 ht-degree: 19%
@@ -100,3 +102,5 @@ product 変数の設定方法について詳しくは、『 [Adobe Analyticsの�
 1. 「**[!UICONTROL Save]**」をクリックします。
 
 フィードの作成について詳しくは、[&#x200B; フィードの作成](/help/main/c-recommendations/c-products/feeds.md#steps)を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-use-adobe-analytics-with-recommendations.md}}

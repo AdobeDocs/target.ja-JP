@@ -4,6 +4,8 @@ description: デフォルトデザインを使用するか、ページのレイ�
 title: デザインの作成
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: 0f10ee9d-7210-4e02-9342-e4f85cf46e8c
 TQID: 'https://experienceleague.adobe.com/GLWcKaQGl6TmL9i7LYUiYepg6SkAjBtL-78-zlaWCTk'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 13%
@@ -307,3 +309,4 @@ $entity1.id, $entity2.id, $entity3.id, $entity4.id, $entity5.id,
 
 +++
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-create-design.md}}

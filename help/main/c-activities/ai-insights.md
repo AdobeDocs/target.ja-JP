@@ -3,8 +3,10 @@ keywords: AI インサイト；Experimentation Accelerator；商談；アクテ�
 description: Experimentation AcceleratorのAIが生成したインサイトと最適化の機会を活用する方法を、Adobe Target アクティビティの概要でご確認ください。
 title: アクティビティ概要のAI インサイト
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%
@@ -142,3 +144,4 @@ AIが生成したインサイトと機会にアクセスする前に、まず、
 
    ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

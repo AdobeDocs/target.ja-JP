@@ -3,6 +3,8 @@ keywords: レコメンデーションのデザイン;テンプレート;デザ�
 description: Adobe [!DNL Target] Recommendationsのデザインを使用して、レコメンデーションがページ上でどのように表示されるかを定義する方法（1X4、1X6、2X2など）について説明します。
 title: デザインを始める
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: 348b1d77-49c9-4a6b-ba85-7ba051713d5b
 TQID: 'https://experienceleague.adobe.com/08jboJLkp6MhgXiISjkVzh2kVze5DRrxO8BbQBFLeA4'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f9c9c7b2b78ec020fcabae420686b8955e350a0e
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '224'
 ht-degree: 9%
@@ -45,3 +47,5 @@ ht-degree: 9%
 * レコメンデーションに表示される項目の数
 * 項目の表示方法（行、列、グリッドまたはテーブル内）
 * 訪問者が指定された数の項目のみを表示するか、複数の項目をスクロールできるか
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-design-overview.md}}

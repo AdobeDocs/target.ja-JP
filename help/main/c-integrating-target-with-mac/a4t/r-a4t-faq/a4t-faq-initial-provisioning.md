@@ -1,8 +1,10 @@
 ---
 keywords: FAQ;よくある質問;analytics for target;A4T;プロビジョニング;プロビジョニング;adobe Experience Cloud
-description: '[!DNL Target]のアクティビティにAnalytics レポートを使用できる[!DNL Target] （A4T）のAnalyticsのプロビジョニングに関してよく寄せられる質問に対する回答を見つけます。'
-title: A4T初期プロビジョニングに関する情報はどこで入手できますか？
+description: '[!DNL Target] アクティビティのAnalytics レポートを有効にする[!DNL Target] （A4T）のAnalyticsのプロビジョニングに関してよく寄せられる質問に対する回答を検索します。'
+title: 初期プロビジョニング - A4T FAQ
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: 4b098444-3e5b-45e3-b635-1857c2c8d183
 TQID: 'https://experienceleague.adobe.com/O2NhhiytLUaXarno3zH4DHi4EechHxUCMr8QifbEltw'
 product_v2:
@@ -20,65 +22,56 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '479'
-ht-degree: 57%
+source-wordcount: '410'
+ht-degree: 9%
 ---
-# 初期プロビジョニング - A4T FAQ
+# 初期プロビジョニング - A4T FAQ {#a4t-faq-initial-provisioning}
 
-このトピックには、[!DNL Adobe Target] （A4T）のレポートソースとして[!DNL Adobe Analytics]をプロビジョニングすることについてよく寄せられる質問に対する回答が含まれています。
+>[!BEGINSHADEBOX]
 
-## 複数ページの A4T アクティビティを設定する方法を教えてください。
+**このページでは、**&#x200B;複数ページのA4T アクティビティを設定する方法、A4Tが有効になっていることを確認する方法、プロビジョニングの問題を解決する方法について説明します。
 
-+++回答
-基本的な複数ページの A4T ユースケースを実装するには：
+>[!ENDSHADEBOX]
 
-* アクティビティのランディング URL/ページに、TargetとAnalyticsの両方のJavaScript ライブラリを実装します。 両方のソリューションを実装すると、各訪問者のターゲットデータと Analytics データが結合されます。 このデータは、デフォルトで設定された 90日の有効期限が切れるまで Analytics に残ります。
+このページでは、[!DNL Adobe Target] （A4T）のレポートソースとして[!DNL Adobe Analytics]をプロビジョニングすることに関するよくある質問に回答します。
 
-* 追跡すべき Analytics の指標があるサイトの残りのページに、Analytics を実装します。 これらのページに Target を実装する必要はありません。 これらのページにわたって取得された Analytics の指標は、前述の箇条書きにある訪問者のターゲット情報に基づき、ユーザーが最初に認定したターゲットアクティビティに自動的に統合されます。
++++ 複数ページのA4T アクティビティの設定
+
+基本的なマルチページ A4T ユースケースは、次のように実装されています。
+
+* アクティビティのランディング URLまたはページに[!DNL Target]と[!DNL Analytics]の両方のJavaScript ライブラリを実装します。 両方のソリューションを実装すると、各訪問者の[!DNL Target] データと[!DNL Analytics] データが結合されます。 このデータは、有効期限が切れるまで[!DNL Analytics]に残り、デフォルトの有効期限は90日に設定されています。
+
+* [!DNL Analytics]指標のみを追跡するサイトの残りのページでは、[!DNL Analytics]を実装します。 これらのページに[!DNL Target]を実装する必要はありません。 これらのページでキャプチャされた[!DNL Analytics]指標は、ランディングページから訪問者に添付された[!DNL Target]情報に基づいて、訪問者が最初に適格とした[!DNL Target] アクティビティに自動的にステッチされます。
 
 +++
 
-## [!DNL Target] アカウントでA4Tが有効になっているかどうかを確認するにはどうすればよいですか？ {#section_4437D284448F4313BF953D4B6EDBACA6}
++++ Target アカウント {#section_4437D284448F4313BF953D4B6EDBACA6}でA4Tが有効になっているかどうかを確認してください
 
-+++回答
-Analytics アクティビティを定義するときは、レポートスイートを選択する前に、Analytics ユーザーアカウントと Target ユーザーアカウントの両方が必要になります。 ドキュメントの説明に従って、ユーザーアカウントを設定する必要があります。 [&#x200B; ユーザー権限の要件](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#concept_4BC06CAB00BF46FF9362AFE98656B083)を参照してください。
+[!DNL Analytics] アクティビティを定義するときにレポートスイートを選択する前に、[!DNL Analytics] ユーザーアカウントと[!DNL Target] ユーザーアカウントの両方が必要です。 ユーザーアカウントは、[A4T](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md#a4t-permissions)の権限の説明に従って設定する必要があります。
 
-AnalyticsとTargetにアクセスできる1つ以上のExperience Cloud グループのメンバーであり、すべてのレポートスイートにアクセスできる場合は、**[!UICONTROL アクティビティを作成]**&#x200B;でAnalyticsを使用してA/B テストを作成するオプションが表示されます。
+ユーザーが、[!DNL Analytics]および[!DNL Target]へのアクセス権を持ち、すべてのレポートスイートにアクセスできる1つ以上の[!DNL Experience Cloud] グループのメンバーである場合、[!DNL Analytics]を使用するA/B テストを作成するオプションは、**[!UICONTROL アクティビティを作成]**&#x200B;の下に表示されます。
 
 プロビジョニングの問題が発生した場合は、A4T が正しくプロビジョニングされているかどうかをチェックします。
 
 +++
 
-## レポートスイートが読み込まれないのはなぜですか？ {#section_6CC8B2B3568A46C499895EB9811FDC2E}
++++ レポートスイートが読み込まれない、Analytics オプションまたはA4T レポートがない、またはTarget レポートが空である
 
-+++回答
-これらのいずれかの問題が発生した場合は、次をチェックしてください。
+次の問題の根本原因は同じです。
 
-* Analytics アカウントとTarget アカウントがExperience Cloudでリンクされていることを確認します。
-* 一部のお客様は、同じExperience Cloud会社で複数のAnalytics会社ログインを使用します。 複数のログインを使用する場合は、最後にログインしたAnalytics会社が、統合のTarget アカウントに関連付けられている会社であることを確認します。
-* Experience Cloud にログインしてから数時間が経過している場合、Analytics セッションの有効期限が切れている可能性があります。 一度ログアウトしてから再度ログインして、もう一度試してみます。
+* レポートスイートが読み込まれません。
+* [!DNL Analytics] オプションが[!DNL Target]に表示されません。
+* A4T レポートが[!DNL Analytics]に表示されません。
+* [!DNL Target]のレポートは空です。
 
-+++
+これらの問題のいずれかが発生した場合は、次の点を確認してください。
 
-## TargetにAnalytics オプションが表示されないのはなぜですか？ {#section_EDD996AFB08B4DB196DD934BE55BF48D}
-
-+++回答
-前述の「レポートスイートが読み込まれないのはなぜですか？」を参照 上。 この問題の根本原因は同じです。
-
-+++
-
-## AnalyticsでA4T レポートが表示されないのはなぜですか？ {#section_FEB41E7B7E4F4F78897E4D9F021DEA59}
-
-+++回答
-前述の「レポートスイートが読み込まれないのはなぜですか？」を参照 してください。 この問題の根本原因は同じです。
+* [!DNL Analytics]と[!DNL Target]のアカウントが[!DNL Experience Cloud]でリンクされていることを確認してください。
+* 一部のお客様は、同じ[!DNL Experience Cloud]会社で複数の[!DNL Analytics]会社ログインを使用しています。 複数のログインがある場合は、最後にログインした[!DNL Analytics]社が、統合の[!DNL Target] アカウントに関連付けられている会社であることを確認します。
+* [!DNL Experience Cloud]にログインしてから数時間後、[!DNL Analytics] セッションが期限切れになる場合があります。 一度ログアウトしてから再度ログインして、もう一度試してみます。
 
 +++
 
-## [!DNL Target]のレポートが空なのはなぜですか？ {#section_3837104757464CB488C5A83014A669A1}
-
-+++回答
-前述の「レポートスイートが読み込まれないのはなぜですか？」を参照 してください。 この問題の根本原因は同じです。
-
-+++
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-initial-provisioning.md}}

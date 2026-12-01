@@ -4,6 +4,8 @@ description: 自動セグメント レポートを表示して、Adobe [!DNL Tar
 title: セグメント自動レポートとは何ですか？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Reports
+role: User
+level: Intermediate
 exl-id: d21517b7-770b-4618-9899-7ac4948c2a8b
 TQID: 'https://experienceleague.adobe.com/ZC68Nd--YErTUrEfPs3GOVUsG03-QiTjos81TPRr2Yg'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 3acd51a37f38ba67e60304fce606df948ecdd1f4
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '2351'
 ht-degree: 56%
@@ -194,3 +196,5 @@ Personalization インサイトレポート（[!UICONTROL 自動セグメント 
 **セグメントカードでの属性の表示順序は何らかのロジックに基づいているのですか。**
 
 いいえ、カードの順序は上記のランキングにのみ基づいています。 カード内の属性の順序は、ロジックに基づいていません。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-automated-segments-report.md}}

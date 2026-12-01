@@ -1,8 +1,10 @@
 ---
 keywords: コンテンツ；コンテンツの更新；アセット；コンテンツのアップロード；アセットのアップロード；コンテンツの削除
-description: 画像オファーとして使用される画像をアップロードまたは削除する方法について説明します。
-title: '[!UICONTROL Offers] ライブラリのコンテンツをアップロードまたは削除するにはどうすればよいですか？'
+description: 画像オファーとして使用する画像をアップロードする方法と、[!UICONTROL 画像オファー] ライブラリで画像オファーまたは画像フォルダーを削除する方法について説明します。
+title: 画像オファーのアップロードまたは削除
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 TQID: 'https://experienceleague.adobe.com/3bsdqJBJekyAbxUUe1bbWEcxRFzYWMcVKLlQ4Lqe4Ns'
 product_v2:
@@ -17,26 +19,42 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '199'
+source-wordcount: '266'
 ht-degree: 0%
 ---
-# 画像オファーのアップロードまたは削除
+# 画像オファーのアップロードまたは削除 {#upload-image-offers}
 
-[!DNL Adobe Target]の[!UICONTROL 画像オファー] ライブラリに画像をアップロードして、アクティビティで画像オファーとして使用できます。 また、アクティビティで画像オファーが不要になった場合は、画像オファーを削除することもできます。
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、[!DNL Adobe Target]の[!UICONTROL 画像オファー] ライブラリに画像をアップロードして、アクティビティで画像オファーとして使用する方法と、不要になった画像オファーまたはフォルダーを削除する方法について説明します。
+
+>[!ENDSHADEBOX]
+
+[!UICONTROL 画像オファー] ライブラリにアップロードされた画像は、アクティビティで使用できる画像オファーになります。 アクティビティが不要になった画像オファーは削除できます。
 
 ## リストへの画像オファーの追加
 
+画像をアップロードすると、画像オファーとしてライブラリに追加されます。 画像をアップロードするには：
+
 1. 「**[!UICONTROL オファー]**」 > 「**[!UICONTROL 画像オファー]**」をクリックします。
 1. **[!UICONTROL 作成]** / **[!UICONTROL ファイル]**&#x200B;をクリックします。
-1. 追加する項目を参照して選択し、**[!UICONTROL 開く]**&#x200B;をクリックします。
-1. アイテムのファイル名を編集し、必要に応じて「**[!UICONTROL アップロード]**」をクリックします。
+1. 追加する画像を参照して選択し、**[!UICONTROL 開く]**&#x200B;をクリックします。
+1. 必要に応じて、画像のファイル名を編集し、**[!UICONTROL アップロード]**&#x200B;をクリックします。
 
-## 画像オファーまたはフォルダーの削除
+## 画像オファーまたはフォルダーの削除 {#delete-image-offers}
 
-1. （条件付き） [!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替えるには、コンテンツライブラリの右上隅にある[!UICONTROL &#x200B; カード表示] （![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）アイコンまたは[!UICONTROL &#x200B; リスト表示] （![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）アイコンをクリックします。
+削除すると、画像オファーまたはフォルダーがライブラリから削除されます。 イメージオファーまたはフォルダーを削除するには：
 
-1. [!UICONTROL &#x200B; カード表示]から、目的の画像オファーまたはフォルダーにカーソルを合わせ、**[!UICONTROL 選択]** アイコン （![選択アイコン &#x200B;](/help/main/assets/icons/CheckmarkCircleOutline.svg)）をクリックし、**[!UICONTROL 削除]** アイコン （![削除アイコン &#x200B;](/help/main/assets/icons/DeleteOutline.svg)）をクリックします。
+1. （条件付き） [!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替えるには、コンテンツライブラリの右上隅にある[!UICONTROL &#x200B; カード表示] アイコン （![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL &#x200B; リスト表示] アイコン （![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）をクリックします。
+1. 画像のオファーまたはフォルダーを選択します。
 
-1. [!UICONTROL &#x200B; リストビュー]から、リストの左側にある画像サムネール画像をクリックして、目的の画像オファーまたはフォルダーを選択し、**[!UICONTROL 削除]** アイコン （![削除アイコン &#x200B;](/help/main/assets/icons/DeleteOutline.svg)）をクリックします。
+   * [!UICONTROL &#x200B; カード表示]で、画像のオファーまたはフォルダーにカーソルを合わせ、**[!UICONTROL 選択]** アイコン （![選択アイコン &#x200B;](/help/main/assets/icons/CheckmarkCircleOutline.svg)）をクリックします。
+   * [!UICONTROL &#x200B; リスト表示]で、リストの左側にあるサムネールをクリックします。
+
+1. **[!UICONTROL 削除]** アイコン （![削除アイコン &#x200B;](/help/main/assets/icons/DeleteOutline.svg)）をクリックします。
+
+フォルダーを削除する前に、[&#x200B; アイテムを削除する際の考慮事項](/help/main/c-experiences/c-manage-content/assets-working.md#delete)を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

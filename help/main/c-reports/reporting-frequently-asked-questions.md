@@ -3,6 +3,8 @@ keywords: トラブルシューティング；指標の不一致；FAQ；レポ�
 description: Adobe [!DNL Target]のレポートに関するよくある質問と回答の一覧を確認します。
 title: '[!DNL Target] レポートに関する質問に対する回答はどこで見つけることができますか？'
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 1a345a67-5050-4bd3-858d-99731d2c1dd3
 TQID: 'https://experienceleague.adobe.com/Gy7-jh5QTTwq8xAkwkQKSkZ0rCnEef92NfnjeAQxnDM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1392'
 ht-degree: 23%
@@ -151,3 +153,5 @@ XT アクティビティには、常にコントロールエクスペリエン�
   * 最新のat.js ライブラリを使用していますか？ 現在のバージョンと関連するリリースノートについて詳しくは、[at.js バージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。
 
   * リダイレクトテストですか？ ページでタグを実行するタイミングが正しくないと、特に[!DNL Analytics]を[!DNL Target] アクティビティのデータソースとして使用する場合、トラフィックの分割が不均等になる可能性があります。 Analytics for Target （A4T）を使用したリダイレクトアクティビティでのトラフィック分布の不均等を修正する方法について詳しくは、[&#x200B; リダイレクトオファー – A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reporting-frequently-asked-questions.md}}

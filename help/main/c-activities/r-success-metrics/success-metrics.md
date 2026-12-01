@@ -3,6 +3,8 @@ keywords: ターゲティング;成功;コンバージョン指標;ページス�
 description: アクティビティの成功を判断するのに役立つ成功指標について説明します。 成功指標には、コンバージョン、売上高、ページビュー数、カスタムスコア、サイト滞在時間が含まれます。
 title: 成功指標とは
 feature: Success Metrics
+role: User
+level: Beginner, Intermediate
 exl-id: 38d5314d-4950-4106-a058-0d221faf5a24
 TQID: 'https://experienceleague.adobe.com/utsuikYtBrKHv0bbdIu1KmlFyjXMgoC-2yaOP3-QJr8'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b30d6606502e330e939782253e2170ea285e3883
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1507'
 ht-degree: 36%
@@ -162,3 +164,5 @@ ht-degree: 36%
 * 参加者ごとに 1 回
 * すべてのインプレッション（ページの更新を除く）
 * すべてのインプレッション
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-success-metrics.md}}

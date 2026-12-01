@@ -3,6 +3,8 @@ keywords: アクティビティ設定;A/B 目標と設定;レポート設定;目
 description: '[!UICONTROL 目標と設定] ページを使用してA/B アクティビティ目標を定義する方法を説明します。'
 title: '[!DNL Target] A/B アクティビティで目標と設定を指定する方法を教えてください。'
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 6c970289-a897-46bc-a8d2-ba8c045abe12
 TQID: 'https://experienceleague.adobe.com/X3JDvfXDHM2rAOodEY5N9TVO-tBpz4vNDUvhOpC0XZ4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -227,3 +229,5 @@ ht-degree: 18%
 ## その他のメタデータ {#section_2E8917BEFB954480A4206B9E9E917F80}
 
 **[!UICONTROL 目標と設定]** ページの&#x200B;**[!UICONTROL その他のメタデータ]** セクションでは、自分や他のチームメンバーのために手元に置いておくのに役立つアクティビティに関する情報を指定できます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-goals-and-settings.md}}

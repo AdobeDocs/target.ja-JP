@@ -3,6 +3,8 @@ keywords: Target、レポート、レポート設定、プリセット、ター�
 description: 指標、オーディエンス、日付範囲など、Adobe Targetのレポート設定の設定方法について説明します。
 title: レポート設定の設定方法を教えてください。
 feature: Reports
+role: User
+level: Beginner, Intermediate
 exl-id: 337579d1-c678-43b6-9e80-b5abe159c2d3
 TQID: 'https://experienceleague.adobe.com/Nz7EFST7BeVE2FqfFkbWnp-hRJug7HPlOodak73H-Uo'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1937'
 ht-degree: 44%
@@ -175,7 +177,7 @@ ht-degree: 44%
 
 **[!UICONTROL 更新]** （![更新アイコン &#x200B;](/help/main/assets/icons/Refresh.svg)）アイコンをクリックすると、ページ全体、設定、日付範囲を更新せずにレポートのテーブルとグラフビューを更新できます。
 
-## その他のオプション... {#section_AB1B5C695D7045A0A0AC0E2698D2E7DE}
+## その他のオプション {#section_AB1B5C695D7045A0A0AC0E2698D2E7DE}
 
 **[!UICONTROL 詳細オプション]** アイコン （![詳細オプションアイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックして、[!UICONTROL 新規保存]および[!UICONTROL 削除] オプションにアクセスします。
 
@@ -271,3 +273,5 @@ ht-degree: 44%
 灰色表示のエクスペリエンスにマウスポインターを置くと、そのエクスペリエンスに対応する新しい灰色のプロット線が一時的にグラフに表示されます。
 
 エクスペリエンス Rのプロット線を表示し、エクスペリエンス Pの線を表示しない場合を考えてみましょう。次に示すように、Experience Pの名前をクリックして選択を解除し、Experience Rの名前をクリックして選択できます。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-report-settings.md}}

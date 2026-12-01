@@ -3,6 +3,8 @@ keywords: ウェルカムキット;Target ウェルカムキット;概要;概要
 description: Adobe Target を俯瞰的に見る。 利用可能なアクティビティ、チャネル、実装、統合などについて説明します。
 title: Target の概要はどこで確認できますか？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -49,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -138,7 +140,7 @@ ht-degree: 72%
 
 | 統合 | 詳細 |
 | --- | --- |
-| Adobe Experience Cloud | [!DNL Target] には、エクスペリエンスを大幅にパーソナライズするために他の [!DNL Adobe Experience Cloud] ソリューションとともに組み込み機能が搭載されています。 [!DNL Target] を [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md)、[Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md)、[Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md)、[Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md)（AAM）および [Adobe Experience Manager](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)（AEM）とともに活用します。 |
+| Adobe Experience Cloud | [!DNL Target] には、エクスペリエンスを大幅にパーソナライズするために他の [!DNL Adobe Experience Cloud] ソリューションとともに組み込み機能が搭載されています。 [!DNL Target] を [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md)、[Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md)、[Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md)、[Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md)（AAM）および [Adobe Experience Manager](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)（AEM）とともに活用します。 |
 | Target API（Premium） | [!UICONTROL Target]には、Adobe Targetをファーストパーティ、セカンドパーティ、サードパーティのシステムと統合するために使用できる40以上のAPIが用意されています。 [詳細情報](/help/main/api/api-overview.md) |
 
 ## 次の点に注意してください。
@@ -165,3 +167,5 @@ ht-degree: 72%
 * つまり、何かが機能している、または機能していない理由を知っていると仮定します。 何かをテストする必要がないと仮定します。 例えば、デフォルトでは常に高い順から低い順でホテルの客室をリストします。
 * 前提に基づいて行動していますか？ テストは不要で、分析を確認しました。 （はい。ただし、分析で明らかになる内容以上に、ストーリーに関する情報が多い可能性があります。）
 * 直観とともに最適化の理念も持ち合わせてますか？ 私たちはすべてをテストします。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

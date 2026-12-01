@@ -3,6 +3,8 @@ keywords: ターゲティング、オーディエンス、レポート、成功�
 description: レポートオーディエンスのユーザーを選定する成功指標を[!DNL Adobe Target]で選択する方法について説明します。
 title: 成功指標にレポートオーディエンスを適用できますか？
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 6b2f6669-6178-4da4-850d-8b1ce796a50d
 TQID: 'https://experienceleague.adobe.com/n3iyCzlY5oDOrCEqvo6nO51PvknlySPCMasQZ0JfIEM'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%
@@ -73,3 +75,5 @@ ht-degree: 43%
 | --- | --- | --- | --- | --- | --- |
 | Audience1 | 適用済み | 適用済み | 適用済み | 適用済み | 適用済み |
 | Audience2 | 未適用 | 未適用 | 適用済み | 適用済み | 適用済み |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-apply-reporting-audience-success-metric.md}}

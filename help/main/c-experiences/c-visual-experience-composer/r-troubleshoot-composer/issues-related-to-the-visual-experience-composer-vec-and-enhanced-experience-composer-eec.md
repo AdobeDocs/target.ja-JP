@@ -3,6 +3,8 @@ keywords: ターゲティング；visual experience composer；ホワイトリ�
 description: '[!DNL Target] [!UICONTROL Visual Experience Composer] （VEC）および[!UICONTROL Enhanced Experience Composer] （EEC）で発生することがある問題のトラブルシューティング方法について説明します。'
 title: '[!UICONTROL Visual Experience Composer]および[!UICONTROL 拡張Experience Composer]に関連する問題をトラブルシューティングするには、どうすればよいですか？'
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: d829cd63-950f-4bb4-aa58-0247f85de383
 TQID: 'https://experienceleague.adobe.com/4v7Qe-Yzjke-GceUSRDO2SMZGkxvrkdsSXQt8TR-bic'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1218'
 ht-degree: 13%
@@ -160,3 +162,5 @@ EECは[!DNL Adobe]管理プロキシを使用して、編集用にページを�
    * 斜体の場合は、`<em>`要素を`<i>`に変更します。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md}}

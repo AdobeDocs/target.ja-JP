@@ -3,6 +3,8 @@ keywords: レポート；ブロック ip アドレス；ブロック訪問者の
 description: '[!DNL Adobe Target]のレポート機能を使いこなしてアクティビティを最適化し、意思決定を強化してROIを向上させます。'
 title: レポートを表示するにはどうすればよいですか？
 feature: Reports
+role: User, Admin
+level: Beginner
 exl-id: c5710eb3-0c72-47f8-870d-df50453ecf08
 TQID: 'https://experienceleague.adobe.com/aRp-t-Z-Hfu5O01RqfxnKyHHL2suM2ahkteDQJShGQI'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 25%
@@ -96,4 +98,6 @@ ht-degree: 25%
 
 指定したIPアドレスからの訪問者をレポートでカウントすることができます。 このオプションは、例えば、内部訪問者からのレポートデータをブロックするのに役立ちます。
 
-[&#x200B; クライアントケア &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)に連絡して、IP フィルターを設定してください。 このフィルタリングは、レポートソースとして[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) （A4T）を使用する場合は適用されません。
+[&#x200B; クライアントケア &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)に連絡して、IP フィルターを設定してください。 このフィルタリングは、レポートソースとして[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) （A4T）を使用する場合は適用されません。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

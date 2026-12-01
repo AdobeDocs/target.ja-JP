@@ -4,6 +4,8 @@ description: Adobe Targetの自動ターゲティング概要レポートの解�
 title: 自動ターゲットサマリーレポートの使用方法
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 098fcc0e-8e17-4898-ab2f-ec74472562ff
 TQID: 'https://experienceleague.adobe.com/de9ST0undYRSL-BMmwEhvbU7PsfHgYieNAWY-qsQ-Z8'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '666'
 ht-degree: 39%
@@ -81,3 +83,5 @@ ht-degree: 39%
 このレポートでは、異なるアクティビティにおいて、モデルがパーソナライズする方法において、異なる属性がどのように重要か（または重要でないか）を示しています。 このレポートは、モデルに影響を及ぼした上位の属性とそれら属性の相対的重要性を示します。
 
 詳しくは、[重要な属性レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-auto-target-summary-report.md}}

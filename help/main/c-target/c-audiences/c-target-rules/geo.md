@@ -1,8 +1,10 @@
 ---
 keywords: ターゲット設定;a4t;地理;ジオターゲティング;ジオターゲティングの精度;国;都道府県;市区町村;郵便番号;dma;携帯電話会社;cityコード;regionコード;countryコード;metro code;プロファイルスクリプト;ジオターゲティングプロファイルスクリプト;ジオターゲティングモバイル
-description: ユーザーの地理的な場所に基づいてターゲットユーザーに [!DNL Adobe Target] でオーディエンスを作成する方法について説明します。
+description: ユーザーの地理的な場所に基づいてターゲットユーザーに[!DNL Adobe Target]でオーディエンスを作成する方法を説明します。
 title: 場所に基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U
@@ -19,13 +21,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1078
+source-wordcount: '1079'
 ht-degree: 40%
-
 ---
-
 # 地域
 
 [!DNL Adobe Target]のオーディエンスを使用して、ユーザーの地理的な場所に基づいてユーザーをターゲティングします。
@@ -197,3 +197,5 @@ AOLがトラフィックをプロキシする方法により、[!DNL Target]は�
 * オーディエンスカテゴリの定義
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

@@ -3,6 +3,8 @@ keywords: mbox;mbox3rdPartyId;プロファイル同期;PCID
 description: メンバーシップ ID や組織のロイヤルティプログラムなど、組織の訪問者 ID である mbox3rdPartyId の使用方法を説明します。
 title: mbox3rdPartyId にリアルタイムプロファイル同期を使用する方法
 feature: Audiences
+role: Developer
+level: Intermediate, Experienced
 exl-id: ed409225-fa35-49da-87d1-1770221f2ae0
 TQID: https://experienceleague.adobe.com/72tenrUdLD52p36hO1O70-zhr1Cg0jTVLfKXUR7iNhU
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '742'
 ht-degree: 78%
@@ -80,3 +82,4 @@ ht-degree: 78%
   >
   >両方のアプローチを同じ意味で使用する必要がある場合は、`setCustomerID`/`customerIds`によって使用されるリストの最初のIDが`thirdPartyId`/`mbox3rdPartyId`によって使用されるものであり、その逆もまた同様であることを確認してください。
 
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-3rd-party-id.md}}

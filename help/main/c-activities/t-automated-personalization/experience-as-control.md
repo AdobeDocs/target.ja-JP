@@ -4,6 +4,8 @@ description: '[!DNL Adobe Target]で[!UICONTROL Automated Personalization] （AP
 title: '[!UICONTROL Automated Personalization] アクティビティで特定のエクスペリエンスをコントロールとして使用するにはどうすればよいですか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Automated Personalization, Auto-Target
+role: User
+level: Intermediate, Experienced
 solution: Target,Analytics
 exl-id: a0a36ace-3cba-4d8d-9bbd-e35204ff6453
 TQID: 'https://experienceleague.adobe.com/a-lIVDWxeAi-VCp7-lLD-zaClCDCKJGfa25XMKF0vZA'
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '801'
 ht-degree: 6%
@@ -96,3 +98,5 @@ ht-degree: 6%
 1. 「**[!UICONTROL 目標と設定]**」ページに進みます。
 
 アクティビティがライブになると、レポートでは、パーソナライズされたトラフィックと、選択したコントロールエクスペリエンスが比較されます。 ライブアクティビティを変更する前に、[の考慮事項](#considerations)を確認してください。一部の変更では、コントロールが自動的にランダムに提供されたエクスペリエンスにリセットされます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

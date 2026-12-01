@@ -3,6 +3,8 @@ keywords: Target Standard;FQA;よくある質問;参照シート;早わかりシ
 description: '[!DNL Target]の機能の使用に関するよくある質問と、情報とリンクのリストを参照してください。'
 title: 最適化とパーソナライゼーションに関する質問の回答はどこで見つけることができますか？
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:
@@ -45,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 49%
@@ -215,7 +217,7 @@ ht-degree: 49%
 **シングルページアプリケーション（SPA）またはサーバーサイド統合で使用できるエクスペリエンス/オファーを受け取るために、[!DNL Target]の決定機能を使用するにはどうすればよいですか？**
 
 +++詳細を見る
-その場合は、[フォームベースのアクティビティ](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)と [JSON オファー](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)を利用することで対処できます。
+その場合は、[フォームベースのアクティビティ](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)と [JSON オファー](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers)を利用することで対処できます。
 
 +++
 
@@ -273,7 +275,7 @@ Target 3部構成のガイド付きワークフロー（ターゲティングペ
 +++ 詳細を見る
 以下の製品情報を参照してください。
 
-* [Analytics for Target（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
+* [Analytics for Target（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ja)
 * [オーディエンス](/help/main/c-integrating-target-with-mac/mmp.md)
 
@@ -309,7 +311,7 @@ Target 3部構成のガイド付きワークフロー（ターゲティングペ
 +++詳細を見る
 ヘルプページの「[トラブルシューティング情報](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer)」を参照してください。 記載されている方法で問題を解消できなかった場合、[アドビサポート](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)までお問い合わせください。
 
-また、「[フォームベースの手法](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)」でブロックを解除できます。
+また、「[フォームベースの手法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)」でブロックを解除できます。
 
 [拡張 Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) が役に立つケースと、そのメリットも確認してください。 Adobeのプロキシサーバー[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices)を許可リストに加えるするために、IT部門に連絡する必要がある場合もあります。
 
@@ -371,7 +373,7 @@ CSS セレクターは Sizzle セレクターです。 このセクションで�
 **私は元[!DNL Target Classic] ユーザーです。 特定の用途で自分の mbox を利用することはできますか？**
 
 +++詳細を見る
-「[フォームベースの手法](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)」でアクティビティを作成してください。
+「[フォームベースの手法](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)」でアクティビティを作成してください。
 
 +++
 
@@ -388,7 +390,7 @@ CSS セレクターは Sizzle セレクターです。 このセクションで�
 
 
 +++詳細を見る
-[リダイレクト URL 機能](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94)を使用すると、対象のページにユーザーを誘導できます（現在のクエリパラメーターの有無は問いません）。
+[リダイレクト URL 機能](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers)を使用すると、対象のページにユーザーを誘導できます（現在のクエリパラメーターの有無は問いません）。
 
 +++
 
@@ -409,7 +411,7 @@ CSS セレクターは Sizzle セレクターです。 このセクションで�
 **Targetの決定機能を使用して、シングルページアプリケーション（SPA）またはサーバーサイド統合で使用できるエクスペリエンス/オファーを受け取ることはできますか？**
 
 +++詳細を見る
-その場合は、[フォームベースのアクティビティ](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)と [JSON オファー](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D)を利用することで対処できます。
+その場合は、[フォームベースのアクティビティ](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)と [JSON オファー](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers)を利用することで対処できます。
 
 +++
 
@@ -420,7 +422,7 @@ CSS セレクターは Sizzle セレクターです。 このセクションで�
 +++詳細を見る
 以下の製品情報を参照してください。
 
-* [Analytics for Target（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
+* [Analytics for Target（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ja)
 * [オーディエンス](/help/main/c-integrating-target-with-mac/mmp.md)
 
@@ -440,7 +442,7 @@ CSS セレクターは Sizzle セレクターです。 このセクションで�
 **アクティビティの実行前にオーディエンスを定義できません。 [!DNL Target]のアクティビティでのオーディエンスのレポートのこの側面には制限があります。 このプロセスを簡単にするために何ができますか？**
 
 +++詳細を見る
-そのためにあるのが [Analytics for Target（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)です。 [!DNL Adobe Analytics]がある場合は、ソースを[!DNL Analytics]として選択するだけで、この制限がなくなります。 任意の時点で任意のオーディエンスに対して分析を実行できるようになり、レポート作成オーディエンスを事前に定義する必要がなくなります。
+そのためにあるのが [Analytics for Target（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)です。 [!DNL Adobe Analytics]がある場合は、ソースを[!DNL Analytics]として選択するだけで、この制限がなくなります。 任意の時点で任意のオーディエンスに対して分析を実行できるようになり、レポート作成オーディエンスを事前に定義する必要がなくなります。
 
 +++
 
@@ -461,7 +463,7 @@ CSS セレクターは Sizzle セレクターです。 このセクションで�
 **レポートのデータの見方を教えてください。**
 
 +++詳細を見る
-[!DNL Target] チームは、[信頼区間バー、上昇率、有意性/信頼性および複数の指標の選択、テーブルとグラフの表示、ランニング平均などの機能を使用して、強力で簡単なレポート分析を可能にするため、](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA)をできる限り直感的にレポートを作成しようとしました。 [!DNL Analytics]は、Analytics for Target （A4T） [&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) アクティビティを使用してオーディエンスをさらに分析している場合に調べることができます。
+[!DNL Target] チームは、[信頼区間バー、上昇率、有意性/信頼性および複数の指標の選択、テーブルとグラフの表示、ランニング平均などの機能を使用して、強力で簡単なレポート分析を可能にするため、](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA)をできる限り直感的にレポートを作成しようとしました。 [!DNL Analytics]は、Analytics for Target （A4T） [&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) アクティビティを使用してオーディエンスをさらに分析している場合に調べることができます。
 
 +++
 
@@ -498,3 +500,5 @@ CSS セレクターは Sizzle セレクターです。 このセクションで�
 API に関する詳細なドキュメントを用意してあります。 「[Delivery API、NodeJS SDK、およびレコメンデーションの API ドキュメント](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=ja){target=_blank}」を参照してください。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-cmp-target-standard-cheatsheet.md}}

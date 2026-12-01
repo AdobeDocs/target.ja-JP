@@ -3,6 +3,8 @@ keywords: キャプチャスコア;スコア
 description: サイトで訪問したページに割り当てられた値に基づいて集計スコアを計算する、Adobe [!DNL Target]のCapture Score エンゲージメント指標について説明します。
 title: キャプチャスコア指標とは？
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%
@@ -75,3 +77,5 @@ ht-degree: 13%
 上記の 2 つの方法を組み合わせることもできますが、スコアは予期したよりも高くなる場合があります。 例えば、3つの[!DNL Target] リクエストのそれぞれに10の値を割り当て、4番目のリクエストにスコアを割り当てずに、URL パラメーター`?mboxPageValue=5`を渡します。 値が割り当てられた3つのリクエストのページスコアは50:30、URL パラメーターのページスコアは20です（ページ上の4つのリクエストごとに5つ）。
 
 また、費用がかかるページや訪問者が見る価値のないページには、負の値を割り当てることができます。 負の値も全体的なスコアに影響します。 この手法は、広告から訪問者がリーチするページで使用できるため、CPCの量を把握できます。 また、訪問者が電話をかけたり、支援をリクエストしたりするサポートページや問い合わせページでも使用できます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-capture-score.md}}

@@ -3,6 +3,8 @@ keywords: 多変量分析テスト、mvt、エクスペリエンスパフォー�
 description: Adobe [!DNL Target] Experience Targeting アクティビティのExperience Performance レポートを使用して、アクティビティ内の各エクスペリエンスのパフォーマンスを示す方法を説明します。
 title: 多変量テストにエクスペリエンスパフォーマンスレポートを使用するにはどうすればよいですか？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 83ca691c-4392-42f5-9251-f374bf28cc4b
 TQID: 'https://experienceleague.adobe.com/H9FsCRlv9l2tdooTn2KWjTRP84XR6lthSJZd59KtBbg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '333'
 ht-degree: 74%
@@ -50,3 +52,5 @@ ht-degree: 74%
 このビデオでは、Target で 3 ステップのガイドによるワークフローを使用して多変量分析テストを作成する方法を説明します。 エクスペリエンスのパフォーマンスレポートについては 8:20 の時点から説明しています。
 
 >[!VIDEO](https://video.tv.adobe.com/v/29957?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

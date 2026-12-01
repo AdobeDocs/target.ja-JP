@@ -1,8 +1,10 @@
 ---
 keywords: 変数、プロファイル、パラメーター、組み込みプロファイル、メソッド、url変数、地域プロファイル、サードパーティプロファイル、mbox変数、campaign変数、顧客属性
 description: Adobe Targetのプロファイルスクリプトで役立つ様々なプロファイル、変数、パラメーターの一覧を表示します。
-title: ' [!DNL Target]で使用されるプロファイル、変数、パラメーターはどれですか？'
+title: '[!DNL Target]で使用されるプロファイル、変数、パラメーターはどれですか？'
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # プロファイルと変数の用語集
 
 このページには、プロファイルスクリプトで役立つプロファイル、変数およびパラメーターの一覧を記載しています。
@@ -116,3 +116,5 @@ ht-degree: 59%
 顧客属性は、プロファイルスクリプトで参照でき、形式 `crs.get('<Datasource Name>.<Attribute name>')`　設定されています。
 
 この属性は、プロファイルスクリプトでトークンとして、また、プロファイルスクリプトを使用せずにオファー内で直接使用可能になりました。 トークンは次の形式である必要があります：`${crs.datasourceName.attributeName}`。 `datasourceName`内のスペースは、任意のAPI呼び出しから取り除く必要があります。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-variables-profiles-parameters-methods.md}}

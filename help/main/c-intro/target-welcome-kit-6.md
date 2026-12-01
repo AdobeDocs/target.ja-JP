@@ -3,6 +3,8 @@ keywords: ウェルカムキット;Target ウェルカムキット;概要;概要
 description: Adobe [!DNL Target]をテストおよびパーソナライゼーション戦略の一部として使用する場合に、同じ失敗を繰り返さないように、他のユーザーの失敗から学びます。
 title: '[!DNL Target]を使用する際によくある間違いとその回避方法を教えてください。'
 feature: Overview
+role: User
+level: Beginner
 exl-id: 17f379bd-81d7-4f4e-b08d-aee42fe5e81f
 TQID: 'https://experienceleague.adobe.com/AKPsKnKLbro9zbfYTwUXvSq9MJ0ObQoWWHkPH6PYGos'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%
@@ -50,3 +52,5 @@ ht-degree: 80%
 | [!DNL Target]アクティビティから得られる結果がマイナスまたはフラットになる。 | アクティビティがテストに値することを確認します。 |
 | 勝者エクスペリエンスをハードコーディングしない。 | アクティビティデータを使用して値を示し、ハードコーディングに対する賛同を得ます。 |
 | 結果をテストチーム以外と共有していない。 | 昼食や学習を含むコミュニケーションを拡大、プログラムダッシュボードを開発し、関係者とのミーティングをスケジュールします。 |
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

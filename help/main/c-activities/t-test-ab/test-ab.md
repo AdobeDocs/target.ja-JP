@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n；エクスペリエンスの比較；ターゲティン
 description: '[!DNL Target] - [!UICONTROL 手動]、[!UICONTROL 自動割り当て]、[!UICONTROL 自動ターゲット &#x200B;]のA/B テスト アクティビティを確認します。'
 title: '[!DNL Target]で利用可能なA/B テスト アクティビティを確認します。'
 feature: A/B Tests
+role: User
+level: Beginner
 exl-id: e8ff8994-a0a9-4fc7-8fcb-e3a1b7697604
 TQID: 'https://experienceleague.adobe.com/wcflYDj0VB7dJODNO6XjFHB0PPIhN4aUrBJxbKPoNdg'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '668'
 ht-degree: 19%
@@ -71,3 +73,5 @@ MVT テストの後に 1 つ以上の A/B テストをおこなうことで、�
 >[!NOTE]
 >
 >**[!UICONTROL A/B テスト]**、**[!UICONTROL 自動割り当て]**、**[!UICONTROL 自動ターゲット]** アクティビティ（および&#x200B;**[!UICONTROL エクスペリエンスのターゲット設定]** （XT） アクティビティ）内に推奨事項を含めることができます。 詳しくは、[オファーとしてのレコメンデーション](/help/main/c-recommendations/recommendations-as-an-offer.md)をご覧ください。 この機能を使用するには、[Target Premium ライセンス](/help/main/c-intro/intro.md#premium)が必要です。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-test-ab.md}}

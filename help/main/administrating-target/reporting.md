@@ -4,6 +4,7 @@ description: '[!DNL Target]、[!DNL Adobe Analytics]または[!DNL Adobe Custome
 title: '[!DNL Target]でレポートを設定するにはどうすればよいですか？'
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: fd83e60e-64a6-4d0e-909f-480d13bac32b
 TQID: 'https://experienceleague.adobe.com/Vdi1o6bvCbgrhWUrJfCOyxqN3JkhEe3Rd9J-3NmLVyY'
 product_v2:
@@ -24,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 21%
@@ -110,3 +111,5 @@ ht-degree: 21%
 設定に応じて、UIと優先度のオプションが異なります。 従来の「低」、「中」、「高」の各設定も使用できますが、0 から 999 の値を入力して詳細な優先度を設定することもできます。
 
 優先度は、同じロケーションの同じオーディエンスに複数のアクティビティが割り当てられた場合に使用されます。 ロケーションに 2 つ以上のアクティビティが割り当てられている場合、優先度の最も高いものが表示されます。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

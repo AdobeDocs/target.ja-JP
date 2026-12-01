@@ -1,8 +1,10 @@
 ---
 keywords: ブラウザーオプション;タイプ;ブラウザータイプ;ブラウザー言語;言語;バージョン;ブラウザーバージョン
-description: 特定のブラウザーまたは特定のブラウザーオプションを使用するユーザーがページにアクセスしたときにターゲットにするオーディエンスを [!DNL Adobe Target] で作成する方法について説明します。
+description: 特定のブラウザーまたは特定のブラウザーオプションを使用するユーザーがページにアクセスしたときにターゲティングするオーディエンスを[!DNL Adobe Target]で作成する方法について説明します。
 title: ブラウザーの種類に基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1116
+source-wordcount: '1117'
 ht-degree: 35%
-
 ---
-
 # [!UICONTROL ブラウザー]
 
 ページの訪問時に特定のブラウザーまたは特定のブラウザーオプションを使用しているユーザーをターゲットに設定することができます。
@@ -48,28 +48,28 @@ ht-degree: 35%
 
 * **事前設計されたオーディエンス：**&#x200B;特定のブラウザーを使用してサイトに訪問している訪問者のみをターゲットにしたい場合、事前設計されたオーディエンスを使用します。 例えば、[!DNL Chrome]拡張機能を提供している場合、[!DNL Chrome]人のユーザーのみをターゲットにします。
 
-   1. アクティビティを設定する際に、ドロップダウンリストからブラウザーを選択します。
+  1. アクティビティを設定する際に、ドロップダウンリストからブラウザーを選択します。
 
-      このオプションは、特定のブラウザーを使用する訪問者のみをアクティビティのターゲットにします。
+     このオプションは、特定のブラウザーを使用する訪問者のみをアクティビティのターゲットにします。
 
-      ![Chrome ユーザーのターゲティング &#x200B;](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![Chrome ユーザーのターゲティング &#x200B;](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **カスタマイズされたブラウザーのオーディエンス ルール：** カスタマイズされたオーディエンスを使用すると、複数のブラウザーをターゲットにしたり、特定のブラウザー、ブラウザーのバージョン、ブラウザーの言語に対するルールや除外を設定したりできます。 この機能は、ブラウザーの属性に基づいてアクティビティをターゲティングする際に大きな柔軟性を提供します。
 
-   1. [!DNL Target] インターフェイスで、「**[!UICONTROL オーディエンス]**」 > 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
-   1. オーディエンスに名前を付け、オプションの説明を追加します。
-   1. **[!UICONTROL ブラウザー]**&#x200B;をオーディエンスビルダーにドラッグ&amp;ドロップします。
+  1. [!DNL Target] インターフェイスで、「**[!UICONTROL オーディエンス]**」 > 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
+  1. オーディエンスに名前を付け、オプションの説明を追加します。
+  1. **[!UICONTROL ブラウザー]**&#x200B;をオーディエンスビルダーにドラッグ&amp;ドロップします。
 
-      ![&#x200B; ルール > ブラウザー](assets/target_browser.png)
+     ![&#x200B; ルール > ブラウザー](assets/target_browser.png)
 
-   1. 「**[!UICONTROL 選択]**」をクリックして、次のいずれかのオプションを選択します。
+  1. 「**[!UICONTROL 選択]**」をクリックして、次のいずれかのオプションを選択します。
 
-      * **タイプ：**&#x200B;特定のブラウザーをターゲットにするか除外します。 [タイプ](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)を参照してください。
-      * **言語：**&#x200B;特定の言語を使用するように設定されている特定のブラウザーをターゲットまたは除外します。 [言語](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)を参照してください。
-      * **バージョン：**&#x200B;特定のブラウザーのバージョンをターゲットにするか除外します。 [バージョン](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)を参照してください。
+     * **タイプ：**&#x200B;特定のブラウザーをターゲットにするか除外します。 [タイプ](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)を参照してください。
+     * **言語：**&#x200B;特定の言語を使用するように設定されている特定のブラウザーをターゲットまたは除外します。 [言語](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)を参照してください。
+     * **バージョン：**&#x200B;特定のブラウザーのバージョンをターゲットにするか除外します。 [バージョン](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)を参照してください。
 
-   1. （オプション）オーディエンスの追加ルールを設定します。
-   1. 「**[!UICONTROL Done]**」をクリックします。
+  1. （オプション）オーディエンスの追加ルールを設定します。
+  1. 「**[!UICONTROL Done]**」をクリックします。
 
   次の例は、バージョン 91または92の[!DNL Microsoft Edge] ユーザーを含むオーディエンスを示しています。
 
@@ -230,3 +230,5 @@ JavaScript オーディエンスは、[!DNL Target Classic] UIで非推奨とな
   次の使用条件：
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

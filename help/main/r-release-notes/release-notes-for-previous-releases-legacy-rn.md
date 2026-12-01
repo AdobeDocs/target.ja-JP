@@ -3,9 +3,9 @@ keywords: リリースノート、プレリリースノート、今後の機能�
 description: Adobe Target の以前のリリースに含まれる機能、拡張機能、修正のリストを表示します。
 title: 以前のリリースにはどのような機能が含まれていますか。
 feature: Release Notes
-source-git-commit: d3be5a0b3925c78cf468c89aa3fc3ee82c32b7c1
+source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
 workflow-type: tm+mt
-source-wordcount: '72491'
+source-wordcount: '72485'
 ht-degree: 54%
 ---
 # 以前のリリースのリリースノート
@@ -2698,7 +2698,7 @@ at.js リリースについて詳しくは、*Adobe Target 開発者ガイド*&#
 | 機能 | 詳細 |
 | --- | --- |
 | Automated Personalization（AP）での [JSON オファー](/help/main/c-experiences/c-manage-content/create-json-offer.md)のサポート | フォームベースのExperience Composerを使用した[!UICONTROL Automated Personalization] （AP）アクティビティでのJSON オファーのサポートを追加しました。 （TGT-41460） |
-| [AEM エクスペリエンスフラグメント](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) | [!DNL Target] に書き出された [!DNL Adobe Experience Manager] フラグメント（AEM XF）タイプ間を区別できる機能を追加しました。 「エクスペリエンスフラグメント」オプションの代わりに、[!DNL Target] で「HTML XF」および「JSON XF」によるフィルタリングと検索ができるようになりました。 （TGT-44132） |
+| [AEM エクスペリエンスフラグメント](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | [!DNL Target] に書き出された [!DNL Adobe Experience Manager] フラグメント（AEM XF）タイプ間を区別できる機能を追加しました。 「エクスペリエンスフラグメント」オプションの代わりに、[!DNL Target] で「HTML XF」および「JSON XF」によるフィルタリングと検索ができるようになりました。 （TGT-44132） |
 
 * レコメンデーションを含む[!UICONTROL A/B テスト &#x200B;]および[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティで「500 エラー」が発生する問題を修正しました。 この問題は、[!DNL Target] が [!DNL Target] UI や [!DNL Recommendations] バックエンドから使用されていない条件オブジェクトを削除できなかったことが原因です。 （TGT-44383）
 * [!UICONTROL Automated Personalization] アクティビティの[!UICONTROL &#x200B; オファーレベル &#x200B;] レポートで、表示されているオファー名から場所を削除しました。 この変更により、レポートが読みやすくなります。 （TGT-44294）
@@ -2736,7 +2736,7 @@ at.js リリースについて詳しくは、*Adobe Target 開発者ガイド*&#
 
 | 機能 | 詳細 |
 | --- | --- |
-| [!DNL Adobe Experience Manager]（AEM）エクスペリエンスフラグメント | AEM エクスペリエンスフラグメント機能の更新内容は次のとおりです。<ul><li>[!UICONTROL &#x200B; オファー] リストで、AEM エクスペリエンスフラグメントをタイプ（HTMLまたはJSON）でフィルタリングする機能を追加しました。 （TGT-43121）</li><li>VECを使用する際に、顧客がJSON [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]のオファーを挿入できる問題を修正しました。これはサポートされていません。 JSON オファーは、[!UICONTROL &#x200B; フォームベースのエクスペリエンス &#x200B;] コンポーザーを使用する場合にのみ挿入できます。 （TGT-43846）</li></ul>詳しくは、AEM [エクスペリエンスフラグメント](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)を参照してください。 |
+| [!DNL Adobe Experience Manager]（AEM）エクスペリエンスフラグメント | AEM エクスペリエンスフラグメント機能の更新内容は次のとおりです。<ul><li>[!UICONTROL &#x200B; オファー] リストで、AEM エクスペリエンスフラグメントをタイプ（HTMLまたはJSON）でフィルタリングする機能を追加しました。 （TGT-43121）</li><li>VECを使用する際に、顧客がJSON [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]のオファーを挿入できる問題を修正しました。これはサポートされていません。 JSON オファーは、[!UICONTROL &#x200B; フォームベースのエクスペリエンス &#x200B;] コンポーザーを使用する場合にのみ挿入できます。 （TGT-43846）</li></ul>詳しくは、AEM [エクスペリエンスフラグメント](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)を参照してください。 |
 | Google Chrome用の新しい[!UICONTROL Visual Experience Composer]拡張機能 | Chromeの新しい[!DNL Adobe Target] [!UICONTROL Visual Experience Composer] （VEC）拡張機能がChrome Web ストアで利用できます。<br>2023年1月から、現在の[!DNL Target]VEC Helper拡張機能はGoogle Chromeで動作しなくなります。これは、GoogleでManifest V2を使用した拡張機能が許可されないためです。 新しい拡張機能をダウンロードすれば、新年から引き続き [!DNL Target] で web サイトを視覚的に作成できます。<br>以下のリンクは、Chrome ウェブストアの 2 つの拡張機能を示しています。<ul><li>[新しい拡張機能](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}</li><li>[古い拡張機能](https://chrome.google.com/webstore/detail/adobe-target-vec-helper/ggjpideecfnbipkacplkhhaflkdjagak){target=_blank}</li></ul>詳しくは、[Visual Editing Helper 拡張機能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)を参照してください。 |
 
 * オーディエンスのルール情報が[!UICONTROL Audiences Refinements]情報ウィンドウに正しく表示されない問題を修正しました。 （TGT-43917）
@@ -3009,7 +3009,7 @@ at.js リリースについて詳しくは、*Adobe Target 開発者ガイド*&#
 * [!DNL Recommendations] で、複製されたアクティビティのプロモーションで変更されたエンティティ ID が元のアクティビティに誤って適用される問題を修正しました。 （TGT-41482）
 * VECの[!DNL Recommendations] アクティビティの[!UICONTROL &#x200B; エクスペリエンス &#x200B;] ページに「条件を編集」ボタンが正しく表示されない問題を修正しました。 （TGT-39512）
 * 複製してテストワークスペースにコピーした場合に、アクティビティを同期できない問題を修正しました。 （TGT-40686）
-* VECで「[!UICONTROL Insert After]」を使用する場合、[&#x200B; エクスペリエンスフラグメント &#x200B;](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)を含むセレクターを変更できない問題を修正しました。 （TGT-41802）
+* VECで「[!UICONTROL Insert After]」を使用する場合、[&#x200B; エクスペリエンスフラグメント &#x200B;](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)を含むセレクターを変更できない問題を修正しました。 （TGT-41802）
 * オファー内の空の JSON コンテンツがバックエンドに送信されない問題を修正しました。 [!DNL Target] は、空の場合でも JSON オブジェクトを送信するようになりました。 （TGT-41555）
 * 顧客がレポートの表示中に「[!UICONTROL Analyticsで表示]」をクリックすると、従来の[!DNL Analytics] レポートが[!DNL Analysis Workspace]ではなく開く問題を修正しました。 （TGT-41867）
 * お客様が[!UICONTROL Automated Personalization] アクティビティのレポートソース（A4T）として[!DNL Analytics]を選択しようとすると、表示されるUI メッセージにさらに明確な説明が追加されました。 メッセージには、「[!DNL Target]」が「[!UICONTROL Automated Personalization] アクティビティでサポートされている唯一のソース」と記載されています。 （TGT-41954）
@@ -3547,7 +3547,7 @@ at.js のこのバージョンおよび過去のバージョンについて詳�
 | 機能／拡張機能 | 説明 |
 | --- | --- |
 | Visual Experience Composer（VEC） | **新しい VEC メニューオプション**：VEC でページ要素をクリックすると、その要素のタイプで利用可能なメニューのオプションが表示されます。<ul><li>[!UICONTROL &#x200B; スタイル/背景] オプションを使用して、選択した要素の背景画像と色を変更できるようになりました。 （TGT-15001）</li></ul>[&#x200B; ビジュアルエクスペリエンスオプション &#x200B;](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)の&#x200B;*スタイル*&#x200B;を参照してください。<br>**クリックトラッキングの改善**: VECおよびシングルページアプリケーション（SPA） VEC内でクリックトラッキングを設定するプロセスが改善されました。<ul><li>クリックの追跡で使用する要素を選択する際に、すべての使用可能な要素の名前が右側の変更パネルに表示され、すばやく簡単に目的の要素を選択できます。</li><li>3部構成のガイド付きアクティビティワークフローの[!UICONTROL 目標と設定] ページには、クリックの追跡に選択された要素の数を表す数値が表示されます。 この数にマウスポインターを置くと、すべての選択された要素の名前が表示されます。 （TGT-33878）</li></ul>[クリックの追跡](/help/main/c-activities/r-success-metrics/click-tracking.md)を参照してください。 |
-| シングルページアプリケーション Visual Experience Composer （SPA VEC） | **ガイドによるワークフロー**：新しいガイドによるワークフローを使用すると、シングルページアプリ用にアクティビティを正常に実行するには、ページ配信ルール設定をどのように設定する必要があるかを理解できます。 （TGT-33718） <br> [&#x200B; シングルページアプリ （SPA） Visual Experience Composer](/help/main/c-experiences/spa-visual-experience-composer.md#page-delivery-settings)を参照してください。<br>**変更の複製**: SPA VECを使用して変更を定義し、その変更を複製して、シングルページアプリの他のビューで使用できるようになりました。 （TGT-33882）<br>[シングルページアプリケーション（SPA）の Visual Experience Composer](/help/main/c-experiences/spa-visual-experience-composer.md) を参照してください。 |
+| シングルページアプリケーション Visual Experience Composer （SPA VEC） | **ガイドによるワークフロー**：新しいガイドによるワークフローを使用すると、シングルページアプリ用にアクティビティを正常に実行するには、ページ配信ルール設定をどのように設定する必要があるかを理解できます。 （TGT-33718） <br> [&#x200B; シングルページアプリ （SPA） Visual Experience Composer](/help/main/c-experiences/spa-advanced-topics.md#page-delivery-settings)を参照してください。<br>**変更の複製**: SPA VECを使用して変更を定義し、その変更を複製して、シングルページアプリの他のビューで使用できるようになりました。 （TGT-33882）<br>[シングルページアプリケーション（SPA）の Visual Experience Composer](/help/main/c-experiences/spa-visual-experience-composer.md) を参照してください。 |
 | ![Premium バッジ](/help/main/assets/premium.png) Automated Personalization（AP）と自動ターゲット | **特定のエクスペリエンスをコントロールとして**：AP または自動ターゲットアクティビティを作成する際、コントロールとして使用するエクスペリエンスを選択できます。 この機能を使用すると、アクティビティで設定されたトラフィック配分率に基づいて、コントロールトラフィック全体を特定のエクスペリエンスにルーティングできます。 その後、そのエクスペリエンスへのコントロールトラフィックに対するパーソナライズされたトラフィックのパフォーマンスレポートを評価できます。 現在のコントロール オプション（ランダムに提供されるエクスペリエンス）は、引き続き使用できます。 （TGT-32801、TGT-26572、およびTGT-26571） <br>詳しくは、[Automated Personalizationまたは自動ターゲットアクティビティのコントロールを選択](/help/main/c-activities/t-automated-personalization/experience-as-control.md)を参照してください。<br>**Personalization インサイトレポート**：訪問者が特定の場所にある特定のコンテンツを見たときに、マーケターにとって使いやすい属性の命名規則が、より意味のある情報を提供します。 （TGT-33421、TGT-34957）<br>[Target パーソナライゼーションアルゴリズムのデータ収集](/help/main/c-activities/t-automated-personalization/ap-data.md)を参照してください。 |
 | ![Premium バッジ](/help/main/assets/premium.png) レコメンデーション | 「最近表示したアイテム」ロジックを作成する際、「以前購入された品目をレコメンデーション」切替スイッチを使用できます。 （TGT-34030）<br>詳しくは、「条件の作成」の[最近表示された項目](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#previously-purchased)を参照してください。 |
 | Google Chrome SameSite cookie ポリシー | Google は、先日、Chrome 76（2019 年 7 月 30 日リリース予定）から、開発者はどの cookie が Web サイトで機能できるか、およびどの cookie がユーザーを追跡できるかを厳密に指定する必要があると発表しました。<br>業界は消費者向けにより安全な Web を作成する方向に進んでおり、Target では、訪問者のプライバシーに対する期待を満たし、超えると同時に、パーソナライズされたエクスペリエンスを配信することに全力で取り組んでいます。<br>[Google Chrome SameSite cookie ポリシー](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/privacy/google-chrome-samesite-cookie-policies.html?lang=ja){target=_blank}を参照してください。 |
@@ -3666,7 +3666,7 @@ at.js 2.1.0 に、以下の魅力的な機能が追加されました。
 | 機能／拡張機能 | 説明 |
 | --- | --- |
 | シングルページアプリケーションの Visual Experience Composer | 単一ページアプリケーション（SPA）用の Visual Experience Composer（VEC）を使用すると、マーケターは、継続的な開発依存関係なく、マーケターが SPA 上のテストを作成し、コンテンツをパーソナライズできます。 VEC は、React や Angular などの人気あるフレームワークの多くでアクティビティを作成するのに利用できます。 （TGT-27916）<br>詳しくは、「[シングルページアプリケーション（SPA） Visual Experience Composer](/help/main/c-experiences/spa-visual-experience-composer.md)」および「[シングルページアプリケーションの統合](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/target-atjs-single-page-application.html?lang=ja){target=_blank}」を参照してください。<br>上記の記事に加えて、この機能に対処する SPA および at.js に関するトピックと、実装方法に関するトピックが多数あります。 詳しくは、「[ドキュメントの変更](/help/main/r-release-notes/doc-change.md)」を参照してください。 |
-| Visual Experience Composer | Visual Experience Composer（VEC）には、次の機能強化が含まれていて、作業を迅速かつ効率的に行うことができます。<ul><li>[AEM エクスペリエンスフラグメント](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)の挿入中に VEC の「前挿入」オプションと「後挿入」オプションを使用できるようになりました。 「[Visual Experience Composer のオプション](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)」を参照してください。 （TGT-32385）</li><li>Google Chrome のための [!DNL Adobe Target] VEC ヘルパーブラウザー拡張機能を使用すると、VEC 内で確実に Web サイトをロードして、作成と QA Web エクスペリエンスをすばやくできます。 「[Visual Experience Composerヘルパー拡張機能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-helper-browser-extension.md)」を参照してください。 （TGT-32746）</li></ul> |
+| Visual Experience Composer | Visual Experience Composer（VEC）には、次の機能強化が含まれていて、作業を迅速かつ効率的に行うことができます。<ul><li>[AEM エクスペリエンスフラグメント](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)の挿入中に VEC の「前挿入」オプションと「後挿入」オプションを使用できるようになりました。 「[Visual Experience Composer のオプション](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)」を参照してください。 （TGT-32385）</li><li>Google Chrome のための [!DNL Adobe Target] VEC ヘルパーブラウザー拡張機能を使用すると、VEC 内で確実に Web サイトをロードして、作成と QA Web エクスペリエンスをすばやくできます。 「[Visual Experience Composerヘルパー拡張機能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-helper-browser-extension.md)」を参照してください。 （TGT-32746）</li></ul> |
 | ![&#x200B; プレミアムバッジ &#x200B;](/help/main/assets/premium.png)<br>[!UICONTROL A/B テスト &#x200B;]および[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] アクティビティの推奨事項 | [!UICONTROL A/B テスト &#x200B;] （[!UICONTROL 自動割り当て]および[!UICONTROL 自動ターゲット &#x200B;]を含む）および[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティ内に推奨事項を含めることができるようになりました。 これにより、次のようなまったく新しい機能が可能になります。<ul><li>同じアクティビティ内のレコメンデーションと非レコメンデーションのコンテンツをテストおよびターゲット設定します。</li><li>複数のレコメンデーションの順序など、レコメンデーションのページ配置を簡単に試行します。</li><li>[!UICONTROL 自動配分]を使用して、最もパフォーマンスの高いレコメンデーションエクスペリエンスにトラフィックを自動的にプッシュします。</li><li>[!UICONTROL 自動ターゲット &#x200B;]を使用して、個々のプロファイルに基づいて、カスタマイズされたレコメンデーションエクスペリエンスに訪問者を動的に割り当てます。</li></ul>開始するには、VECを使用して[!UICONTROL A/B テスト &#x200B;]または[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] アクティビティを作成し、[!UICONTROL 前に挿入]、[!UICONTROL 後に挿入]、[!UICONTROL 後に置換] アクションを使用して、エクスペリエンスに推奨事項を追加します。 （RECS-6166）<br>詳しくは、[オファーとしてのレコメンデーション](/help/main/c-recommendations/recommendations-as-an-offer.md)を参照してください。 |
 | ![Premium badge &#x200B;](/help/main/assets/premium.png)<br> Target API でのエンタープライズパーミッション | [Adobe Target Admin API](https://developers.adobetarget.com/api/#admin-apis) では、Target UI と同じエンタープライズパーミッションをフル活用できるようになります。 **2019 年 2 月 21 日**&#x200B;より、システム管理者は、任意のワークスペース内で、プログラムデータにプログラム的にアクセスしたり、アクティビティ、オファー、オーディエンスの作成および管理したりできます。 これらのアクションは、以前はデフォルトのワークスペースのみに制限されていました。 Automated Personalization（AP）アクティビティのサポートは、将来のリリースで導入されます。 |
 
@@ -4119,7 +4119,7 @@ Recommendations ダウンロード API を使用して、スプレッドシー�
  <tbody> 
   <tr> 
    <td colname="col1"> <p>Adobe Experience Manager（AEM）エクスペリエンスフラグメント </p> </td> 
-   <td colname="col2"> <p>Target アクティビティでAEMで作成されたエクスペリエンスフラグメントを使用すると、AEMの使いやすさとパワーを、Targetの強力な自動インテリジェンス（AI）および機械学習（ML）機能と組み合わせて、エクスペリエンスを大規模にテストおよびパーソナライズできます。&nbsp;&nbsp; </p> <p>AEM では、パーソナライゼーション戦略に生かせるよう、すべてのコンテンツとアセットが一元化されます。 AEM では、コードを記述しなくても、デスクトップ、タブレット、モバイルデバイス向けのコンテンツを 1 か所で簡単に作成できます。 デバイスごとにページを作成する必要はありません。AEMでは、コンテンツを使用して、各エクスペリエンスを自動的に調整します。 </p> <p> Adobe Targetなら、行動やコンテクスト、オフラインの変数を組み込んだ、ルールベースのAI主導のマシンラーニングアプローチと組み合わせて、パーソナライズされたエクスペリエンスを大規模に提供できます。&nbsp; Adobe Targetなら、A/B アクティビティや多変量アクティビティを容易に設定および実行し、最適なオファー、コンテンツ、エクスペリエンスを決定できます。 </p> <p>エクスペリエンスフラグメントは、コンテンツ／エクスペリエンスの作成者や管理者と、ビジネス成果の向上に Target を使用している最適化／パーソナライゼーションの専門家との連携を大幅に強化できる機能です。 </p> <p>詳しくは、 <a href="/help/main/c-experiences/c-manage-content/aem-experience-fragments.md#topic_1E1E4EA01F074349B2CF8785387B5FE8" format="dita" scope="local">AEMエクスペリエンスフラグメント </a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>Target アクティビティでAEMで作成されたエクスペリエンスフラグメントを使用すると、AEMの使いやすさとパワーを、Targetの強力な自動インテリジェンス（AI）および機械学習（ML）機能と組み合わせて、エクスペリエンスを大規模にテストおよびパーソナライズできます。&nbsp;&nbsp; </p> <p>AEM では、パーソナライゼーション戦略に生かせるよう、すべてのコンテンツとアセットが一元化されます。 AEM では、コードを記述しなくても、デスクトップ、タブレット、モバイルデバイス向けのコンテンツを 1 か所で簡単に作成できます。 デバイスごとにページを作成する必要はありません。AEMでは、コンテンツを使用して、各エクスペリエンスを自動的に調整します。 </p> <p> Adobe Targetなら、行動やコンテクスト、オフラインの変数を組み込んだ、ルールベースのAI主導のマシンラーニングアプローチと組み合わせて、パーソナライズされたエクスペリエンスを大規模に提供できます。&nbsp; Adobe Targetなら、A/B アクティビティや多変量アクティビティを容易に設定および実行し、最適なオファー、コンテンツ、エクスペリエンスを決定できます。 </p> <p>エクスペリエンスフラグメントは、コンテンツ／エクスペリエンスの作成者や管理者と、ビジネス成果の向上に Target を使用している最適化／パーソナライゼーションの専門家との連携を大幅に強化できる機能です。 </p> <p>詳しくは、 <a href="/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md" format="dita" scope="local">AEMエクスペリエンスフラグメント </a>を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p>レポート </p> </td> 
@@ -4295,7 +4295,7 @@ Recommendations ダウンロード API を使用して、スプレッドシー�
  <tbody> 
   <tr> 
    <td colname="col1"> <p>at.js </p> </td> 
-   <td colname="col2"> <p>at.js 1.2.3 では、JSON オファーのサポートが追加されています。 JSON オファーは、フォームベースの Experience Composer を使用して作成されたアクティビティでのみ利用できます。 現時点で JSON オファーを使用できる方法は、直接の API 呼び出しのみとなっています。 <a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D" format="dita" scope="local">JSON オファーの作成</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>at.js 1.2.3 では、JSON オファーのサポートが追加されています。 JSON オファーは、フォームベースの Experience Composer を使用して作成されたアクティビティでのみ利用できます。 現時点で JSON オファーを使用できる方法は、直接の API 呼び出しのみとなっています。 <a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers" format="dita" scope="local">JSON オファーの作成</a>を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p>その他の変更 </p> </td> 
@@ -4341,7 +4341,7 @@ Recommendations ダウンロード API を使用して、スプレッドシー�
    <td colname="col1"> <p>オファー </p> </td> 
    <td colname="col2"> <p> 
      <ul id="ul_BD0C5B260E7E4F139FBC1FBA286C0B81"> 
-      <li id="li_FCDBABE6C5034A3596F5BBF024245FB9"> <p>オファーライブラリにフォームベースの Experience Composer で使用する JSON オファーを作成できるようになりました。 <a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D" format="dita" scope="local">JSON オファーの作成</a>を参照してください。 （TGT-27064） </p> </li> 
+      <li id="li_FCDBABE6C5034A3596F5BBF024245FB9"> <p>オファーライブラリにフォームベースの Experience Composer で使用する JSON オファーを作成できるようになりました。 <a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers" format="dita" scope="local">JSON オファーの作成</a>を参照してください。 （TGT-27064） </p> </li> 
       <li id="li_5500AE7DCF4146E88E4619382CE8E836"> <p>それぞれのオファーの定義ポップアップカードで、コードオファーを参照するアクティビティを表示できるようになりました。 この機能は画像オファーには適用されません。 <a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">オファー</a>を参照してください。 （TGT-26277） </p> </li> 
      </ul> </p> </td> 
   </tr> 

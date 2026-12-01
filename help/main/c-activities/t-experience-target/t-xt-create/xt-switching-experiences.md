@@ -3,6 +3,8 @@ keywords: 優先度;エクスペリエンス作成;優先度;エクスペリエ�
 description: '[!DNL Adobe Target] [!UICONTROL &#x200B; エクスペリエンスターゲティング &#x200B;] （XT）アクティビティで、プロファイルの進化に合わせてエクスペリエンスを切り替える方法について説明します。'
 title: 訪問者は、[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] アクティビティでエクスペリエンスを切り替えることができますか？
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: 8d931764-8ba7-4eac-99db-60659086b8be
 TQID: 'https://experienceleague.adobe.com/4bBukCristluFUClhewMcSsNMTPjLjXEqM1QyyropKU'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aaa094f4f36b6088ca180637d8054b6d5ff59d60
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%
@@ -94,3 +96,5 @@ ht-degree: 20%
 単一のエクスペリエンス **[!UICONTROL エクスペリエンスのターゲット設定]** アクティビティを使用すると、訪問者がエクスペリエンスに参加するオーディエンスの資格を失っても、訪問者はエクスペリエンスに残ります。 これが望ましくない場合は、逆のオーディエンスを対象とした別のエクスペリエンスを作成できます（例えば、「米国」ではなく「米国」です）。 別のオプションとして、次の例に示すように、100%のトラフィック配分を使用して、目的のオーディエンスをターゲットとする&#x200B;**[!UICONTROL A/B テスト]** アクティビティを作成できます。
 
 ![優先度 1 エクスペリエンス](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

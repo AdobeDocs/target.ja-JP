@@ -3,6 +3,8 @@ keywords: レコメンデーションキー；レコメンデーションロジ�
 description: 訪問者の行動コンテキストを使用して関連する結果を[!UICONTROL Recommendations] アクティビティに表示するキーに基づくレコメンデーションの使用方法について説明します。
 title: '[!UICONTROL Recommendation Key]に[!UICONTROL Recommendation]を基にするにはどうすればよいですか？'
 feature: Recommendations
+role: User
+level: Intermediate
 mini-toc-levels: 2
 exl-id: 49764f18-88fb-41be-b2a0-e7ced9de742c
 TQID: 'https://experienceleague.adobe.com/1gI3rMMf9s5ogc4BvBz4fMUqxed1Nqad0XoaR8SlU58'
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -243,3 +245,5 @@ if (tier) return tier;
 弱いサイト親和性は、多様な商品コレクションや多様なサイト行動を持つ顧客に最適な結果をもたらす可能性があります。
 
 このロジックは、次のレコメンデーションキーで使用できます：**[!UICONTROL 現在のアイテム]**、**[!UICONTROL 最後に購入したアイテム]**、**[!UICONTROL 最後に閲覧したアイテム]**、**[!UICONTROL 最も閲覧されたアイテム]**。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-base-the-recommendation-on-a-recommendation-key.md}}

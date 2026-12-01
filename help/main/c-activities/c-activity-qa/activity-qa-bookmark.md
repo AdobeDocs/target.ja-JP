@@ -3,6 +3,8 @@ keywords: qa、preview、ブックマークレット、リンクのプレビュ�
 description: Adobe [!DNL Target] QA ブックマークレットを使用して、[!DNL Target]に強制的にQA モードから解放する方法を説明します。
 title: アクティビティ QA ブックマークレットの使用方法を教えてください。
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: dbfe59eb-6853-4909-abf1-e5630e979a98
 TQID: 'https://experienceleague.adobe.com/kOQcdF2WgiAGkOS3rrLWfDSFTvRJX8jb-IeaahWnM0c'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '356'
 ht-degree: 13%
@@ -87,3 +89,5 @@ at.jsのバージョンに一致するブックマークレットをブラウザ
 1. QA モードでサイトの任意のページを開きます。
 1. ブラウザーのブックマークツールバーにあるブックマークレットをクリックします。
 1. サイトのページを読み込みます。 [!DNL Target]はQA モードからセッションを解放し、サイトは一般的な訪問者と同じように表示されます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa-bookmark.md}}

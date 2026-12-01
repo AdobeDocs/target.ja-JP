@@ -3,6 +3,8 @@ keywords: ターゲティング;エクスペリエンス;エクスペリエン�
 description: '[!UICONTROL Visual Experience Composer] （VEC）を使用して、アクティビティにエクスペリエンスを追加します。'
 title: A/B アクティビティにエクスペリエンスを追加するにはどうすればよいですか？
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: c0f1b5a7-07b0-46c2-97f3-95dcc0fcbe3d
 TQID: 'https://experienceleague.adobe.com/7qEiUXkfMbPmtB2eMio0LztOYM3naHxG-WRQZOyMmlU'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '472'
 ht-degree: 25%
@@ -92,3 +94,5 @@ A/B テストでエクスペリエンスをコピーして、エクスペリエ�
 ## エクスペリエンスを削除する {#delete-experience}
 
 **[!UICONTROL エクスペリエンス]** ペインで、エクスペリエンスの横にある&#x200B;**[!UICONTROL 詳細]** アイコン （![詳細アイコン &#x200B;](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL 削除]**&#x200B;をクリックしてから、**[!UICONTROL 削除]**&#x200B;をクリックしてアクションを確認します。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-add-experience.md}}

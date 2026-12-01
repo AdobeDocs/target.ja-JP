@@ -1,8 +1,10 @@
 ---
 keywords: 訪問者プロファイル;Target 訪問者プロファイル
-description: 新規訪問者や再訪問者、カテゴリーの親和性など、特定のプロファイルパラメーターを満たす訪問者をターゲットとするオーディエンスを [!DNL Adobe Target] で作成する方法について説明します。
+description: '[!DNL Adobe Target]でオーディエンスを作成して、新規訪問者や再訪問者、カテゴリー親和性など、特定のプロファイルパラメーターを満たす訪問者をターゲットにする方法を説明します。'
 title: 特定のプロファイルパラメーターを満たす訪問者をターゲットにできますか？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: aca45b80-660d-4b8e-a0d7-84627b8fd77b
 TQID: https://experienceleague.adobe.com/lGNJLzHHa7aBUY3ZzJUU-9I8aPNsZgye1zmnN2mGHc4
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 250
+source-wordcount: '251'
 ht-degree: 36%
-
 ---
-
 # 訪問者プロファイル
 
 特定のプロファイルパラメーターを満たす訪問者をターゲットに、[!DNL Adobe Target]でオーディエンスを作成します。
@@ -60,3 +60,5 @@ ht-degree: 36%
 * オーディエンスカテゴリの定義
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

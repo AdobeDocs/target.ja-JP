@@ -4,6 +4,8 @@ description: 高度な機械学習を使用して、各訪問者に対する様�
 title: '[!UICONTROL Automated Personalization] （AP）アクティビティとは何ですか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Automated Personalization
+role: User
+level: Beginner, Intermediate
 exl-id: 3654dce4-0d6c-42a3-8be7-e081ec478075
 TQID: 'https://experienceleague.adobe.com/BBtKgNRTlqNFFoAjr1LQkhHyZeAlXG2h8D7bsndh4kQ'
 product_v2:
@@ -38,7 +40,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '908'
 ht-degree: 24%
@@ -94,3 +96,5 @@ ht-degree: 24%
 * すべてのアクティビティタイプを対象とする、ガイド付き 3 ステップワークフローの説明
 
 >[!VIDEO](https://video.tv.adobe.com/v/30014?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization.md}}

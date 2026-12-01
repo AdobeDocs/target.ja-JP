@@ -4,6 +4,7 @@ description: Adobe Target での管理と環境別レポートを容易に行え
 title: ホストおよびその使用方法について
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 31c661c0-686d-440e-ad58-864fb853b1c4
 TQID: 'https://experienceleague.adobe.com/xgqNVseu3l-0JjsJuUp74zkyYDAs3klz1YllL64vHWo'
 product_v2:
@@ -35,7 +36,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 97%
@@ -155,3 +156,5 @@ ht-degree: 97%
 **[!DNL Target] リクエストで「&#42; no display - unauthorized mbox host &#42;/」が返される。**
 
 許可されていないホストで [!DNL Target] リクエストが行われた場合、「/&#42; no display - unauthorized mbox host &#42;/」というレスポンスが返されます。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-hosts.md}}

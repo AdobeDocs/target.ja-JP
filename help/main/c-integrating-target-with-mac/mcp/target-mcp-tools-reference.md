@@ -23,18 +23,24 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '3804'
+source-wordcount: '3829'
 ht-degree: 14%
 ---
 # [!DNL Adobe Target] MCP サーバーツール リファレンス {#target-mcp-tools-reference}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、[!DNL Adobe Target] MCP サーバーが公開するツールと、各ツールのパラメーター、戻り値、およびサンプルプロンプトについて説明します。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >[!DNL Adobe Target] MCP サーバーは、**パブリック Beta**&#x200B;のすべてのユーザーが利用できます。 現在、**Claude Web**、**Claude Desktop**、**Claude Code**、**Cursor**、および&#x200B;**ChatGPT**&#x200B;でサポートされています。
 
-このページは、[!DNL Adobe Target] MCP サーバーによって公開されているすべてのツールの完全なリファレンスです。 各ツールには、説明、パラメーターの詳細、戻り値、自然言語プロンプトの例が表示されます。 セットアップ手順とユースケースについては、[基本を学ぶ](target-mcp-get-started.md)および[&#x200B; ユースケースとチュートリアル &#x200B;](target-mcp-use-cases.md)を参照してください。
+このリファレンスでは、[!DNL Adobe Target] MCP サーバーによって公開されるすべてのツールについて説明します。 各ツールには、説明、パラメーター、戻り値、自然言語プロンプトの例が表示されます。 セットアップ手順とユースケースについては、[基本を学ぶ](target-mcp-get-started.md)および[&#x200B; ユースケースとチュートリアル &#x200B;](target-mcp-use-cases.md)を参照してください。
 
 >[!IMPORTANT]
 >
@@ -46,10 +52,10 @@ ht-degree: 14%
 
 ## 前提条件 {#tools-prerequisites}
 
-[!DNL Adobe Target]の役割によって、使用可能なツールが決まります。
+ユーザーの[!DNL Adobe Target]の役割によって、使用可能なツールが決まります。
 
 * **Observer**&#x200B;以上：すべての読み取り専用ツールへのアクセス
-* **編集者**&#x200B;役職以上：読み取りツールと書き込みツールへのアクセス（作成、更新）
+* **編集者**&#x200B;役職以上：読み取りツールおよび書き込みツールへのアクセス（作成、更新）
 * **承認者**&#x200B;の役割：アクティブ化と非アクティブ化を含むすべてのツールへのアクセス
 
 完全なセットアップ手順については、[基本を学ぶ](target-mcp-get-started.md)を参照してください。
@@ -83,7 +89,7 @@ ht-degree: 14%
 |---|---|---|---|
 | `limit` | 整数 | × | 返されるアクティビティの最大数（サーバーの最大数：200） |
 | `offset` | 整数 | × | ページネーションのためにスキップするアクティビティの数 |
-| `sort_by` | string | × | 並べ替えフィールド。 降順の`-`のプレフィックス （例：`-modifiedAt`）。 オプション：`id`, `name`, `state`, `priority`, `startsAt`, `endsAt`, `lifetimeStart`, `lifetimeEnd`, `createdAt`, `createdBy`, `modifiedAt`, `modifiedBy`, `type`, `thirdPartyId` |
+| `sort_by` | string | × | 並べ替えフィールド。 降順の接頭辞に`-`を付けます（例：`-modifiedAt`）。 オプション：`id`, `name`, `state`, `priority`, `startsAt`, `endsAt`, `lifetimeStart`, `lifetimeEnd`, `createdAt`, `createdBy`, `modifiedAt`, `modifiedBy`, `type`, `thirdPartyId` |
 | `state` | string | × | アクティビティの状態でフィルター：`approved` （ライブ/アクティブ）、`deactivated` （非アクティブ）、`paused`、`saved` （ドラフト） |
 | `activity_type` | string | × | タイプ別にフィルタリング：`ab` （A/B テスト）、`xt` （エクスペリエンスのターゲット設定）、`abt` （Automated Personalization）、`auto_allocate` （自動割り当て）、`mvt` （多変量テスト）、`recs` （推奨事項） |
 | `name_contains` | string | × | 名前にこの文字列が含まれるアクティビティをフィルターする（大文字と小文字を区別しない） |
@@ -183,7 +189,7 @@ ht-degree: 14%
 
 既存のA/B テスト、エクスペリエンスのターゲット設定、またはAutomated Personalization アクティビティを更新します。
 
-読み取り/変更/書き込みパターンを使用：現在の状態を取得し、変更をマージして検証し、更新を送信します。 A/B テスト、エクスペリエンスのターゲット設定、Automated Personalization アクティビティをサポートします。自動割り当て、多変量テスト、Recommendations アクティビティは読み取り専用です。 構造化された`goal`、`audience_ids`および`additional_metrics` パラメーターは、A/B テストおよびエクスペリエンスのターゲット設定でのみサポートされています。Automated Personalization アクティビティでは、プレーンフィールド結合の更新を受け付けます。
+読み取り/変更/書き込みパターンを使用：現在の状態を取得し、要求された変更をマージして、検証し、更新を送信します。 A/B テスト、エクスペリエンスのターゲット設定、Automated Personalization アクティビティをサポートします。自動割り当て、多変量テスト、Recommendations アクティビティは読み取り専用です。 構造化された`goal`、`audience_ids`および`additional_metrics` パラメーターは、A/B テストおよびエクスペリエンスのターゲット設定でのみサポートされています。Automated Personalization アクティビティでは、プレーンフィールド結合の更新を受け付けます。
 
 | パラメーター | タイプ | 必須 | 説明 |
 |---|---|---|---|
@@ -623,7 +629,7 @@ A/B テスト、エクスペリエンスのターゲット設定、Automated Per
 
 アクティビティを名前で検索し、そのパフォーマンスレポートを取得します。
 
-アクティビティ名を知っていてもIDが分からない場合に便利です。
+アクティビティ名が既知であるが、IDが不明な場合に便利です。
 
 | パラメーター | タイプ | 必須 | 説明 |
 |---|---|---|---|
@@ -789,10 +795,10 @@ IDで特定のエンティティのすべてのリビジョンを取得します
 | `name` | string | はい（作成） | 条件の一意の名前 |
 | `criteriaTitle` | string | × | デザインで使用されているタイトルを`$criteria.title`経由で表示 |
 | `description` | string | × | 基準の説明 |
-| `key` | string | はい（作成/更新、ほとんどのタイプ） | レコメンデーションキー（例：`CURRENT`、`LAST_VIEWED`、`LAST_PURCHASED`、`MOST_VIEWED`、`PROFILE_ATTRIBUTE`） |
+| `key` | string | はい（作成/更新、ほとんどのタイプ） | Recommendation キー（例：`CURRENT`、`LAST_VIEWED`、`LAST_PURCHASED`、`MOST_VIEWED`、`PROFILE_ATTRIBUTE`） |
 | `type` | string | はい（作成/更新、ほとんどのタイプ） | レコメンデーションロジック （例：`VIEWED_BOUGHT`、`BOUGHT_CF`、`VIEWED_CF`、`SITE_AFFINITY`、`SIMILARITY`） |
 | `configuration` | object | はい（作成/更新） | 包含ルール、属性の重み付け、価格フィルター、その他の家族固有の設定 |
-| `daysCount` | string | Varies | 過去に考慮した期間（例：`ONE_DAY` ～ `TWO_MONTHS`） |
+| `daysCount` | string | Varies | 過去の期間を考慮しました（例：`ONE_DAY` ～ `TWO_MONTHS`） |
 
 `list_target_criteria`と`get_target_criteria`は、ファミリー間の条件メタデータ （`id`、`name`、`criteriaTitle`、`criteriaGroup`）を最小限に抑えて返します。 `list_target_criteria_by_type` / `get_target_criteria_by_type` （または`create_target_criteria` / `update_target_criteria`）を`criteria_type`と共に使用して、完全なタイプ固有の設定を操作します。 フィールドの要件はファミリーごとに異なります。タイプごとの完全なスキーマについては、[!DNL Adobe] [Recommendations API Reference](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"}を参照してください。
 
@@ -925,7 +931,7 @@ Recommendations製品/コンテンツカタログを検査するための読み�
 
 ## 関連リソース {#tools-related}
 
-* [MCP クライアントの操作](target-mcp.md)
+* [概要](target-mcp.md)
 * [[!DNL Adobe Target]管理者API リファレンス](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

@@ -4,6 +4,7 @@ description: Adobe [!DNL Target]の環境を使用してサイトとプリプロ
 title: 環境とその使用方法を教えてください。
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 44%
@@ -116,3 +117,5 @@ ht-degree: 44%
 * コレクションを更新ダイアログボックス （[!UICONTROL Recommendations > Collections > Edit]）
 * 除外を作成ダイアログボックス （[!UICONTROL 推奨事項/除外/新規作成]）
 * 除外を更新ダイアログボックス （[!UICONTROL 推奨事項/除外/編集]）
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

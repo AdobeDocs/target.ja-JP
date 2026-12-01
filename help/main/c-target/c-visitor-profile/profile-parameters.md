@@ -3,6 +3,8 @@ keywords: プロファイルスクリプト;プロファイルスクリプト属
 description: 訪問者のプロファイルに保存されている訪問者固有の属性について説明し、Adobe [!DNL Target] アクティビティで使用できる情報を提供します。
 title: プロファイル属性とは？
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 6c689629-bbd3-461e-9a68-5b16d4eb4250
 TQID: https://experienceleague.adobe.com/jW4BCxf12N2GRN4ZsxNR1xBd0upkEc-FjuTEQ4KvKis
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%
@@ -302,3 +304,5 @@ else if (mbox.param("adobeQA"))
 * プロファイルスクリプトの有効化と無効化
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507908?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

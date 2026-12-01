@@ -1,9 +1,10 @@
 ---
 keywords: ユーザーの追加;ユーザーの管理;ユーザー権限
 description: Adobe [!DNL Target] Standardでユーザーを管理し、Adobe [!DNL Target] Premiumでエンタープライズのプロパティと権限を管理する方法について説明します。
-title: User Management の設定方法を教えてください。
+title: ユーザー管理の設定方法を教えてください。
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: 3bf0c23c-7382-43d2-af54-734221063872
 TQID: 'https://experienceleague.adobe.com/07Lay5EQLeUlmi4I5N097q936tXWXCFt7I9VZ7dfNvQ'
 product_v2:
@@ -20,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '226'
 ht-degree: 51%
@@ -54,3 +55,5 @@ ht-degree: 51%
 次の図は、[!DNL Target Premium] アカウントの[!UICONTROL 管理] ページを示しています。
 
 ![「管理」タブ](/help/main/administrating-target/assets/premium.png)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-user-management.md}}

@@ -3,6 +3,8 @@ keywords: 複数オーディエンス;エクスペリエンスバージョン;�
 description: A/B アクティビティで同じエクスペリエンスのバージョンを使用して、異なるオーディエンスセグメントをターゲットにする方法を説明します。
 title: A/B アクティビティで複数のエクスペリエンスバージョンを使用できますか？
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 7afe36f0-ec46-4d63-bfff-45d2c8923a04
 TQID: 'https://experienceleague.adobe.com/FleyH-u5cWI5vku9E4-RMWeIc95WgPy-VQ-eytxka18'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 8%
@@ -69,3 +71,5 @@ ht-degree: 8%
 * 相互排他的なオーディエンスを選択。 訪問者が複数のオーディエンスに適格である場合、これらのオーディエンスすべてのコンテンツが返され、最後にリストされたオーディエンスのコンテンツがページに表示されます。 これは、VECで作成されたアクティビティに適用されます。
 * ダイアグラムで定義されたアクティビティ入力オーディエンスは、AND条件を使用してエクスペリエンスオーディエンスと組み合わされます。 アクティビティに入るには、訪問者がアクティビティオーディエンスとエクスペリエンスオーディエンスのいずれかに適格である必要があります。
 * レポートのセグメントとして、同じオーディエンスを追加します。 これにより、エクスペリエンス AとBの高レベルでのテスト結果を確認し、「ブラウザー言語ja_JP」のみを対象としたエクスペリエンス AとBの低レベルでのテスト結果を確認できます。 これは、[!DNL Target] ベースのレポートにのみ機能し、[!DNL Analytics] ベースのレポートには機能しません。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-target-experience-to-multiple-audiences.md}}

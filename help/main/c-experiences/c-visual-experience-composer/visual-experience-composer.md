@@ -3,6 +3,8 @@ keywords: visual experience composer;vec;wysiwyg
 description: Adobe TargetでのVisual Experience Composer （VEC）の使用方法の基本について説明します。 VECは、パーソナライズされたエクスペリエンスを容易に構築できるWYSIWYGエディターです。
 title: Visual Experience Composer （VEC）の使用方法を教えてください。
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: 51650f2a-1f24-40c7-8692-77f55656b4f6
 TQID: 'https://experienceleague.adobe.com/X4nfYuOtD3TVusnVIIEZhXwUdCZ-dMvbZeJlrkmI9Hs'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -114,3 +116,5 @@ VECでのページ読み込みをキャンセルすると、ページの読み�
 ページの読み込みを停止するには、ページの読み込み中に&#x200B;**[!UICONTROL 読み込みをキャンセル]**&#x200B;をクリックします。 ページが再読み込みされない限り、現在の編集セッション中も、このアクティビティのページはアンロードされたままになります。
 
 「**[!UICONTROL 再読み込み]**」をクリックして、現在のアクティビティでのエクスペリエンスの管理を再開するか、新しい変更を追加します。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-visual-experience-composer.md}}

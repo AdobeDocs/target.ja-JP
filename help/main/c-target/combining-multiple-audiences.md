@@ -3,6 +3,8 @@ keywords: オーディエンス、オーディエンスルール、結合、オ�
 description: 複数のオーディエンス（Adobe Experience Cloud オーディエンスと[!DNL Target]人のオーディエンスを含む）を組み合わせて、特定のオーディエンスを作成する方法を説明します。
 title: 複数のオーディエンスを組み合わせて新しいオーディエンスを作成できますか？
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 1d9bff9c-f63b-4e15-9809-71b046158b71
 TQID: https://experienceleague.adobe.com/Y46Mlx-YgD1-N5U9tC4stYJeS0SfOpTJ87TAhTrSPQc
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 58%
@@ -134,3 +136,5 @@ AND演算子およびOR演算子を使用して、最大20個のオーディエ�
    ![オーディエンスを変更](assets/combine_multiple_audiences8.png)
 
 1. 「アクティビティの作成時に結合オーディエンスを作成」の[手順 2](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) を実行して結合オーディエンスを作成します。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-combining-multiple-audiences.md}}

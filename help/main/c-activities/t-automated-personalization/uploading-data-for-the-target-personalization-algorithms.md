@@ -3,6 +3,8 @@ keywords: Automated Personalization;ap；データのアップロード；オフ
 description: '[!DNL Adobe Target] [!UICONTROL Automated Personalization] （AP）および[!UICONTROL 自動ターゲット &#x200B;] アクティビティでパーソナライゼーションモデルを構築する際にオフラインデータをアップロードする方法について説明します。'
 title: Personalization アルゴリズムのデータをアップロードするにはどうすればよいですか？
 feature: Automated Personalization, Auto-Target
+role: Developer, User
+level: Intermediate, Experienced
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 exl-id: c750e0e5-8ebd-49a2-9705-05f593aaf0b9
 TQID: 'https://experienceleague.adobe.com/B1vwWrii4DfQzXftwcmgzbhBkDAZFo5mDRn3a7dULj0'
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '365'
 ht-degree: 12%
@@ -65,3 +67,5 @@ ht-degree: 12%
 * 重複したデータを送信しないように、[!DNL Target]が自動的に収集するデータ （[Target Personalization Algorithms](/help/main/c-activities/t-automated-personalization/ap-data.md)）を確認します。 例えば、[!DNL Target]はIP アドレスを使用して、訪問者の郵便番号を決定します。 この情報を別個の変数として渡す必要はありません。
 * 同じ属性または変数に複数の値を渡さないでください。 複数の変数が連結されている場合、[!DNL Target] パーソナライゼーションアルゴリズムは各文字列を一意の値として扱い、パーソナライゼーション用の情報の値を減らします。
 * 覚えやすくて意味のある命名規則を使用して、[Personalization インサイトレポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)をより理解しやすくします。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

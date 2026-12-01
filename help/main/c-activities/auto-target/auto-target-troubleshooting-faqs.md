@@ -4,6 +4,8 @@ description: '[!UICONTROL 自動ターゲット &#x200B;] アクティビティ�
 title: '[!UICONTROL 自動ターゲット &#x200B;] アクティビティのトラブルシューティング方法を教えてください。'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Auto-Target
+role: User
+level: Intermediate, Experienced
 exl-id: 934f738e-560a-4847-9608-432ecfa2afe7
 TQID: 'https://experienceleague.adobe.com/LXOa1Ma0y8VbncCPN1Az33p-GDsd-bW-BDqJjSGbVQU'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 878df20c7fb08c893239135c20f358b5606d0c6f
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1841'
 ht-degree: 19%
@@ -200,3 +202,5 @@ Adobeでは、アクティビティの途中で目標指標を変更すること
 例えば、コンバージョン指標（C1）および追加の指標（A1）を持つアクティビティがあります。 A1はC1に依存する。 訪問者が初めてアクティビティにエントリし、A1とC1を変換する基準を満たさない場合、成功指標の依存関係により、指標A1は変換されません。 訪問者がC1を変換してからA1を変換した場合、C1を変換すると訪問者が解放されるので、A1はまだ変換されません。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-troubleshooting-faqs.md}}

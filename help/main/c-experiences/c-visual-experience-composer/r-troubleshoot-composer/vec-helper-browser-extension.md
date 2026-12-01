@@ -3,6 +3,8 @@ keywords: vec;visual experience composer; vec;iframe;extension;browser
 description: 一部のweb サイトが[!UICONTROL Visual Experience Composer] （VEC）で確実に開かない理由を確認します。 VEC Helper ブラウザー拡張機能を使用すると、VEC内でWeb サイトを確実に読み込むことができます。
 title: '[!UICONTROL Visual Experience Composer] （VEC） ヘルパー拡張機能の使用方法を教えてください。'
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 3f38db69-046d-42c9-8c09-eca11d404b12
 TQID: 'https://experienceleague.adobe.com/lqZGGWG1NVtKDzNGPq5k2bDPzxDfNWqPtJ-bYfLCr3Q'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -118,3 +120,5 @@ Web リクエストをインターセプトする[!DNL Chrome]拡張機能APIは
   * VECでweb サイトの読み込みに失敗する。 このメッセージは、VEC Helper ブラウザー拡張機能のインストールを提案します。
   * at.jsはまだweb サイトに実装されていません。 このメッセージは、拡張機能のインストールを提案します。
   * 拡張機能が有効になり、読み込みを強化します。 必要に応じて、拡張機能がat.js ライブラリを挿入するか、VECで確実にweb サイトを開くのに役立つ場合に、メッセージが表示されます。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-helper-browser-extension.md}}

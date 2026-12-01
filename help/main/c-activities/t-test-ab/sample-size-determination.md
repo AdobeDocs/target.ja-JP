@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n；サンプルサイズ；サンプルサイズ計算；
 description: A/B テストの実施期間の詳細。 [!DNL Adobe Target]でA/B テストを成功させるには、コンバージョン率を向上させるのに十分な訪問者（サンプルサイズ）が必要です。
 title: A/B テストを実施すべき期間はどれくらいか？
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 4f4ce387-bbbe-44af-965b-affc3ee09d74
 TQID: 'https://experienceleague.adobe.com/KZ0Egi-KsoAgR7NBXsTXFXhanum8OgFEZz94lGaIQjs'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3140'
 ht-degree: 43%
@@ -192,3 +194,5 @@ RPVを指標として使用する場合、RPVは注文あたりの売上高と�
 ## 複数のオファーを比較するための修正 {#section_1474113764224D0B85472D8B023CCA15}
 
 2 つのオファーを比較するたびに、偽陽性（コンバージョン率に違いがない場合でも、統計的に有意な違いを観察すること）が発生する可能性は有意水準と同じです。 例えば、A／B／C／D／E の 5 つのオファーがあり、A が制御オファーの場合、4 つの比較（制御オファーと B、制御オファーと C、制御オファーと D および制御オファーと E）がおこなわれ、信頼水準が 95％でも偽陽性の確率は 18.5％になります（Pr（少なくとも 1 つの偽陽性）= 1 - Pr（偽陽性なし）= 1 - 0.95<sup>4</sup> = 18.5％）。 偽陽性は、代替オファーよりも優れていると報告される制御オファー、または制御オファーよりも優れていると報告される代替オファーのいずれかとして定義されるコンテキスト（実際は両方のオファーに違いはない）にあります。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-sample-size-determination.md}}

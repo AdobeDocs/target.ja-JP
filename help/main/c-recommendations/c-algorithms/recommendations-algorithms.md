@@ -4,6 +4,8 @@ description: モデルのトレーニングとモデルの提供など、[!DNL T
 title: Target のレコメンデーションアルゴリズムの背後にある科学
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Experienced
 mini-toc-levels: 2
 exl-id: c156952b-8eda-491d-a68e-d3d09846f640
 TQID: 'https://experienceleague.adobe.com/goYsorjFUweT4Aw0XvzQSeiqON7orDcLntZaJliqGl4'
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 9%
@@ -209,3 +211,5 @@ ht-degree: 9%
 ## カスタム条件
 
 カスタム基準を使用すると、お客様は独自の推奨事項をTarget[&#128279;](/help/main/c-recommendations/c-algorithms/recommendations-csv.md)に アップロードできます。これにより、柔軟性が向上し、「独自のモデルを作成」機能が可能になります。 カスタム基準は、**[!UICONTROL アイテムベース]**&#x200B;のレコメンデーションのオフライントレーニング部分を置き換えます。 オンラインコンテンツの配信時には、それらはアイテムベースのアルゴリズムのように動作します。レコメンデーションを取得するには、1つのキーが使用され、ビジネスルールとフィルターが適用されます。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

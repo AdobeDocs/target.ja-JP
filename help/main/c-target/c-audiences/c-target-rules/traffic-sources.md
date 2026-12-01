@@ -1,8 +1,10 @@
 ---
 keywords: ターゲティング;トラフィックソース;ターゲットトラフィックソース;target 検索エンジン;検索エンジン;ランディングページ;target ランディングページ;参照ランディングページ
-description: Adobe [!DNL Target] で、サイトを参照する検索エンジンまたはランディングページに基づいて訪問者をターゲティングするオーディエンスを作成する方法について説明します。
+description: Adobe [!DNL Target]で、サイトを参照する検索エンジンまたはランディングページに基づいて訪問者をターゲティングするオーディエンスを作成する方法について説明します。
 title: 検索エンジンや参照サイトに基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 61902d29-36ea-4d9a-8650-f6f6690a545b
 TQID: https://experienceleague.adobe.com/rRGb2gG1f43Y3lapuZlQMdVYx7cc-fe1IMCjLS2km5I
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 267
+source-wordcount: '268'
 ht-degree: 51%
-
 ---
-
 # トラフィックソース
 
 サイトを参照する検索エンジンまたはランディングページに基づいて、訪問者をターゲットとするオーディエンスを[!DNL Adobe Target]に作成します。
@@ -61,3 +61,5 @@ ht-degree: 51%
 * オーディエンスカテゴリの定義
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

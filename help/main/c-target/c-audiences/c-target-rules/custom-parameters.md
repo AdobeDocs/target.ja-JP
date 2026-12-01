@@ -1,8 +1,10 @@
 ---
 keywords: カスタムパラメーター、ターゲットカスタムパラメーター、targetpageparams、ターゲットmboxパラメーター
-description: オーディエンスで使用するカスタムパラメーターを [!DNL Adobe Target] に渡す方法について説明します。
+description: オーディエンスで使用するカスタムパラメーターを[!DNL Adobe Target]に渡す方法について説明します。
 title: カスタムパラメーターに基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f0669888-6b9e-4738-9ed4-0418ea56fffa
 TQID: https://experienceleague.adobe.com/IiMsTLXIYWfd8vXInIfyQtFZ4RDNTe28bPfvqFgi77U
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 39%
-
 ---
-
 # カスタムパラメーター
 
 カスタムパラメーターは、[!DNL Adobe Target]のmbox パラメーターです。 mbox パラメーターをmboxに渡すか、`targetPageParams`関数を使用すると、これらのパラメーターがオーディエンスで使用するためにここに表示されます。
@@ -89,3 +89,5 @@ mbox パラメーターに基づいてカスタムオーディエンスを作成
 * オーディエンスカテゴリの定義
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

@@ -3,6 +3,8 @@ keywords: レポート；統計的手法；統計計算；統計；平均；コ�
 description: '[!DNL Adobe Target]の手動[!UICONTROL A/B テスト &#x200B;] アクティビティで使用される統計計算について説明します。'
 title: '[!UICONTROL A/B テスト &#x200B;] アクティビティで使用される統計計算について学習するにはどうすればよいですか？'
 feature: Reports
+role: User
+level: Experienced
 exl-id: 5f7377b9-0567-4b6f-8968-4696b2088d0a
 TQID: 'https://experienceleague.adobe.com/LEFFg6KjhxYM0jMRGOPcHwLzZ07SOBh-Faf3JK3Pfn4'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e62cab5f2a4ac7d18bdb6847784a06b37513624a
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1506'
 ht-degree: 3%
@@ -182,3 +184,5 @@ Lift(Experience N) = (Performance_Experience_N - Performance_Control)/ Performan
 [ダウンロードした CSV レポート](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md) には生データのみが含まれ、A/B テストで使用される訪問者あたりの売上高、上昇率、信頼性などの計算指標は含まれません。
 
 これらの統計量を計算するには、[!DNL Target] [信頼計算を完了](/help/main/assets/complete_confidence_calculator.xlsx) Excel ファイルをダウンロードして、アクティビティの値を入力します。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-statistical-methodology-statistical-calculations.md}}

@@ -3,6 +3,8 @@ keywords: Target、レポート、レポート設定、極端な注文、極端�
 description: Adobe [!DNL Target]のレポートに影響を与える際に極端な値を除外する方法を説明します。これにより、いくつかの異常な注文がアクティビティの結果に影響を与えることはありません。
 title: レポートで極端な値を除外するにはどうすればよいですか？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: fd2d0c18-62c0-41e0-800c-b2ae123f0e74
 TQID: 'https://experienceleague.adobe.com/yQtG4u-sLVJ66PezWW9ZgmY8ZuK177m-hLdQq-zlmfI'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '336'
 ht-degree: 53%
@@ -42,3 +44,5 @@ ht-degree: 53%
 
 1. 必要に応じて、**[!UICONTROL Extreme Valuesを除外]** トグルを「オン」または「オフ」の位置にスライドさせます。
 1. 「**[!UICONTROL 保存]**」をクリックします。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

@@ -3,6 +3,8 @@ keywords: レポート、ダウンロードレポート、csv、success metrics�
 description: Adobe [!DNL Target] アクティビティからCVS形式でデータをダウンロードして、Excel、Access、またはその他のデータ分析プログラムにすばやく読み込む方法について説明します。
 title: CSV ファイルにレポートデータをダウンロードするにはどうすればよいですか？
 feature: Reports
+role: User
+level: Intermediate
 exl-id: b4387184-8730-4367-8bc3-52d8fbe2583e
 TQID: 'https://experienceleague.adobe.com/-1FEosKnw-h8hRoK-VTO9VZsi5vIghnMnZp-fUUXo2U'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '738'
 ht-degree: 35%
@@ -99,3 +101,5 @@ CSV ファイル内のデータをダウンロードするには：
 * 関連データのないエクスペリエンスは、ダウンロードしたレポートに記録されません。
 * [!DNL Target] レポート UIで適用されたオーディエンスは、ダウンロードレポートに引き継ぎません。
 * アクティビティユーザーが.複数の指標を使用している場合、csv ファイル形式でダウンロード用に生成されたレポートに一貫性がありません。 ダウンロード可能なレポートは、レポート設定のみに基づいて生成され、使用される他の指標と同じ値を考慮します。 信頼できる唯一の情報源は常に [!DNL Target] UIに表示されるレポートです。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

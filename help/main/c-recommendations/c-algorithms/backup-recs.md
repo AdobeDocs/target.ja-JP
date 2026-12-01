@@ -4,6 +4,8 @@ description: Adobe [!DNL Target Recommendations]でバックアップの推奨�
 title: 代替レコメンデーションの使用
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 070aa8ef-5691-4106-b5cf-45eb9f6f334c
 TQID: 'https://experienceleague.adobe.com/TziWJoAuEdCqa7uMTpX0O0InnlnjtbPXP-0wzQ-FCM0'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 21%
@@ -62,3 +64,5 @@ ht-degree: 21%
 バックアップの推奨事項の使用は、通常、初期設定の際に実装チームとの話し合いの一部として行われます。 実装後にバックアップ推奨設定を変更するには、アカウントマネージャーにお問い合わせください。
 
 **[!UICONTROL 部分デザインレンダリング]** （[&#x200B; バックアップコンテンツ &#x200B;](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)を参照）が有効になっておらず、デザインを入力できない場合、代わりにバックアップの推奨事項（有効になっている場合）またはデフォルトのコンテンツが表示されます。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

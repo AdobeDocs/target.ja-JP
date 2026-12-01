@@ -3,6 +3,8 @@ keywords: ターゲット；レポート；レポート設定；複数の指標�
 description: Adobe Targetを使用して、レポートで表示する複数の指標を選択する方法について説明します。
 title: レポートで複数の指標を表示するにはどうすればよいですか？
 feature: Reports
+role: User
+level: Beginner
 exl-id: 8d8aedd8-4583-4131-8ae0-df14e071940a
 TQID: 'https://experienceleague.adobe.com/mXLlrS1wwfISfxWxq2c-sMDJP1vqxQjbqM-DsLJK9bY'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '439'
 ht-degree: 55%
@@ -55,3 +57,5 @@ ht-degree: 55%
    指標と列は、一度に 1 つのみ展開できます。 再度矢印をクリックすると、列が折りたたまれます。
 
 1. （条件付き） [!UICONTROL &#x200B; グラフ ビュー]でレポートを表示する際に、ドロップダウンリストから表示する個々の指標を選択できます。
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-view-multiple-metrics.md}}

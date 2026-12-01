@@ -4,6 +4,8 @@ description: '[!DNL Target Recommendations]の製品またはアイテムのコ�
 title: レコメンデーションアクティビティでコレクションを使用するにはどうすればよいですか？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e62f501b-3521-4456-9ea1-e4b8a2b478c6
 TQID: 'https://experienceleague.adobe.com/kdjl2cpjaRWYZRqHFqARHvbTaTuu0iAH7ZWbD2Lrs7o'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 11%
@@ -103,3 +105,5 @@ After creating a search using "id > contains," for example, you can then click [
 1. 条件とデザインを選択したら、**[!UICONTROL オプション]** ページで目的のコレクションを選択します。
 
 1. （条件付き）既存のアクティビティのコレクションを変更するには、**[!UICONTROL エクスペリエンス]** ページのレコメンデーションの場所をクリックし、**[!UICONTROL コレクションの変更]**&#x200B;をクリックしてから、目的のコレクションを選択します。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-collections.md}}

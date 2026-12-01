@@ -4,6 +4,8 @@ description: 機械学習アルゴリズムを構築するために収集およ�
 title: マシンラーニングアルゴリズムを構築するために収集されるデータは何ですか？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Automated Personalization
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 7114a6d6-4779-471e-9b91-646aa49e102a
 TQID: 'https://experienceleague.adobe.com/eXEeFKovZmtYqcIe0dNda7f0J-nWgfW5mB1Mxv9Zp6U'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2038'
 ht-degree: 50%
@@ -156,3 +158,5 @@ ht-degree: 50%
 | Visitor Profile - Total Visits to Activity | 特定のアクティビティへの訪問数を指定します。 以前の訪問がない場合、0（ゼロ）を返します。 | Double （整数のみ） 1、2、3など。 | SES_PREVIOUS_VISIT_COUNT |
 | 訪問者プロファイル - コンバージョンを伴うアクティビティへの総訪問数 | 訪問中に少なくとも 1 つのコンバージョンがある場合の、特定のアクティビティへの訪問／セッションの数を指定します。 | ダブル | SES_CUMULATIVE_SUCCESSES |
 | 訪問者プロファイル - コンバージョンに至らなかったアクティビティへの訪問 | 特定のアクティビティに対するコンバージョンがない訪問／セッションの数。 この値は、コンバージョンの後に 0 にリセットされます。または、コンバージョンが発生しなかった場合、-1 になります。 | Double （整数のみ） 1、2、3など。 | SES_SUCCESS_RECENCY |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-data.md}}

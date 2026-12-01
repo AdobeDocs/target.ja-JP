@@ -3,6 +3,8 @@ keywords: 多変量分析テスト；mvt；完全実施要因；mvtまたはa/b�
 description: '[!DNL Adobe Target]の[!UICONTROL 多変量テスト &#x200B;] （MVT）を使用して、ページ上の要素のオファーの組み合わせを比較し、どの組み合わせが最も効果的かを判断する方法を説明します。'
 title: '[!UICONTROL 多変量テスト &#x200B;]とは何ですか？'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 26%
@@ -107,3 +109,5 @@ ht-degree: 26%
 * 多変量テストの作成。
 
 >[!VIDEO](https://video.tv.adobe.com/v/29957?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-multivariate-testing.md}}

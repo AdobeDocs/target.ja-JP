@@ -3,6 +3,8 @@ keywords: A/B;アクティビティ指標;指標;指標の設定;目標の指標
 description: A/B テスト、エクスペリエンスのターゲット設定、または多変量テスト アクティビティで指標を設定して、訪問の成功を判断する方法（[!UICONTROL &#x200B; コンバージョン &#x200B;]、[!UICONTROL 収益]、[!UICONTROL &#x200B; エンゲージメント &#x200B;]など）を説明します。
 title: A/B アクティビティで目標指標を設定するにはどうすればよいですか？
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 9e9e8787-c0cd-4aab-bd2d-0e9591e0a07d
 TQID: 'https://experienceleague.adobe.com/WE27AidwrwYLn-ZlnpxKNfOG2jT07iPYztdrovRl0Qk'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 27%
@@ -89,3 +91,5 @@ ht-degree: 27%
 | `+` | プラス |
 | `-` | マイナス |
 | `@` | アットマーク |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-set-metrics.md}}

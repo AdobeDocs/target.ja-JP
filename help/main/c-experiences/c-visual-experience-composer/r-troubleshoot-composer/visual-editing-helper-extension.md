@@ -3,6 +3,8 @@ keywords: vec;visual experience composer; vec;iframe;extension;browser;faq
 description: 一部のweb サイトが[!UICONTROL Visual Experience Composer] （VEC）で確実に開かない理由を確認します。 [!UICONTROL Visual Editing Helper] ブラウザー拡張機能を使用すると、VEC内でWeb サイトを確実に読み込むことができます。
 title: '[!UICONTROL Visual Editing Helper]拡張機能の使用方法を教えてください。'
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: e5aeb8b9-fab5-4ad4-882e-2106d2c9daab
 TQID: 'https://experienceleague.adobe.com/wUWUT-FvVIAo52PDaBMfmT7vxv8VOR71hSGhxFvylus'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 5%
@@ -107,3 +109,5 @@ ht-degree: 5%
 [!DNL Adobe]製品（[!DNL Target]、[!DNL AJO]）のiFrame内でweb サイトが読み込まれると、拡張機能は拡張機能にバンドルされたコードをweb サイトに挿入し、[!DNL Adobe] CDNからヘルパーファイルをダウンロードしてビジュアルオーサリングを有効にします。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-visual-editing-helper-extension.md}}

@@ -3,6 +3,8 @@ keywords: ターゲティング、ターゲットカテゴリ、ターゲティ�
 description: カテゴリー（ブラウザー、地域、ネットワーク、オペレーティングシステム、訪問者プロファイルなど）を使用してコンテンツをターゲティングする方法を説明します。
 title: オーディエンスのカテゴリーは何ですか？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 37d6435d-4139-47c5-a871-6595e089d052
 TQID: https://experienceleague.adobe.com/gdwPSImsbXfvaX2Z4bL9-hGyLwo0b0q-At0fokUfYN8
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -47,3 +49,5 @@ OR演算を含む複雑なターゲティングルールをカテゴリをまた
 * オーディエンスカテゴリの定義
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-rules.md}}

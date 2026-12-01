@@ -3,6 +3,8 @@ keywords: レスポンシブ;モバイルビューポート;ビューポート;�
 description: モバイルビューポートを使用すると、様々なサイズのScreensでAdobe [!DNL Target] アクティビティがどのように表示されるかを確認できます。 一般的な各種デバイスでのビューポートのサイズと解像度について説明します。
 title: レスポンシブなエクスペリエンスを実現するためにモバイルビューポートを使用する方法
 feature: Visual Experience Composer (VEC)
+role: User, Admin
+level: Intermediate
 exl-id: 1062e7a1-10b4-4746-bce9-67017978578d
 TQID: 'https://experienceleague.adobe.com/uBJtaoaCh28mRGwc-SlK-XhU6sOIK3RaT58-ZXxSsHw'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1126'
 ht-degree: 19%
@@ -164,3 +166,5 @@ ht-degree: 19%
 このビデオでは、ビデオの4:40から始まるモバイルビューポートの設定に関する情報を説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507626?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-mobile-viewports.md}}

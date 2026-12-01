@@ -3,6 +3,8 @@ keywords: visual experience composer;vec;wysiwyg
 description: Adobe Target 25.2.1 リリース（2025年2月17日（PT））のVisual Experience Composer （VEC）で導入された変更点について説明します。
 title: 新しいVisual Experience Composer （VEC）にはどのような変更が加えられましたか？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 4c7a5657-93d9-4355-9d2b-c992b36bcb50
 TQID: 'https://experienceleague.adobe.com/PZaKHKs1-GPnR1U-E0d3YQVNWhinmt9ctjOSnIbNrE0'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 5%
@@ -140,3 +142,5 @@ VEC![&#128279;](/help/main/c-experiences/c-visual-experience-composer/assets/und
 * [[!UICONTROL Visual Experience Composer] オプション &#x200B;](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)：更新されたVEC UIとそのオプションについて説明します。
 
 * [[!DNL Target] UIの更新に関するFAQ](/help/main/c-intro/updated-ui-faq.md): ナビゲーションの変更、機能の場所、一時的なUI バージョンの廃止トグルなど、新しい[!DNL Target] UIと[!UICONTROL Visual Experience Composer] （VEC）に関するよくある質問に対応します。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

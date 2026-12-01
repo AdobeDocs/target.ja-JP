@@ -3,6 +3,8 @@ keywords: リダイレクト；リダイレクト url；別のページに送信
 description: 同じページにコンテンツを表示するのではなく、別のページに訪問者を送信する場合に、Adobe [!DNL Target]で「URLにリダイレクト」オプションを使用する方法を説明します。
 title: ページを別のURLにリダイレクトできますか？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: bd448482-0079-4689-aa24-65ecbb31b8ae
 TQID: 'https://experienceleague.adobe.com/8Bh5z7SRWw3QqKQMHZck01GKVBtMufwLbw9JxLsSACU'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 2%
@@ -72,3 +74,5 @@ ht-degree: 2%
 ## 既知の問題
 
 at.js実装のリダイレクトアクティビティでは、プレビューURLがループに入り、オファーが繰り返し配信される場合があります。 代わりに、[QA モード &#x200B;](/help/main/c-activities/c-activity-qa/activity-qa.md)を使用して、アクティビティをプレビューおよびテストします。 この問題は、オファーの実際の配信には影響しません。 （TGT-23019）
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-redirect-offer.md}}

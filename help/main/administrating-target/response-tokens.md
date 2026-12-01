@@ -1,9 +1,10 @@
 ---
 keywords: 応答トークン；トークン；プラグイン；プラグイン；at.js；応答；platform web sdk;google analytics
-description: ' [!DNL Adobe Target] の応答トークンを使用して、デバッグおよびサードパーティ製ツールとの統合に使用する出力固有の情報を取得する方法を説明します。'
+description: '[!DNL Adobe Target]の応答トークンを使用して、デバッグおよびサードパーティ製ツールとの統合に使用する出力固有の情報を取得する方法を説明します。'
 title: 応答トークンとは何か、どのように使用すればよいか？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
@@ -43,13 +44,11 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
-source-wordcount: 1767
+source-wordcount: '1768'
 ht-degree: 23%
-
 ---
-
 # レスポンストークン
 
 応答トークンを使用すると、[!DNL Adobe Target]に固有の情報をブランドのweb ページに自動的に出力できます。 この情報には、アクティビティ、オファー、エクスペリエンス、ユーザープロファイル、位置情報などの詳細が含まれます。 これらの詳細は、内部またはサードパーティのツールと共有したり、デバッグに使用したりするための追加の応答データを提供します。
@@ -465,3 +464,5 @@ ttMeta プラグインと同様のデバッグ機能は、HTML ページに次�
 >ビデオは`option.name`と`option.id`について言及しており、それぞれ`offer.name`と`offer.id`に置き換えられています。
 
 >[!VIDEO](https://video.tv.adobe.com/v/34066?captions=jpn)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}
