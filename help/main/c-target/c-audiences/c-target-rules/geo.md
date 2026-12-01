@@ -51,7 +51,7 @@ ht-degree: 40%
 
    訪問者の地域情報は、[!DNL Target] 場所リクエスト（mbox リクエスト）の発信元 IP アドレスから決定されます。 IP-to-geo 解決は、新しいセッションの最初の呼び出しに対して行われます。 つまり、訪問者の IP アドレスが訪問のセッション中に変更された場合でも、地域情報は最初の呼び出しの IP アドレスに基づきます。
 
-   [!UICONTROL Mobile Carrier]の場合、[!DNL Target]はIP アドレス登録データ（IP アドレスのブロックを所有するユーザー）を使用して、[Mobile Country Codes （MCC）とMobile Network Codes MNC） ](https://www.mcc-mnc.com)を使用して適切なモバイル キャリアを決定します。
+   [!UICONTROL Mobile Carrier]の場合、[!DNL Target]はIP アドレス登録データ（IP アドレスのブロックを所有するユーザー）を使用して、[Mobile Country Codes （MCC）とMobile Network Codes MNC） &#x200B;](https://www.mcc-mnc.com)を使用して適切なモバイル キャリアを決定します。
 
 1. 演算子と適切な値を指定します。
 1. （オプション）オーディエンスの追加ルールを設定します。
@@ -189,7 +189,7 @@ AOLがトラフィックをプロキシする方法により、[!DNL Target]は�
 
 +++
 
-## トレーニングビデオ：オーディエンスの作成![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
+## トレーニングビデオ：オーディエンスの作成![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 

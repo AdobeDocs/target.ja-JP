@@ -47,12 +47,12 @@ ht-degree: 0%
 
 削除すると、画像オファーまたはフォルダーがライブラリから削除されます。 イメージオファーまたはフォルダーを削除するには：
 
-1. （条件付き） [!UICONTROL  カード表示]と[!UICONTROL  リスト表示]を切り替えるには、コンテンツライブラリの右上隅にある[!UICONTROL  カード表示] アイコン （![ カード表示アイコン ](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL  リスト表示] アイコン （![ リスト表示アイコン ](/help/main/assets/icons/ViewList.svg)）をクリックします。
+1. （条件付き） [!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替えるには、コンテンツライブラリの右上隅にある[!UICONTROL &#x200B; カード表示] アイコン （![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL &#x200B; リスト表示] アイコン （![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）をクリックします。
 1. 画像のオファーまたはフォルダーを選択します。
 
-   * [!UICONTROL  カード表示]で、画像のオファーまたはフォルダーにカーソルを合わせ、**[!UICONTROL 選択]** アイコン （![選択アイコン ](/help/main/assets/icons/CheckmarkCircleOutline.svg)）をクリックします。
-   * [!UICONTROL  リスト表示]で、リストの左側にあるサムネールをクリックします。
+   * [!UICONTROL &#x200B; カード表示]で、画像のオファーまたはフォルダーにカーソルを合わせ、**[!UICONTROL 選択]** アイコン （![選択アイコン &#x200B;](/help/main/assets/icons/CheckmarkCircleOutline.svg)）をクリックします。
+   * [!UICONTROL &#x200B; リスト表示]で、リストの左側にあるサムネールをクリックします。
 
-1. **[!UICONTROL 削除]** アイコン （![削除アイコン ](/help/main/assets/icons/DeleteOutline.svg)）をクリックします。
+1. **[!UICONTROL 削除]** アイコン （![削除アイコン &#x200B;](/help/main/assets/icons/DeleteOutline.svg)）をクリックします。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

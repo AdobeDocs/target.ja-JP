@@ -61,7 +61,7 @@ ht-degree: 34%
 
 * 2つ以上の[!DNL Target] リダイレクト オファー
 
-  [ リダイレクトオファーの作成](/help/main/c-experiences/c-manage-content/offer-redirect.md)を参照してください。
+  [&#x200B; リダイレクトオファーの作成](/help/main/c-experiences/c-manage-content/offer-redirect.md)を参照してください。
 
 * 各オファーのエクスペリエンスと目的の[成功指標](/help/main/c-activities/r-success-metrics/success-metrics.md)を含む[!DNL Target] アクティビティ。
 

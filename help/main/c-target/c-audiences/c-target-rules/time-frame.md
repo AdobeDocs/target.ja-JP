@@ -65,7 +65,7 @@ ht-degree: 26%
 
 1. 「**[!UICONTROL Done]**」をクリックします。
 
-## トレーニングビデオ：オーディエンスの作成![概要バッジ ](/help/main/assets/overview.png)
+## トレーニングビデオ：オーディエンスの作成![概要バッジ &#x200B;](/help/main/assets/overview.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 

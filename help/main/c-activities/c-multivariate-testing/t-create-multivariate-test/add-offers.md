@@ -1,7 +1,7 @@
 ---
 keywords: mvt；多変量テスト；オファー；組み合わせ
-description: Adobe [!DNL Target]の[!UICONTROL Visual Experience Composer] （VEC）を使用して、[!UICONTROL 多変量テスト ] （MVT）に含めるオファーを作成する方法を説明します。
-title: '[!UICONTROL 多変量テスト ] （MVT）で組み合わせを作成するにはどうすればよいですか？'
+description: Adobe [!DNL Target]の[!UICONTROL Visual Experience Composer] （VEC）を使用して、[!UICONTROL 多変量テスト &#x200B;] （MVT）に含めるオファーを作成する方法を説明します。
+title: '[!UICONTROL 多変量テスト &#x200B;] （MVT）で組み合わせを作成するにはどうすればよいですか？'
 feature: Multivariate Tests
 role: User
 level: Intermediate
@@ -75,6 +75,6 @@ VEC を使用したオファーの作成および編集について詳しくは�
 
 各 HTML オファーは、その場所での別々のエクスペリエンスになります。
 
-含める組み合わせの数と、テストを開始する前にそれらを確認する方法に関する推奨事項については、[多変量テストのベストプラクティス ](/help/main/c-activities/c-multivariate-testing/best-practices.md#create)を参照してください。
+含める組み合わせの数と、テストを開始する前にそれらを確認する方法に関する推奨事項については、[多変量テストのベストプラクティス &#x200B;](/help/main/c-activities/c-multivariate-testing/best-practices.md#create)を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-add-offers.md}}
