@@ -151,7 +151,7 @@ SPA VECは自動ターゲットをサポートしていませんが、at.js 2.x�
 
 ## トレーニングビデオ：Adobe Target での SPA VEC の使用
 
->[!VIDEO](https://video.tv.adobe.com/v/26249)
+>[!VIDEO](https://video.tv.adobe.com/v/35062?captions=jpn)
 
 詳しくは、[Adobe TargetでのVisual Experience Composer for Single Page Application （SPA VEC）の使用](https://helpx.adobe.com/jp/target/kt/using/visual-experience-composer-for-single-page-applications-feature-video-use.html)を参照してください。
 
