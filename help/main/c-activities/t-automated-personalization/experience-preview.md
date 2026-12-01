@@ -4,6 +4,8 @@ description: Adobe [!DNL Target] Automated Personalization アクティビティ
 title: Automated Personalization アクティビティでExperience Preview URLを使用するにはどうすればよいですか？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: 9f329b8a-5f86-4cae-a3be-eed24fa0a9cd
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -14,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 42%
@@ -44,7 +46,7 @@ ht-degree: 42%
 1. URL を確認または指定します。
 
    * [!UICONTROL Visual Experience Composer] （VEC）を使用している場合、アクティビティに指定したデフォルト URLが自動的に入力され、アクティビティ内の各エクスペリエンスにリンクが生成されます。 必要であれば、この URL を変更して、他の URL を追加できます。
-   * [!UICONTROL &#x200B; フォームベースのExperience Composer]を使用している場合、デフォルトのURLは自動的に入力されません。 以前にエクスペリエンスのプレビューURLを作成していない場合は、**新しいURLを追加**&#x200B;をクリックします。 プレビューを確認するすべての URL と、各 URL の名前を指定する必要があります。
+   * [!UICONTROL  フォームベースのExperience Composer]を使用している場合、デフォルトのURLは自動的に入力されません。 以前にエクスペリエンスのプレビューURLを作成していない場合は、**新しいURLを追加**&#x200B;をクリックします。 プレビューを確認するすべての URL と、各 URL の名前を指定する必要があります。
 
    複数の URL を追加できます。これは、複数ページのテストまたはテンプレートテストを実行しており、複数ページでアクティビティをプレビューする場合に便利です。
 
@@ -84,9 +86,11 @@ ht-degree: 42%
 
 * ページが変更されていない限り、保存されたアクティビティのプレビュー機能を使用できます。
 * アクティビティがアクティブか非アクティブかを問わず、エクスペリエンスのプレビューURLを使用できます。
-* [!UICONTROL &#x200B; ドラフト &#x200B;] ステータスのエクスペリエンスはプレビューできません。
+* [!UICONTROL  ドラフト ] ステータスのエクスペリエンスはプレビューできません。
 * レポートは、エクスペリエンスのプレビューURLを表示しても影響を受けません。
 
 **エクスペリエンスのプレビューURLのトラブルシューティング**
 
 * ブラウザーのキャッシュが原因で、新しいタブにプレビューを表示できない場合、2 ～ 3 回更新してみるか、リンクをコピーして新しいブラウザー、新しいセッションまたはプライベートブラウザーモードで開きます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-preview.md}}

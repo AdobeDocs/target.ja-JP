@@ -4,6 +4,8 @@ description: '[!DNL Target] Premiumの従来のRecommendations Classic アクテ
 title: '[!DNL Target] PremiumのRecommendations ClassicとRecommendationsの違いは何ですか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 07548155-9548-4870-b886-6cb4ff37a0bd
 TQID: 'https://experienceleague.adobe.com/EoTkyY0kOwRKT52WIwOuTCoUziIJOnNtTo6llsTNpsM'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 22%
@@ -55,7 +57,7 @@ ht-degree: 22%
 
 ## オファーとしてのレコメンデーション {#recs-as-offer}
 
-推奨事項は、[!UICONTROL A/B テスト &#x200B;] （[!UICONTROL 自動割り当て]および[!UICONTROL 自動ターゲット &#x200B;]を含む）および[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティに含めることができます。 これにより、同じアクティビティ内のレコメンデーションや非レコメンデーションのコンテンツなどをテストおよびターゲティングできます。 詳しくは、[オファーとしてのレコメンデーション](/help/main/c-recommendations/recommendations-as-an-offer.md)をご覧ください。
+推奨事項は、[!UICONTROL A/B テスト ] （[!UICONTROL 自動割り当て]および[!UICONTROL 自動ターゲット ]を含む）および[!UICONTROL  エクスペリエンスのターゲット設定] （XT）アクティビティに含めることができます。 これにより、同じアクティビティ内のレコメンデーションや非レコメンデーションのコンテンツなどをテストおよびターゲティングできます。 詳しくは、[オファーとしてのレコメンデーション](/help/main/c-recommendations/recommendations-as-an-offer.md)をご覧ください。
 
 ## 条件 {#criteria-comparison}
 
@@ -72,7 +74,7 @@ ht-degree: 22%
 [!DNL Recommendations] ワークフローが簡略化されています。 視覚的なワークフローでは、複雑なフォームではなく、次の手順に従います。
 
 1. 条件を選択します。
-1. 事前設定済みの[&#x200B; デザイン &#x200B;](/help/main/c-recommendations/c-design-overview/create-design.md#create-design)を選択します。
+1. 事前設定済みの[ デザイン ](/help/main/c-recommendations/c-design-overview/create-design.md#create-design)を選択します。
 1. レコメンデーションの結果をプレビューします。
 
 ## プレビュー表示 {#visual-preview}
@@ -89,3 +91,4 @@ ht-degree: 22%
 
 [!DNL Target]では、[!DNL Recommendations]さんが、[!DNL Target]と[!DNL Experience Cloud]の機能を活用した改善されたレポートを提供しています。 レポートには、[!DNL Recommendations]が提供する上昇率のみを表示する代わりに、[!DNL Recommendations] アクティビティに関する完全な情報が表示されます。
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-classic-versus-recommendations-activities-target-premium.md}}

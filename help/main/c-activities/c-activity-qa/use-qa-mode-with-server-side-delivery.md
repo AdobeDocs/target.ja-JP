@@ -3,6 +3,8 @@ keywords: qa、server side、server- side、preview、リンクのプレビュ�
 description: Adobe [!DNL Target]のQA URLをサーバーサイド配信と共に使用して、変更されないプレビューリンク、オプションのオーディエンスターゲティング、ライブアクティビティデータからセグメント化されたままのQA レポートを使用して、簡単なエンドツーエンドのアクティビティ QAを実行する方法について説明します。
 title: 使用サーバーサイド配信でアクティビティ QAを実行できますか？
 feature: Activities
+role: Developer
+level: Experienced
 exl-id: eb6965be-92a6-452d-ac01-7ae1533239cc
 TQID: 'https://experienceleague.adobe.com/zZJmFqpXtAigTiEWMZhRqXBJqvG3ANLussSPE3-NoDA'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '429'
 ht-degree: 18%
@@ -85,3 +87,5 @@ Activity QAの標準実装では、`pageUrl`個のパラメーターを介して
 | evaluateAsFalseAudienceIds | ID のリスト | 空のリスト | [!DNL Target] リクエストの範囲で常にfalseとして評価されるオーディエンス IDのリスト。 |
 | activityIndex | 整数 | Null. 空にすることはできません。 | 暗号化トークン内のアクティビティのインデックスです。 `activityIndex`がnullであるか、トークン内のアクティビティの境界から外れている場合、それは無視されます。 インデックスは1.<br>検証ルールで始まります。少なくとも1つのアクティビティインデックスが必要で、トークンで指定されたアクティビティを参照する必要があります。 |
 | experienceIndex | 整数 | Null | このパラメーターを指定すると、アクティビティ定義内のインデックスを基準にしてエクスペリエンスが選択されます。 指定しないか範囲外の場合は、アクティビティのエクスペリエンスセレクター戦略にフォールバックします。 インデックスは1.<br>検証ルールで始まります。値はnullにすることも、アクティビティ内のエクスペリエンスを参照する必要があります。 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-use-qa-mode-with-server-side-delivery.md}}

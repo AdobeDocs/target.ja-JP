@@ -1,9 +1,11 @@
 ---
 keywords: 最適化；パーソナライゼーション；adobe journey optimizer;ajo；ユースケース；シナリオ；コンテンツの追加；コンテンツの非表示；コンポーネントの追加；コンポーネントの非表示
-description: ' [!DNL Adobe Journey Optimizer]を使用してweb ページでコンポーネントを追加または非表示にする方法について説明します。'
-title: Web ページへのコンポーネントの追加または非表示 [!DNL Adobe Journey Optimizer]
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#beta newtab=true" tooltip=" [!DNL Adobe Target] のベータ版機能とは"
+description: '[!DNL Adobe Journey Optimizer]を使用してweb ページでコンポーネントを追加または非表示にする方法について説明します。'
+title: '[!DNL Adobe Journey Optimizer]でWeb ページにコンポーネントを追加または非表示にする'
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#beta newtab=true" tooltip="[!DNL Adobe Target]のBeta機能について。"
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: 8c4fba88-908e-4742-ac4b-bdf7f4c882db
@@ -23,20 +25,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 687
+source-wordcount: '697'
 ht-degree: 2%
-
 ---
-
 # Web ページへのコンポーネントの追加または非表示
 
 このユースケースは、[!DNL Adobe Journey Optimizer]で効果的なA/B テスト コンテンツの変更を行うための秘密を解き放つのに役立ちます。
 
-この使用例では、[!DNL Adobe Target]ではなく[!DNL Journey Optimizer]を使用して、[A/B テストアクティビティ &#x200B;](/help/main/c-activities/t-test-ab/test-ab.md)を使用したA/B テストなどの使い慣れたタスクを実行する方法を示します。
+この使用例では、[!DNL Adobe Target]ではなく[!DNL Journey Optimizer]を使用して、[A/B テストアクティビティ ](/help/main/c-activities/t-test-ab/test-ab.md)を使用したA/B テストなどの使い慣れたタスクを実行する方法を示します。
 
-このユースケースは、[!DNL Adobe Target]、[A/B テストアクティビティ &#x200B;](/help/main/c-activities/t-test-ab/test-ab.md)を使用したA/B テスト、[!DNL Journey Optimizer]を使用したA/B テストを使用して実行した可能性のある、使い慣れたタスクを実行する方法を示すように設計されています。
+このユースケースは、[!DNL Adobe Target]、[A/B テストアクティビティ ](/help/main/c-activities/t-test-ab/test-ab.md)を使用したA/B テスト、[!DNL Journey Optimizer]を使用したA/B テストを使用して実行した可能性のある、使い慣れたタスクを実行する方法を示すように設計されています。
 
 ## 利点と価値
 
@@ -54,21 +54,21 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->この節の手順では、画像を変更し、プロファイル属性を使用してテキストメッセージをパーソナライズするために必要な手順を強調表示します。 [!DNL Journey Optimizer] web デザイナーで利用できるオプションについて詳しくは、*Journey Optimizer ドキュメント*&#x200B;の[web デザイナーの操作](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}を参照してください。
+>この節の手順では、画像を変更し、プロファイル属性を使用してテキストメッセージをパーソナライズするために必要な手順を強調表示します。 [!DNL Journey Optimizer] web デザイナーで利用できるオプションについて詳しくは、*Journey Optimizer ドキュメント*&#x200B;の[web デザイナーの操作](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}を参照してください。
 >
 >特にページ下部の動画が役立ちます。
 
 Web ページでコンポーネントを追加または非表示にするには、次の手順を実行します。
 
-1. [!DNL Adobe Journey Optimizer]で、左側のパネルの&#x200B;**キャンペーン**&#x200B;をクリックして、[!UICONTROL &#x200B; キャンペーン &#x200B;] ページを表示します。
+1. [!DNL Adobe Journey Optimizer]で、左側のパネルの&#x200B;**キャンペーン**&#x200B;をクリックして、[!UICONTROL  キャンペーン ] ページを表示します。
 
    「キャンペーン」タブが強調表示された![Adobe Journey Optimizer ランディングページ。](/help/main/c-integrating-target-with-mac/ajo/assets/ajo-landing-page.png)
 
-1. [!UICONTROL &#x200B; キャンペーン &#x200B;] ページの右上隅にある「**[!UICONTROL キャンペーンを作成]**」をクリックします。
+1. [!UICONTROL  キャンペーン ] ページの右上隅にある「**[!UICONTROL キャンペーンを作成]**」をクリックします。
 
-1. 「**[!UICONTROL スケジュール済み – マーケティング]**」（デフォルト）を選択し、「**作成**」をクリックして、[!UICONTROL &#x200B; キャンペーン &#x200B;]の詳細ページを表示します。
+1. 「**[!UICONTROL スケジュール済み – マーケティング]**」（デフォルト）を選択し、「**作成**」をクリックして、[!UICONTROL  キャンペーン ]の詳細ページを表示します。
 
-   Adobe Journey Optimizerの![&#x200B; キャンペーンの詳細ページ &#x200B;](/help/main/c-integrating-target-with-mac/ajo/assets/campaign-details.png)
+   Adobe Journey Optimizerの![ キャンペーンの詳細ページ ](/help/main/c-integrating-target-with-mac/ajo/assets/campaign-details.png)
 
 1. 「**[!UICONTROL プロパティ]**」セクションで、キャンペーンの説明的な名前とオプションの説明を入力します。
 
@@ -80,11 +80,11 @@ Web ページでコンポーネントを追加または非表示にするには�
 
    web設定（チャネルサーフェス）は、システム管理者が定義する設定です。 Web設定には、ヘッダーパラメーター、サブドメイン、モバイルアプリなど、メッセージを送信するためのすべての技術的なパラメーターが含まれます。
 
-   詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[&#x200B; チャネルサーフェスの設定](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/configuration/channel-surfaces#set-up-channel-surfaces){target=_blank}」を参照してください。
+   詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[ チャネルサーフェスの設定](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/configuration/channel-surfaces#set-up-channel-surfaces){target=_blank}」を参照してください。
 
 1. 「**[!UICONTROL アクション]**」セクションで、「**[!UICONTROL コンテンツを編集]**」をクリックして、[!DNL Journey Optimizer] web デザイナーでweb サイトを開きます。
 
-   LUMA web サイトの![&#x200B; ヨガランディングページ &#x200B;](/help/main/c-integrating-target-with-mac/ajo/assets/luma-yoga-landing.png)
+   LUMA web サイトの![ ヨガランディングページ ](/help/main/c-integrating-target-with-mac/ajo/assets/luma-yoga-landing.png)
 
 1. 要素を非表示にするには、右側のパネルで「**[!UICONTROL Web ページを編集]**」をクリックします。
 
@@ -102,14 +102,16 @@ Web ページでコンポーネントを追加または非表示にするには�
 
 ## レポートを表示
 
-「[!UICONTROL &#x200B; レポート &#x200B;]」ボタンをクリックし、目的のレポート期間をクリックします。
+「[!UICONTROL  レポート ]」ボタンをクリックし、目的のレポート期間をクリックします。
 
 * [!UICONTROL すべての時間レポートを表示]
 * [!UICONTROL 過去24時間のレポートを表示]
 
-詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[新しいレポートインターフェイスの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/channel-report/report-gs-cja){target=_blank}」を参照してください。
+詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[新しいレポートインターフェイスの基本を学ぶ](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channel-report/report-gs-cja){target=_blank}」を参照してください。
 
 >[!MORELIKETHIS]
 >
->[Journey Optimizer ドキュメント *のweb デザイナー](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}の操作
->[Journey Optimizer チュートリアル*&#x200B;の](https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank} キャンペーンを作成する&#x200B;**
+>[Web デザイナーの操作](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} （*Journey Optimizer ドキュメント）*
+>[*Journey Optimizer チュートリアル*&#x200B;でキャンペーン ](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank}を作成
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-add-hide-content-using-ajo.md}}

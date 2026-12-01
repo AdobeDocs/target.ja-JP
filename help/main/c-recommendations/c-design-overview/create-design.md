@@ -4,6 +4,8 @@ description: デフォルトデザインを使用するか、ページのレイ�
 title: デザインの作成
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: 0f10ee9d-7210-4e02-9342-e4f85cf46e8c
 TQID: 'https://experienceleague.adobe.com/GLWcKaQGl6TmL9i7LYUiYepg6SkAjBtL-78-zlaWCTk'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 13%
@@ -45,10 +47,10 @@ ht-degree: 13%
 
 1. 次のいずれかの方法でデザインを開始します。
 
-   * デフォルトデザインまたは既存のデザインに基づいてデザインを作成するには、そのデザインの詳細アクションアイコン（![詳細アクションアイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックし、**[!UICONTROL コピー]**&#x200B;をクリックします。 「**[!UICONTROL デザインを作成]**」ダイアログボックスが表示されます。 編集したコピーは、新しいカスタムデザインになります。
+   * デフォルトデザインまたは既存のデザインに基づいてデザインを作成するには、そのデザインの詳細アクションアイコン（![詳細アクションアイコン ](/help/main/assets/icons/MoreSmallList.svg)）をクリックし、**[!UICONTROL コピー]**&#x200B;をクリックします。 「**[!UICONTROL デザインを作成]**」ダイアログボックスが表示されます。 編集したコピーは、新しいカスタムデザインになります。
    * ゼロからカスタムデザインを作成するには、**[!UICONTROL デザインを作成]**&#x200B;をクリックします。
 
-     ![&#x200B; デザインを作成ボタンがハイライト表示されたデザインライブラリ &#x200B;](../assets/design_1.png)
+     ![ デザインを作成ボタンがハイライト表示されたデザインライブラリ ](../assets/design_1.png)
 
 1. **[!UICONTROL 名前]**&#x200B;を入力し、デザインカードに表示するオプションのプレビュー画像を選択します。
 
@@ -66,7 +68,7 @@ ht-degree: 13%
 
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-1. 編集、コピー、削除するデザインの「その他のアクション」アイコン（![その他のアクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックし、適切なオプション（**[!UICONTROL 編集]**、**[!UICONTROL コピー]**、または&#x200B;**[!UICONTROL 削除]**）をクリックします。
+1. 編集、コピー、削除するデザインの「その他のアクション」アイコン（![その他のアクション アイコン ](/help/main/assets/icons/MoreSmallList.svg)）をクリックし、適切なオプション（**[!UICONTROL 編集]**、**[!UICONTROL コピー]**、または&#x200B;**[!UICONTROL 削除]**）をクリックします。
 
    ![その他のアクション メニューを開いた状態でライブラリをデザインし、編集、コピー、削除を表示](../assets/design_2.png)
 
@@ -74,7 +76,7 @@ ht-degree: 13%
 
 ## JSONの例 {#json-example}
 
-次の例は、[&#x200B; フォームベースのエディター](/help/main/c-experiences/form-experience-composer.md)を使用してアクティビティを設定した場合に、JSON応答を返す方法を示しています。
+次の例は、[ フォームベースのエディター](/help/main/c-experiences/form-experience-composer.md)を使用してアクティビティを設定した場合に、JSON応答を返す方法を示しています。
 
 1. **[!UICONTROL デザインライブラリ]**&#x200B;内またはフォームベースのワークフロー内からデザインを作成します。 **[!UICONTROL Visual Experience Composer]** （VEC）ワークフロー内で作成されたデザインは、クリックトラッキング用に`<div>`でラップされたHTML デザインのみにできます。
 
@@ -307,3 +309,4 @@ $entity1.id, $entity2.id, $entity3.id, $entity4.id, $entity5.id,
 
 +++
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-create-design.md}}

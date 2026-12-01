@@ -4,6 +4,7 @@ description: Adobe [!DNL Target]の環境を使用してサイトとプリプロ
 title: 環境とその使用方法を教えてください。
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 44%
@@ -38,7 +39,7 @@ ht-degree: 44%
 
 サイトおよび本番前の環境を整理して、管理と個別レポートを容易にします。
 
-ホストは、管理を容易にするために環境にバンドルされます。 例えば、数十のホストを 2 つまたは 3 つの環境に分けることができます。 プリセット環境には、[!UICONTROL 実稼動]、[!UICONTROL &#x200B; ステージング &#x200B;]、[!UICONTROL 開発]が含まれます。 新しい環境を追加したり、希望に応じて環境の名前を変更したりすることができます。
+ホストは、管理を容易にするために環境にバンドルされます。 例えば、数十のホストを 2 つまたは 3 つの環境に分けることができます。 プリセット環境には、[!UICONTROL 実稼動]、[!UICONTROL  ステージング ]、[!UICONTROL 開発]が含まれます。 新しい環境を追加したり、希望に応じて環境の名前を変更したりすることができます。
 
 1つの環境（デフォルトの環境）には、事前に[!UICONTROL 実稼動環境]という名前が付けられています。 このデフォルトの環境は、名前を変更した場合でも削除できません。 [!DNL Target] では、この環境で、最終的な承認済みのアクティビティとテストを扱うことを前提としています。
 
@@ -54,7 +55,7 @@ ht-degree: 44%
 1. 環境を説明する名前を指定します。
 1. 目的の環境のアクティビティモード（「[!UICONTROL アクティブなアクティビティ]」または「[!UICONTROL アクティブおよび非アクティブなアクティビティ]」）を指定します。
 
-   [!UICONTROL &#x200B; アクティブおよび非アクティブなアクティビティ &#x200B;]を指定すると、この環境のホストにも非アクティブなアクティビティが表示されます。
+   [!UICONTROL  アクティブおよび非アクティブなアクティビティ ]を指定すると、この環境のホストにも非アクティブなアクティビティが表示されます。
 
 1. 「**[!UICONTROL Save]**」をクリックします。
 
@@ -72,7 +73,7 @@ ht-degree: 44%
 >
 >[!DNL Recommendations] ユーザーは、ホストのホストグループを切り替える場合、行動データベースおよび製品データベースを再構築する必要があります。
 >
-> [!DNL Adobe Experience Platform]  データストリーム [&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=ja#target){target=_blank}で デフォルト環境を指定した場合、この設定は[!DNL Target]の設定を上書きします。
+> [!DNL Adobe Experience Platform]  データストリーム ](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}で[ デフォルト環境を指定した場合、この設定は[!DNL Target]の設定を上書きします。
 
 ## 環境の名前の変更 {#section_9F5F94285F8E495E9CE69810CE94CA08}
 
@@ -116,3 +117,5 @@ ht-degree: 44%
 * コレクションを更新ダイアログボックス （[!UICONTROL Recommendations > Collections > Edit]）
 * 除外を作成ダイアログボックス （[!UICONTROL 推奨事項/除外/新規作成]）
 * 除外を更新ダイアログボックス （[!UICONTROL 推奨事項/除外/編集]）
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

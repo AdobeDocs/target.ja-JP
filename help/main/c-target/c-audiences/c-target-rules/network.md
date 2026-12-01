@@ -1,8 +1,10 @@
 ---
 keywords: ターゲティング、network、ターゲットネットワーク、isp、domain name、接続速度、target isp、targetドメイン名、ターゲット接続速度
-description: ネットワークの詳細に基づいて [!DNL Adobe Target] でオーディエンスを作成する方法について説明します。
+description: ネットワークの詳細に基づいて[!DNL Adobe Target]でオーディエンスを作成する方法を説明します。
 title: ネットワークオプションに基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 0a479d6d-ca17-43b8-9a42-8e68f31d4d54
 TQID: https://experienceleague.adobe.com/x6w2aeBu4enUJGJOFRIMidl2RaXRf-ZEwUErbB95yrY
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 65%
-
 ---
-
 # ネットワーク
 
 ISP、ドメイン名、接続速度などのネットワークの詳細に基づいて、[!DNL Adobe Target]でオーディエンスを作成できます。
@@ -75,4 +75,6 @@ ISP、ドメイン名、接続速度などのネットワークの詳細に基�
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

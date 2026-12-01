@@ -3,6 +3,8 @@ keywords: プロファイルスクリプト;プロファイルスクリプト属
 description: 訪問者のプロファイルに保存されている訪問者固有の属性について説明し、Adobe [!DNL Target] アクティビティで使用できる情報を提供します。
 title: プロファイル属性とは？
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 6c689629-bbd3-461e-9a68-5b16d4eb4250
 TQID: https://experienceleague.adobe.com/jW4BCxf12N2GRN4ZsxNR1xBd0upkEc-FjuTEQ4KvKis
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%
@@ -49,7 +51,7 @@ ht-degree: 86%
 
    | パラメータータイプ | 説明 |
    |--- |--- |
-   | mbox | mbox を作成するときに、ページコードを介して直接渡されます。 *ターゲット開発者ガイド*&#x200B;の「[&#x200B; グローバル Mboxにパラメーターを渡す](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ja){target=_blank}」を参照してください。<P>**メモ**：[!DNL Target] には、mbox 呼び出しごとに 50 個の独自のプロファイル属性という制限があります。 50を超えるプロファイル属性を[!DNL Target]に渡す必要がある場合は、[!UICONTROL Profile Update API] メソッドを使用して渡します。 詳しくは、*Target開発者ガイド*&#x200B;の「[&#x200B; プロファイルの更新](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=ja){target=_blank}」を参照してください。 |
+   | mbox | mbox を作成するときに、ページコードを介して直接渡されます。 *ターゲット開発者ガイド*&#x200B;の「[ グローバル Mboxにパラメーターを渡す](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ja){target=_blank}」を参照してください。<P>**メモ**：[!DNL Target] には、mbox 呼び出しごとに 50 個の独自のプロファイル属性という制限があります。 50を超えるプロファイル属性を[!DNL Target]に渡す必要がある場合は、[!UICONTROL Profile Update API] メソッドを使用して渡します。 詳しくは、*Target開発者ガイド*&#x200B;の「[ プロファイルの更新](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=ja){target=_blank}」を参照してください。 |
    | プロファイル | JavaScript コードスニペットにより直接定義されます。 これらのスニペットは、現在の合計数（消費者の支出合計額など）を保存することができ、mbox リクエストごとに実行されます。 以下の&#x200B;*プロファイルスクリプト属性*&#x200B;を参照してください。 |
 
 ## プロファイルスクリプト属性 {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -62,13 +64,13 @@ ht-degree: 86%
 
 ## プロファイルスクリプトの作成 {#section_CB02F8B97CAF407DA84F7591A7504810}
 
-プロファイルスクリプトは、[!DNL Target] インターフェイスの「[!UICONTROL &#x200B; オーディエンス &#x200B;]」タブで使用できます。
+プロファイルスクリプトは、[!DNL Target] インターフェイスの「[!UICONTROL  オーディエンス ]」タブで使用できます。
 
 プロファイルスクリプトを追加するには、「**[!UICONTROL プロファイルスクリプト]**」タブ「**[!UICONTROL スクリプトを作成]**」をクリックし、スクリプトを作成します。
 
 または
 
-既存のプロファイルスクリプトをコピーするには、[!UICONTROL &#x200B; プロファイルスクリプト &#x200B;] リストから、目的のスクリプトの省略記号アイコンをクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。
+既存のプロファイルスクリプトをコピーするには、[!UICONTROL  プロファイルスクリプト ] リストから、目的のスクリプトの省略記号アイコンをクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。
 
 これにより、そのオーディエンスを編集して類似のオーディエンスを作成することができます。
 
@@ -101,9 +103,9 @@ if (mbox.name == 'Track_Interest') {
 
 プロファイルスクリプトの情報については、オファー情報カードと同様のポップアップカードを表示できます。 これらのプロファイルスクリプト情報カードでは、選択したプロファイルスクリプトを参照しているアクティビティのリストやその他の有用なメタデータが表示されます。
 
-例えば、次のプロファイルスクリプト情報カードにアクセスするには、リスト（[!UICONTROL &#x200B; オーディエンス &#x200B;] > [!UICONTROL &#x200B; プロファイルスクリプト &#x200B;]）から、目的のプロファイルスクリプトの[!UICONTROL 情報] アイコンをクリックします。
+例えば、次のプロファイルスクリプト情報カードにアクセスするには、リスト（[!UICONTROL  オーディエンス ] > [!UICONTROL  プロファイルスクリプト ]）から、目的のプロファイルスクリプトの[!UICONTROL 情報] アイコンをクリックします。
 
-「[!UICONTROL &#x200B; スクリプト情報]」タブには、名前、説明、スクリプトコードの情報が含まれています。
+「[!UICONTROL  スクリプト情報]」タブには、名前、説明、スクリプトコードの情報が含まれています。
 
 ![プロファイルスクリプト情報カード](assets/profile_script_info_card.png)
 
@@ -113,9 +115,9 @@ if (mbox.name == 'Track_Interest') {
 
 >[!NOTE]
 >
->「[!UICONTROL &#x200B; スクリプト使用状況]」タブには、次の状況で、選択したプロファイルスクリプトを参照するアクティビティが表示されません。
+>「[!UICONTROL  スクリプト使用状況]」タブには、次の状況で、選択したプロファイルスクリプトを参照するアクティビティが表示されません。
 >
-> * アクティビティは[!UICONTROL &#x200B; ドラフト &#x200B;]状態です。
+> * アクティビティは[!UICONTROL  ドラフト ]状態です。
 > * アクティビティで使用されるコンテンツまたはオファーが、スクリプト変数（アクティビティ内のインラインオファーまたはオファーライブラリ内のオファー）を使用する場合。
 
 ## 特定の状況での Target によるプロファイルスクリプトの無効化 {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
@@ -180,7 +182,7 @@ if (mbox.name == 'Track_Interest') {
 
 * **mboxTrace デバッグツールを使用して、プロファイルスクリプトをデバッグする**
 
-  この方法では、[!UICONTROL &#x200B; デバッガーツール &#x200B;] セクションの&#x200B;**[!UICONTROL Target]** > **[!UICONTROL 管理]** > **[!UICONTROL 実装]** > **[!UICONTROL 認証トークンを生成]**&#x200B;をクリックして生成できる認証トークンが必要です。
+  この方法では、[!UICONTROL  デバッガーツール ] セクションの&#x200B;**[!UICONTROL Target]** > **[!UICONTROL 管理]** > **[!UICONTROL 実装]** > **[!UICONTROL 認証トークンを生成]**&#x200B;をクリックして生成できる認証トークンが必要です。
 
   その後、2 つのパラメーター `mboxTrace=window&authorization=YOURTOKEN` をページ URL の「?」の後に追加します。
 
@@ -192,7 +194,7 @@ if (mbox.name == 'Track_Interest') {
 
 **プロファイルスクリプトを使用してデータレイヤーにあるページから情報を取得できますか？**
 
-プロファイルスクリプトはサーバー側で実行されるので、プロファイルスクリプトを使用してページを直接読み取ることはできません。 データは、mbox リクエストまたはTarget[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=ja){target=_blank}にデータを取得する他の方法を通じて渡す必要があります。 データを [!DNL Target] に送信した後は、プロファイルスクリプトを使用して、データを mbox パラメーターまたはプロファイルパラメーターとして読み取ることができます。
+プロファイルスクリプトはサーバー側で実行されるので、プロファイルスクリプトを使用してページを直接読み取ることはできません。 データは、mbox リクエストまたはTarget](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=ja){target=_blank}にデータを取得する他の[方法を通じて渡す必要があります。 データを [!DNL Target] に送信した後は、プロファイルスクリプトを使用して、データを mbox パラメーターまたはプロファイルパラメーターとして読み取ることができます。
 
 ## スクリプトプロファイルパラメーターに関する JavaScript リファレンス
 
@@ -301,4 +303,6 @@ else if (mbox.param("adobeQA"))
 * 利用可能なオプションにアクセスするための利用可能なトークンメニューの使用
 * プロファイルスクリプトの有効化と無効化
 
->[!VIDEO](https://video.tv.adobe.com/v/3507908?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17394)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

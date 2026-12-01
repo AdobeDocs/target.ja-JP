@@ -1,8 +1,10 @@
 ---
 keywords: mvt;多変量分析テスト;多変量分析テストのベストプラクティス;mvtベストプラクティス;mvtの組み合わせ;mvt レポート
-description: '[!DNL Adobe Target]で[!UICONTROL 多変量テスト &#x200B;] アクティビティを作成および実行する際に発生する可能性のあるパフォーマンスの改善方法、問題の回避、既知の問題の修正方法について説明します。'
-title: '[!UICONTROL 多変量テスト &#x200B;] アクティビティのベストプラクティスは何ですか？'
+description: '[!DNL Adobe Target]で[!UICONTROL 多変量テスト ] アクティビティを作成および実行する際に発生する可能性のあるパフォーマンスの改善方法、問題の回避、既知の問題の修正方法について説明します。'
+title: '[!UICONTROL 多変量テスト ] アクティビティのベストプラクティスは何ですか？'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: bcd15517-1b5f-4425-9404-1d7dd0689e28
 TQID: 'https://experienceleague.adobe.com/nQEf5GZ8-zVZakygPtMAYWk-xoJPdcycFbzCNKTqJ-k'
 product_v2:
@@ -14,12 +16,12 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '868'
 ht-degree: 30%
 ---
-# [!UICONTROL 多変量テスト &#x200B;]のベストプラクティス {#mvt-best-practices}
+# [!UICONTROL 多変量テスト ]のベストプラクティス {#mvt-best-practices}
 
 >[!BEGINSHADEBOX]
 
@@ -85,7 +87,7 @@ ht-degree: 30%
 
 * **ロケーション貢献度レポート [を頻繁に使用して、各ロケーションとオファーのパフォーマンスを監視します。](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md)**
 
-* **エクスペリエンス パフォーマンス レポート [&#128279;](/help/main/c-reports/multivariate-test-reports/experience-performance-report.md)では、[!UICONTROL &#x200B; ベスト 5]および[!UICONTROL &#x200B; ベスト 5] フィルターを使用して表示されたデータに基づいて意思決定を行います。**
+* **エクスペリエンス パフォーマンス レポート ](/help/main/c-reports/multivariate-test-reports/experience-performance-report.md)では、[!UICONTROL  ベスト 5]および[!UICONTROL  ベスト 5] フィルターを使用して表示されたデータに基づいて意思決定を行います。**[
 
   **[!UICONTROL All]** フィルターは、目的の情報を抽出することを困難にし、すべてのエクスペリエンスをグラフに表示できるわけではありません。 最高レベルまたは最悪レベルの5以外の特定のエクスペリエンスを調べる場合は、**[!UICONTROL すべて]** フィルターを使用します。
 
@@ -104,3 +106,5 @@ ht-degree: 30%
 * **[!DNL Analytics] ベースの指標を使用するアクティビティを編集するときにレポートスイートが読み込まれない場合（スピナーが表示されます）、**&#x200B;は指標を[!DNL Target]指標に切り替え、もう一度[!DNL Analytics] ベースの指標に切り替えます。 これで、レポートスイートがロードされるようになります。
 
 * **1つ以上のA/B テスト**&#x200B;を使用してMVT テストを実行し、必要な結果に最適なコンテンツを決定します。 目標を達成するために最も有用な場所およびコンテンツを特定したら、A/B テストを実行して、さらに結果を絞り込むことができます。 例えば、最も重要な場所がわかっている場合は、2つの画像を比較したり、call to actionの文言や色を比較したりします。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-best-practices.md}}

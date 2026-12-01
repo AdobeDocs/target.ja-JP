@@ -3,6 +3,8 @@ keywords: ターゲティング;mobile;target mobile;deviceAtlas;iPhone;iPhone�
 description: ターゲットモバイルデバイスに[!DNL Adobe Target]でオーディエンスを作成する方法を説明します。
 title: モバイルオプションに基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 73d5c80c-bfa2-4806-8c04-652781b70bf2
 TQID: https://experienceleague.adobe.com/oCyCtd21XayR3G4ClrQwyqcrgyxS4nmUONE-iIwavOY
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
@@ -109,4 +111,6 @@ Web サイトに、必要な特定のイベントではなく、すべてのイ�
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

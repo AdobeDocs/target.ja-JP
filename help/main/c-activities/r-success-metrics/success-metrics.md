@@ -3,6 +3,8 @@ keywords: ターゲティング;成功;コンバージョン指標;ページス�
 description: アクティビティの成功を判断するのに役立つ成功指標について説明します。 成功指標には、コンバージョン、売上高、ページビュー数、カスタムスコア、サイト滞在時間が含まれます。
 title: 成功指標とは
 feature: Success Metrics
+role: User
+level: Beginner, Intermediate
 exl-id: 38d5314d-4950-4106-a058-0d221faf5a24
 TQID: 'https://experienceleague.adobe.com/utsuikYtBrKHv0bbdIu1KmlFyjXMgoC-2yaOP3-QJr8'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b30d6606502e330e939782253e2170ea285e3883
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1507'
 ht-degree: 36%
@@ -62,7 +64,7 @@ ht-degree: 36%
 
 >[!NOTE]
 >
->[Analyticsをレポートソース &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）として使用するアクティビティの場合、目標指標は常に「**[!UICONTROL 増分数とアクティビティ内のユーザーを維持]**」および「**[!UICONTROL すべてのインプレッション]**」設定を使用します。 これらの設定は、*変更できません*。
+>[Analyticsをレポートソース ](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）として使用するアクティビティの場合、目標指標は常に「**[!UICONTROL 増分数とアクティビティ内のユーザーを維持]**」および「**[!UICONTROL すべてのインプレッション]**」設定を使用します。 これらの設定は、*変更できません*。
 
 次の成功指標は、**[!UICONTROL 目標と設定]** ステップの&#x200B;**[!UICONTROL アクティビティ設定]** ページの&#x200B;**[!UICONTROL レポート設定]** セクションで設定できます。
 
@@ -70,7 +72,7 @@ ht-degree: 36%
 |--- |--- |--- |
 | **[!UICONTROL コンバージョン]** | コンバージョンベース | コンバージョンとは、訪問者が、定義したサイトに対して、次のようなアクションを実行するときです。 <ul><li>ページが表示された</li><li>mbox が表示された</li><li>要素をクリックしました</li></ul>コンバージョンは訪問者ごとに 1 回としてカウントすることも、訪問者がコンバージョンを達成するたびにカウントすることもできます。 |
 | **[!UICONTROL 売上高]** | コンバージョンベース | 訪問者によって生成された売上高。 表示されたmboxに基づいて、収益指標を1つだけ選択できます。 収益ビュー（RPV、AOV、総売上、または注文）は、アクティビティの設定中ではなく、**[!UICONTROL レポート]** セクションで選択されます。 [収益レポートビューの切り替えを参照](#revenue-views)。 |
-| **[!UICONTROL エンゲージメント]** | エンゲージメントベース | 訪問によって生成されたエンゲージメント。 次のエンゲージメント指標から選択できます。<ul><li>**[!UICONTROL ページビュー]**：一意の訪問はコンバージョンとしてカウントされます。</li><li>**[!UICONTROL カスタムスコアリング]**: サイトで訪問したページに割り当てられた値に基づいて、訪問者が最初にアクティビティの最初の表示[!DNL Target] リクエストを見た時点から集計されたスコアです。 [&#x200B; スコアキャプチャ &#x200B;](/help/main/c-activities/r-success-metrics/capture-score.md)を参照してください。</li><li>**[!DNL Time on Site]**：訪問者がアクティビティの最初の表示[!DNL Target] リクエストを見た時点から、セッションでのリクエストを含む最終ページの読み込みまでの訪問に費やした時間（秒単位）。</li></ul> |
+| **[!UICONTROL エンゲージメント]** | エンゲージメントベース | 訪問によって生成されたエンゲージメント。 次のエンゲージメント指標から選択できます。<ul><li>**[!UICONTROL ページビュー]**：一意の訪問はコンバージョンとしてカウントされます。</li><li>**[!UICONTROL カスタムスコアリング]**: サイトで訪問したページに割り当てられた値に基づいて、訪問者が最初にアクティビティの最初の表示[!DNL Target] リクエストを見た時点から集計されたスコアです。 [ スコアキャプチャ ](/help/main/c-activities/r-success-metrics/capture-score.md)を参照してください。</li><li>**[!DNL Time on Site]**：訪問者がアクティビティの最初の表示[!DNL Target] リクエストを見た時点から、セッションでのリクエストを含む最終ページの読み込みまでの訪問に費やした時間（秒単位）。</li></ul> |
 
 エンゲージメントベースの指標（コンバージョンベースおよび収益ベースの指標とは異なる）の場合、訪問者は各訪問のアクティビティを再選定して、そのセッションの数を増やす必要があります。 関連付けられた指標は、再評価の後にインクリメントが開始され、各訪問者のセッションの終わりでインクリメントが停止します。 30 分間無操作状態が続くと、そのセッションは終了します。 したがって、テスト中にすぐに結果が表示されるわけではありません。ただし、そのセッションの結果はすべて、セッションの終了後の数分以内に利用できます。
 
@@ -78,7 +80,7 @@ ht-degree: 36%
 
 カスタムの成功指標も作成できます。 成功指標を選択し、目的を達成するために訪問者がとるアクションを選択します。 例えば、**[!UICONTROL コンバージョン]**&#x200B;指標を選択し、訪問者ごとに1回カウントされるように設定し、訪問者が特定のページ（またはページのセット）を表示したり、特定の[!DNL Target]要求を表示したり、特定のリンクをクリックしたりしたときに成功が達成されるかどうかを設定します。 手順については、[指標の設定](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-set-metrics.md)を参照してください。
 
-有効にした場合、1つのコンバージョン **の**&#x200B;見積もり値フィールドは、目標の値を提供しますが、他の指標の値は提供しません。
+有効にした場合、1つのコンバージョン ]**の**[!UICONTROL &#x200B;見積もり値フィールドは、目標の値を提供しますが、他の指標の値は提供しません。
 
 * この値を使用すると、[!DNL Target]は売上増加の推定値を計算できます。
 * このフィールドはオプションですが、収益以外の指標の増分収益は、このフィールドなしでは計算できません。
@@ -112,7 +114,7 @@ ht-degree: 36%
 
 詳細設定を使用して、成功の測定方法を管理します。 依存関係の追加、アクティビティでユーザーを保持するか削除するかの選択、参加者ごとに 1 回指標をカウントするか、すべてのインプレッションで指標をカウントするかの選択などのオプションがあります。
 
-**[!UICONTROL 詳細設定]** オプションにアクセスするには、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 詳細設定]**&#x200B;をクリックします。
+**[!UICONTROL 詳細設定]** オプションにアクセスするには、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン ](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 詳細設定]**&#x200B;をクリックします。
 
 ![詳細設定メニュー](/help/main/c-activities/r-success-metrics/assets/advanced-settings-refresh.png)
 
@@ -120,7 +122,7 @@ ht-degree: 36%
 >
 >[!DNL Adobe Analytics] をレポートソースとして使用する場合、設定は [!DNL Analytics] サーバーによって管理されます。 **[!UICONTROL 詳細設定]** オプションは使用できません。 詳しくは、[Adobe Target（A4T）のレポートソースとしての Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md) を参照してください。
 
-オプション「**[!UICONTROL ユーザーがこの目標]**」と「**[!UICONTROL カウントを増分する方法]**」の詳細については、[&#x200B; ユーザーがこの目標指標に遭遇した後はどうなりますか？](#what-happens)を参照してください。
+オプション「**[!UICONTROL ユーザーがこの目標]**」と「**[!UICONTROL カウントを増分する方法]**」の詳細については、[ ユーザーがこの目標指標に遭遇した後はどうなりますか？](#what-happens)を参照してください。
 
 ### 依存関係の追加 {#add-dependency}
 
@@ -162,3 +164,5 @@ ht-degree: 36%
 * 参加者ごとに 1 回
 * すべてのインプレッション（ページの更新を除く）
 * すべてのインプレッション
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-success-metrics.md}}

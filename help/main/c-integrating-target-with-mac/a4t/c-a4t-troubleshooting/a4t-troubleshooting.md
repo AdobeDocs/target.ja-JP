@@ -3,6 +3,8 @@ keywords: Analytics トラッキングサーバー;A4T;Analytics セグメント
 description: '[!DNL Target] （A4T）にAnalyticsを使用する際に顧客が発生した一般的な問題について説明します。'
 title: Analyticsと[!DNL Target]統合（A4T）のトラブルシューティング方法
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 7d155cbe-e799-43b5-afc2-1aea43f432ba
 TQID: 'https://experienceleague.adobe.com/R-gDENE45OcDN1OmptsqpH3iMF9f2pllHJbJl2Vmk2o'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '972'
 ht-degree: 78%
@@ -62,11 +64,11 @@ ht-degree: 78%
 
 データの表示に使用する指標に応じて、レポートに「[!UICONTROL 未指定]」イベント行が表示される場合があります。
 
-通常、この行は、[!DNL Target]固有ではないレポート内の共通の指標（例：[!UICONTROL &#x200B; ページビュー]、[!UICONTROL 訪問]、[!UICONTROL &#x200B; ユニーク訪問者]など）を選択した場合に表示されます。 この場合、[!UICONTROL &#x200B; 「未指定」の]行には、[!DNL Target] アクティビティに関連付けられていない[!UICONTROL &#x200B; ページビュー]、[!UICONTROL 訪問]および[!UICONTROL &#x200B; ユニーク訪問者]がすべて含まれます。
+通常、この行は、[!DNL Target]固有ではないレポート内の共通の指標（例：[!UICONTROL  ページビュー]、[!UICONTROL 訪問]、[!UICONTROL  ユニーク訪問者]など）を選択した場合に表示されます。 この場合、[!UICONTROL  「未指定」の]行には、[!DNL Target] アクティビティに関連付けられていない[!UICONTROL  ページビュー]、[!UICONTROL 訪問]および[!UICONTROL  ユニーク訪問者]がすべて含まれます。
 
 この行には、[!DNL Target]に関連する情報はありません（例えば、訪問者、訪問、インプレッションはありません）。 詳しくは、*Analytics テクニカルノート*&#x200B;にある レポートにある[「未指定」、「なし」、「その他」、「不明」をご覧ください](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=ja)。
 
-レポートで[!DNL Target]固有の指標を選択した場合、[!UICONTROL &#x200B; 「未指定」 &#x200B;]行は表示されません。 レポート全体がこの特性を持つことを回避する唯一の方法は、そのページから送信されるすべてのリクエストで、一般的でも必要でもない、[!DNL Target] 呼び出しを設定することです。
+レポートで[!DNL Target]固有の指標を選択した場合、[!UICONTROL  「未指定」 ]行は表示されません。 レポート全体がこの特性を持つことを回避する唯一の方法は、そのページから送信されるすべてのリクエストで、一般的でも必要でもない、[!DNL Target] 呼び出しを設定することです。
 
 ## 売上高指標の推定上昇率に正しいデータが表示されません。 {#section_35D766E5E4D347C39E15D08AA883FBB0}
 
@@ -100,7 +102,7 @@ A4T アクティビティの作成を始める前に、適切な権限がある�
 
 複数のレポートソースを使用している場合、レポートスイートは [!DNL Target] で設定したデフォルトのレポートソースにも表示されますす。 レポートスイートがデフォルトのレポートソースにない場合、レポートスイートは表示されません。
 
-探しているレポートスイートがまだ表示されない場合は、[&#x200B; クライアントケア &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)に連絡して有効にしてもらってください。
+探しているレポートスイートがまだ表示されない場合は、[ クライアントケア ](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)に連絡して有効にしてもらってください。
 
 ## 期待した量のレポートのデータが表示されません。 {#section_75002584FA63456D8D9086172925DD8D}
 
@@ -118,3 +120,5 @@ A4T アクティビティの作成を始める前に、適切な権限がある�
 [!DNL Target] 呼び出しに追加のデータ ID がない場合は、[!DNL VisitorAPI.js] ファイルが [!DNL at.js] より先に読み込まれていることを確認してください。 [!DNL Analytics] 呼び出しに追加のデータ ID がない場合は、[!DNL Target] 呼び出しが [!DNL Analytics] 呼び出しより先に実行されていることを確認してください。
 
 詳細については、「[Analytics for Target の実装](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#concept_CE78750AC2A4487D8ACD9369B3EAC85A)」を参照してください。または、[カスタマーケア](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)までお問い合わせください。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-a4t-troubleshooting.md}}

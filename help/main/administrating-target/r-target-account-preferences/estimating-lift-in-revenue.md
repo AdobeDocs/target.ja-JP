@@ -4,6 +4,7 @@ description: すべての訪問者が勝者エクスペリエンスを見た場�
 title: 売上向上の見積もり？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: a3c5e20e-f5d5-4b6f-b169-59d5916584ab
 TQID: 'https://experienceleague.adobe.com/eWWLgz5vRvlFKz5k52nASWHGRx4uzbxbPqcWD8sSzBE'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '536'
 ht-degree: 84%
@@ -33,7 +34,7 @@ ht-degree: 84%
 
 >[!NOTE]
 >
->現時点では、[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティの推定上昇率は利用できません。
+>現時点では、[!UICONTROL  エクスペリエンスのターゲット設定] （XT）アクティビティの推定上昇率は利用できません。
 
 デフォルトでは、上昇予測機能はオフになっています。 この機能は、アカウントの環境設定で有効にすることができます。 この機能の有効化と無効化は、Experience Cloud の管理者ユーザーだけがおこなえます。 上昇予測機能が無効になっている場合、対応するフィールドはインターフェイスに表示されません。 この機能を無効にしても、独自の予測に使用したデータをはじめ、データを失うことはありません。 予測は、この機能が有効であるかどうかにかかわらず、収集したデータに基づいて計算されます。
 
@@ -62,3 +63,5 @@ ht-degree: 84%
 アクティビティの目標を設定する際、予測値（Estimated Value）フィールドで目標の値が提供されます。 この値を使用することで、Target は売上の推定上昇率を計算できます。 このフィールドはオプションですが、このオプションがないと売上高以外の指標に関する売上の増分は計算できません。 データタイプは通貨です。 このフィールドは、ユーザーが目標を満たすためにとるアクションを指定した後、順次表示されます。
 
 100％の訪問者に勝者エクスペリエンスが表示された場合の予測売上高が、Target のレポートの最上部に表示されます。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

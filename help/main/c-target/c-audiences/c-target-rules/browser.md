@@ -1,8 +1,10 @@
 ---
 keywords: ブラウザーオプション;タイプ;ブラウザータイプ;ブラウザー言語;言語;バージョン;ブラウザーバージョン
-description: 特定のブラウザーまたは特定のブラウザーオプションを使用するユーザーがページにアクセスしたときにターゲットにするオーディエンスを [!DNL Adobe Target] で作成する方法について説明します。
+description: 特定のブラウザーまたは特定のブラウザーオプションを使用するユーザーがページにアクセスしたときにターゲティングするオーディエンスを[!DNL Adobe Target]で作成する方法について説明します。
 title: ブラウザーの種類に基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1116
+source-wordcount: '1117'
 ht-degree: 35%
-
 ---
-
 # [!UICONTROL ブラウザー]
 
 ページの訪問時に特定のブラウザーまたは特定のブラウザーオプションを使用しているユーザーをターゲットに設定することができます。
@@ -32,7 +32,7 @@ ht-degree: 35%
 * [!UICONTROL Safari]
 * [!UICONTROL Internet Explorer]
 * [!UICONTROL Microsoft Edge]
-* [!UICONTROL &#x200B; オペラ &#x200B;]
+* [!UICONTROL  オペラ ]
 * [!DNL iPad]
 * [!DNL iPhone]
 
@@ -40,36 +40,36 @@ ht-degree: 35%
 >
 >[!DNL Target] Standard/Premium 24.3.1 （2024年3月4～6日）以降、`Browser:iPad`や`Browser:iPhone`など、Target UIを使用して作成された組み込みオーディエンスが更新され、`profile.mobile.deviceVendor`、`profile.mobile.isMobilePhone`、および`profile.mobile.isTablet`を使用して[!DNL iPad]および[!DNL iPhone]に対して適切なターゲティングが実行されるようになりました。
 >
->このアップデートでは、お客様側でのアクションは必要ありません。 [!DNL Target] UIのラベルは今後変更され、これらの変更が行われた際に[[!DNL Target]  リリースノート（最新） &#x200B;](/help/main/r-release-notes/release-notes.md)に発表されます。
+>このアップデートでは、お客様側でのアクションは必要ありません。 [!DNL Target] UIのラベルは今後変更され、これらの変更が行われた際に[[!DNL Target]  リリースノート（最新） ](/help/main/r-release-notes/release-notes.md)に発表されます。
 >
->回避策の設定については、以下の[!UICONTROL &#x200B; ブラウザー]のオーディエンス属性の [!DNL iPad] および [!DNL iPhone] の[更新（2024年4月30日） &#x200B;](#updates)を参照してください。
+>回避策の設定については、以下の[!UICONTROL  ブラウザー]のオーディエンス属性の [!DNL iPad] および [!DNL iPhone] の[更新（2024年4月30日） ](#updates)を参照してください。
 
 ブラウザーをターゲットにするには、2 つの方法があります。
 
 * **事前設計されたオーディエンス：**&#x200B;特定のブラウザーを使用してサイトに訪問している訪問者のみをターゲットにしたい場合、事前設計されたオーディエンスを使用します。 例えば、[!DNL Chrome]拡張機能を提供している場合、[!DNL Chrome]人のユーザーのみをターゲットにします。
 
-   1. アクティビティを設定する際に、ドロップダウンリストからブラウザーを選択します。
+  1. アクティビティを設定する際に、ドロップダウンリストからブラウザーを選択します。
 
-      このオプションは、特定のブラウザーを使用する訪問者のみをアクティビティのターゲットにします。
+     このオプションは、特定のブラウザーを使用する訪問者のみをアクティビティのターゲットにします。
 
-      ![Chrome ユーザーのターゲティング &#x200B;](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![Chrome ユーザーのターゲティング ](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **カスタマイズされたブラウザーのオーディエンス ルール：** カスタマイズされたオーディエンスを使用すると、複数のブラウザーをターゲットにしたり、特定のブラウザー、ブラウザーのバージョン、ブラウザーの言語に対するルールや除外を設定したりできます。 この機能は、ブラウザーの属性に基づいてアクティビティをターゲティングする際に大きな柔軟性を提供します。
 
-   1. [!DNL Target] インターフェイスで、「**[!UICONTROL オーディエンス]**」 > 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
-   1. オーディエンスに名前を付け、オプションの説明を追加します。
-   1. **[!UICONTROL ブラウザー]**&#x200B;をオーディエンスビルダーにドラッグ&amp;ドロップします。
+  1. [!DNL Target] インターフェイスで、「**[!UICONTROL オーディエンス]**」 > 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
+  1. オーディエンスに名前を付け、オプションの説明を追加します。
+  1. **[!UICONTROL ブラウザー]**&#x200B;をオーディエンスビルダーにドラッグ&amp;ドロップします。
 
-      ![&#x200B; ルール > ブラウザー](assets/target_browser.png)
+     ![ ルール > ブラウザー](assets/target_browser.png)
 
-   1. 「**[!UICONTROL 選択]**」をクリックして、次のいずれかのオプションを選択します。
+  1. 「**[!UICONTROL 選択]**」をクリックして、次のいずれかのオプションを選択します。
 
-      * **タイプ：**&#x200B;特定のブラウザーをターゲットにするか除外します。 [タイプ](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)を参照してください。
-      * **言語：**&#x200B;特定の言語を使用するように設定されている特定のブラウザーをターゲットまたは除外します。 [言語](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)を参照してください。
-      * **バージョン：**&#x200B;特定のブラウザーのバージョンをターゲットにするか除外します。 [バージョン](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)を参照してください。
+     * **タイプ：**&#x200B;特定のブラウザーをターゲットにするか除外します。 [タイプ](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)を参照してください。
+     * **言語：**&#x200B;特定の言語を使用するように設定されている特定のブラウザーをターゲットまたは除外します。 [言語](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)を参照してください。
+     * **バージョン：**&#x200B;特定のブラウザーのバージョンをターゲットにするか除外します。 [バージョン](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)を参照してください。
 
-   1. （オプション）オーディエンスの追加ルールを設定します。
-   1. 「**[!UICONTROL Done]**」をクリックします。
+  1. （オプション）オーディエンスの追加ルールを設定します。
+  1. 「**[!UICONTROL Done]**」をクリックします。
 
   次の例は、バージョン 91または92の[!DNL Microsoft Edge] ユーザーを含むオーディエンスを示しています。
 
@@ -136,18 +136,18 @@ ht-degree: 35%
 
 複数のオプションは、OR を使用して接続できます。
 
-## トレーニングビデオ：オーディエンスの作成![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
+## トレーニングビデオ：オーディエンスの作成![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
-## [!UICONTROL &#x200B; ブラウザー]のオーディエンス属性の[!DNL iPad]と[!DNL iPhone]の更新（2024年4月30日） {#updates}
+## [!UICONTROL  ブラウザー]のオーディエンス属性の[!DNL iPad]と[!DNL iPhone]の更新（2024年4月30日） {#updates}
 
-[!DNL Adobe Target]を使用すると、特定のブラウザーまたはブラウザーのオプションを使用してページにアクセスしたユーザーを含む、複数のカテゴリ属性[&#128279;](/help/main/c-target/c-audiences/c-target-rules/target-rules.md)のいずれかを ターゲットにできます。
+[!DNL Adobe Target]を使用すると、特定のブラウザーまたはブラウザーのオプションを使用してページにアクセスしたユーザーを含む、複数のカテゴリ属性](/help/main/c-target/c-audiences/c-target-rules/target-rules.md)のいずれかを[ ターゲットにできます。
 
 [!DNL Target] Standard/Premium 24.3.1 （2024年3月4～6日）以降、`Browser:iPad`や`Browser:iPhone`など、Target UIを使用して作成された組み込みオーディエンスが更新され、`profile.mobile.deviceVendor`、`profile.mobile.isMobilePhone`および`profile.mobile.isTablet`を使用して[!DNL iPad]および[!DNL iPhone]に適切なターゲティングが実行されるようになりました。
 
@@ -161,11 +161,11 @@ JavaScript オーディエンスは、[!DNL Target Classic] UIで非推奨とな
 
 今後は次の設定を使用できます。
 
-* **ブラウザーが[!DNL Apple]**&#x200B;に一致：[!UICONTROL &#x200B; モバイル &#x200B;] > [!UICONTROL &#x200B; デバイスベンダー] [!UICONTROL 一致] [!DNL Apple]
+* **ブラウザーが[!DNL Apple]**&#x200B;に一致：[!UICONTROL  モバイル ] > [!UICONTROL  デバイスベンダー] [!UICONTROL 一致] [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **ブラウザーがタブレット**&#x200B;と一致する場合：[!UICONTROL &#x200B; モバイル &#x200B;] > [!UICONTROL はタブレット &#x200B;] > [!UICONTROL true]です
+* **ブラウザーがタブレット**&#x200B;と一致する場合：[!UICONTROL  モバイル ] > [!UICONTROL はタブレット ] > [!UICONTROL true]です
 
   ![モバイルはタブレットです](/help/main/r-release-notes/assets/is-tablet.png)
 
@@ -185,7 +185,7 @@ JavaScript オーディエンスは、[!DNL Target Classic] UIで非推奨とな
 
 * **For browser does not match iPad**: [!UICONTROL Mobile] > [!UICONTROL Device Vendor] [!UICONTROL が] [!UICONTROL Apple]と[!UICONTROL Mobile] > [!UICONTROL Is Tablet]のOr コンテナが[!UICONTROL false]に一致しません。
 
-  ![&#x200B; タブレットではありません](/help/main/r-release-notes/assets/tablet-false.png)
+  ![ タブレットではありません](/help/main/r-release-notes/assets/tablet-false.png)
 
 ### プロファイルスクリプトを使用して作成されたオーディエンス {#profile-scripts}
 
@@ -230,3 +230,5 @@ JavaScript オーディエンスは、[!DNL Target Classic] UIで非推奨とな
   次の使用条件：
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

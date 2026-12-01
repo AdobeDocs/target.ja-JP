@@ -3,6 +3,8 @@ keywords: ターゲティング；分析；トラッキングサーバー；タ�
 description: '[!DNL Adobe Analytics]をレポートソース （A4T）として使用するように[!DNL Adobe Target]でアクティビティを設定する方法について説明します。'
 title: '[!DNL Target]で[!DNL Analytics] データを使用するにはどうすればよいですか？'
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 85605ff9-c09a-4a1a-9784-bdacda377e1d
 TQID: 'https://experienceleague.adobe.com/x38YsYI4a6-92oOr6Fs3RfKrJHbSaLNj0cki5CInPPg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '448'
 ht-degree: 0%
@@ -49,7 +51,7 @@ Analytics for Target （A4T）は、[!DNL Adobe Target] アクティビティの
 
 レポートソースは、アクティビティの&#x200B;**[!UICONTROL 目標と設定]** ページで選択されます。 このページでは、[!DNL Target] アクティビティデータを受け取る[!DNL Analytics]会社とレポートスイートを選択し、トラッキングサーバーを確認します。
 
-➡️手順、レポートスイートの要件、トラッキングサーバーの詳細については、[&#x200B; レポート Source](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#reporting-source)を参照してください。
+➡️手順、レポートスイートの要件、トラッキングサーバーの詳細については、[ レポート Source](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#reporting-source)を参照してください。
 
 [!DNL Analytics]がレポートソースの場合、アクティビティには、レポート用のオーディエンスを設定するオプションはありません。 [!DNL Analytics] セグメントは、代わりに[!DNL Target] **[!UICONTROL アクティビティ]** レポートで利用できます。
 
@@ -60,3 +62,5 @@ Analytics for Target （A4T）は、[!DNL Adobe Target] アクティビティの
 目標を設定しても、他の指標を使用してテスト結果を評価することは妨げられません。 ただし、この目標は、テストで改善したい1つのものを特定します。
 
 訪問者が目標を達成すると、その訪問者はアクティビティに含まれなくなります。 訪問者がアクティビティを完了した後に再エントリすると、その訪問者は新規訪問者としてカウントされます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-create-a4t.md}}

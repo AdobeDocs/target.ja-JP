@@ -1,8 +1,10 @@
 ---
 keywords: 概要およびリファレンス
-description: Adobe CampaignでAdobe [!DNL Target] を使用してメールコンテンツを最適化する方法を説明します。
-title: ' [!DNL Target] をAdobe Campaignと統合するにはどうすればよいですか？'
+description: Adobe [!DNL Target]とAdobe Campaignを使用してメールコンテンツを最適化する方法について説明します。
+title: '[!DNL Target]をAdobe Campaignと統合するにはどうすればよいですか？'
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 605b8fe4-e32f-43bc-9131-245008b655e1
 TQID: https://experienceleague.adobe.com/RMW9ijj8UqzrDr1-PKwwfw5aWfH4YmtSi1HR7rLDSZ4
 product_v2:
@@ -16,13 +18,11 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 379
-ht-degree: 35%
-
+source-wordcount: '381'
+ht-degree: 34%
 ---
-
 # [!DNL Target]とAdobe Campaignの統合
 
 [!DNL Target]と[!DNL Adobe Campaign]を使用して、メールコンテンツを最適化します。
@@ -61,7 +61,7 @@ ht-degree: 35%
 
 * 2つ以上の[!DNL Target] リダイレクト オファー
 
-  [&#x200B; リダイレクトオファーの作成](/help/main/c-experiences/c-manage-content/offer-redirect.md)を参照してください。
+  [ リダイレクトオファーの作成](/help/main/c-experiences/c-manage-content/offer-redirect.md)を参照してください。
 
 * 各オファーのエクスペリエンスと目的の[成功指標](/help/main/c-activities/r-success-metrics/success-metrics.md)を含む[!DNL Target] アクティビティ。
 
@@ -84,4 +84,6 @@ ht-degree: 35%
 
 ## ビデオ：[!DNL Target]と[!DNL Campaign]の統合
 
->[!VIDEO](https://video.tv.adobe.com/v/3508007?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/35149)
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}

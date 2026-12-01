@@ -4,6 +4,8 @@ description: '[!UICONTROL Automated Personalization] （AP）アクティビテ�
 title: '[!UICONTROL Automated Personalization] アクティビティの除外を管理するにはどうすればよいですか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Automated Personalization
+role: User
+level: Intermediate
 solution: Target,Analytics
 exl-id: d9e9f2a2-5914-4b81-acae-eaf388646652
 TQID: 'https://experienceleague.adobe.com/ERpNwQPsIRBmU0vTZbGa-lYg30BYl-uJxA8UT0f6060'
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '506'
 ht-degree: 7%
@@ -48,11 +50,11 @@ AP アクティビティの異なる場所で使用する場合、オファー�
 
 アクティビティには、例えば、12件のオファーを含むページ上の6つの場所を含めることができるため、同じオファーを複数の場所に配置できます。 重複するオファーを許可しないと、同じアクティビティ内の異なる場所に同じオファーが同時に表示されなくなります。
 
-1. [AP アクティビティの作成または編集中](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity)、**[!UICONTROL 設定]** アイコン （![設定アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）をクリックします。
+1. [AP アクティビティの作成または編集中](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity)、**[!UICONTROL 設定]** アイコン （![設定アイコン ](/help/main/assets/icons/Setting.svg)）をクリックします。
 
 1. 「**[!UICONTROL オファーの重複を許可]**」をクリックして、必要に応じてこの機能のオンとオフを切り替えます。
 
-   ![&#x200B; アイコンの設定](../assets/exclusion-1.png)
+   ![ アイコンの設定](../assets/exclusion-1.png)
 
 ## 特定のエクスペリエンスの除外 {#exclude-experiences}
 
@@ -60,13 +62,13 @@ AP アクティビティの異なる場所で使用する場合、オファー�
 
 特定のエクスペリエンスを除外して、AP アクティビティから特定のオファーの組み合わせを削除します。 一部の組み合わせが連携しない場合や、アクティビティのトラフィック要件を軽減するために、テストするエクスペリエンスの数を制限する場合があります。
 
-1. [AP アクティビティの作成または編集中](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity)、**[!UICONTROL コンテンツの管理]** アイコン（![&#x200B; コンテンツの管理アイコン &#x200B;](/help/main/assets/icons/Experience.svg)）をクリックします。
+1. [AP アクティビティの作成または編集中](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity)、**[!UICONTROL コンテンツの管理]** アイコン（![ コンテンツの管理アイコン ](/help/main/assets/icons/Experience.svg)）をクリックします。
 
    **[!UICONTROL エクスペリエンス]**&#x200B;のリストに、すべてのコンテンツと場所のオプションの順列を基に作成された各エクスペリエンスが表示されます。
 
 1. テストしないエクスペリエンスは除外します。
 
-   * 1つのエクスペリエンスを除外するには、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL 除外]**&#x200B;をクリックします。
+   * 1つのエクスペリエンスを除外するには、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン ](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL 除外]**&#x200B;をクリックします。
    * 複数のエクスペリエンスを一度に除外するには、各エクスペリエンスのチェックボックスを選択し、**[!UICONTROL 除外]**&#x200B;をクリックします。 1つ以上のエクスペリエンスを選択すると、**[!UICONTROL 除外]** アイコンが表示されます。
 
    ![エクスペリエンスの一括除外](/help/main/c-activities/t-automated-personalization/assets/exclude1.png)
@@ -81,11 +83,11 @@ AP アクティビティに含めない場合は、デフォルトコンテン�
 
 1. [AP アクティビティの作成または編集中](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity)に、置き換えるコンテンツを選択し、**[!UICONTROL テキストの変更/HTML]**、**[!UICONTROL 画像オファーの変更]**、**[!UICONTROL 背景色の変更]**&#x200B;をクリックします。 利用可能なオプションは、コンテンツの種類によって異なります。
 
-   ![&#x200B; オプションの変更](../assets/exclusion-1.png)
+   ![ オプションの変更](../assets/exclusion-1.png)
 
 1. 新しいコンテンツの制作。
 
-1. 「**[!UICONTROL その他のアクション]**」アイコン（![その他のアクション アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）をクリックし、「**デフォルトのオファーを除外/デフォルトのオファーを含める**」トグルをクリックして、デフォルトのオファーを除外または含めます。
+1. 「**[!UICONTROL その他のアクション]**」アイコン（![その他のアクション アイコン ](/help/main/assets/icons/Setting.svg)）をクリックし、「**デフォルトのオファーを除外/デフォルトのオファーを含める**」トグルをクリックして、デフォルトのオファーを除外または含めます。
 
    <!--
    Depending on the content or offer type, the [!UICONTROL Include] checkbox is in a slightly different place. 
@@ -131,3 +133,5 @@ AP アクティビティに含めない場合は、デフォルトコンテン�
 
    ![exclude_content_form_3 image](assets/exclude_content_form_3.png)
 -->
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-managing-exclusions.md}}

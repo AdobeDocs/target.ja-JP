@@ -4,6 +4,8 @@ description: Recommendations アクティビティに表示される項目をよ
 title: レコメンデーションで基準シーケンスを作成するにはどうすればよいですか？
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 5366c86c-7685-478b-a621-9b3f24296ab7
 TQID: 'https://experienceleague.adobe.com/dxO5cKxesTxgzZyfcvydQUlSq4TAgFN0ztT5VIe1WKU'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 11%
@@ -62,7 +64,7 @@ ht-degree: 11%
 
 1. **[!UICONTROL 条件を作成]** > **[!UICONTROL 条件シーケンスを作成]**&#x200B;をクリックします。
 
-   ![条件を作成メニューで「条件シーケンスを作成」オプションが選択された条件ページ &#x200B;](../assets/criteria_create_6.png)
+   ![条件を作成メニューで「条件シーケンスを作成」オプションが選択された条件ページ ](../assets/criteria_create_6.png)
 
 1. 「[基本情報](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#info)」セクションに情報を入力します。
 
@@ -70,7 +72,7 @@ ht-degree: 11%
 
    シーケンス順序は、デザインが入力される順序を定義します。 条件1にデザインを埋めるために十分な推奨事項がない場合は、残りのスロットに条件2などが埋められます。
 
-   5つの条件フィールドと条件1のプラス記号が選択された条件シーケンスを作成ダイアログボックスの![条件シーケンス セクション &#x200B;](../assets/criteria_create_7.png)
+   5つの条件フィールドと条件1のプラス記号が選択された条件シーケンスを作成ダイアログボックスの![条件シーケンス セクション ](../assets/criteria_create_7.png)
 
 1. **[!UICONTROL 条件を選択]**&#x200B;画面で、条件を選択し、**[!UICONTROL 保存]**&#x200B;をクリックします。
 
@@ -88,7 +90,7 @@ ht-degree: 11%
 
      サイトのレコメンデーショントレイは次のようになります。
 
-     ![おすすめ商品レコメンデーショントレイ &#x200B;](assets/featured-products.png)
+     ![おすすめ商品レコメンデーショントレイ ](assets/featured-products.png)
 
    * **ユースケース 2**：代替項目と補完項目の両方の組み合わせ。 表示/表示アルゴリズムと、推奨される項目を現在の項目のカテゴリに制限する動的フィルターを使用するための1つの条件を設定します。 2つ目の条件を設定して、閲覧済み/購入済みアルゴリズムと、現在のアイテムのカテゴリに一致しない推奨アイテムのみを含むダイナミックフィルターを使用します。 最後に、両方の条件をシーケンスに追加し、最初の条件を2つのスロットに制限します。
 
@@ -96,10 +98,12 @@ ht-degree: 11%
 
 1. 引き続き、シーケンスに条件を追加します。 シーケンスには最大5つの条件を追加できます。
 
-1. [&#x200B; コンテンツのバックアップ オプション &#x200B;](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)を有効にします。
+1. [ コンテンツのバックアップ オプション ](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)を有効にします。
 
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
 条件シーケンスが&#x200B;**[!UICONTROL 条件]** リストに表示されます。
 
 レコメンデーションロジックのオプションについて詳しくは、[条件の基本を学ぶ](/help/main/c-recommendations/c-algorithms/algorithms.md)を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-criteria-sequence.md}}

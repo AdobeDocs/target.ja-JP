@@ -3,6 +3,8 @@ keywords: 混在コンテンツ;安全な;安全でない;chrome;トラブルシ
 description: '[!DNL Chrome]、[!DNL Firefox]および[!DNL Edge]で混在コンテンツを有効にする方法について説明します。'
 title: ブラウザーで混在したコンテンツを有効にする方法
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: a2209af6-65e5-427e-b2cb-53b803728ef3
 TQID: 'https://experienceleague.adobe.com/6Q1UvNmU-vSr9sp3pe2JN-wkjFUMWFxtPkgQegArrVw'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '624'
 ht-degree: 11%
@@ -35,7 +37,7 @@ ht-degree: 11%
 
 [!DNL Adobe Target]の&#x200B;**[!UICONTROL Visual Experience Composer]** （VEC）が混在コンテンツを含むページを開こうとすると、ブラウザーでブロッキングを無効にする指示を含む警告メッセージが表示されます。 ブロッキングを無効にすると、HTTP サイトまたは混在コンテンツ（HTTPSとHTTP）を持つサイトを開くことができます。
 
-![&#x200B; ブラウザーの再読み込みプロンプトのイラストの横に、ブラウザースクリプトの読み込みを許可する必要があるというメッセージが表示されたアクティビティ作成ページ &#x200B;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/mixed_content_warning.png)
+![ ブラウザーの再読み込みプロンプトのイラストの横に、ブラウザースクリプトの読み込みを許可する必要があるというメッセージが表示されたアクティビティ作成ページ ](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/mixed_content_warning.png)
 
 以前は、3段階のガイド付きワークフローの手順1の一部のアクションは、混在コンテンツが許可されていない場合でも使用できたままでした。 [!DNL Target]は、手順1のすべてのアクションをブロックするようになりました。アクティビティの作成を続行するには、混在コンテンツを有効にする必要があります。
 
@@ -70,17 +72,17 @@ ht-degree: 11%
 1. [!DNL Firefox]に、アドレスバーに`about:config`と入力します。
 1. [!DNL Firefox]が表示する警告メッセージを確認します。
 
-   ![&#x200B; リスクを受け入れて続行ボタンを使用して、約:configの注意警告ページを読み進める](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/firefox.png)
+   ![ リスクを受け入れて続行ボタンを使用して、約:configの注意警告ページを読み進める](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/firefox.png)
 
 1. 検索バーに`block_active`と入力します。
 
-   security.mixed_content.block_active_contentがtrue![&#128279;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/firefox3.png)に設定されているblock_activeをFirefox about:config検索
+   security.mixed_content.block_active_contentがtrue](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/firefox3.png)に設定されているblock_activeを![Firefox about:config検索
 
 1. `security.mixed_content.block_active_content`をダブルクリックします。
 
    値が「True」から「False」に変更されます。 値が「False」の場合、変更は完了します。
 
-   security.mixed_content.block_active_contentがfalse![&#128279;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/firefox2.png)に設定されていることを示すFirefox about:config
+   security.mixed_content.block_active_contentがfalse](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/firefox2.png)に設定されていることを示す![Firefox about:config
 
 1. この設定を変更した後、コンピューターを再起動します。
 
@@ -92,3 +94,5 @@ ht-degree: 11%
 1. **[!UICONTROL 安全でないコンテンツ]**&#x200B;までスクロールして、クリックします。
 1. **[!UICONTROL 許可]**&#x200B;の横にある&#x200B;**[!UICONTROL 追加]**&#x200B;をクリックし、安全でないコンテンツを許可するサイトを入力してから、**[!UICONTROL 追加]**&#x200B;をクリックします。
 1. VEC ページをリロードします。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-mixed-content.md}}

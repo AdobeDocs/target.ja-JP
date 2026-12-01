@@ -3,6 +3,8 @@ keywords: ターゲティング；オーディエンス
 description: '[!DNL Adobe Target]のオーディエンスを使用して、特定のオーディエンスに異なるコンテンツやエクスペリエンスをターゲティングし、web マーケティング活動を最適化する方法について説明します。'
 title: '[!UICONTROL Audiences]を使用して、特定のセグメントに別のコンテンツをターゲティングするにはどうすればよいですか？'
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 5c52ddf1-11e1-4b99-9f74-1af03190136a
 TQID: https://experienceleague.adobe.com/SWnY6R7U3OXq9cVN5CHruKswSDX-z6fX51QSmBIfWDw
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 38%
@@ -37,7 +39,7 @@ ht-degree: 38%
 
 訪問者がターゲットオーディエンスに当てはまる場合は、[!DNL Target] により、アクティビティ作成時に指定された条件に基づいて、そのユーザーに表示するエクスペリエンスが決定されます。
 
-## トレーニングビデオ：アクティビティターゲティング （2:13） ![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
+## トレーニングビデオ：アクティビティターゲティング （2:13） ![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
 
 このビデオでは、ターゲット設定とオーディエンスのセットアップに関する情報が説明されています。
 
@@ -46,4 +48,6 @@ ht-degree: 38%
 * トラフィック配分方法の選択
 * 様々なエクスペリエンスへのトラフィック配分
 
->[!VIDEO](https://video.tv.adobe.com/v/3507590?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

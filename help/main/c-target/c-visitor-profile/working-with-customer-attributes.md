@@ -1,8 +1,10 @@
 ---
 keywords: 顧客関係管理;顧客レコードサービス;crs;crm;mbox3rdpartyid;顧客属性;ターゲティング;csv;crm;adobe experience cloud people
-description: ' [!DNL Adobe Target] でのコンテンツターゲティングに、顧客関係管理（CRM）データベースの企業顧客データを使用する方法を学びます。'
+description: 顧客関係管理（CRM） データベースのエンタープライズ顧客データを[!DNL Adobe Target]のコンテンツのターゲティングに使用する方法を説明します。
 title: 顧客属性およびその使用方法とは
 feature: Audiences
+role: User, Admin, Developer
+level: Intermediate, Experienced
 exl-id: 4a36230a-ae86-42a2-b6fe-60e7ab45e1a8
 TQID: https://experienceleague.adobe.com/Ahg5FSw4ugzcnpccVs6s5r5JMe37Oet4lEbC8CS21u4
 product_v2:
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1617
-ht-degree: 81%
-
+source-wordcount: '1617'
+ht-degree: 80%
 ---
-
 # 顧客属性
 
 [!DNL Adobe Experience Cloud People] サービスの顧客属性を使用して、[!DNL Adobe Target]のコンテンツのターゲティングに顧客関係管理（CRM） データベースの企業顧客データを使用する方法に関する情報。
@@ -50,10 +50,10 @@ ht-degree: 81%
 顧客属性と [!DNL Target] を使用する際は次の点に注意してください。
 
 * [!DNL People] サービスで[!UICONTROL 顧客属性]機能を使用する前に満たす必要がある前提条件がいくつかあります。 詳しくは、*Experience Cloud インターフェイスおよび管理* ガイドの[顧客属性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=ja#section_BD38693AFBF34926BA28E964963B4EA0)の「顧客属性をアップロードするための前提条件」を参照してください。
-* *Experience Cloud インターフェイスおよび管理* ガイドの[顧客属性データファイルおよびソース &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ja)に記載されているように、ファイルのアップロードに関する制限に注意してください。 ベストプラクティスは次のとおりです。
+* *Experience Cloud インターフェイスおよび管理* ガイドの[顧客属性データファイルおよびソース ](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ja)に記載されているように、ファイルのアップロードに関する制限に注意してください。 ベストプラクティスは次のとおりです。
 
-   * 単一の大きなファイル（[指定された制限](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ja)の範囲内）をアップロードします。 複数の小さなファイルよりも、単一の大きなファイルの方が望ましいです。
-   * アップロードを複数のファイルに分割する必要がある場合は、新しいファイルを送信する前に、今のファイルが完全に処理されていることを確認してください。 バッチ内に次のファイルを送信する前に、バッチ内の各ファイルが完全に処理されていることを確認してください。
+  * 単一の大きなファイル（[指定された制限](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ja)の範囲内）をアップロードします。 複数の小さなファイルよりも、単一の大きなファイルの方が望ましいです。
+  * アップロードを複数のファイルに分割する必要がある場合は、新しいファイルを送信する前に、今のファイルが完全に処理されていることを確認してください。 バッチ内に次のファイルを送信する前に、バッチ内の各ファイルが完全に処理されていることを確認してください。
 
 * CRM データベースの顧客属性（訪問者プロファイル）データがすべて [!DNL Experience Cloud] に転送され、[!DNL Target] でのターゲティングに利用できることを、[!DNL Adobe] は必ずしも保証するものではありません。 現在の設計では、わずかな割合のデータ（大規模な生産バッチの 0.1％以下）はオンボードされない可能性があります。
 * [!DNL Experience Cloud]から[!DNL Target]にインポートされた顧客属性データの有効期間は、訪問者プロファイルの有効期間（デフォルトでは14日間）によって異なります。 詳しくは、[訪問者プロファイルの有効期間](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md#concept_D9F21B416F1F49159F03036BA2DD54FD)を参照してください。
@@ -65,7 +65,7 @@ ht-degree: 81%
 
 ## 人物サービスでの顧客属性へのアクセス
 
-1. [!DNL Experience Cloud]で、メニューアイコン（![&#x200B; メニューアイコン &#x200B;](/help/main/c-target/c-visitor-profile/assets/menu-icon.png)）をクリックし、**[!UICONTROL 人物]**&#x200B;をクリックします。
+1. [!DNL Experience Cloud]で、メニューアイコン（![ メニューアイコン ](/help/main/c-target/c-visitor-profile/assets/menu-icon.png)）をクリックし、**[!UICONTROL 人物]**&#x200B;をクリックします。
 
    ![人物](/help/main/c-target/c-visitor-profile/assets/people.png)
 
@@ -79,7 +79,7 @@ ht-degree: 81%
 
 ![CRM ワークフロー](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-次の各タスクを完了するための詳細な手順については、[顧客属性ソースを作成し、データファイル &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=ja)を&#x200B;*Experience Cloud インターフェイスおよび管理* ガイドにアップロードするを参照してください。
+次の各タスクを完了するための詳細な手順については、[顧客属性ソースを作成し、データファイル ](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=ja)を&#x200B;*Experience Cloud インターフェイスおよび管理* ガイドにアップロードするを参照してください。
 
 1. データファイルを作成します。
 
@@ -138,7 +138,7 @@ ht-degree: 81%
 
 ### ターゲティングオーディエンスの構築
 
-[!DNL Target]では、オーディエンスの作成時に、[!UICONTROL 訪問者プロファイル &#x200B;] セクションから顧客属性を選択できます。 リスト内の顧客属性はすべて接頭辞 &lt; data_source_name > が付きます。 これらの属性を、必要に応じて他のデータ属性と組み合わせることで、オーディエンスを構築します。
+[!DNL Target]では、オーディエンスの作成時に、[!UICONTROL 訪問者プロファイル ] セクションから顧客属性を選択できます。 リスト内の顧客属性はすべて接頭辞 &lt; data_source_name > が付きます。 これらの属性を、必要に応じて他のデータ属性と組み合わせることで、オーディエンスを構築します。
 
 ![Target オーディエンス](/help/main/c-target/c-visitor-profile/assets/TargetAudience.png)
 
@@ -204,8 +204,10 @@ Experience Cloud ID サービスを使用する場合は、ターゲティング
 
 顧客属性データが Target に見つからない場合は、過去 *x* 日以内に読み込みを行ったかどうかを確認してください。ここで *x* は Target の[訪問者プロファイルのライフタイム](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md)値です（デフォルトでは 14 日）。
 
-## トレーニングビデオ：顧客属性![チュートリアルバッジ](/help/main/assets/tutorial.png)を使用してオフラインデータをアップロード {#section_9A4E0FA0D0934D06BD8D5BFA673E9BD8}
+## トレーニングビデオ：顧客属性![チュートリアルバッジ](/help/main/assets/tutorial.png) {#section_9A4E0FA0D0934D06BD8D5BFA673E9BD8}を使用してオフラインデータをアップロード
 
 このビデオでは、CRM、ヘルプデスク、販売時点（POS）などのオフラインのマーケティングデータを [!DNL Experience Cloud People] サービスにインポートし、訪問者の既知の ID を使用して訪問者に関連付ける方法を説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/17802t1/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-working-with-customer-attributes.md}}

@@ -3,10 +3,12 @@ keywords: Adobe Target；同僚；AI；スキル；実験；推奨事項
 title: Adobe Adobe Targetの共同作業スキル
 description: アクティビティの検出、テストの作成、分析、オーディエンスの構成、レコメンデーションのトラブルシューティングなど、Adobe Targetで使用できる共同作業スキルについて説明します。
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%
@@ -25,7 +27,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 [!DNL Adobe Target]個のMCP ツールと共同作業者は別々に文書化され、異なる機能を提供します。
 
 * [Target MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md)は、サポートされているアクティビティの種類、パラメーター、権限、読み取りまたは書き込みスコープなど、直接MCP サーバーによって公開される個々のツールを文書化します。
-* [Coworker](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)は、機能を組み合わせて追加のワークフローを適用できる、個別の自然言語オーケストレーションレイヤーを提供します。
+* [Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)は、機能を組み合わせて追加のワークフローを適用できる、個別の自然言語オーケストレーションレイヤーを提供します。
 
 次の表は、関連する機能の大まかな比較です。
 
@@ -212,3 +214,5 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 * 「配信または設定の問題がレコメンデーションに影響を与えていますか？」
 
 >[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-coworker-skills.md}}

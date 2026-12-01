@@ -3,6 +3,8 @@ keywords: レコメンデーション
 description: '[!DNL Target] （A4T）のAnalyticsの実装要件と、この統合を実装する前に考慮すべき事項について説明します。'
 title: A4T を実装する前に知っておくべきこと
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 1c98b20b-4dd1-4011-b0cd-5096471af095
 TQID: 'https://experienceleague.adobe.com/KtHxPpwI1XiyK-Wz8BegBgsBfdPpcW8f9v08jCgVv0k'
 product_v2:
@@ -37,7 +39,7 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1034'
 ht-degree: 84%
@@ -50,13 +52,13 @@ ht-degree: 84%
 
 >[!NOTE]
 >
->この記事は、at.js実装にのみ適用されます。 [!DNL Adobe Experience Platform Web SDK]を使用したTarget向け[!UICONTROL Analytics for Target] （A4T）の実装について詳しくは、[Target向けAdobe Analytics （A4T）のExperience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=ja){target=_blank}へのログインを参照してください。
+>この記事は、at.js実装にのみ適用されます。 [!DNL Adobe Experience Platform Web SDK]を使用したTarget向け[!UICONTROL Analytics for Target] （A4T）の実装について詳しくは、[Target向けAdobe Analytics （A4T）のExperience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}へのログインを参照してください。
 
 ## 実装の必要システム構成 {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
 >[!IMPORTANT]
 >
->A4T の使用を開始する前に、事前にアカウントで統合のプロビジョニングを依頼しておく必要があります。 プロビジョニングをリクエストするには、[Marketing Cloud統合プロビジョニングフォーム &#x200B;](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}を使用します。
+>A4T の使用を開始する前に、事前にアカウントで統合のプロビジョニングを依頼しておく必要があります。 プロビジョニングをリクエストするには、[Marketing Cloud統合プロビジョニングフォーム ](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}を使用します。
 
 この A4T 統合では、A4T でリダイレクトオファーを使用するかどうかに応じて、次のバージョン以降のライブラリを実装する必要があります。
 
@@ -128,7 +130,7 @@ at.js、[!DNL Experience Cloud Visitor ID Service] および appMeasurement.js �
 
 ## 共有オーディエンス
 
-[Marketing Cloud統合プロビジョニングフォーム &#x200B;](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}に入力する際は、「[!UICONTROL &#x200B; プロビジョニングを要求している機能]?」の下にある「[!UICONTROL Shared Audiences]」オプションに関する次の重要な情報に注意してください。
+[Marketing Cloud統合プロビジョニングフォーム ](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}に入力する際は、「[!UICONTROL  プロビジョニングを要求している機能]?」の下にある「[!UICONTROL Shared Audiences]」オプションに関する次の重要な情報に注意してください。
 
 ![リクエストフォーム](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
 
@@ -137,3 +139,5 @@ at.js、[!DNL Experience Cloud Visitor ID Service] および appMeasurement.js �
 >[!IMPORTANT]
 >
 >[!UICONTROL Target]とAAMの連携には追加費用が発生します。 AAMでの[!UICONTROL Target]呼び出しごとに請求されます。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

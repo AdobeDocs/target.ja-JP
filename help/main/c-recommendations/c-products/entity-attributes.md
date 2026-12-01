@@ -4,6 +4,8 @@ description: エンティティ属性を使用して、商品またはコンテ�
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 title: エンティティ属性の使用方法
 feature: Recommendations
+role: Developer
+level: Intermediate, Experienced
 exl-id: 4ed5fad3-b8b6-4675-a741-9f85cf73fcf1
 TQID: 'https://experienceleague.adobe.com/GXQOxQxTV0vTYsWy9Ky9wPNEqoRSAhIA5zlBd4Cr4Ec'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 5ed511322cc9f04c349471f8ad84a17526d4925f
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1173'
 ht-degree: 61%
@@ -108,7 +110,7 @@ mbox が製品ページにある場合は、製品 ID とカテゴリ ID の両�
 | `entity.inventory` | 単一の値のみ。 整数値または long 値が必要です。 | 品目の在庫レベルを表示します。 [entity.inventory](#entity-inventory)を参照してください。 | `'entity.inventory=1'` |
 | `entity.value` | 単一の値のみ。 | 品目の価格や価値を定義します。 10進数形式（例：15.99）のみがサポートされます。 コンマ形式（15,99）はサポートされていません。 | `'entity.value=15.99'` |
 | `entity.margin` | 単一の値のみ。 | その品目の利益幅またはその他の価値。 | `'entity.margin=1.00'` |
-| `entity.`*custom* | 複数値（JSON配列）。 | 項目に関する追加情報を提供するカスタム変数。 [&#x200B; エンティティを参照してください。*カスタム*](#entity-custom)。 | `'entity.secondary=Rockies'` |
+| `entity.`*custom* | 複数値（JSON配列）。 | 項目に関する追加情報を提供するカスタム変数。 [ エンティティを参照してください。*カスタム*](#entity-custom)。 | `'entity.secondary=Rockies'` |
 | `entity.event.detailsOnly` | 単一の値のみ。 | mbox呼び出しがアルゴリズムの行動データカウンターを増分するのを防ぎます。 [entity.event.detailsOnly](#entity-event-details-only)を参照してください。 | `'entity.event.detailsOnly=true'` |
 
 ### entity.id {#entity-id}
@@ -170,7 +172,7 @@ mbox 配信の場合、最も長い属性名がキーに使用されます。 �
 
 例：`'entity.secondary=["band1",&nbsp;"band2"]'`
 
-複数値のカスタムエンティティの属性には、有効な JSON 配列が必要です。 正しい構文情報については、[&#x200B; カスタムエンティティ属性](/help/main/c-recommendations/c-products/custom-entity-attributes.md)を参照してください。
+複数値のカスタムエンティティの属性には、有効な JSON 配列が必要です。 正しい構文情報については、[ カスタムエンティティ属性](/help/main/c-recommendations/c-products/custom-entity-attributes.md)を参照してください。
 
 ### entity.event.detailsOnly {#entity-event-details-only}
 
@@ -182,3 +184,5 @@ mbox 配信の場合、最も長い属性名がキーに使用されます。 �
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4' )
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4', 'entity.event.detailsOnly=true' )
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-entity-attributes.md}}

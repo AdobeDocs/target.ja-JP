@@ -3,6 +3,8 @@ keywords: ターゲティング；visual experience composer；ホワイトリ�
 description: '[!DNL Target] [!UICONTROL Visual Experience Composer] （VEC）および[!UICONTROL Enhanced Experience Composer] （EEC）で発生することがある問題のトラブルシューティング方法について説明します。'
 title: '[!UICONTROL Visual Experience Composer]および[!UICONTROL 拡張Experience Composer]に関連する問題をトラブルシューティングするには、どうすればよいですか？'
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: d829cd63-950f-4bb4-aa58-0247f85de383
 TQID: 'https://experienceleague.adobe.com/4v7Qe-Yzjke-GceUSRDO2SMZGkxvrkdsSXQt8TR-bic'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1218'
 ht-degree: 13%
@@ -80,7 +82,7 @@ Web サイトのCSP ヘッダーが[!DNL Target] ライブラリをブロック�
 >
 >次の情報に加えて、[!DNL Google Chrome]の[Adobe Target VEC Helper ブラウザー拡張機能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-helper-browser-extension.md)を使用できます。
 
-![&#x200B; コンテンツセキュリティポリシーディレクティブに違反したというメッセージが表示された、target.jsに対するブロックされたリクエストを示すブラウザーコンソール &#x200B;](assets/cps_headers.png)
+![ コンテンツセキュリティポリシーディレクティブに違反したというメッセージが表示された、target.jsに対するブロックされたリクエストを示すブラウザーコンソール ](assets/cps_headers.png)
 
 回避策として、次の図に示すように、[!DNL Requestly] ルールを設定してCSP ヘッダーを削除します。
 
@@ -143,7 +145,7 @@ EECは[!DNL Adobe]管理プロキシを使用して、編集用にページを�
 
 +++ ページ上の1つの要素を変更すると、複数の要素が変更されます
 
-同じ DOM 要素 ID がページ内の複数の要素に使用されている場合、それらの要素のいずれかを変更するとその ID の要素がすべて変更されます。 これを防ぐには、各ページでIDを1回だけ使用します。 これは標準の HTML ベストプラクティスです。 詳しくは、[&#x200B; ページの変更シナリオ &#x200B;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-scenarios.md#vec-scenarios)を参照してください。
+同じ DOM 要素 ID がページ内の複数の要素に使用されている場合、それらの要素のいずれかを変更するとその ID の要素がすべて変更されます。 これを防ぐには、各ページでIDを1回だけ使用します。 これは標準の HTML ベストプラクティスです。 詳しくは、[ ページの変更シナリオ ](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-scenarios.md#vec-scenarios)を参照してください。
 
 +++
 
@@ -160,3 +162,5 @@ EECは[!DNL Adobe]管理プロキシを使用して、編集用にページを�
    * 斜体の場合は、`<em>`要素を`<i>`に変更します。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md}}

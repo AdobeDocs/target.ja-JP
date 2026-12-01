@@ -1,8 +1,10 @@
 ---
 keywords: 訪問者プロファイル;Target 訪問者プロファイル
-description: 新規訪問者や再訪問者、カテゴリーの親和性など、特定のプロファイルパラメーターを満たす訪問者をターゲットとするオーディエンスを [!DNL Adobe Target] で作成する方法について説明します。
+description: '[!DNL Adobe Target]でオーディエンスを作成して、新規訪問者や再訪問者、カテゴリー親和性など、特定のプロファイルパラメーターを満たす訪問者をターゲットにする方法を説明します。'
 title: 特定のプロファイルパラメーターを満たす訪問者をターゲットにできますか？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: aca45b80-660d-4b8e-a0d7-84627b8fd77b
 TQID: https://experienceleague.adobe.com/lGNJLzHHa7aBUY3ZzJUU-9I8aPNsZgye1zmnN2mGHc4
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 250
+source-wordcount: '251'
 ht-degree: 36%
-
 ---
-
 # 訪問者プロファイル
 
 特定のプロファイルパラメーターを満たす訪問者をターゲットに、[!DNL Adobe Target]でオーディエンスを作成します。
@@ -39,9 +39,9 @@ ht-degree: 36%
    * [!UICONTROL 再訪問者]
    * [!UICONTROL その他のテスト中]
    * [!UICONTROL 他のテストにはありません]
-   * [!UICONTROL &#x200B; セッションの最初のページ &#x200B;]
-   * [!UICONTROL &#x200B; セッションの最初のページではありません]
-   * [!UICONTROL &#x200B; カテゴリーの親和性]
+   * [!UICONTROL  セッションの最初のページ ]
+   * [!UICONTROL  セッションの最初のページではありません]
+   * [!UICONTROL  カテゴリーの親和性]
 
    訪問者プロファイルは、新しい `mboxPC` によって mbox 呼び出しごとにローカルエッジのメモリ内に作成されます。 非アクティブ状態が30分間続くと、プロファイルは[!DNL Target] データベースに保存され、他のエッジからアクセスできるようになります。
 
@@ -52,11 +52,13 @@ ht-degree: 36%
 1. （オプション）オーディエンスの追加ルールを設定します。
 1. 「**[!UICONTROL Done]**」をクリックします。
 
-## トレーニングビデオ：オーディエンスの作成![概要バッジ &#x200B;](/help/main/assets/overview.png)
+## トレーニングビデオ：オーディエンスの作成![概要バッジ ](/help/main/assets/overview.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

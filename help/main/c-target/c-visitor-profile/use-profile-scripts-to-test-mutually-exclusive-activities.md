@@ -1,8 +1,10 @@
 ---
 keywords: プロファイルスクリプト；プロファイルスクリプト属性；相互排他的なアクティビティ
-description: プロファイル属性を使用して、複数のアクティビティを比較し、同じ訪問者を各アクティビティに参加させないAdobe [!DNL Target] でのテストを設定する方法を説明します。
+description: プロファイル属性を使用して、複数のアクティビティを比較するテストをAdobe [!DNL Target]で設定する方法を説明します。各アクティビティに同じ訪問者が参加しないようにします。
 title: プロファイルスクリプトを使用して、相互排他的なアクティビティをテストできますか？
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: b0b23887-3339-411e-9f5c-64f9d1ba778c
 TQID: https://experienceleague.adobe.com/9BA1U7UXUyrBWjUohZpXj-v-O-DepEISMFgkaDnVuPU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 708
+source-wordcount: '709'
 ht-degree: 66%
-
 ---
-
 # プロファイルスクリプトを使用して相互に排他的なアクティビティをテストする
 
 [!DNL Adobe Target]のプロファイル属性を使用して、2つ以上のアクティビティを比較するテストを設定できますが、同じ訪問者を各アクティビティに参加させることはできません。
@@ -108,3 +108,5 @@ if (!user.get('threegroups')) {
     } 
 }
 ```
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-use-profile-scripts-to-test-mutually-exclusive-activities.md}}

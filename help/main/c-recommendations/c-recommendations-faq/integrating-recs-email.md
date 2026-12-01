@@ -4,6 +4,8 @@ description: '[!DNL Target]配信API、rawbox テンプレート、およびダ�
 title: レコメンデーションとメールの統合方法
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: Developer
+level: Experienced
 exl-id: 08fcb507-2c91-444a-b8ac-26165e359f6f
 TQID: 'https://experienceleague.adobe.com/ZyeOl6ysM03a0mMiNgHuicOLPfgpXnrdqXJE1gHRRvE'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 27%
@@ -95,7 +97,7 @@ curl -X POST \
 >
 >各電子メール受信者（API呼び出しごとに）に、`sessionId`と`tntId`または`thirdPartyId`の両方に一意の値を指定します。 これらのフィールドに一意の値がないと、1つのプロファイル内で生成される多くのイベントが原因で、API応答が遅くなったり失敗したりする可能性があります。
 
-詳しくは、[配信API ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/api/delivery-api/overview.html?lang=ja){target=_blank}を参照してください。
+詳しくは、[配信API ドキュメント ](https://experienceleague.adobe.com/docs/target-dev/developer/api/delivery-api/overview.html?lang=ja){target=_blank}を参照してください。
 
 ## オプション 2：rawbox メールテンプレートの使用 {#rawbox}
 
@@ -105,9 +107,9 @@ rawboxはmbox リクエストと似ていますが、メールサービスプロ
 
 >[!NOTE]
 >
->rawboxと[!DNL Target]を使用する場合は、[&#x200B; に mbox 呼び出しを送信する権限のあるホストを指定する許可リストの作成 [!DNL Target]](/help/main/administrating-target/hosts.md#allowlist)の重要なセキュリティ通知を参照してください。
+>rawboxと[!DNL Target]を使用する場合は、[ に mbox 呼び出しを送信する権限のあるホストを指定する許可リストの作成 [!DNL Target]](/help/main/administrating-target/hosts.md#allowlist)の重要なセキュリティ通知を参照してください。
 
-1. [&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md) オプションを使用して、[!DNL Target]で[!DNL Recommendations] アクティビティを設定します。
+1. [ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md) オプションを使用して、[!DNL Target]で[!DNL Recommendations] アクティビティを設定します。
 
 1. 場所として、ESPからのrawbox リクエストで使用されるmboxの名前を選択します。
 
@@ -188,3 +190,5 @@ https://client_code.tt.omtrdc.net/m2/client_code/ubox/raw?mbox=mbox_name&mboxSes
 このオプションを使用すると、レコメンデーションサーバーは、複数のアルゴリズムとテンプレートの組み合わせをまたいで、レコメンデーションまたは分割トラフィックのパフォーマンスを直接追跡できません。 また、レコメンデーションは、訪問者プロファイルとは結び付けられません。
 
 ダウンロード API について詳しくは、[従来の API／ダウンロード](/help/main/assets/adobe-recommendations-classic.pdf)を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

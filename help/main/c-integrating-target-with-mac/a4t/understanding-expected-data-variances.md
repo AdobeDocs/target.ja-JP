@@ -3,6 +3,8 @@ keywords: データの相違;analytics;差異;相違;A4T;analytics for target;�
 description: Analytics for [!DNL Target] （A4T）を使用していない場合に、Adobe [!DNL Target]とAnalytics間で予想されるデータの差異について説明します。これにより、データの差異を完全に排除できます。
 title: Analytics と A4T の間で予期されるデータの相違とは
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '732'
 ht-degree: 97%
@@ -73,3 +75,5 @@ A4T では、Analytics と Target の両方のアクティビティレポート�
 * アクティビティの優先度によって、ページの一部の訪問者を含み、その他を除外する可能性がある
 * 一度コンバージョンに到達した訪問者が、アクティビティに再エントリすると、再度カウントされる可能性がある
 * [!DNL Analytics] ではすべての訪問および訪問者に対するすべてのコンバージョンがカウントされるが、[!DNL Target] ではアクティビティに含まれる訪問および訪問者に対するコンバージョンのみがカウントされる
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

@@ -4,6 +4,8 @@ description: オープンソースの[!DNL Velocity] デザイン言語を使用
 title: Velocity を使用したデザインのカスタマイズ
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 035d7988-80d8-4080-bb0d-1d0e9f8856d1
 TQID: 'https://experienceleague.adobe.com/cccBRfwqqn-eL2hraSDAoJHPYSCkcA9tVne3OWDXxEU'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f9c9c7b2b78ec020fcabae420686b8955e350a0e
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1086'
 ht-degree: 22%
@@ -75,7 +77,7 @@ $entities[0].categoriesList[2]
 #end
 ```
 
-[!DNL Velocity]個の変数（属性）について詳しくは、[速度ドキュメント &#x200B;](https://velocity.apache.org/engine/releases/velocity-1.7/user-guide.html#variables)を参照してください。
+[!DNL Velocity]個の変数（属性）について詳しくは、[速度ドキュメント ](https://velocity.apache.org/engine/releases/velocity-1.7/user-guide.html#variables)を参照してください。
 
 プロファイルスクリプトをデザインで使用する場合、スクリプト名の前の$は`\` （バックスラッシュ）でエスケープする必要があります。 次に例を示します。
 
@@ -290,3 +292,5 @@ sku: $entity3.prodId<br/> Price: $$entity3.value
   </div>
 </div>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-customizing-a-template.md}}

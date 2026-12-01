@@ -3,6 +3,8 @@ keywords: mboxのデバッグ;mboxのトラブルシューティング;mboxの�
 description: ページに期待した内容が表示されない場合は、問題の修正に役立つ提案を見つけます。 Adobe Target でコンテンツ配信をデバッグする方法について説明します。
 title: コンテンツ配信のトラブルシューティング方法を教えてください。
 feature: Activities
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 887b7956-1d61-439a-8339-c150deb9a378
 TQID: 'https://experienceleague.adobe.com/nkaoqcuoqMm67AnEjSg6dCnFDy-jvlwvD1a6YeXTkwk'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22dff18ca8369805557788d62c4eaf09f9764494
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1677'
 ht-degree: 55%
@@ -134,7 +136,7 @@ mboxDebug を使用するには、URL の末尾に mboxDebug パラメーター�
 
 Adobe Experience Cloud Debuggerは、[!DNL Target]の実装を理解するのに役立ちます。 ライブラリ設定を表示し、カスタムパラメーターが正しく渡されていることを確認し、コンソールのログ記録をオンにして、すべての[!DNL Target]要求を無効にすることができます。 Experience Cloudに認証した後は、mboxTraceを使用して、アクティビティとオーディエンスの条件だけでなく、訪問者プロファイルを調べることができます。
 
-詳しくは、このページの最後にある[&#x200B; トレーニングビデオ &#x200B;](#training-videos)および[Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}を使用したat.jsのデバッグを参照してください。
+詳しくは、このページの最後にある[ トレーニングビデオ ](#training-videos)および[Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/target-debugging-atjs.html){target=_blank}を使用したat.jsのデバッグを参照してください。
 
 ## 一般的な問題 {#common-problems}
 
@@ -148,7 +150,7 @@ Adobe Experience Cloud Debuggerは、[!DNL Target]の実装を理解するのに
 
 +++ フォームベースのアクティビティとTarget Classic アクティビティの競合
 
-[!DNL Target Standard/Premium] で作成されたフォームベースのアクティビティは、優先度が同じで、同じ [!DNL Target] リクエスト使用している [!DNL Target Classic] UI で作成されたアクティビティと競合する場合があります。 詳しくは、[&#x200B; アクティビティの優先度](/help/main/c-activities/priority.md)を参照してください。
+[!DNL Target Standard/Premium] で作成されたフォームベースのアクティビティは、優先度が同じで、同じ [!DNL Target] リクエスト使用している [!DNL Target Classic] UI で作成されたアクティビティと競合する場合があります。 詳しくは、[ アクティビティの優先度](/help/main/c-activities/priority.md)を参照してください。
 
 +++
 
@@ -256,14 +258,16 @@ adobe.target.trackEvent({
 
 以下のビデオは、この記事で説明した概念についてさらに詳しく説明しています。
 
-### 拡張機能![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)を追加
+### 拡張機能![ チュートリアルバッジ ](/help/main/assets/tutorial.png)を追加
 
->[!VIDEO](https://video.tv.adobe.com/v/34063?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/23114t2/)
 
 ### Adobe Target の基本的なデバッグ ![チュートリアルバッジ](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/34064?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/23115t2/)
 
 ### Mbox Trace ![チュートリアルバッジ](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/34065?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/23113t2/)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

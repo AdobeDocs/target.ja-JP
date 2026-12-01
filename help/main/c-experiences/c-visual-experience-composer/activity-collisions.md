@@ -3,6 +3,8 @@ keywords: ターゲティング；コリジョン；競合
 description: Adobe Targetでアクティビティを正しく設定することで、同じページでのコンテンツ配信の競合を防ぎます。
 title: アクティビティの競合を回避するにはどうすればよいですか？
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 1af90dd1-69c9-41ec-8785-095dcc557b32
 TQID: 'https://experienceleague.adobe.com/R6cwp4KnoYPO9Wxr47HswtBX6jKPJ0i-UGdtA1ZHawU'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '354'
 ht-degree: 18%
@@ -40,7 +42,7 @@ ht-degree: 18%
 
 **[!UICONTROL アクティビティ]**&#x200B;をクリックし、リストから目的のアクティビティをクリックしてから、**[!UICONTROL 衝突]** メニューにアクセスします。
 
-![&#x200B; アイコンの設定](assets/collisions_1.png)
+![ アイコンの設定](assets/collisions_1.png)
 
 各アクティビティのオーディエンスのターゲット設定にかかわらず、同じ URL のすべてのアクティビティが一覧表示されます。 このタブには、衝突している可能性のあるアクティビティが一覧表示されます。 衝突によって期待したエクスペリエンスが表示されない場合は、アクティビティを編集します。
 
@@ -53,3 +55,5 @@ ht-degree: 18%
 * 1つのアクティビティが現在アクティブでない場合、衝突は発生しません。 衝突は、非アクティブなアクティビティがアクティブになった場合にのみ可能です。
 * 同じ優先度と同じオーディエンスを持つ2つのライブアクティビティ間で衝突が発生する可能性がある場合、衝突が発生します。 優先度またはステータスは、衝突を防ぐために変更できます。
 * オーディエンスが異なる場合、特定の訪問者が複数のオーディエンスに属している可能性があるため、衝突する可能性があります。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-activity-collisions.md}}

@@ -3,6 +3,8 @@ keywords: FAQ;よくある質問;analytics for target;A4T;リダイレクト;リ
 description: Analytics for [!DNL Target] （A4T）を使用する際のリダイレクトオファーの使用に関する質問に対する回答を検索します。 A4Tでは、[!DNL Target]件のアクティビティにAnalytics レポートを使用できます。
 title: A4Tでのリダイレクトオファーに関するFAQはどこで確認できますか？
 feature: Analytics for Target (A4T)
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 4706057f-bd8b-4562-94e0-be22b2e19297
 TQID: 'https://experienceleague.adobe.com/hB-Umhf7zuD0T13ArxfxId2JA1SAi7siLBdPQklWLmA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1475'
 ht-degree: 46%
@@ -43,7 +45,7 @@ ht-degree: 46%
 
 +++
 
-## ![Adobe Experience Platform Web SDK バッジ &#x200B;](/help/main/assets/platform.png) [!DNL Adobe Experience Platform Web SDK]は、A4Tのリダイレクト オファーをサポートしていますか？ {#platform}
+## ![Adobe Experience Platform Web SDK バッジ ](/help/main/assets/platform.png) [!DNL Adobe Experience Platform Web SDK]は、A4Tのリダイレクト オファーをサポートしていますか？ {#platform}
 
 +++回答
 次のFAQでは、[!DNL Platform Web SDK]でのA4Tおよびリダイレクトオファーの使用に関する詳細情報を提供しています。
@@ -53,14 +55,14 @@ ht-degree: 46%
 ### Analytics for Target（A4T）ではリダイレクトオファーがサポートされますか？
 
 +++回答
-はい、Platform Web SDK経由のA4Tは[&#x200B; リダイレクトオファー](/help/main/c-experiences/c-manage-content/offer-redirect.md)をサポートしています。
+はい、Platform Web SDK経由のA4Tは[ リダイレクトオファー](/help/main/c-experiences/c-manage-content/offer-redirect.md)をサポートしています。
 
 +++
 
-### [!UICONTROL Visual Experience Composer] （VEC）と[!UICONTROL &#x200B; フォームベースのExperience Composer]はサポートされていますか？
+### [!UICONTROL Visual Experience Composer] （VEC）と[!UICONTROL  フォームベースのExperience Composer]はサポートされていますか？
 
 +++回答
-はい。組み込みのリダイレクトオファーを使用する場合は、[[!UICONTROL Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) （VEC）と[[!UICONTROL &#x200B; フォームベースのExperience Composer]](/help/main/c-experiences/form-experience-composer.md)がサポートされます。
+はい。組み込みのリダイレクトオファーを使用する場合は、[[!UICONTROL Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) （VEC）と[[!UICONTROL  フォームベースのExperience Composer]](/help/main/c-experiences/form-experience-composer.md)がサポートされます。
 
 +++
 
@@ -193,3 +195,5 @@ Adobeでは、`adobe_mc_ref`と`adobe_mc_sdid`を許可リストに加えるし�
 いいえ、A4Tを使用するアクティビティには、組み込みのリダイレクトオファーを使用する必要があります。 [!DNL Target]の観点では、HTML オファーは不透明です。 [!DNL Target]は、リダイレクトをインスタンス化するJavaScriptがHTMLの特定の部分に含まれていることを知ることができません。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-redirect-offers.md}}

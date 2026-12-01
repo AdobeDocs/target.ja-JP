@@ -1,8 +1,10 @@
 ---
 keywords: 多変量；mvt；プレビュー；エクスペリエンス
-description: '[!UICONTROL Visual Experience Composer] （VEC）を使用して、[!DNL Adobe Target]の[!UICONTROL 多変量テスト &#x200B;] （MVT）アクティビティで各エクスペリエンスをプレビューする方法について説明します。'
-title: '[!UICONTROL 多変量テスト &#x200B;] （MVT）のエクスペリエンスをプレビューするにはどうすればよいですか？'
+description: '[!UICONTROL Visual Experience Composer] （VEC）を使用して、[!DNL Adobe Target]の[!UICONTROL 多変量テスト ] （MVT）アクティビティで各エクスペリエンスをプレビューする方法について説明します。'
+title: '[!UICONTROL 多変量テスト ] （MVT）のエクスペリエンスをプレビューするにはどうすればよいですか？'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 33c3ef24-eb58-437b-bae5-fdca25317c25
 TQID: 'https://experienceleague.adobe.com/IswPThtgoGod4lcCbHWbsSp6-cTzhI6hi0CvTZ1al9A'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '280'
 ht-degree: 6%
@@ -31,20 +33,22 @@ ht-degree: 6%
 
 [!DNL Adobe Target]の&#x200B;**[!UICONTROL 多変量テスト]** （MVT）は、ページ上の複数のエクスペリエンスを比較するので、各エクスペリエンスでページをプレビューすると便利です。 プレビューには、各エクスペリエンスのオファーの組み合わせが表示されます。これにより、テストが公開される前にエクスペリエンスを除外するかどうかを決定できます。
 
-1. **[!UICONTROL Visual Experience Composer]** （VEC）で、**[!UICONTROL プレビュー]**&#x200B;をクリックし、**[!UICONTROL エクスペリエンスを表示]** アイコン（![&#x200B; エクスペリエンスを表示アイコン &#x200B;](/help/main/assets/icons/WebPages.svg)）をクリックして、左側のフレームにすべてのエクスペリエンスのリストを表示します。
+1. **[!UICONTROL Visual Experience Composer]** （VEC）で、**[!UICONTROL プレビュー]**&#x200B;をクリックし、**[!UICONTROL エクスペリエンスを表示]** アイコン（![ エクスペリエンスを表示アイコン ](/help/main/assets/icons/WebPages.svg)）をクリックして、左側のフレームにすべてのエクスペリエンスのリストを表示します。
 
    ![画像オファーメニューの変更](../assets/multivariate-5.png)
 
 1. リスト内の特定のエクスペリエンスをクリックして、そのエクスペリエンスを表示します。
 
-1. （オプション）エクスペリエンスを除外または含めるには、**[!UICONTROL コンテンツを管理]** アイコン（![&#x200B; コンテンツを管理アイコン &#x200B;](/help/main/assets/icons/Experience.svg)）をクリックして、**[!UICONTROL コンテンツを管理]** ダイアログボックスを表示します。
+1. （オプション）エクスペリエンスを除外または含めるには、**[!UICONTROL コンテンツを管理]** アイコン（![ コンテンツを管理アイコン ](/help/main/assets/icons/Experience.svg)）をクリックして、**[!UICONTROL コンテンツを管理]** ダイアログボックスを表示します。
 
 1. 矛盾するバリエーションを表示するエクスペリエンスや、デザイン的にバランスのとれていないエクスペリエンスなどを除外します。 次のいずれかの操作を行います。
 
-   * 1つのエクスペリエンスを除外するには、エクスペリエンスの横にある&#x200B;**[!UICONTROL その他のアクション]** アイコン （![その他のアクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックし、**[!UICONTROL 除外]**&#x200B;をクリックします。
+   * 1つのエクスペリエンスを除外するには、エクスペリエンスの横にある&#x200B;**[!UICONTROL その他のアクション]** アイコン （![その他のアクション アイコン ](/help/main/assets/icons/MoreSmallList.svg)）をクリックし、**[!UICONTROL 除外]**&#x200B;をクリックします。
    * 複数のエクスペリエンスを除外するには、エクスペリエンスのチェックボックスを選択し、**[!UICONTROL 除外]**&#x200B;をクリックします。
    * 除外された複数のエクスペリエンスを含めるには、エクスペリエンスのチェックボックスを選択し、**[!UICONTROL 含める]**&#x200B;をクリックします。
 
 >[!NOTE]
 >
 >多変量テストを作成する場合、分析にオフラインレポートを使用する必要があるという警告を確認した場合、テストから10%以上のエクスペリエンスを除外できます。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-preview-experiences.md}}

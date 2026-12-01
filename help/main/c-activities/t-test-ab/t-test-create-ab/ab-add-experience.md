@@ -3,6 +3,8 @@ keywords: ターゲティング;エクスペリエンス;エクスペリエン�
 description: '[!UICONTROL Visual Experience Composer] （VEC）を使用して、アクティビティにエクスペリエンスを追加します。'
 title: A/B アクティビティにエクスペリエンスを追加するにはどうすればよいですか？
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: c0f1b5a7-07b0-46c2-97f3-95dcc0fcbe3d
 TQID: 'https://experienceleague.adobe.com/7qEiUXkfMbPmtB2eMio0LztOYM3naHxG-WRQZOyMmlU'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '472'
 ht-degree: 25%
@@ -36,7 +38,7 @@ ht-degree: 25%
 
 エクスペリエンスを追加し、そのエクスペリエンスのページを変更するには：
 
-1. VECの&#x200B;**[!UICONTROL エクスペリエンス]** ページで、**[!UICONTROL エクスペリエンス]** ペインの上部にある&#x200B;**[!UICONTROL 追加]** アイコン （![追加アイコン &#x200B;](/help/main/assets/icons/Add.svg)）をクリックします。
+1. VECの&#x200B;**[!UICONTROL エクスペリエンス]** ページで、**[!UICONTROL エクスペリエンス]** ペインの上部にある&#x200B;**[!UICONTROL 追加]** アイコン （![追加アイコン ](/help/main/assets/icons/Add.svg)）をクリックします。
 
    新しいアクティビティを作成すると、VECは左側にエクスペリエンス Aとエクスペリエンス Bの2つのタブを表示します。エクスペリエンス Aはコントロール エクスペリエンスです。 テストには複数のエクスペリエンスを追加できます。
 
@@ -56,7 +58,7 @@ ht-degree: 25%
 
 エクスペリエンスに新しい名前を付けるには：
 
-1. エクスペリエンスの横にある「**[!UICONTROL エクスペリエンス名を変更]**」アイコン（![&#x200B; アイコン名を変更](/help/main/assets/icons/Rename.svg)）をクリックします。
+1. エクスペリエンスの横にある「**[!UICONTROL エクスペリエンス名を変更]**」アイコン（![ アイコン名を変更](/help/main/assets/icons/Rename.svg)）をクリックします。
 
 1. 新しい名前を指定し、**[!UICONTROL 保存]**&#x200B;をクリックします。
 
@@ -75,9 +77,9 @@ ht-degree: 25%
 
 ## エクスペリエンスをURLにリダイレクトする {#redirect-to-url}
 
-エクスペリエンスの訪問者を別のURLに送信するには、[URLへのリダイレクト &#x200B;](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md)も参照してください。
+エクスペリエンスの訪問者を別のURLに送信するには、[URLへのリダイレクト ](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md)も参照してください。
 
-1. **[!UICONTROL エクスペリエンス]** ペインで、エクスペリエンスの横にある&#x200B;**[!UICONTROL 詳細]** アイコン （![詳細アイコン &#x200B;](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL URLにリダイレクト]**&#x200B;をクリックします。
+1. **[!UICONTROL エクスペリエンス]** ペインで、エクスペリエンスの横にある&#x200B;**[!UICONTROL 詳細]** アイコン （![詳細アイコン ](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL URLにリダイレクト]**&#x200B;をクリックします。
 
 1. エクスペリエンスをリダイレクトするURLを指定します。
 
@@ -87,8 +89,10 @@ ht-degree: 25%
 
 ## エクスペリエンスの複製 {#duplicate-experience}
 
-A/B テストでエクスペリエンスをコピーして、エクスペリエンスを再作成することなく、エクスペリエンスに微調整を加えることができます。 **[!UICONTROL エクスペリエンス]** ペインで、エクスペリエンスの横にある&#x200B;**[!UICONTROL 詳細]** アイコン （![詳細アイコン &#x200B;](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。
+A/B テストでエクスペリエンスをコピーして、エクスペリエンスを再作成することなく、エクスペリエンスに微調整を加えることができます。 **[!UICONTROL エクスペリエンス]** ペインで、エクスペリエンスの横にある&#x200B;**[!UICONTROL 詳細]** アイコン （![詳細アイコン ](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。
 
 ## エクスペリエンスを削除する {#delete-experience}
 
-**[!UICONTROL エクスペリエンス]** ペインで、エクスペリエンスの横にある&#x200B;**[!UICONTROL 詳細]** アイコン （![詳細アイコン &#x200B;](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL 削除]**&#x200B;をクリックしてから、**[!UICONTROL 削除]**&#x200B;をクリックしてアクションを確認します。
+**[!UICONTROL エクスペリエンス]** ペインで、エクスペリエンスの横にある&#x200B;**[!UICONTROL 詳細]** アイコン （![詳細アイコン ](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL 削除]**&#x200B;をクリックしてから、**[!UICONTROL 削除]**&#x200B;をクリックしてアクションを確認します。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-add-experience.md}}

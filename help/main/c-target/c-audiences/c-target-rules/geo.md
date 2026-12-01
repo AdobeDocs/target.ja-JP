@@ -1,8 +1,10 @@
 ---
 keywords: ターゲット設定;a4t;地理;ジオターゲティング;ジオターゲティングの精度;国;都道府県;市区町村;郵便番号;dma;携帯電話会社;cityコード;regionコード;countryコード;metro code;プロファイルスクリプト;ジオターゲティングプロファイルスクリプト;ジオターゲティングモバイル
-description: ユーザーの地理的な場所に基づいてターゲットユーザーに [!DNL Adobe Target] でオーディエンスを作成する方法について説明します。
+description: ユーザーの地理的な場所に基づいてターゲットユーザーに[!DNL Adobe Target]でオーディエンスを作成する方法を説明します。
 title: 場所に基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U
@@ -19,13 +21,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1078
+source-wordcount: '1079'
 ht-degree: 40%
-
 ---
-
 # 地域
 
 [!DNL Adobe Target]のオーディエンスを使用して、ユーザーの地理的な場所に基づいてユーザーをターゲティングします。
@@ -51,7 +51,7 @@ ht-degree: 40%
 
    訪問者の地域情報は、[!DNL Target] 場所リクエスト（mbox リクエスト）の発信元 IP アドレスから決定されます。 IP-to-geo 解決は、新しいセッションの最初の呼び出しに対して行われます。 つまり、訪問者の IP アドレスが訪問のセッション中に変更された場合でも、地域情報は最初の呼び出しの IP アドレスに基づきます。
 
-   [!UICONTROL Mobile Carrier]の場合、[!DNL Target]はIP アドレス登録データ（IP アドレスのブロックを所有するユーザー）を使用して、[Mobile Country Codes （MCC）とMobile Network Codes MNC） &#x200B;](https://www.mcc-mnc.com)を使用して適切なモバイル キャリアを決定します。
+   [!UICONTROL Mobile Carrier]の場合、[!DNL Target]はIP アドレス登録データ（IP アドレスのブロックを所有するユーザー）を使用して、[Mobile Country Codes （MCC）とMobile Network Codes MNC） ](https://www.mcc-mnc.com)を使用して適切なモバイル キャリアを決定します。
 
 1. 演算子と適切な値を指定します。
 1. （オプション）オーディエンスの追加ルールを設定します。
@@ -189,11 +189,13 @@ AOLがトラフィックをプロキシする方法により、[!DNL Target]は�
 
 +++
 
-## トレーニングビデオ：オーディエンスの作成![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
+## トレーニングビデオ：オーディエンスの作成![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

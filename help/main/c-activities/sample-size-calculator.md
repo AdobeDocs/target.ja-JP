@@ -3,8 +3,10 @@ keywords: サンプルサイズ計算ツール；A/B；自動割り当て；統�
 description: Adobe Targetのサンプルサイズ計算ツールを使用して、実験期間、トラフィック量、検出可能な最小効果を推定します。
 title: サンプルサイズ計算ツール
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -163,7 +165,7 @@ Adobe AnalyticsまたはCustomer Journey Analytics データに依存するA/B �
 
    * **[!UICONTROL 分散]**：指標の値の広がり方。 一般的に、クリック率の変動は小さく、ユーザーあたりの売上ははるかに高くなります。 わからない場合は、デフォルト値の「1」のままにしておきます。
 
-     **[!UICONTROL 分散]**&#x200B;の計算方法については、[Analytics ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)を参照してください
+     **[!UICONTROL 分散]**&#x200B;の計算方法については、[Analytics ドキュメント ](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)を参照してください
 
      ![](assets/calculator-cja-analytics-2.png)
 
@@ -180,3 +182,5 @@ Adobe AnalyticsまたはCustomer Journey Analytics データに依存するA/B �
 ![](assets/calculator-cja-analytics-4.png)
 
 計算機は、実験を計画するための推定値を提供します。 その結果を、実験デザイン、予想トラフィック、ベースラインパフォーマンス、統計的要件と組み合わせて、アクティビティの実行時間を決定します。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

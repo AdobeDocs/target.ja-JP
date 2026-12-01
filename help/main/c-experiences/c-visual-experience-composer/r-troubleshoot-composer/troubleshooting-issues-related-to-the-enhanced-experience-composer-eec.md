@@ -3,6 +3,8 @@ keywords: ターゲティング;eec;visual experience composer;拡張 experience
 description: 特定の条件下で[!DNL Adobe Target] [!UICONTROL Enhanced Experience Composer] （EEC）で発生することがある問題のトラブルシューティング方法について説明します。
 title: '[!UICONTROL Enhanced Experience Composer]に関連する問題をトラブルシューティングするには、どうすればよいですか？'
 feature: Visual Experience Composer (VEC)
+role: Admin
+level: Intermediate
 exl-id: 7dea7707-5d9f-49c4-9ccd-618eeb7b3568
 TQID: 'https://experienceleague.adobe.com/Yan2cKWjs-u9JHQzT-PiRAFdxUJa1JSHS-fT68yxIjg'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 9%
@@ -161,7 +163,7 @@ EECは、パブリック IP アドレスでアクセスできない内部QA URL�
 
 このエラーメッセージには、次の2つの原因があります。
 
-* Web サイトドメイン（ISP）は、EECをブロックします。 この問題を解決するには、[に記載されているIP アドレスを許可リストに加えるします。EEC プロキシ &#x200B;](#eec-ip-addresses)のIP アドレスを許可リストに加えるします。
+* Web サイトドメイン（ISP）は、EECをブロックします。 この問題を解決するには、[に記載されているIP アドレスを許可リストに加えるします。EEC プロキシ ](#eec-ip-addresses)のIP アドレスを許可リストに加えるします。
 * IP アドレスは許可リストに加えるされますが、Web サイトはTLS 1.2をサポートしていません。 この問題を解決するには、次の項目を参照してください。
 
 +++
@@ -175,22 +177,24 @@ FirefoxでウェブサイトのTLS バージョンを確認するには（他の
 1. Firefox で対象の Web サイトを開きます。
 1. ブラウザーのアドレスバーにある「**[!UICONTROL サイト情報を表示]**」アイコンをクリックします。
 
-   ![&#x200B; サイト情報を表示アイコンがURLの左側に強調表示されたFirefox アドレスバー](assets/firefox_more_info.png)
+   ![ サイト情報を表示アイコンがURLの左側に強調表示されたFirefox アドレスバー](assets/firefox_more_info.png)
 
 1. **[!UICONTROL 接続の詳細を表示]**／**[!UICONTROL 詳細を表示]**&#x200B;をクリックします。
 
-   ![&#x200B; セキュア接続](assets/firefox_more_info_2.png)の横に「接続の詳細を表示」矢印が強調表示されたFirefox サイト情報パネル
+   ![ セキュア接続](assets/firefox_more_info_2.png)の横に「接続の詳細を表示」矢印が強調表示されたFirefox サイト情報パネル
 
 1. **[!UICONTROL 技術情報]**&#x200B;の下にあるTLS バージョン情報を確認します。
 
    ![Firefox ページ情報ウィンドウ、「セキュリティ」タブ、技術情報の下にTLS バージョンが強調表示されている](assets/firefox_more_info_3.png)
 
-1. Web サイトにTLS 1.0が表示されている場合は、[!DNL Target]のTLS サポートポリシーについて詳しくは、[TLS （Transport Layer Security）暗号化変更](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=ja){target=_blank}を参照してください。 この問題を解決するには（2018年9月12日まで有効）、TLS バージョンとドメインを使用した設定については、[&#x200B; カスタマーケア &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)にお問い合わせください。
+1. Web サイトにTLS 1.0が表示されている場合は、[!DNL Target]のTLS サポートポリシーについて詳しくは、[TLS （Transport Layer Security）暗号化変更](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/tls-transport-layer-security-encryption.html?lang=ja){target=_blank}を参照してください。 この問題を解決するには（2018年9月12日まで有効）、TLS バージョンとドメインを使用した設定については、[ カスタマーケア ](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)にお問い合わせください。
 
 +++
 
 +++ プロキシを有効にしてサイトを読み込むと、タイムアウトまたは「アクセス拒否」エラーが表示される
 
-プロキシ IP アドレスが環境内でブロックされていないことを確認します。 アドレスは、[EEC プロキシ &#x200B;](#eec-ip-addresses)のIP アドレスを許可リストに加えるするに記載されています。
+プロキシ IP アドレスが環境内でブロックされていないことを確認します。 アドレスは、[EEC プロキシ ](#eec-ip-addresses)のIP アドレスを許可リストに加えるするに記載されています。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md}}

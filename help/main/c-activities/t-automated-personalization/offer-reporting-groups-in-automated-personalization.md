@@ -4,6 +4,8 @@ description: '[!DNL Adobe Target] [!UICONTROL Automated Personalization] アク�
 title: '[!UICONTROL Automated Personalization] アクティビティでオファーレポートグループを使用できますか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 9058a6c5-c651-480f-9b23-d0782a13b042
 TQID: 'https://experienceleague.adobe.com/VW3zVGXb3IuQMDaRyidbkjsbUrojvwFsvwP3yRVeHp4'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '926'
 ht-degree: 5%
@@ -68,15 +70,15 @@ AP アクティビティには、場所とオファー（モジュール可能�
 
 レポートグループにオファーを割り当てることで、[!DNL Target]がパーソナライゼーションモデルを構築する方法と、アクティビティレポートでのオファーの表示方法が決まります。 アクティビティの構築中、または新しいオファーをライブアクティビティに追加した場合は、グループを設定します。
 
-1. AP アクティビティの&#x200B;**[!UICONTROL エクスペリエンス]** ページで、**[!UICONTROL コンテンツの管理]** アイコン （![&#x200B; コンテンツの管理アイコン &#x200B;](/help/main/assets/icons/Experience.svg)）をクリックします。
+1. AP アクティビティの&#x200B;**[!UICONTROL エクスペリエンス]** ページで、**[!UICONTROL コンテンツの管理]** アイコン （![ コンテンツの管理アイコン ](/help/main/assets/icons/Experience.svg)）をクリックします。
 
 1. **[!UICONTROL Manage Content]** ダイアログボックス上部の「**[!UICONTROL Offers]**」タブをクリックします。
 
-   ![&#x200B; アイコンの設定](../assets/ap-offers-2.png)
+   ![ アイコンの設定](../assets/ap-offers-2.png)
 
 1. （条件付き）レポートグループに追加するオファーを選択します。
 
-   * 1つのオファーを追加するには、そのオファーの&#x200B;**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL レポート グループ]**&#x200B;をクリックします。
+   * 1つのオファーを追加するには、そのオファーの&#x200B;**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン ](/help/main/assets/icons/MoreSmall.svg)）をクリックし、**[!UICONTROL レポート グループ]**&#x200B;をクリックします。
    * 一度に複数のオファーを追加するには、オファーのチェックボックスを選択し、ダイアログボックスの下部にある&#x200B;**[!UICONTROL レポートグループ]**&#x200B;をクリックします。
 
 1. 選択したオファーをレポートグループに割り当てます。
@@ -92,12 +94,14 @@ AP アクティビティには、場所とオファー（モジュール可能�
 
 **[!UICONTROL オファーレベル]** レポートは、アクティビティのオファーのパフォーマンスをレポートグループごとにグループ化して示します。これにより、グループと個々のオファーを比較できます。
 
-1. 「**[!UICONTROL アクティビティ]**」をクリックし、リストの「**[!UICONTROL Automated Personalization]**」アクティビティをクリックしてから、「**[!UICONTROL レポート]**」タブをクリックして、[&#x200B; オファーレベル &#x200B;](/help/main/c-reports/personalization-reports/reports-ap.md) レポートを表示します。
+1. 「**[!UICONTROL アクティビティ]**」をクリックし、リストの「**[!UICONTROL Automated Personalization]**」アクティビティをクリックしてから、「**[!UICONTROL レポート]**」タブをクリックして、[ オファーレベル ](/help/main/c-reports/personalization-reports/reports-ap.md) レポートを表示します。
 
    アクティビティが多い場合は、「**[!UICONTROL フィルターを表示]** （funnel）」アイコンをクリックし、「**[!UICONTROL Automated Personalization]**」チェックボックスを選択して、**[!UICONTROL Automated Personalization]** アクティビティのみを表示します。
 
 1. テーブルの&#x200B;**[!UICONTROL コントロール]**&#x200B;または&#x200B;**[!UICONTROL ターゲット設定]**&#x200B;をクリックして、グループ化されていないオファーとレポートグループ内のオファーを表示します。
 
-   ![&#x200B; オファーグループ：コントロールとターゲット設定](/help/main/c-reports/assets/offer-groups.png)
+   ![ オファーグループ：コントロールとターゲット設定](/help/main/c-reports/assets/offer-groups.png)
 
-**[!UICONTROL Automated Personalization]** レポート（**[!UICONTROL オファーレベル]** レポートを含む）の使用方法について詳しくは、[Automated Personalization概要レポート &#x200B;](/help/main/c-reports/personalization-reports/reports-ap.md)を参照してください。
+**[!UICONTROL Automated Personalization]** レポート（**[!UICONTROL オファーレベル]** レポートを含む）の使用方法について詳しくは、[Automated Personalization概要レポート ](/help/main/c-reports/personalization-reports/reports-ap.md)を参照してください。
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-offer-reporting-groups-in-automated-personalization.md}}

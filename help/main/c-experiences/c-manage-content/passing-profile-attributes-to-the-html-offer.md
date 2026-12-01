@@ -3,6 +3,8 @@ keywords: 動的データ、アセット、データ、オファー、パーソ�
 description: '[!DNL Adobe Target]のオファーに動的データを渡す方法について説明します。'
 title: 動的データをオファーに渡すにはどうすればよいですか？
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
@@ -33,7 +35,7 @@ ht-degree: 55%
 ## ビジネスケース
 
 * 割引オファーを昇格して、最後に購入した製品を「再入力」または「補充」することができます。 カタログ内のアイテムごとに個別のオファーを作成する代わりに、動的テキストを使用してオファーを作成し、プロファイルから「最後に購入した製品」を読み取り、オファーにリンクを表示できます。
-* 訪問者が、`keyword=world`&#x200B;`cup` を含むランディングページに到達します。 この場合、「*ワールドカップ*」という用語をオファーに表示します。
+* 訪問者が、`keyword=world``cup` を含むランディングページに到達します。 この場合、「*ワールドカップ*」という用語をオファーに表示します。
 * （1）訪問者のカートに最後に追加された商品（Nike Air Max 1000台）、（2）訪問者の色設定（黒）、（3）訪問者のお気に入りの靴ではないカテゴリー（パーカー）などの情報で、レコメンデーションラベルをパーソナライズします。 例:「クールな『黒』『パーカー』で、あなたの『Nike Air Max 1000』をコーディネートしましょう！」
 
 ## 技術的利点
@@ -62,7 +64,7 @@ ht-degree: 55%
 
 デバッグ目的でコンソールに `${campaign.name}`、`${campaign.id}`、`${campaign.recipe.name}`、`${campaign.recipe.id}`、`${offer.name}`、`${offer.id}`、`${campaign.name}` などの情報を記録します。
 
-[!DNL Recommendations]件のデザインについては、[&#x200B; デザインの概要](/help/main/c-recommendations/c-design-overview/design-overview.md)の追加例を参照してください。
+[!DNL Recommendations]件のデザインについては、[ デザインの概要](/help/main/c-recommendations/c-design-overview/design-overview.md)の追加例を参照してください。
 
 ## 実装
 
@@ -97,3 +99,5 @@ mboxに渡されるプロファイルパラメーターの場合は、次の構�
 オファーのコンテンツで使用されるオファーパラメーター（offer.name、offer.id）の場合：
 
 そのオファーがエクスペリエンスに設定された複数のオファーの1つである場合、最後に追加されたオファーの値がパラメーターの値に入力されます。 つまり、これらのパラメーターはエクスペリエンスレベルで評価されます。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

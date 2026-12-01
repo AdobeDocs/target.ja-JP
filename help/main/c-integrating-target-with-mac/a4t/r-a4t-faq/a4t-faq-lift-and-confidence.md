@@ -3,6 +3,8 @@ keywords: FAQ;よくある質問;Analytics for Target;A4T;上昇率;アドホッ
 description: '[!DNL Target] （A4T）にAnalyticsを使用する際の上昇率と信頼性に関する質問に対する回答を検索します。 A4Tでは、[!DNL Target]件のアクティビティにAnalytics レポートを使用できます。'
 title: A4Tの上昇率と信頼性に関する情報はどこで入手できますか？
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 42fd179b-944a-4a0a-b299-85ea4a7ea244
 TQID: 'https://experienceleague.adobe.com/QirHdzsM8SfNeGdQPEPM51KUqD5TDFUQmaB4th4-htY'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 21%
@@ -74,3 +76,5 @@ A4T でオフライン計算を実行することはできますが、[!DNL Anal
 +++回答
 上昇率と信頼性は Ad Hoc や Report Builder では機能しません。また、連続型変数を自分で計算することはできません。 バイナリ指標を手動で計算することは可能です。
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-lift-and-confidence.md}}

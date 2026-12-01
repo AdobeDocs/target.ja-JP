@@ -1,9 +1,10 @@
 ---
 keywords: 応答トークン；トークン；プラグイン；プラグイン；at.js；応答；platform web sdk;google analytics
-description: ' [!DNL Adobe Target] の応答トークンを使用して、デバッグおよびサードパーティ製ツールとの統合に使用する出力固有の情報を取得する方法を説明します。'
+description: '[!DNL Adobe Target]の応答トークンを使用して、デバッグおよびサードパーティ製ツールとの統合に使用する出力固有の情報を取得する方法を説明します。'
 title: 応答トークンとは何か、どのように使用すればよいか？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
@@ -43,18 +44,16 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
-source-wordcount: 1767
+source-wordcount: '1768'
 ht-degree: 23%
-
 ---
-
 # レスポンストークン
 
 応答トークンを使用すると、[!DNL Adobe Target]に固有の情報をブランドのweb ページに自動的に出力できます。 この情報には、アクティビティ、オファー、エクスペリエンス、ユーザープロファイル、位置情報などの詳細が含まれます。 これらの詳細は、内部またはサードパーティのツールと共有したり、デバッグに使用したりするための追加の応答データを提供します。
 
-応答トークンを使用すると、（キー値のペアで）使用する変数を選択し、[!DNL Target]応答の一部として送信できるようにできます。 スイッチを使用して変数を有効にすると、変数は[!DNL Target]応答で送信され、ネットワーク呼び出しで検証できます。 応答トークンは[!UICONTROL &#x200B; プレビュー] モードでも機能します。
+応答トークンを使用すると、（キー値のペアで）使用する変数を選択し、[!DNL Target]応答の一部として送信できるようにできます。 スイッチを使用して変数を有効にすると、変数は[!DNL Target]応答で送信され、ネットワーク呼び出しで検証できます。 応答トークンは[!UICONTROL  プレビュー] モードでも機能します。
 
 プラグインと応答トークンの重要な違いは、プラグインがJavaScriptを配信時に実行されるページに配信することです。 ただし、応答トークンは、イベントリスナーを使用して読み取りおよびアクションを実行できるオブジェクトを配信します。 応答トークンのアプローチはより安全で、サードパーティ統合の開発とメンテナンスが簡単になります。
 
@@ -66,8 +65,8 @@ ht-degree: 23%
 
 | Target SDK | 推奨アクション |
 |--- |--- |
-| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank} | Platform Web SDK バージョン 2.6.0以降を使用していることを確認します。 最新バージョンのPlatform Web SDKのダウンロードについて詳しくは、*Platform Web SDKの概要* ガイドの[SDKのインストール &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=ja){target=_blank}を参照してください。 Platform Web SDKの各バージョンの新機能について詳しくは、*Platform Web SDKの概要* ガイドの[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=ja)を参照してください。 |
-| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=ja){target=_blank} | 必ず at.js バージョン 1.1 以降を使用します。 at.js の最新バージョンのダウンロードについて詳しくは、[at.js のダウンロード](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank} を参照してください。 at.jsの各バージョンの新機能について詳しくは、[at.js バージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。<br>at.jsを使用しているお客様は、応答トークンを使用し、プラグインから移動することをお勧めします。 mbox.js （現在は非推奨）に存在していたものの、at.jsには存在しない内部メソッドに依存する一部のプラグインは、配信されますが、失敗します。 |
+| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank} | Platform Web SDK バージョン 2.6.0以降を使用していることを確認します。 最新バージョンのPlatform Web SDKのダウンロードについて詳しくは、*Platform Web SDKの概要* ガイドの[SDKのインストール ](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html){target=_blank}を参照してください。 Platform Web SDKの各バージョンの新機能について詳しくは、*Platform Web SDKの概要* ガイドの[ リリースノート ](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=ja)を参照してください。 |
+| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank} | 必ず at.js バージョン 1.1 以降を使用します。 at.js の最新バージョンのダウンロードについて詳しくは、[at.js のダウンロード](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank} を参照してください。 at.jsの各バージョンの新機能について詳しくは、[at.js バージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。<br>at.jsを使用しているお客様は、応答トークンを使用し、プラグインから移動することをお勧めします。 mbox.js （現在は非推奨）に存在していたものの、at.jsには存在しない内部メソッドに依存する一部のプラグインは、配信されますが、失敗します。 |
 
 ## 応答トークンの使用 {#section_A9E141DDCBA84308926E68D05FD2AC62}
 
@@ -75,7 +74,7 @@ ht-degree: 23%
 
    詳細：
 
-   * **Platform Web SDK**: *Platform Web SDKの概要* ガイドの[SDKのインストール &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=ja)を参照してください。
+   * **Platform Web SDK**: *Platform Web SDKの概要* ガイドの[SDKのインストール ](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html)を参照してください。
    * **at.js**: [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=ja){target=_blank}のダウンロードを参照してください。
 
 1. [!DNL Target]で、**[!UICONTROL 管理]** > **[!UICONTROL 応答トークン]**&#x200B;をクリックします。
@@ -97,7 +96,7 @@ ht-degree: 23%
    |  | `profile.categoryAffinities` | 訪問者の上位 5 カテゴリの配列を文字列として返します。 |
    | アクティビティ | `activity.name`<br>`activity.id`<br>`experience.name`<br>`experience.id`<br>`offer.name`<br>`offer.id` | 現在のアクティビティの詳細。<br> オファーパラメーターの値は、エクスペリエンスレベルで評価されます。 |
    | 地域 | `geo.country`<br>`geo.countryCode`<br>`geo.state`<br>`geo.city`<br>`geo.zip`<br>`geo.dma`<br>`geo.domainName`<br>`geo.ispName`<br>`geo.connectionSpeed`<br>`geo.mobileCarrier` | アクティビティでの地域ターゲティングについて詳しくは、[地域](/help/main/c-target/c-audiences/c-target-rules/geo.md)を参照してください。 |
-   | Traffic Allocation Method<br> （[!UICONTROL 自動ターゲット &#x200B;]および[!UICONTROL Automated Personalization] アクティビティにのみ適用されます） | `experience.trafficAllocationId` | 訪問者が「対象」トラフィックからエクスペリエンスを受け取った場合は0を返し、訪問者が「対象」トラフィック分布からエクスペリエンスを受け取った場合は1を返します。 |
+   | Traffic Allocation Method<br> （[!UICONTROL 自動ターゲット ]および[!UICONTROL Automated Personalization] アクティビティにのみ適用されます） | `experience.trafficAllocationId` | 訪問者が「対象」トラフィックからエクスペリエンスを受け取った場合は0を返し、訪問者が「対象」トラフィック分布からエクスペリエンスを受け取った場合は1を返します。 |
    |  | `experience.trafficAllocationType` | 「control」または「targeted」を返します。 |
 
    ユーザープロファイル属性と顧客属性もリストに表示されます。
@@ -116,7 +115,7 @@ ht-degree: 23%
 
 [!DNL Target]応答をリッスンし、応答トークンを読み取るために使用するプロセスは、[!DNL Platform Web SDK]実装とat.js実装のどちらを使用しているかによって異なります。
 
-### Handle オブジェクトクラスを使用する![Adobe Experience Platform Web SDK バッジ &#x200B;](/help/main/assets/platform.png) [!DNL Platform Web SDK] {#platform-web-sdk}
+### Handle オブジェクトクラスを使用する![Adobe Experience Platform Web SDK バッジ ](/help/main/assets/platform.png) [!DNL Platform Web SDK] {#platform-web-sdk}
 
 [!DNL Target]件の応答をリッスンして応答トークンを読み取るには、メタデータオブジェクトとデータオブジェクトを持つHandle オブジェクトクラスを使用します。
 
@@ -183,9 +182,9 @@ ht-degree: 23%
 </html>
 ```
 
-### カスタムイベントを使用した![at.js バッジ &#x200B;](/help/main/assets/atjs.png) at.js
+### カスタムイベントを使用した![at.js バッジ ](/help/main/assets/atjs.png) at.js
 
-[at.js カスタムイベント &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank}を使用して[!DNL Target]応答をリッスンし、応答トークンを読み取ります。
+[at.js カスタムイベント ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank}を使用して[!DNL Target]応答をリッスンし、応答トークンを読み取ります。
 
 以下のコードサンプルは、[!DNL at.js] カスタムイベントハンドラーを HTML ページに直接追加します。
 
@@ -212,7 +211,7 @@ ht-degree: 23%
 
 応答トークンは、[!DNL Target] [!UICONTROL 管理者]の役割を持つユーザーのみがアクティブ化または非アクティブ化できます。
 
-**2.6.0 （またはそれ以前）を実行している場合はどうなりますか？**&#x200B;[!DNL Platform Web SDK]
+**2.6.0 （またはそれ以前）を実行している場合はどうなりますか？**[!DNL Platform Web SDK]
 
 応答トークンへのアクセス権がありません。
 
@@ -256,7 +255,7 @@ ht-degree: 23%
 
 以下の節では、[!DNL Target] データをGoogle Analytics 4に送信する方法について説明します。 応答トークンによって送信されたデータは、他の3rd パーティ統合にも送信できます。
 
-### ![AEP バッジ &#x200B;](/help/main/assets/platform.png) Platform Web SDKを介してGoogle Analyticsにデータを送信する
+### ![AEP バッジ ](/help/main/assets/platform.png) Platform Web SDKを介してGoogle Analyticsにデータを送信する
 
 Google Analyticsは、HTML ページに次のコードを追加することで、Platform Web SDK バージョン 2.6.0以降を介してデータを送信できます。
 
@@ -294,7 +293,7 @@ Google Analyticsは、HTML ページに次のコードを追加することで�
 </script>
 ```
 
-### ![at.js バッジ &#x200B;](/help/main/assets/atjs.png) at.js経由でGoogle Analyticsにデータを送信する {#section_04AA830826D94D4EBEC741B7C4F86156}
+### ![at.js バッジ ](/help/main/assets/atjs.png) at.js経由でGoogle Analyticsにデータを送信する {#section_04AA830826D94D4EBEC741B7C4F86156}
 
 次のコードを HTML ページに追加することで、Google Analytics に at.js を介してデータを送信できます。
 
@@ -350,7 +349,7 @@ Google Analyticsは、HTML ページに次のコードを追加することで�
 
 以下の節では、応答トークンのデバッグに関する情報を提供します。
 
-### ![at.js バッジ &#x200B;](/help/main/assets/atjs.png) Google Analyticsとデバッグ
+### ![at.js バッジ ](/help/main/assets/atjs.png) Google Analyticsとデバッグ
 
 次のコードを使用すると、Google Analyticsを使用してデバッグできます。
 
@@ -460,8 +459,10 @@ ttMeta プラグインと同様のデバッグ機能は、HTML ページに次�
 
 >[!NOTE]
 >
->[!DNL Target] [!UICONTROL 管理] メニューUI （旧称[!UICONTROL &#x200B; セットアップ &#x200B;]）は、パフォーマンスの向上、新機能のリリース時に必要なメンテナンス時間の短縮、製品全体でのユーザーエクスペリエンスの向上を目的として再設計されました。 次のビデオの情報は正しいですが、オプションは少し異なる場所にあります。
+>[!DNL Target] [!UICONTROL 管理] メニューUI （旧称[!UICONTROL  セットアップ ]）は、パフォーマンスの向上、新機能のリリース時に必要なメンテナンス時間の短縮、製品全体でのユーザーエクスペリエンスの向上を目的として再設計されました。 次のビデオの情報は正しいですが、オプションは少し異なる場所にあります。
 >
 >ビデオは`option.name`と`option.id`について言及しており、それぞれ`offer.name`と`offer.id`に置き換えられています。
 
->[!VIDEO](https://video.tv.adobe.com/v/34066?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/23253/)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

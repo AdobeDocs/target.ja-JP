@@ -4,6 +4,8 @@ description: 潜在的なアイテムのプールを、ユーザーが操作し�
 title: エンティティ属性のマッチング
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: aadd3132-d590-4dc9-b01b-bedf41bc7441
 TQID: 'https://experienceleague.adobe.com/2cBSfWXS96u7iumehPd7enxPjQcebkQCdSBSHWOUcJg'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '505'
 ht-degree: 9%
@@ -55,17 +57,17 @@ ht-degree: 9%
 
 ページのレコメンデーションにはブランド Aの商品のみが含まれます。
 
-![&#x200B; ブランド Aのおすすめ](/help/main/c-recommendations/c-algorithms/assets/brandA.png)
+![ ブランド Aのおすすめ](/help/main/c-recommendations/c-algorithms/assets/brandA.png)
 
 ブランド Bの製品ページが表示されると、`entity.brand`の値が「ブランド B」にリセットされ、ブランド Bの製品のみが推奨されます。 同様に、ブランド Bのブランドランディングページでは、ブランド Bの商品のみが返されます。
 
-![&#x200B; ブランド B レコメンデーション &#x200B;](/help/main/c-recommendations/c-algorithms/assets/brandB.png)
+![ ブランド B レコメンデーション ](/help/main/c-recommendations/c-algorithms/assets/brandB.png)
 
 ### より高価な商品へのアップセル
 
 訪問者に高価格を検討し、より収益性の高い商品を検討するように促すために、「等しい」および「間にある」演算子は、同じカテゴリと同じブランドからより高価な商品を宣伝できます。 例えば、靴のretailerでは、次のサンプルのように、ランニングシューズを見ている訪問者に対して、より高額なランニングシューズを宣伝してアップセルすることができます。
 
-![&#x200B; アップセル &#x200B;](/help/main/c-recommendations/c-algorithms/assets/upsell-new.png)
+![ アップセル ](/help/main/c-recommendations/c-algorithms/assets/upsell-new.png)
 
 ```
 Entity Attribute Matching
@@ -82,7 +84,7 @@ value - is between - 100% and 1000% of - current item's - value
 
 ダイナミックフィルターと静的フィルターを混在させて、プライベートラベルの商品を宣伝することもできます。 例えば、オフィス用品メーカーは、次の例のように、自社のハウスブランドのトナーカートリッジを宣伝することで、トナーを見ている訪問者にとってより収益性の高い販売を促進できます。
 
-![&#x200B; ハウスブランド &#x200B;](/help/main/c-recommendations/c-algorithms/assets/housebrand-new.png)
+![ ハウスブランド ](/help/main/c-recommendations/c-algorithms/assets/housebrand-new.png)
 
 ```
 Entity Attribute Matching
@@ -91,3 +93,5 @@ And
 Static Filter
 IsHouseBrand - equals - true
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-entity-attribute-matching.md}}

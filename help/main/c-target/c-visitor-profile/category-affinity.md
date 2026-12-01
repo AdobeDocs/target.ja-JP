@@ -1,8 +1,10 @@
 ---
 keywords: 親和性、カテゴリ親和性
-description: ユーザーが訪問するカテゴリを自動的にキャプチャし、そのカテゴリに対するユーザーの親和性を計算することで、ターゲット設定とセグメント化を可能にする  [!DNL Adobe Target]  のカテゴリ親和性について学びます。
+description: ユーザーが訪問したカテゴリを自動的にキャプチャし、カテゴリに対するユーザーの親和性を計算して、ターゲット設定およびセグメント化できるようにする[!DNL Adobe Target]のカテゴリ親和性について説明します。
 title: カテゴリ親和性とは
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 880
-ht-degree: 97%
-
+source-wordcount: '881'
+ht-degree: 94%
 ---
-
 # カテゴリ親和性
 
 [!DNL Adobe Target] のカテゴリ親和性機能では、ユーザーが訪問したサイト内のカテゴリを自動的にキャプチャし、各カテゴリに対するユーザーの親和性を計算することで、ターゲット設定やセグメント化をすることができます。 カテゴリ親和性によって、コンテンツ情報に基づいて行動を起こす可能性が最も高い訪問者に、コンテンツをターゲット設定することができます。
@@ -153,3 +153,5 @@ ht-degree: 97%
 ### アクティビティにおけるカテゴリ親和性オーディエンスの使用 {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
 カテゴリの親和性オーディエンスはどのアクティビティでも使用できます。 3段階のガイド付きワークフローで、[!UICONTROL Target] ステップで、目的のオーディエンスを選択します。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

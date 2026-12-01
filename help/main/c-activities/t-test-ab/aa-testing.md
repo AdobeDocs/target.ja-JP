@@ -3,6 +3,8 @@ keywords: a/b;a/a;aa;
 description: A/A テストの概要、A/A テストを実施する理由、テストを実行する必要がある時間、結果の解釈について説明します。
 title: A/A テストとは？
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 7489f4f5-3655-45f9-a743-651ba1c23c53
 TQID: 'https://experienceleague.adobe.com/-kLz0mG8LaFqEbB-9M89vJWTFjfypupbcOQ3MjQz-jQ'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '915'
 ht-degree: 1%
@@ -75,7 +77,7 @@ A/A テストで95%の信頼性レベルを達成したいとします。 信頼
 
 通常のA/B テスト手法を使用します。
 
-1. 効果の最小サイズ（効果がビジネスにとって重要ではない最小上昇率）、電力、および許容可能と思われる有意性のレベルに基づいて、使用するサンプルサイズを事前に決定します。 **[!UICONTROL Adobe Target サンプルサイズ計算ツール]**&#x200B;は、目的とするサンプルサイズとテストを実行する期間を決定するのに役立つ重要なツールです。 [Adobe Target サンプルサイズ計算ツール &#x200B;](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6)を参照してください。
+1. 効果の最小サイズ（効果がビジネスにとって重要ではない最小上昇率）、電力、および許容可能と思われる有意性のレベルに基づいて、使用するサンプルサイズを事前に決定します。 **[!UICONTROL Adobe Target サンプルサイズ計算ツール]**&#x200B;は、目的とするサンプルサイズとテストを実行する期間を決定するのに役立つ重要なツールです。 [Adobe Target サンプルサイズ計算ツール ](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6)を参照してください。
 
 1. 結論に達する前に、十分な時間と訪問者を確保しましょう。 A/A テストでは、目標は、テストが目的のサンプルサイズに達した後に&#x200B;*not*&#x200B;に統計的に有意な結果を表示することです。
 
@@ -83,3 +85,5 @@ A/A テストで95%の信頼性レベルを達成したいとします。 信頼
 
 * [A/B テストを実行すべき期間はどのくらいですか？](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 * [A/B テストによくある10の落とし穴とその回避方法](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-aa-testing.md}}

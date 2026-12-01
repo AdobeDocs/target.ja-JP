@@ -3,6 +3,8 @@ keywords: 概要とリファレンス;アクティビティタイプ;概要
 description: Adobe Target の基本を学ぶ。 この記事では、Target、Target のアクティビティタイプおよびその他の機能について紹介します。
 title: Target の使い方
 feature: Overview
+role: User
+level: Beginner
 exl-id: c9555d79-d505-41ff-ba4b-ab94793f9efa
 TQID: 'https://experienceleague.adobe.com/l4bZ9esCTiZNakTrNp89n5mAeFci5dp0HCLZYV-GleA'
 product_v2:
@@ -47,7 +49,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1540'
 ht-degree: 84%
@@ -69,7 +71,7 @@ Target には、複数のアクティビティタイプがあります。 次の
 | アクティビティタイプ | 説明 |
 |--- |--- |
 | [A/B テスト](/help/main/c-activities/t-test-ab/test-ab.md) | A/B テストでは、Web サイトのコンテンツの2つ以上のバージョンを比較し、事前に指定されたテスト期間中に、どのバージョンがコンバージョンを最も向上させるかを確認します。<br>**注：** A/B テスト アクティビティに[のレコメンデーションを含めることができるようになりました](/help/main/c-recommendations/recommendations-as-an-offer.md)。 この機能を使用するには、[Target Premium ライセンス](/help/main/c-intro/intro.md#premium)が必要です。 |
-| [自動配分](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | 自動配分は、2つ以上のエクスペリエンスの中から勝者を特定し、テストを実行して学習し続ける間に、勝者に自動的に多くのトラフィックを再配分してコンバージョンを増加させます。<br>**メモ：**&#x200B;自動配分アクティビティ [&#128279;](/help/main/c-recommendations/recommendations-as-an-offer.md)にのレコメンデーションを含めることができるようになりました。 この機能を使用するには、[Target Premium ライセンス](/help/main/c-intro/intro.md#premium)が必要です。 |
+| [自動配分](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | 自動配分は、2つ以上のエクスペリエンスの中から勝者を特定し、テストを実行して学習し続ける間に、勝者に自動的に多くのトラフィックを再配分してコンバージョンを増加させます。<br>**メモ：**&#x200B;自動配分アクティビティ ](/help/main/c-recommendations/recommendations-as-an-offer.md)に[のレコメンデーションを含めることができるようになりました。 この機能を使用するには、[Target Premium ライセンス](/help/main/c-intro/intro.md#premium)が必要です。 |
 | [自動ターゲット](/help/main/c-activities/auto-target/auto-target-to-optimize.md)<br>![Target Premium](/help/main/assets/premium.png) | 自動ターゲットでは、高度な機械学習を使用して、マーケターが定義したパフォーマンスの高い複数のエクスペリエンスを特定します。 自動ターゲットアクティビティは、コンテンツをパーソナライズしてコンバージョンを促進するために、個々の顧客プロファイルと、類似のプロファイルを持つ以前の訪問者の行動に基づいて、各訪問者に最もカスタマイズされたエクスペリエンスを提供します。<br>**注：**&#x200B;自動ターゲットアクティビティに[のレコメンデーションを含めることができるようになりました](/help/main/c-recommendations/recommendations-as-an-offer.md)。 この機能を使用するには、[Target Premium ライセンス](/help/main/c-intro/intro.md#premium)が必要です。 |
 | [Analytics データの使用](/help/main/c-activities/t-test-ab/t-test-create-ab/create-a4t.md)（A4T） | レポートソースとして [!DNL Adobe Analytics] を使用するようアクティビティを設定することができます。 このタイプのアクティビティでは、[!DNL Adobe Experience Cloud] アカウントを [!DNL Analytics] と [!DNL Target] の両方にリンクする必要があります。 |
 | [多変量分析テスト](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Multivariate Testing（MVT）では、ページ上の要素内のオファーの組み合わせを比較し、特定のオーディエンスに対して最も効果が高い組み合わせと、アクティビティの成功に最も効果が高い要素を特定します。 |
@@ -148,7 +150,7 @@ Web ページをテストする場合は、場所の様々なオファーを使�
 
 以下のビデオは、この記事で説明した概念についてさらに詳しく説明しています。
 
-### アクティビティの種類（9:03） ![概要バッジ &#x200B;](/help/main/assets/overview.png)
+### アクティビティの種類（9:03） ![概要バッジ ](/help/main/assets/overview.png)
 
 このビデオでは、[!DNL Target Standard/Premium] で利用できるアクティビティタイプについて説明しています。
 
@@ -156,9 +158,9 @@ Web ページをテストする場合は、場所の様々なオファーを使�
 * 目標達成に適したアクティビティタイプの選択
 * すべてのアクティビティタイプを対象とする、ガイド付き 3 ステップワークフローの説明
 
->[!VIDEO](https://video.tv.adobe.com/v/30014?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
 
-### Adobe Targetでのオーディエンスの使用（6:21） ![概要バッジ &#x200B;](/help/main/assets/overview.png)
+### Adobe Targetでのオーディエンスの使用（6:21） ![概要バッジ ](/help/main/assets/overview.png)
 
 このビデオでは、[!DNL Target Standard/Premium] におけるオーディエンスの使用方法を説明します。
 
@@ -168,4 +170,6 @@ Web ページをテストする場合は、場所の様々なオファーを使�
 * アクティビティのオーディエンスへのターゲット設定
 * アクティビティの受動的なレポート用でのオーディエンスの使用
 
->[!VIDEO](https://video.tv.adobe.com/v/29956?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17398)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-key-concepts.md}}

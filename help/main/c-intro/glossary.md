@@ -2,6 +2,8 @@
 description: Adobe [!DNL Target]で使用される様々な用語とは何ですか？ [!DNL Target]をさらに活用するために、一般的な用語の定義を検索します。
 title: Target で使用されている用語と定義はどこで確認できますか？
 feature: Overview
+role: User
+level: Beginner
 exl-id: 7385844a-1472-409c-aca2-dd9f4bf95534
 TQID: 'https://experienceleague.adobe.com/3NVue96KdaSn9GJq8xVn-3wijCZofXzQzV4NYn8uDPQ'
 product_v2:
@@ -52,7 +54,7 @@ topic_v2:
     internal-label: Web experience
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2528'
 ht-degree: 95%
@@ -416,3 +418,5 @@ Target Standard で、サイトコンテキストのパーソナライズされ�
 **勝者エクスペリエンス**
 
 テストで最もパフォーマンスの高いエクスペリエンス。
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-glossary.md}}

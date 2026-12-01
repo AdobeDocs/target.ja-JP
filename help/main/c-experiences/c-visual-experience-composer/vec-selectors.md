@@ -3,6 +3,8 @@ keywords: エクスペリエンスのターゲット設定;ランディングペ
 description: 要素セレクターは、1つ以上の要素を識別できるCSS式です。 Adobe [!DNL Target] Visual Experience Composer （VEC）でエレメントセレクターを使用する方法を説明します。
 title: Visual Experience Composer （VEC）でエレメントセレクターを使用できますか？
 feature: Visual Experience Composer (VEC)
+role: Admin, Developer
+level: Experienced
 exl-id: f4ddb30a-f599-4fe5-861c-2deeeb9a70dd
 TQID: 'https://experienceleague.adobe.com/sqvUyLFddt7HPHH62jwpOZmwTIMSg-hyLIUr8w-x7vg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -31,7 +33,7 @@ ht-degree: 4%
 
 >[!ENDSHADEBOX]
 
-要素セレクターは、1つ以上の要素を識別できるCSS式です。 CSS セレクターに関する基本的な情報は、*[!DNL Mozilla Developer Network]* （MDN）の[&#x200B; セレクター](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started/Selectors) ドキュメントで入手できます。
+要素セレクターは、1つ以上の要素を識別できるCSS式です。 CSS セレクターに関する基本的な情報は、*[!DNL Mozilla Developer Network]* （MDN）の[ セレクター](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started/Selectors) ドキュメントで入手できます。
 
 エレメントのクラスまたはエレメント IDを使用するかどうかが、アカウントの環境設定で設定されます。 「**[!UICONTROL 管理]**」 > 「**[!UICONTROL Visual Experience Composer]**」をクリックし、次に優先するCSS セレクターを選択します。
 
@@ -113,3 +115,5 @@ CSS セレクターを使用するタイミングと一意のIDを使用する�
 * DOM内の要素を一意に識別できる限り、任意のCSS セレクターを使用できます。
 * 上記の方法は、[!DNL Target]が使用する方法です。 [!DNL Target]はこのアプローチを強制しません。 要素を一意に識別できる限り、任意のセレクターを追加できます。
 * 任意の属性をセレクターで使用できます。 この記事では、クラス名のみを例として使用します。
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-selectors.md}}

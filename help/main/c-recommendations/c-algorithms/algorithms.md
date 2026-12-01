@@ -4,6 +4,8 @@ description: Adobe [!DNL Target] [!DNL Recommendations]で条件を使用する�
 title: '[!DNL Target]件のレコメンデーションで条件を使用するにはどうすればよいですか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Beginner, Intermediate
 exl-id: a6e4c857-f991-4293-9d33-8d7c2ca5dade
 TQID: 'https://experienceleague.adobe.com/Wo7I3piBQ7zwYF7kqRphDeWjcBCpyvIvTkwKK0t0f9U'
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '743'
 ht-degree: 8%
@@ -59,13 +61,13 @@ ht-degree: 8%
 
 | アルゴリズムタイプ | 使用するタイミング | 使用可能なアルゴリズム |
 | --- | --- | --- |
-| **[!UICONTROL カートベース]** | ユーザーのカートの内容に基づいてレコメンデーションを行います。 | <ul><li>**[!UICONTROL これらを閲覧したユーザーは、]**&#x200B;も閲覧しました</li><li>**[!UICONTROL これらを閲覧したユーザーも購入しました]**</li><li>**[!UICONTROL これらを購入した人、また購入した人]**</li></ul>詳しくは、*の「[&#x200B; カートベース &#x200B;](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based)」を参照してください。レコメンデーションキー*&#x200B;に基づいてレコメンデーションを行います。 |
-| **[!UICONTROL 人気度ベース]** | サイト全体でのアイテムの全体的な人気度、またはユーザーのお気に入りまたは最も閲覧されたカテゴリ、ブランド、ジャンルなどの中のアイテムの人気度に基づいてレコメンデーションを行います。 | <ul><li>**[!UICONTROL サイト全体で最も閲覧された]**</li><li>**[!UICONTROL カテゴリー別に最も閲覧された]**</li><li>**[!UICONTROL 項目属性]**&#x200B;で最も閲覧された項目</li><li>**[!UICONTROL プロファイル属性別で最も多く閲覧された]**</li><li>サイト全体で&#x200B;**[!UICONTROL トップ セラー]**</li><li>**[!UICONTROL カテゴリー別のトップセラー]**</li><li>**[!UICONTROL 項目属性]**&#x200B;別の上位セラー</li><li>プロファイル属性&#x200B;**による** トップセラー</li><li>分析指標&#x200B;**[!UICONTROL 上位]**</li></ul> |
+| **[!UICONTROL カートベース]** | ユーザーのカートの内容に基づいてレコメンデーションを行います。 | <ul><li>**[!UICONTROL これらを閲覧したユーザーは、]**&#x200B;も閲覧しました</li><li>**[!UICONTROL これらを閲覧したユーザーも購入しました]**</li><li>**[!UICONTROL これらを購入した人、また購入した人]**</li></ul>詳しくは、*の「[ カートベース ](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based)」を参照してください。レコメンデーションキー*&#x200B;に基づいてレコメンデーションを行います。 |
+| **[!UICONTROL 人気度ベース]** | サイト全体でのアイテムの全体的な人気度、またはユーザーのお気に入りまたは最も閲覧されたカテゴリ、ブランド、ジャンルなどの中のアイテムの人気度に基づいてレコメンデーションを行います。 | <ul><li>**[!UICONTROL サイト全体で最も閲覧された]**</li><li>**[!UICONTROL カテゴリー別に最も閲覧された]**</li><li>**[!UICONTROL 項目属性]**&#x200B;で最も閲覧された項目</li><li>**[!UICONTROL プロファイル属性別で最も多く閲覧された]**</li><li>サイト全体で&#x200B;**[!UICONTROL トップ セラー]**</li><li>**[!UICONTROL カテゴリー別のトップセラー]**</li><li>**[!UICONTROL 項目属性]**&#x200B;別の上位セラー</li><li>プロファイル属性&#x200B;]**による**[!UICONTROL  トップセラー</li><li>分析指標&#x200B;**[!UICONTROL 上位]**</li></ul> |
 | **[!UICONTROL アイテムベース]** | 利用者が現在閲覧中または最近閲覧した項目と類似する項目にもとづいて、レコメンデーションを作成できます。 | <ul><li>**[!UICONTROL これを閲覧したユーザー、これを閲覧したユーザー]**</li><li>**[!UICONTROL これを閲覧したユーザーが購入しました]**</li><li>**[!UICONTROL これを購入した人、購入した人]**</li><li>**[!UICONTROL 類似の属性を持つアイテム]**</li></ul> |
 | **[!UICONTROL ユーザーベース]** | 利用者の行動にもとづいてレコメンデーションする： | <ul><li>**[!UICONTROL 最近表示された項目]**</li><li>**[!UICONTROL あなたにおすすめ]**</li></ul> |
 | **[!UICONTROL カスタム条件]** | アップロードされたカスタムファイルにもとづいて、レコメンデーションを作成します。 | <ul><li>カスタムアルゴリズム</li></ul> |
 
-各アルゴリズムについて詳しくは、[&#x200B; レコメンデーションキーに基づいてレコメンデーションを作成する](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md)を参照してください。
+各アルゴリズムについて詳しくは、[ レコメンデーションキーに基づいてレコメンデーションを作成する](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md)を参照してください。
 
 ## カスタムレコメンデーションキーの使用 {#custom-key}
 
@@ -77,9 +79,9 @@ ht-degree: 8%
 
    ![条件を作成メニューが開いた条件ページ。条件を作成および条件シーケンスを作成](../assets/criteria_1.png)が表示されている
 
-1. [基本情報セクション &#x200B;](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#info)に情報を入力します。
+1. [基本情報セクション ](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#info)に情報を入力します。
 
-1. 「[推奨アルゴリズム &#x200B;](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#rec-algo)」セクションで、**[!UICONTROL アルゴリズムタイプ]** リストから「**[!UICONTROL アイテムベース]**」を選択します。
+1. 「[推奨アルゴリズム ](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#rec-algo)」セクションで、**[!UICONTROL アルゴリズムタイプ]** リストから「**[!UICONTROL アイテムベース]**」を選択します。
 
 1. 「**[!UICONTROL アルゴリズム]**」リストから「**[!UICONTROL これを表示したユーザー]**」を選択します。
 
@@ -87,7 +89,7 @@ ht-degree: 8%
 
    >[!NOTE]
    >
-   >カスタムプロファイルパラメーターは、JavaScript、API、または統合機能を使用して[!DNL Target]に渡すことができます。 カスタムプロファイル属性について詳しくは、[訪問者プロファイル &#x200B;](/help/main/c-target/c-visitor-profile/visitor-profile.md)を参照してください。
+   >カスタムプロファイルパラメーターは、JavaScript、API、または統合機能を使用して[!DNL Target]に渡すことができます。 カスタムプロファイル属性について詳しくは、[訪問者プロファイル ](/help/main/c-target/c-visitor-profile/visitor-profile.md)を参照してください。
 
    ![条件を作成ダイアログボックスで、アルゴリズムの種類、アルゴリズム、およびレコメンデーションキーリストを含むレコメンデーションアルゴリズムのセクションが表示されます](../assets/criteria_2.png)
 
@@ -108,3 +110,5 @@ ht-degree: 8%
    >**[!UICONTROL アルゴリズム使用状況]**&#x200B;機能は、現在[!DNL Recommendations] アクティビティでのみサポートされています。 この機能は、現在、[のレコメンデーションをオファー](/help/main/c-recommendations/recommendations-as-an-offer.md)として含む&#x200B;**[!UICONTROL A/B テスト]**、**[!UICONTROL 自動割り当て]**、**[!UICONTROL 自動ターゲット]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティではサポートされていません。
 
    ![属性と詳細セクションおよび使用状況セクションが強調表示された条件の詳細](../assets/criteria_3.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-algorithms.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: 変数、プロファイル、パラメーター、組み込みプロファイル、メソッド、url変数、地域プロファイル、サードパーティプロファイル、mbox変数、campaign変数、顧客属性
 description: Adobe Targetのプロファイルスクリプトで役立つ様々なプロファイル、変数、パラメーターの一覧を表示します。
-title: ' [!DNL Target]で使用されるプロファイル、変数、パラメーターはどれですか？'
+title: '[!DNL Target]で使用されるプロファイル、変数、パラメーターはどれですか？'
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # プロファイルと変数の用語集
 
 このページには、プロファイルスクリプトで役立つプロファイル、変数およびパラメーターの一覧を記載しています。
@@ -70,8 +70,8 @@ ht-degree: 59%
 | profile.browserTime | 訪問者のブラウザーのローカル時間。 システム時間については、プロファイルスクリプトで新しい日付オブジェクトを作成します。 |
 | profile.averageDaysBetweenVisits |  |
 | profile.sessionCount |  |
-| profile.mobile.isTablet | 訪問者デバイスはタブレットです。<P>**メモ**：このプロファイルは、非推奨のレガシーブラウザーであるiPad オーディエンスカテゴリに置き換わります。 詳しくは、[&#x200B; ブラウザー](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts)を参照してください。 |
-| profile.mobile.isMobilePhone | 訪問者デバイスは携帯電話です。<P>**メモ**：このプロファイルは、非推奨のレガシーブラウザーであるiPhone オーディエンスカテゴリに置き換わります。 詳しくは、[&#x200B; ブラウザー](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts)を参照してください。 |
+| profile.mobile.isTablet | 訪問者デバイスはタブレットです。<P>**メモ**：このプロファイルは、非推奨のレガシーブラウザーであるiPad オーディエンスカテゴリに置き換わります。 詳しくは、[ ブラウザー](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts)を参照してください。 |
+| profile.mobile.isMobilePhone | 訪問者デバイスは携帯電話です。<P>**メモ**：このプロファイルは、非推奨のレガシーブラウザーであるiPhone オーディエンスカテゴリに置き換わります。 詳しくは、[ ブラウザー](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts)を参照してください。 |
 | parameter= | mbox に渡された追加の値を示す一般的な用語で、通常は名前と値のペアです。 `profile.parameter` か `user.parameter` を使用しない限り、永続的ではありません。 |
 
 ## URL 変数 {#section_8F25958273164EBAA6DC659302993FD3}
@@ -106,7 +106,7 @@ ht-degree: 59%
 | mbox.param(&#39;param_name&#39;) |  |
 | リクエストごとに自動的に渡されるパラメーター：<ul><li>mbox.param(&#39;browserHeight&#39;)</li><li>mbox.param(&#39;browserTimeOffset&#39;)</li><li>mbox.param(&#39;browserWidth&#39;)</li><li>mbox.param(&#39;colorDepth&#39;)</li><li>mbox.param(&#39;mboxXDomain&#39;)</li><li>mbox.param(&#39;mboxTime&#39;)</li><li>mbox.param(&#39;screenHeight&#39;)</li><li>mbox.param(&#39;screenWidth&#39;)</li></ul> |  |
 | 発注 mbox と共に渡されるパラメーター：<ul><li>mbox.param(&#39;orderId&#39;)</li><li>mbox.param(&#39;orderTotal&#39;)</li><li>mbox.param(&#39;productPurchasedId&#39;)</li></ul> |  |
-| mbox3rdPartyId | 顧客 ID と Target の mboxPCID を同期するための mbox パラメーター。 顧客 ID は、CRM ID やメンバーシップ ID など、会社が訪問者を追跡するために使用する ID です。 このIDを使用して、プロファイル APIと[顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ja){target=_blank}を介して情報を追加できます。 |
+| mbox3rdPartyId | 顧客 ID と Target の mboxPCID を同期するための mbox パラメーター。 顧客 ID は、CRM ID やメンバーシップ ID など、会社が訪問者を追跡するために使用する ID です。 このIDを使用して、プロファイル APIと[顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank}を介して情報を追加できます。 |
 | mboxPageValue | mbox の呼び出しごとに、ページに値が割り当てられます。 |
 | mboxDebug | デバッグ情報にのみ使用されます。 at.jsが検索するページ URLに追加されました。 |
 | mboxOverride.browserIp | 実際の場所とは異なる地域を設定して、別の場所で何かが見えるかどうかをテストできるようにします。<br>**注意：** mboxOverride パラメーターを使用する場合は、アクティビティのテスト中にのみ使用し、実稼動中には使用しないでください。 任意のmboxOverrideパラメーターを使用すると、Analytics for [Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）を使用する際にレポートの相違が生じる可能性があります。 アクティビティをテスト中に [アクティビティQAモード](/help/main/c-activities/c-activity-qa/activity-qa.md) を使用して、アクティビティが本番環境にプッシュされる前に期待どおりに動作することを確認してください。 |
@@ -116,3 +116,5 @@ ht-degree: 59%
 顧客属性は、プロファイルスクリプトで参照でき、形式 `crs.get('<Datasource Name>.<Attribute name>')`　設定されています。
 
 この属性は、プロファイルスクリプトでトークンとして、また、プロファイルスクリプトを使用せずにオファー内で直接使用可能になりました。 トークンは次の形式である必要があります：`${crs.datasourceName.attributeName}`。 `datasourceName`内のスペースは、任意のAPI呼び出しから取り除く必要があります。
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-variables-profiles-parameters-methods.md}}

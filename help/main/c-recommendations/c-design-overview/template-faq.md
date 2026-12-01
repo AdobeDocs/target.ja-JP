@@ -4,6 +4,8 @@ description: '[!DNL Target Recommendations]のデザインに関するよくあ�
 title: デザイン FAQ
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: e970f734-9bc7-43b8-af1b-75e527d6353c
 TQID: 'https://experienceleague.adobe.com/xRu0XEnc8wX8PZngba7CO67mFdja7HALL-1OSnhAmuY'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 23%
@@ -82,3 +84,5 @@ JavaScriptの非分割スペースを送信すると、このようになりま�
 はい。 [!DNL Recommendations] デザインでプロファイルスクリプトを使用するには、名前を `\${...}` で囲みます。 例えば、プロファイルスクリプトの名前が`user.basket`の場合、デザインでは`\${user.basket}`と呼びます。 バックスラッシュは、プロファイルスクリプトがVelocityによってレンダリングされないことを意味します。そのため、Velocity テンプレート内のプロファイルスクリプトに対して操作を実行することはできません。 値がページに直接印刷されます。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-template-faq.md}}

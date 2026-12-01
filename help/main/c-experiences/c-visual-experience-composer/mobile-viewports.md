@@ -3,6 +3,8 @@ keywords: レスポンシブ;モバイルビューポート;ビューポート;�
 description: モバイルビューポートを使用すると、様々なサイズのScreensでAdobe [!DNL Target] アクティビティがどのように表示されるかを確認できます。 一般的な各種デバイスでのビューポートのサイズと解像度について説明します。
 title: レスポンシブなエクスペリエンスを実現するためにモバイルビューポートを使用する方法
 feature: Visual Experience Composer (VEC)
+role: User, Admin
+level: Intermediate
 exl-id: 1062e7a1-10b4-4746-bce9-67017978578d
 TQID: 'https://experienceleague.adobe.com/uBJtaoaCh28mRGwc-SlK-XhU6sOIK3RaT58-ZXxSsHw'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1126'
 ht-degree: 19%
@@ -33,7 +35,7 @@ ht-degree: 19%
 
 >[!NOTE]
 >
-> * サイトがレスポンシブで、モバイルページがデスクトップページの要素を別のレイアウトで再利用する場合は、モバイルビューポートを使用します。 モバイルサイトが分離されていて、`m.mysite.com`などの独自の構造がある場合は、代わりに[&#x200B; マルチページアクティビティ &#x200B;](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity)を使用します。
+> * サイトがレスポンシブで、モバイルページがデスクトップページの要素を別のレイアウトで再利用する場合は、モバイルビューポートを使用します。 モバイルサイトが分離されていて、`m.mysite.com`などの独自の構造がある場合は、代わりに[ マルチページアクティビティ ](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity)を使用します。
 >
 >* モバイルビューポートは、リダイレクトオファーオーバーレイが重なっている場合は使用できません。
 
@@ -78,7 +80,7 @@ ht-degree: 19%
 
 +++
 
-レスポンシブサイトでは、特定の画面サイズで別のレイアウトに切り替えます。 これらのサイズは、CSS ブレークポイントまたは[&#x200B; メディアクエリ &#x200B;](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)と呼ばれます。 サイトのCSS ブレークポイントを[!DNL Target]に保存すると、各ビューをプレビューでき、ディスプレイの上部にあるビューポートをクリックすると、その画面サイズのビューが開きます。
+レスポンシブサイトでは、特定の画面サイズで別のレイアウトに切り替えます。 これらのサイズは、CSS ブレークポイントまたは[ メディアクエリ ](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)と呼ばれます。 サイトのCSS ブレークポイントを[!DNL Target]に保存すると、各ビューをプレビューでき、ディスプレイの上部にあるビューポートをクリックすると、その画面サイズのビューが開きます。
 
 特定のデバイスにアクティビティを配信するには、アクティビティ図でそのデバイスのオーディエンスを選択し、Mobile Web Composerでそのデバイスのページを編集します。 同じツールを使用して、アクティビティが特定のデバイスをターゲットにした場合に応答しないサイトを表示します。 すべてのデバイスでアクティビティを実行するには、ターゲティングを適用せず、モバイルビューポートを使用して各画面サイズでアクティビティをプレビューします。
 
@@ -146,7 +148,7 @@ ht-degree: 19%
 
 次のビデオには、モバイルビューポートに関する詳細が記載されています。
 
-### Visual Experience Composer （2/2） （7:29） ![概要バッジ &#x200B;](/help/main/assets/overview.png)
+### Visual Experience Composer （2/2） （7:29） ![概要バッジ ](/help/main/assets/overview.png)
 
 次のデモ動画では、Visual Experience Composerを使用してモバイルビューポートを操作する方法について説明します。
 
@@ -157,10 +159,12 @@ ht-degree: 19%
 * レスポンシブ Web サイト用のエクスペリエンスのプレビューおよび構築
 * オーバーレイを使用した要素のタイプのハイライト
 
->[!VIDEO](https://video.tv.adobe.com/v/30036?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17401)
 
 ### Adobe Target のアカウント環境設定![概要バッジ](/help/main/assets/overview.png)
 
 このビデオでは、ビデオの4:40から始まるモバイルビューポートの設定に関する情報を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507626?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17379)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-mobile-viewports.md}}

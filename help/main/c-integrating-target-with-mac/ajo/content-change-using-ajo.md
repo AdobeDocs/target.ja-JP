@@ -1,9 +1,11 @@
 ---
 keywords: 最適化；パーソナライゼーション；adobe journey optimizer;ajo；ユースケース；シナリオ；コンテンツ変更/ab テスト；プロファイル属性；画像の変更；画像の入れ替え
 description: Adobe Journey Optimizerで効果的なA/B テストを実施するための秘訣
-title: ' [!DNL Adobe Journey Optimizer]でのA/B テストによるコンテンツの変更'
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#beta newtab=true" tooltip=" [!DNL Adobe Target] のベータ版機能とは"
+title: '[!DNL Adobe Journey Optimizer]でのA/B テストによるコンテンツの変更'
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#beta newtab=true" tooltip="[!DNL Adobe Target]のBeta機能について。"
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: e5aed7cd-7701-4133-ac7c-98e528c8a763
@@ -27,18 +29,16 @@ topic_v2:
     internal-label: Personalization
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 954
+source-wordcount: '964'
 ht-degree: 1%
-
 ---
-
 # [!DNL Adobe Journey Optimizer]でのA/B テストによるコンテンツの変更
 
 このユースケースは、[!DNL Adobe Journey Optimizer]で効果的なA/B テスト コンテンツの変更を行うための秘密を解き放つのに役立ちます。
 
-この使用例では、[!DNL Adobe Target]ではなく[!DNL Journey Optimizer]を使用して、[!DNL Adobe Target]の[A/B テストアクティビティ &#x200B;](/help/main/c-activities/t-test-ab/test-ab.md)でA/B テストを行うなど、使い慣れたタスクを実行する方法を示します。
+この使用例では、[!DNL Adobe Target]ではなく[!DNL Journey Optimizer]を使用して、[!DNL Adobe Target]の[A/B テストアクティビティ ](/help/main/c-activities/t-test-ab/test-ab.md)でA/B テストを行うなど、使い慣れたタスクを実行する方法を示します。
 
 ## 利点と価値
 
@@ -56,17 +56,17 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->この節の手順では、画像を変更し、プロファイル属性を使用してテキストメッセージをパーソナライズするために必要な手順を強調表示します。 [!DNL Journey Optimizer] web デザイナーで利用できるオプションについて詳しくは、*Journey Optimizer ドキュメント*&#x200B;の[web デザイナーの操作](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}を参照してください。
+>この節の手順では、画像を変更し、プロファイル属性を使用してテキストメッセージをパーソナライズするために必要な手順を強調表示します。 [!DNL Journey Optimizer] web デザイナーで利用できるオプションについて詳しくは、*Journey Optimizer ドキュメント*&#x200B;の[web デザイナーの操作](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}を参照してください。
 >
 >特にページ下部の動画が役立ちます。
 
 プロファイルスクリプトを使用して、様々な画像をテストし、ユーザーの名前でメッセージをパーソナライズして、web ページを最適化するには：
 
-1. [!DNL Journey Optimizer]で、左側のパネルの&#x200B;**キャンペーン**&#x200B;をクリックして、[!UICONTROL &#x200B; キャンペーン &#x200B;] ページを表示します。
+1. [!DNL Journey Optimizer]で、左側のパネルの&#x200B;**キャンペーン**&#x200B;をクリックして、[!UICONTROL  キャンペーン ] ページを表示します。
 
-1. [!UICONTROL &#x200B; キャンペーン &#x200B;] ページの右上隅にある「**[!UICONTROL キャンペーンを作成]**」をクリックします。
+1. [!UICONTROL  キャンペーン ] ページの右上隅にある「**[!UICONTROL キャンペーンを作成]**」をクリックします。
 
-1. 「**[!UICONTROL スケジュール済み – マーケティング]**」（デフォルト）を選択し、「**作成**」をクリックして、[!UICONTROL &#x200B; キャンペーン &#x200B;]の詳細ページを表示します。
+1. 「**[!UICONTROL スケジュール済み – マーケティング]**」（デフォルト）を選択し、「**作成**」をクリックして、[!UICONTROL  キャンペーン ]の詳細ページを表示します。
 
 1. 「**[!UICONTROL プロパティ]**」セクションで、キャンペーンの説明的な名前とオプションの説明を入力します。
 
@@ -78,17 +78,17 @@ ht-degree: 1%
 
    web設定（チャネルサーフェス）は、システム管理者が定義する設定です。 Web設定には、ヘッダーパラメーター、サブドメイン、モバイルアプリなど、メッセージを送信するためのすべての技術的なパラメーターが含まれます。
 
-   詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[&#x200B; チャネルサーフェスの設定](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/configuration/channel-surfaces#set-up-channel-surfaces){target=_blank}」を参照してください。
+   詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[ チャネルサーフェスの設定](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/configuration/channel-surfaces#set-up-channel-surfaces){target=_blank}」を参照してください。
 
 1. 「**[!UICONTROL アクション]**」セクションで、「**[!UICONTROL コンテンツを編集]**」をクリックして、[!DNL Journey Optimizer] web デザイナーでweb サイトを開きます。
 
    A/B テストには、2つ以上の実験が必要です。 既存のホームページを最初の実験として使用できます。 以降の手順では、2回目の実験を設定する方法を説明します。
 
-   LUMA web サイトの![&#x200B; ヨガランディングページ &#x200B;](/help/main/c-integrating-target-with-mac/ajo/assets/luma-yoga-landing.png)
+   LUMA web サイトの![ ヨガランディングページ ](/help/main/c-integrating-target-with-mac/ajo/assets/luma-yoga-landing.png)
 
 1. より効果的なコンテンツを決定する実験を作成するには、**[!UICONTROL 実験を作成]**&#x200B;をクリックします。
 
-   コンテンツの検証により、メッセージのコンテンツ、件名、送信者を変更して、複数の処理を定義し、オーディエンスに最適な組み合わせを決定できます。 詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[&#x200B; コンテンツ実験の作成](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/content-management/content-experiment/content-experiment){target=_blank}」を参照してください。
+   コンテンツの検証により、メッセージのコンテンツ、件名、送信者を変更して、複数の処理を定義し、オーディエンスに最適な組み合わせを決定できます。 詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[ コンテンツ実験の作成](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/content-experiment/content-experiment){target=_blank}」を参照してください。
 
 1. 成功指標を選択し、「アクション」をクリックします。
 
@@ -98,7 +98,7 @@ ht-degree: 1%
 
    このユースケースでは、各実験に対して分布を50%のままにすることができます。
 
-1. [!UICONTROL &#x200B; キャンペーン &#x200B;]の詳細ページの&#x200B;**[!UICONTROL アクション]**&#x200B;で、**[!UICONTROL コンテンツを編集]**&#x200B;をクリックします。
+1. [!UICONTROL  キャンペーン ]の詳細ページの&#x200B;**[!UICONTROL アクション]**&#x200B;で、**[!UICONTROL コンテンツを編集]**&#x200B;をクリックします。
 
 1. 「処理」 Bの下の「Web」をクリックします。
 
@@ -106,27 +106,27 @@ ht-degree: 1%
 
 1. 右側のパネルで「**[!UICONTROL Web ページを編集]**」をクリックします。
 
-   ![&#x200B; ヨガランディングページのコンテンツページを編集](/help/main/c-integrating-target-with-mac/ajo/assets/edit-yoga-page.png)
+   ![ ヨガランディングページのコンテンツページを編集](/help/main/c-integrating-target-with-mac/ajo/assets/edit-yoga-page.png)
 
 1. ヒーロー画像を変更するには、変更する画像をクリックし、**[!UICONTROL 画像を選択]** ボタンをクリックします。
 
-   ![画像を選択ボタン &#x200B;](/help/main/c-integrating-target-with-mac/ajo/assets/choose-image.png)
+   ![画像を選択ボタン ](/help/main/c-integrating-target-with-mac/ajo/assets/choose-image.png)
 
 1. 目的の画像を参照して選択し、**[!UICONTROL この画像を使用]**&#x200B;をクリックします。
 
-   ![&#x200B; ヨガページに新しいヒーロー画像](/help/main/c-integrating-target-with-mac/ajo/assets/new-hero-image.png)
+   ![ ヨガページに新しいヒーロー画像](/help/main/c-integrating-target-with-mac/ajo/assets/new-hero-image.png)
 
 1. プロファイル属性を使用してユーザーのファーストネームでメッセージをパーソナライズするには、パーソナライズするテキストをクリックし、**[!UICONTROL Personalizationを追加]**&#x200B;をクリックして[!UICONTROL Personalizationを追加] ページを表示します。
 
    ![Personalization ボタンを追加します。](/help/main/c-integrating-target-with-mac/ajo/assets/add-personalization-button.png)
 
-   プロファイル属性について詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[&#x200B; パーソナライゼーションエディターの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/content-management/personalization/expression-editor/personalization-build-expressions){target=_blank}」を参照してください。
+   プロファイル属性について詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[ パーソナライゼーションエディターの基本を学ぶ](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/personalization/expression-editor/personalization-build-expressions){target=_blank}」を参照してください。
 
 1. 「+」記号を検索してクリックし、「名」プロファイル属性を追加し、必要に応じてテキストを調整してから、**[!UICONTROL 保存]**&#x200B;をクリックします。
 
    ![名前](/help/main/c-integrating-target-with-mac/ajo/assets/add-profile-attribute-for-name.png)のプロファイル属性を追加
 
-   詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[&#x200B; パーソナライゼーションエディターの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/content-management/personalization/expression-editor/personalization-build-expressions){target=_blank}」を参照してください。
+   詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[ パーソナライゼーションエディターの基本を学ぶ](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/personalization/expression-editor/personalization-build-expressions){target=_blank}」を参照してください。
 
 1. 左上隅の後向き矢印をクリックして、web デザイナーに戻ります。
 
@@ -136,14 +136,16 @@ ht-degree: 1%
 
 ## レポートを表示
 
-「[!UICONTROL &#x200B; レポート &#x200B;]」ボタンをクリックし、目的のレポート期間をクリックします。
+「[!UICONTROL  レポート ]」ボタンをクリックし、目的のレポート期間をクリックします。
 
 * [!UICONTROL すべての時間レポートを表示]
 * [!UICONTROL 過去24時間のレポートを表示]
 
-詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[新しいレポートインターフェイスの基本を学ぶ](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/channel-report/report-gs-cja){target=_blank}」を参照してください。
+詳しくは、*Journey Optimizer ドキュメント*&#x200B;の「[新しいレポートインターフェイスの基本を学ぶ](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channel-report/report-gs-cja){target=_blank}」を参照してください。
 
 >[!MORELIKETHIS]
 >
->[Journey Optimizer ドキュメント *のweb デザイナー](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}の操作
->[Journey Optimizer チュートリアル*&#x200B;の](https://experienceleague.adobe.com/ja/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank} キャンペーンを作成する&#x200B;**
+>[Web デザイナーの操作](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} （*Journey Optimizer ドキュメント）*
+>[*Journey Optimizer チュートリアル*&#x200B;でキャンペーン ](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank}を作成
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-content-change-using-ajo.md}}

@@ -3,6 +3,8 @@ keywords: 文字制限;mbox パラメーター;バッチ配信 api;プロファ�
 description: '[!DNL Adobe Target]のアクティビティやその他の要素に影響を与える文字制限およびその他の制限のリストを表示します。'
 title: '[!DNL Adobe Target]の様々な文字、サイズ、その他の制限は何ですか？'
 feature: Troubleshooting
+role: Admin, Developer
+level: Intermediate
 mini-toc-levels: 3
 exl-id: b318ab16-1382-4f3a-8764-064adf384d6b
 TQID: 'https://experienceleague.adobe.com/C9NXf7sgqNPwX-vH5VmU-GhJApj-tHzQcf7t7w-P8i4'
@@ -34,7 +36,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
 workflow-type: tm+mt
 source-wordcount: '1772'
 ht-degree: 73%
@@ -143,7 +145,7 @@ ht-degree: 73%
 
 * デザインで参照できるエンティティの最大数は、ハードコーディングでもループ経由でも 99 です。
 * 最高のパフォーマンスを得るには、カタログを環境あたり 100 万項目未満、すべての環境で 1000 万項目未満に制限することをお勧めします。
-* 上限は、環境あたり1000 万項目、全環境で 1 億項目です。 環境ごとに100万～1000万個のアイテムがある場合、[!UICONTROL &#x200B; カタログ検索] UIのパフォーマンスに影響が及びます。 [!DNL Target Recommendations]ただし、レコメンデーションの生成と配信は引き続き行われます。
+* 上限は、環境あたり1000 万項目、全環境で 1 億項目です。 環境ごとに100万～1000万個のアイテムがある場合、[!UICONTROL  カタログ検索] UIのパフォーマンスに影響が及びます。 [!DNL Target Recommendations]ただし、レコメンデーションの生成と配信は引き続き行われます。
 
 ### エンティティカスタム属性
 
@@ -182,7 +184,7 @@ ht-degree: 73%
 
 ### アクティビティあたりのエクスペリエンス
 
-* **制限**: [!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）、[!UICONTROL A/B テスト &#x200B;]、[!UICONTROL 多変量テスト &#x200B;] （MVT）、[!UICONTROL 自動ターゲット &#x200B;] アクティビティごとに2,000件のエクスペリエンス。
+* **制限**: [!UICONTROL  エクスペリエンスのターゲット設定] （XT）、[!UICONTROL A/B テスト ]、[!UICONTROL 多変量テスト ] （MVT）、[!UICONTROL 自動ターゲット ] アクティビティごとに2,000件のエクスペリエンス。
 
   Automated Personalization（AP）アクティビティあたり 30,000 個のエクスペリエンス。
 
@@ -365,3 +367,5 @@ ht-degree: 73%
 * **推奨される制限**：ターゲティングルール値あたり 2,500 文字。
 * **推奨制限**：ターゲティングルールのオーディエンスあたり 50,000 個の一意の値。
 * **推奨制限**：アクティビティあたり 100,000 個の一意のターゲティングルール値。
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

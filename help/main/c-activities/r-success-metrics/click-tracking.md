@@ -3,6 +3,8 @@ keywords: クリック追跡;クリックの追跡;クリック;AppMeasurement
 description: '[!DNL Adobe Target]で、任意の要素のクリックを成功指標として追跡する方法を説明します。'
 title: クリックの追跡とは
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 9181424b-179e-49fc-b760-b764a0c3458a
 TQID: 'https://experienceleague.adobe.com/Nk1MANDrtYMHmUQfcJi-gT-HoW1j--sikurxSloM2LU'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 73%
@@ -84,7 +86,7 @@ ht-degree: 73%
 
 セレクターへの DOM パスが既にわかっている場合は、パネルの上部にある「**[!UICONTROL コンポーネントを追加]**」アイコンをクリックして、手動で追加できます。
 
-![&#x200B; コンポーネントアイコンを追加](../assets/click-tracking-4.png)
+![ コンポーネントアイコンを追加](../assets/click-tracking-4.png)
 
 ## 注意点 {#considerations}
 
@@ -150,4 +152,6 @@ ht-degree: 73%
 * **[!UICONTROL コンバージョン]**、**[!UICONTROL 売上高]**、**[!UICONTROL エンゲージメント]**&#x200B;の各指標の理解と作成
 * クリック追跡指標の構築
 
->[!VIDEO](https://video.tv.adobe.com/v/3507816?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17380)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

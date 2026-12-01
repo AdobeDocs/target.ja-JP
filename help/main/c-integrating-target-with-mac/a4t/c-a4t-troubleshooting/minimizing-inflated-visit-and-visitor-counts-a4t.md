@@ -3,6 +3,8 @@ keywords: 部分的なデータ;部分的なデータ;A4T;矛盾;Analytics for T
 description: Analytics for [!DNL Target] （A4t）を使用する際に、膨張した訪問数と訪問者数の影響を最小限に抑える方法について説明します。 「部分的なデータ」の概要と、それを減らす方法について説明します。
 title: A4T で訪問と訪問者のカウントの水増しを最小限に抑えるにはどうすればよいですか？
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 308711f7-e630-4f6b-8a6d-a1f36ed7902d
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -45,7 +47,7 @@ ht-degree: 90%
 部分的なデータが生じる原因として特定されているものは次のとおりです。
 
 * **レポートスイート ID（実装）の不一致：**&#x200B;アクティビティの設定中に指定されたレポートスイートが、テストが配信されるページのレポートスイートと一致していません。 データは [!DNL Analytics] サーバー上では調整できないので、部分的なデータのように見えます。
-* **低速のページ：**&#x200B;[!DNL Target] 呼び出しはページの上部、[!DNL Analytics] 呼び出しは通常、ページの下部にあります。 ページの読み込みに時間がかかると、[!DNL Target] 呼び出しが実行されてから [!DNL Analytics] 呼び出しの前に訪問者がページを離れる可能性が高くなります。 ページの速度低下は、接続速度が頻繁に低下するモバイル web サイトでは特に問題になります。
+* **低速のページ：**[!DNL Target] 呼び出しはページの上部、[!DNL Analytics] 呼び出しは通常、ページの下部にあります。 ページの読み込みに時間がかかると、[!DNL Target] 呼び出しが実行されてから [!DNL Analytics] 呼び出しの前に訪問者がページを離れる可能性が高くなります。 ページの速度低下は、接続速度が頻繁に低下するモバイル web サイトでは特に問題になります。
 * **ページエラー：** JavaScript エラーまたは各タッチポイントが起動しない他のシナリオ（Experience Cloud ID サービス、Target、Analytics）がある場合、部分的なデータ結果。
 * **[!DNL Target] アクティビティのリダイレクトオファー：** A4T を使用してアクティビティでリダイレクトオファーを使用する場合、実装が特定の最小要件を満たす必要があります。 また、知っておくべき重要な情報があります。 詳しくは、[リダイレクトオファー - A4T に関する FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#section_FA9384C2AA9D41EDBCE263FFFD1D9B58) を参照してください。
 * **古いバージョンのライブラリ：** データをできる限り効率的に送信するために、昨年、JavaScript ライブラリ（[!DNL appMeasurement.js]、`at.js`、および `visitorAPI.js`）にいくつかの改善を加えました。 導入に必要な条件について詳しくは、[実装する前に](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#concept_046BC89C03044417A30B63CE34C22543)を参照してください。
@@ -101,3 +103,5 @@ ht-degree: 90%
 ## [!DNL Target] レポートの意味は何ですか？ {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 この変更が発生すると、[!DNL Adobe] が部分的な受信データを処理しないため、ライブテストの新規訪問者数と訪問回数が減少する場合があります。 他の [!DNL Analytics] の指標のコンバージョンおよびヒットは変更されません。
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

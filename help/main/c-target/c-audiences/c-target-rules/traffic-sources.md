@@ -1,8 +1,10 @@
 ---
 keywords: ターゲティング;トラフィックソース;ターゲットトラフィックソース;target 検索エンジン;検索エンジン;ランディングページ;target ランディングページ;参照ランディングページ
-description: Adobe [!DNL Target] で、サイトを参照する検索エンジンまたはランディングページに基づいて訪問者をターゲティングするオーディエンスを作成する方法について説明します。
+description: Adobe [!DNL Target]で、サイトを参照する検索エンジンまたはランディングページに基づいて訪問者をターゲティングするオーディエンスを作成する方法について説明します。
 title: 検索エンジンや参照サイトに基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 61902d29-36ea-4d9a-8650-f6f6690a545b
 TQID: https://experienceleague.adobe.com/rRGb2gG1f43Y3lapuZlQMdVYx7cc-fe1IMCjLS2km5I
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 267
+source-wordcount: '268'
 ht-degree: 51%
-
 ---
-
 # トラフィックソース
 
 サイトを参照する検索エンジンまたはランディングページに基づいて、訪問者をターゲットとするオーディエンスを[!DNL Adobe Target]に作成します。
@@ -30,7 +30,7 @@ ht-degree: 51%
 複数のトラフィックソースを組み合わせて複雑なターゲティングルールを作成できます。
 
 1. [!DNL Target] インターフェイスで、「**[!UICONTROL オーディエンス]**」 > 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
-1. &#x200B;
+1. 
    1. オーディエンスに名前を付け、オプションの説明を追加します。
 1. **[!UICONTROL トラフィックソース]**&#x200B;をオーディエンスビルダーペインにドラッグ&amp;ドロップします。
 
@@ -53,11 +53,13 @@ ht-degree: 51%
 
 特定の検索エンジン、または特定のランディングページからサイトに導かれたユーザーをターゲット設定できます。
 
-## トレーニングビデオ：オーディエンスの作成![概要バッジ &#x200B;](/help/main/assets/overview.png)
+## トレーニングビデオ：オーディエンスの作成![概要バッジ ](/help/main/assets/overview.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

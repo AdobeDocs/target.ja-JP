@@ -3,6 +3,8 @@ keywords: ターゲティング、ターゲットカテゴリ、ターゲティ�
 description: カテゴリー（ブラウザー、地域、ネットワーク、オペレーティングシステム、訪問者プロファイルなど）を使用してコンテンツをターゲティングする方法を説明します。
 title: オーディエンスのカテゴリーは何ですか？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 37d6435d-4139-47c5-a871-6595e089d052
 TQID: https://experienceleague.adobe.com/gdwPSImsbXfvaX2Z4bL9-hGyLwo0b0q-At0fokUfYN8
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -23,13 +25,13 @@ ht-degree: 49%
 
 [!DNL Adobe Target]を使用して、複数のカテゴリ属性のいずれかをターゲットにできます。 各属性のターゲティングルール（またはグループ）を作成するには、目的の属性をオーディエンスビルダーペインにドラッグ&amp;ドロップします。
 
-![&#x200B; オーディエンスの属性](/help/main/c-target/c-audiences/assets/attributes.png)
+![ オーディエンスの属性](/help/main/c-target/c-audiences/assets/attributes.png)
 
 特定のカテゴリが選択された場合、1 つ以上のターゲット条件を適用できます。 例えば、地域カテゴリ内では、ルールを「市区町村=San Francisco」のように定義できます。 複数の値を追加すると、OR 条件が作成されます。 訪問者がこれらの値のいずれかと一致するだけで、ターゲット条件が満たされます。 同じパラメーターで AND 条件を設定するには、カスタムエクスプレッションターゲットを作成します。
 
 ルールを作成した後に、「**[!UICONTROL 完了]**」をクリックします。 ルールのサマリーは、ターゲットとしているレベルのターゲティングリンクの隣に表示されます。
 
-より多くの条件を追加するか、他のカテゴリ内で条件を作成することで、ルールをさらに改良できます。 例えば、GoogleからサイトにアクセスするサンフランシスコのFirefox ユーザーのみをターゲットにすることができます。 [!UICONTROL 地域] カテゴリをサンフランシスコのユーザーをターゲットに、[!UICONTROL &#x200B; ブラウザー] カテゴリをFirefoxを使用するユーザーをターゲットに、また[!UICONTROL &#x200B; トラフィックソース &#x200B;] カテゴリを[!UICONTROL Google]のユーザーをターゲットに設定します。 カテゴリ間で作成されたルールは、AND演算子と組み合わされます。
+より多くの条件を追加するか、他のカテゴリ内で条件を作成することで、ルールをさらに改良できます。 例えば、GoogleからサイトにアクセスするサンフランシスコのFirefox ユーザーのみをターゲットにすることができます。 [!UICONTROL 地域] カテゴリをサンフランシスコのユーザーをターゲットに、[!UICONTROL  ブラウザー] カテゴリをFirefoxを使用するユーザーをターゲットに、また[!UICONTROL  トラフィックソース ] カテゴリを[!UICONTROL Google]のユーザーをターゲットに設定します。 カテゴリ間で作成されたルールは、AND演算子と組み合わされます。
 
 OR演算を含む複雑なターゲティングルールをカテゴリをまたいで作成するには、式ターゲットを作成します。
 
@@ -37,13 +39,15 @@ OR演算を含む複雑なターゲティングルールをカテゴリをまた
 
 [!UICONTROL オーディエンス]リストを検索するには、検索ボックスを使用します。 オーディエンス名の一部で検索したり、特定の文字列を引用符で囲んだりすることも可能です。
 
-[!UICONTROL &#x200B; オーディエンス &#x200B;] リストは、オーディエンス名または最終変更日で並べ替えることができます。 名前や日付で並べ替える場合は、列見出しをクリックし、昇順または降順でオーディエンスを表示するよう選択します。
+[!UICONTROL  オーディエンス ] リストは、オーディエンス名または最終変更日で並べ替えることができます。 名前や日付で並べ替える場合は、列見出しをクリックし、昇順または降順でオーディエンスを表示するよう選択します。
 
-## トレーニングビデオ：オーディエンスの作成![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
+## トレーニングビデオ：オーディエンスの作成![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-rules.md}}
