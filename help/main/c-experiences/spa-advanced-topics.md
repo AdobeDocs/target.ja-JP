@@ -108,7 +108,7 @@ adobe.target.getOffers({
 
 at.js 2.xは、`triggerView()`関数を通じてSPAのA4Tをサポートしています。ただし、Adobe AnalyticsとExperience Cloud Visitor ID サービスが実装されている場合に限ります。 次の図にフローを示し、表に各ステップを示します。
 
-![ ターゲットフロー](/help/main/c-experiences/assets/atjs-spa-flow.png)
+![&#x200B; ターゲットフロー](/help/main/c-experiences/assets/atjs-spa-flow.png)
 
 | 手順 | 説明 |
 | --- | --- |

@@ -56,7 +56,7 @@ ht-degree: 15%
 
 ![従来のライフサイクルと SPA のライフサイクルの比較](/help/main/c-experiences/assets/trad-vs-spa.png)
 
-SPA向けVECは、マーケターが継続的な開発に依存することなく、SPAでテストを作成し、コンテンツをパーソナライズすることを可能にします。 ReactやAngularなどの一般的なフレームワークで[A/B テスト ](/help/main/c-activities/t-test-ab/test-ab.md)および[ エクスペリエンスのターゲット設定](/help/main/c-activities/t-experience-target/experience-target.md) （XT）アクティビティを作成するために使用できます。
+SPA向けVECは、マーケターが継続的な開発に依存することなく、SPAでテストを作成し、コンテンツをパーソナライズすることを可能にします。 ReactやAngularなどの一般的なフレームワークで[A/B テスト &#x200B;](/help/main/c-activities/t-test-ab/test-ab.md)および[&#x200B; エクスペリエンスのターゲット設定](/help/main/c-activities/t-experience-target/experience-target.md) （XT）アクティビティを作成するために使用できます。
 
 ## ビューとシングルページアプリケーション {#spa-views}
 

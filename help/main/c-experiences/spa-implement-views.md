@@ -65,7 +65,7 @@ at.js 2.xは、[Adobe Experience Platform](https://experienceleague.adobe.com/do
 
 ## 各ビューでtriggerView （）を呼び出します {#trigger-view}
 
-A/BまたはXT テストを実行するSPAのビューを定義したら、各ビューに対してat.js 2.xの[triggerView （） ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-triggerview-atjs-2.html){target=_blank}関数を呼び出し、ビュー名をパラメーターとして渡します。 この呼び出しにより、マーケターはVEC内のそれらのビューのテストを設計および実行できます。
+A/BまたはXT テストを実行するSPAのビューを定義したら、各ビューに対してat.js 2.xの[triggerView （） &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-triggerview-atjs-2.html){target=_blank}関数を呼び出し、ビュー名をパラメーターとして渡します。 この呼び出しにより、マーケターはVEC内のそれらのビューのテストを設計および実行できます。
 
 `triggerView()`がビューに対して呼び出されない場合、VECはそのビューを検出しないため、マーケターはA/BまたはXT テストでビューを使用できません。
 
@@ -99,7 +99,7 @@ A/BまたはXT テストを実行するSPAのビューを定義したら、各�
 
 ホームサイト全体でA/B テストを実行するには、ビューに「ホーム」という名前を付け、URLから抽出します。
 
-React](/help/main/c-experiences/assets/react1.png)の![ ホームサイト
+React![&#128279;](/help/main/c-experiences/assets/react1.png)の ホームサイト
 
 ```javascript
 function targetView() {
@@ -132,7 +132,7 @@ history.listen(targetView);
 
 例えば、訪問者が&#x200B;**[!UICONTROL さらに読み込む]**&#x200B;をクリックした後に価格ラベルの色を赤に変更するなど、製品サイトの2行目をパーソナライズするには、そのボタンをクリックするとビューがトリガーされます。
 
-React](/help/main/c-experiences/assets/react4.png)の![製品サイト
+React![&#128279;](/help/main/c-experiences/assets/react4.png)の製品サイト
 
 ```javascript
 function targetView(viewName) {
@@ -163,7 +163,7 @@ class Products extends Component {
 
 選択した配信の環境設定に応じてコンテンツをパーソナライズするには、**[!UICONTROL 通常の配信]**&#x200B;が選択されている場合は「通常の配信」、**[!UICONTROL Express配信]**&#x200B;が選択されている場合は「Express配信」の環境設定ごとにビューが作成されます。
 
-React](/help/main/c-experiences/assets/react6.png)の![ チェックアウト
+React![&#128279;](/help/main/c-experiences/assets/react6.png)の チェックアウト
 
 ```javascript
 function targetView(viewName) {

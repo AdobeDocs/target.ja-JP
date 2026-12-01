@@ -54,7 +54,7 @@ RTCDPについて詳しくは、[Real-Time Customer Data Platformの概要](http
 
 >[!NOTE]
 >
->このページでは、[!DNL Target]/RTCDPの統合に焦点を当てています。 2026年8月現在、Experience Platform宛先カタログの基になる&#x200B;**[!UICONTROL Adobe Target]**&#x200B;の宛先は、Real-Time CDPを持たない[!DNL Adobe Journey Optimizer]の組織でも利用できます。 各エンタイトルメント タイプで使用できる機能について詳しくは、[ エンタイトルメント ](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}を参照してください。
+>このページでは、[!DNL Target]/RTCDPの統合に焦点を当てています。 2026年8月現在、Experience Platform宛先カタログの基になる&#x200B;**[!UICONTROL Adobe Target]**&#x200B;の宛先は、Real-Time CDPを持たない[!DNL Adobe Journey Optimizer]の組織でも利用できます。 各エンタイトルメント タイプで使用できる機能について詳しくは、[&#x200B; エンタイトルメント &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}を参照してください。
 
 主な機能は以下のとおりです。
 
@@ -90,7 +90,7 @@ RTCDPについて詳しくは、[Real-Time Customer Data Platformの概要](http
 
 ## [!DNL Adobe Experience Platform] のオーディエンスの使用 {#aep}
 
-[!DNL Adobe Experience Platform]で作成された[ オーディエンス ](/help/main/c-target/c-audiences/audiences.md)を使用すると、よりインパクトのあるパーソナライゼーションにつながる、より豊富な顧客データが得られます。
+[!DNL Adobe Experience Platform]で作成された[&#x200B; オーディエンス &#x200B;](/help/main/c-target/c-audiences/audiences.md)を使用すると、よりインパクトのあるパーソナライゼーションにつながる、より豊富な顧客データが得られます。
 
 [!DNL Target] を [!DNL Real-Time Customer Data Platform] に接続することで、顧客は web パーソナライゼーションを強化できます。 この統合により、以前は[!DNL Target]がアクセスできなかった可能性のある新しいセグメントが開かれ、顧客のweb訪問の最初のページでリアルタイムのミリ秒単位のパーソナライゼーションが可能になります。 [!DNL Adobe Experience Platform]で作成されたオーディエンスとプロファイル属性を使用すると、利用可能なデータポイントが拡張され、より詳細なパーソナライゼーションが可能になります。
 
@@ -135,7 +135,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 * [Adobe Target 接続](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=ja){target=_blank}
 * [属性のマップ](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=ja#map-attributes){target=_blank}
 * [エッジのパーソナライゼーション宛先に対するオーディエンスのアクティブ化](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=ja){target=_blank}
-* [ [!DNL Adobe Target] およびカスタム Personalizationの宛先を通じた同一ページおよび次ページのパーソナライゼーション](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=ja#same-next-page-personalization){target=_blank}
+* [&#x200B; [!DNL Adobe Target] およびカスタム Personalizationの宛先を通じた同一ページおよび次ページのパーソナライゼーション](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=ja#same-next-page-personalization){target=_blank}
 
 ## ビデオおよびブログ投稿 {#videos-blogs}
 
@@ -145,7 +145,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Real-Time Customer Data Platform]と[!DNL Adobe Target]の次のヒットをパーソナライズする方法を説明します。 [!DNL Real-Time CDP]の[!DNL Adobe Target]宛先では、[!DNL Adobe Target]の[!DNL Experience Platform] セグメントを、ガバナンスとプライバシーをサポートした同ページのパーソナライゼーションと次ページのパーソナライゼーションに使用できます。
 
-詳しくは、[Real-Time CDPとAdobe Targetを使用した次のヒットのパーソナライゼーション ](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=ja){target=_blank}を参照してください。
+詳しくは、[Real-Time CDPとAdobe Targetを使用した次のヒットのパーソナライゼーション &#x200B;](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=ja){target=_blank}を参照してください。
 
 >[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
 
