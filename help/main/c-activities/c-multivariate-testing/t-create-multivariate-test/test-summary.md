@@ -1,7 +1,7 @@
 ---
 keywords: 概要
-description: '[!UICONTROL 多変量テスト ] （MVT）アクティビティの概要を表示すると、[!DNL Adobe Target]でのアクティビティの概要が視覚的に表示されます。'
-title: '[!UICONTROL 多変量テスト ] （MVT）アクティビティの概要を表示するにはどうすればよいですか？'
+description: '[!UICONTROL 多変量テスト &#x200B;] （MVT）アクティビティの概要を表示すると、[!DNL Adobe Target]でのアクティビティの概要が視覚的に表示されます。'
+title: '[!UICONTROL 多変量テスト &#x200B;] （MVT）アクティビティの概要を表示するにはどうすればよいですか？'
 feature: Multivariate Tests
 role: User
 level: Intermediate
@@ -23,7 +23,7 @@ workflow-type: tm+mt
 source-wordcount: '162'
 ht-degree: 9%
 ---
-# テストの概要（[!UICONTROL 多変量テスト ]） {#mvt-test-summary}
+# テストの概要（[!UICONTROL 多変量テスト &#x200B;]） {#mvt-test-summary}
 
 >[!BEGINSHADEBOX]
 

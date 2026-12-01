@@ -29,7 +29,7 @@ ht-degree: 19%
 
 [!DNL Adobe Experience Cloud audiences]では、[!DNL Experience Cloud]個のアプリケーションがweb サイト訪問者に関する情報を通信および共有できるので、各アプリケーションで同じデータを使用できます。
 
-*Experience Cloud インターフェイスと管理ガイド*&#x200B;で、[Experience Cloud オーディエンス ](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ja) （オーディエンスライブラリ）について説明します。
+*Experience Cloud インターフェイスと管理ガイド*&#x200B;で、[Experience Cloud オーディエンス &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ja) （オーディエンスライブラリ）について説明します。
 
 ## ビデオ：[!DNL Target]と[!DNL Experience Cloud Audiences]の統合（10:48）
 
