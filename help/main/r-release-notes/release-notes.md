@@ -29,23 +29,23 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 32d9f9b0ebb37f558bce5ea327eba5c7388cfd20
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '689'
+source-wordcount: '673'
 ht-degree: 24%
 ---
 # [!DNL Target] リリースノート（最新）
 
 [!DNL Adobe Target]の最新の機能、機能強化、および修正について説明します。 このリリースノートでは、[!DNL Target] API、SDK、[!DNL Adobe Experience Platform Web SDK]、at.js、および該当する場合はその他のプラットフォームコンポーネントのアップデートについても説明します。
 
-[!BADGE 新規]{type=Positive}は、新しい機能または機能強化を示します。 TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されます。
+TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されます。
 
 ## [!DNL Target Standard/Premium] 26.11.1 （2026年11月12日）
 
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>同僚のエントリポイントがアクティビティリストに追加されました</strong><br/></th>
+<th><strong>アクティビティ リストに追加された同僚のエントリポイント</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -65,7 +65,7 @@ ht-degree: 24%
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Safari サポートがAdobe Target</strong><br/>に追加されました</th>
+<th><strong>Adobe TargetにSafari サポートが追加されました</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -80,7 +80,7 @@ ht-degree: 24%
 </tbody>
 </table>
 
-| 面グラフ | フィルタリングされたレポートの見出しとして、変数名でなく、「 | 問題 |
+| 面グラフ | 変更 | 問題 |
 |---|---|---|
 | [!UICONTROL アクティビティ] | **アクティビティの概要に表示される目標設定が正しくありません**<br> アクティビティの&#x200B;**[!UICONTROL 概要]** ページに表示される目標設定が正しくない問題を修正しました。 例えば、`https://`がページ URLに追加され、実際の目標設定が正しいにもかかわらず、**[!UICONTROL URL contains]**&#x200B;条件が表示されませんでした。 | TGT-56326 |
 | [!UICONTROL レコメンデーション] | **ライブアクティビティでプロモーションが更新された後に表示されるレコメンデーションのバックアップ**<br> ライブ [!DNL Recommendations] アクティビティでプロモーションを編集すると、定義に何も変更がないにもかかわらず、[!DNL Target]が新しいプロモーションとレコメンデーションユニットを作成する問題を修正しました。 | TGT-56369 |
@@ -88,9 +88,9 @@ ht-degree: 24%
 
 ## [!DNL Target Standard/Premium] 26.10.1 （2026年10月13日（PT））
 
-| 面グラフ | フィルタリングされたレポートの見出しとして、変数名でなく、「 | 問題 |
+| 面グラフ | 変更 | 問題 |
 |---|---|---|
-| [!UICONTROL &#x200B; ターゲットの分析] | **A4T レポートが「エラーが発生しました」というエラーで失敗する**<br>&#x200B;新しく追加されたレポートスイートを使用する[!DNL A4T]のアクティビティで、結果ではなく[!DNL Target] レポートに「エラーが発生しました」というエラーが表示される問題を修正しました。 Analytics **で**&#x200B;表示をクリックすると、[!DNL Analytics for Target]分類情報が欠落している「互換性のないレポートスイート」メッセージも表示されました。 | TGT-56389 |
+| [!UICONTROL  ターゲットの分析] | **A4T レポートが「エラーが発生しました」というエラーで失敗する**<br>&#x200B;新しく追加されたレポートスイートを使用する[!DNL A4T]のアクティビティで、結果ではなく[!DNL Target] レポートに「エラーが発生しました」というエラーが表示される問題を修正しました。 Analytics ]**で**[!UICONTROL &#x200B;表示をクリックすると、[!DNL Analytics for Target]分類情報が欠落している「互換性のないレポートスイート」メッセージも表示されました。 | TGT-56389 |
 | [!UICONTROL Visual Experience Composer] （VEC） | **Mboxを介して配信された[!DNL Experience Fragments]のオファー名の代わりにRaw HTMLが表示される**<br> Mboxを介して[!DNL Experience Fragment]が配信された場合に、**[!UICONTROL 変更]** パネルがオファー名の代わりにRaw HTML/コードを表示する問題を修正しました。 | TGT-56241 |
 
 ## 知っておく必要がある時間的制約のある更新 {#time-sensitive}
@@ -110,8 +110,8 @@ ht-degree: 24%
 | [リリースノート：Adobe Target Platform Experience Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=ja) | Platform Web SDK の各バージョンの変更点に関する詳細です。 |
 | [at.js のバージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank} | [!DNL Adobe Target] at. js JavaScript ライブラリの各バージョンの変更点についての詳細です。 |
 | [ドキュメントの変更点](/help/main/r-release-notes/doc-change.md) | このリリースノートに含まれていない、このガイドのアップデートに関する詳細情報。 |
-| 以前のリリースの[&#x200B; リリースノート &#x200B;](/help/main/r-release-notes/release-notes-for-previous-releases.md) | Target StandardおよびTarget Premiumの以前のリリースの新機能と機能強化について説明します。 |
-| [Adobe Experience Cloud リリースノート &#x200B;](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja){target=_blank} | Adobe Experience Cloud ソリューションの最新のリリースノート。 |
+| 以前のリリースの[ リリースノート ](/help/main/r-release-notes/release-notes-for-previous-releases.md) | Target StandardおよびTarget Premiumの以前のリリースの新機能と機能強化について説明します。 |
+| [Adobe Experience Cloud リリースノート ](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja){target=_blank} | Adobe Experience Cloud ソリューションの最新のリリースノート。 |
 
 ## プレリリース情報 {#section_5D588F0415A2435B851A4D0113ACA3A0}
 
@@ -119,5 +119,5 @@ ht-degree: 24%
 
 | リソース | 詳細 |
 |---|---|
-| [Adobe 優先製品のアップデート](https://www.adobe.com/jp/subscription/priority-product-update.html){target=_blank} | [!DNL Target] およびその他の [!DNL Adobe Experience Cloud] ソリューションに対する今後の製品の機能強化に関する事前通知を受信します。 |
+| [Adobe 優先製品のアップデート](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | [!DNL Target] およびその他の [!DNL Adobe Experience Cloud] ソリューションに対する今後の製品の機能強化に関する事前通知を受信します。 |
 | [Target リリースノート - プレリリース](/help/main/r-release-notes/target-release-notes.md){target=_blank} | プレリリース情報を含む、今月の[!DNL Target] リリースに関する情報。 |
