@@ -36,7 +36,7 @@ webおよびコードベースのチャネルで最大の効果を得るため�
 
 次のユースケースを実行するには、以下が必要です。
 
-* [Adobe Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/get-started/get-started){target=_blank}。
+* [Adobe Journey Optimizer](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/get-started/get-started){target=_blank}。
 * これらの使用例には、[!DNL Adobe Target] ライセンスは必要ありません。 これらのユースケースでは、[!DNL Journey Optimizer]を使用して[!DNL Target]で使い慣れたタスクを実行する方法を示しており、[!DNL Journey Optimizer]でも同じ結果を確認して達成することができます。
 
 ## ユースケース
