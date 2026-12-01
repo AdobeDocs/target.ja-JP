@@ -4,6 +4,7 @@ description: Adobe [!DNL Target]をサイトに実装する方法について説
 title: サイトに[!DNL Target]を実装するにはどうすればよいですか？
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 7cbe95cf-82f7-490f-a3f1-cc882ca489a6
 TQID: 'https://experienceleague.adobe.com/2QbhX9ZAYmeC6szEtqe18-q6bKIkWGwJBsuj2xExn8A'
 product_v2:
@@ -27,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '186'
 ht-degree: 40%
@@ -44,4 +45,4 @@ ht-degree: 40%
 
 1. [!UICONTROL 実装] ページにアクセスするには、**[!UICONTROL 管理]** > **[!UICONTROL 実装]**&#x200B;をクリックします。
 
-1. このページの設定に適用できる情報については、[&#x200B; タグマネージャーなしでTargetを実装する](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=ja){target=_blank}を参照してください。
+1. このページの設定に適用できる情報については、[ タグマネージャーなしでTargetを実装する](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=ja){target=_blank}を参照してください。

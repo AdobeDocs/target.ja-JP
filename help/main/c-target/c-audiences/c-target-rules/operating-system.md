@@ -3,6 +3,8 @@ keywords: ターゲティング、targetオペレーティングシステム、�
 description: 特定のオペレーティングシステム（Linux、Macintosh、Windows）を使用する訪問者をターゲットにする方法について説明します。
 title: オペレーティングシステムに基づいて訪問者をターゲティングできますか？
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 0d6b6b1c-5c00-49f5-ae2b-c70eb3f713fc
 TQID: https://experienceleague.adobe.com/gK1ZHjMBuGVhQdx5QMlvCGpRcl-8BYbibGLcw2UWBmw
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 138
+source-wordcount: '138'
 ht-degree: 41%
-
 ---
-
 # オペレーティングシステム
 
 特定のオペレーティングシステムを使用する[!DNL Adobe Target]を使用する訪問者をターゲットにできます。
@@ -48,4 +48,4 @@ ht-degree: 41%
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

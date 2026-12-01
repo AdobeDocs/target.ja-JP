@@ -3,6 +3,8 @@ keywords: Faq，よくある質問，Analytics For Target，セグメント，A4
 description: Analytics for [!DNL Target] （A4T）を使用する際の指標、オーディエンス、レポートの共有に関するFAQを検索します。 A4Tを使用すると、Analytics レポートをAdobe [!DNL Target]のアクティビティに使用できます。
 title: A4Tで指標、オーディエンス、レポートを共有するFAQはどこにありますか？
 feature: Analytics for Target (A4T)
+role: User, Admin
+level: Intermediate
 exl-id: 59084e19-dfac-4796-a0b4-1da27ca9d43a
 TQID: 'https://experienceleague.adobe.com/eCcPdeeOZ2h9wDrkT-wZxN2meh5dD0QW9rNsQU1ytLA'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '250'
 ht-degree: 65%
@@ -36,7 +38,7 @@ ht-degree: 65%
 +++回答
 異なるユーザーグループ用にテストのビューを作成して、テスト結果を簡単に考察できるようにしたいと思うことはよくあります。 Analytics では、レポートの現在のビュー（指標、データ範囲、セグメントなどのデータ）を保存するブックマークを作成できます。
 
-詳しくは、[&#x200B; ブックマークマネージャー](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=ja)を参照してください。
+詳しくは、[ ブックマークマネージャー](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html)を参照してください。
 
 +++
 
@@ -45,6 +47,6 @@ ht-degree: 65%
 +++回答
 特別な指標およびセグメントをテストに使用している場合、最適化チームのためのユーザーグループを作成することを検討します。 これらの指標およびセグメントを個別のメンバーではなくグループと共有して、全員がセグメントおよび指標にアクセスできるようにします。 管理者だけがグループと共有できます。
 
-[&#x200B; セグメントの共有](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=ja)および[計算指標の共有](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=ja)を参照してください。
+[ セグメントの共有](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html)および[計算指標の共有](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html)を参照してください。
 
 +++

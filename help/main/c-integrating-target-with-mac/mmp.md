@@ -3,6 +3,8 @@ keywords: Experience Cloud オーディエンス;オーディエンス
 description: Adobe Experience Cloud Audiencesを利用して、Adobe Experience Cloudのアプリケーションがweb サイトの訪問者に関する情報を他のAdobeアプリケーションと通信し、共有する方法をご確認ください。
 title: TargetでAdobe Experience Cloud Audiencesを使用するにはどうすればよいですか？
 feature: Integrations
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 4502e77d-1310-41f3-8d14-ba69692df1af
 TQID: https://experienceleague.adobe.com/p56TdIW44Ben1VdjbBBJptKai9pHhPx4ptc8IzmbtiE
 product_v2:
@@ -18,20 +20,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 119
+source-wordcount: '120'
 ht-degree: 19%
-
 ---
-
 # Experience Cloud Audiences
 
 [!DNL Adobe Experience Cloud audiences]では、[!DNL Experience Cloud]個のアプリケーションがweb サイト訪問者に関する情報を通信および共有できるので、各アプリケーションで同じデータを使用できます。
 
-*Experience Cloud インターフェイスと管理ガイド*&#x200B;で、[Experience Cloud オーディエンス &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ja) （オーディエンスライブラリ）について説明します。
+*Experience Cloud インターフェイスと管理ガイド*&#x200B;で、[Experience Cloud オーディエンス ](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ja) （オーディエンスライブラリ）について説明します。
 
-## ビデオ：[!DNL Target]と[!DNL Experience Cloud Audiences] （10:48）の統合
+## ビデオ：[!DNL Target]と[!DNL Experience Cloud Audiences]の統合（10:48）
 
 このビデオでは、次の方法を学びます。
 

@@ -4,6 +4,8 @@ description: Adobe [!DNL Target]の推奨事項のエンティティについて
 title: エンティティの使用方法
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: ffe23eea-b914-4c86-ad54-c63c1cc1c0d7
 TQID: 'https://experienceleague.adobe.com/zfISb59XJ5qrD1-FA0syglPPswIL8cA0N0pBpY4tgIE'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 5ed511322cc9f04c349471f8ad84a17526d4925f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '288'
 ht-degree: 7%
@@ -39,8 +41,8 @@ ht-degree: 7%
 
 エンティティに関する情報は、次のような方法で[!DNL Recommendations]に渡すことができます。
 
-* ページから[&#x200B; エンティティ属性](/help/main/c-recommendations/c-products/entity-attributes.md)が送信され、mboxまたは`targetPageParams`を使用しています。
-* CSV ファイル、[!DNL Google Product Search] フィード形式、[!DNL Adobe Analytics]製品分類を使用できる[&#x200B; フィード &#x200B;](/help/main/c-recommendations/c-products/feeds.md)を使用します。
+* ページから[ エンティティ属性](/help/main/c-recommendations/c-products/entity-attributes.md)が送信され、mboxまたは`targetPageParams`を使用しています。
+* CSV ファイル、[!DNL Google Product Search] フィード形式、[!DNL Adobe Analytics]製品分類を使用できる[ フィード ](/help/main/c-recommendations/c-products/feeds.md)を使用します。
 * すべて実現できます。
 
 [!DNL Target]がフィードとmboxの両方からアイテムのデータを収集する場合、最新のデータが使用されます。
@@ -51,8 +53,8 @@ ht-degree: 7%
 
 以下のページを使用して、エンティティを操作します。
 
-* [&#x200B; エンティティ属性](/help/main/c-recommendations/c-products/entity-attributes.md)および[&#x200B; カスタムエンティティ属性](/help/main/c-recommendations/c-products/custom-entity-attributes.md): [!DNL Recommendations]に渡す製品またはコンテンツ情報を定義します。
-* [&#x200B; フィード &#x200B;](/help/main/c-recommendations/c-products/feeds.md): エンティティまたはコンテンツの情報をレコメンデーションに取り込みます。
-* [&#x200B; カタログ検索](/help/main/c-recommendations/c-products/catalog-search.md): カタログ内のアイテムを検索します。
-* [&#x200B; コレクション &#x200B;](/help/main/c-recommendations/c-products/collections.md): コレクションを設定します。 [!DNL Recommendations] アクティビティの作成時に、各エクスペリエンスのコレクションが選択されます。
+* [ エンティティ属性](/help/main/c-recommendations/c-products/entity-attributes.md)および[ カスタムエンティティ属性](/help/main/c-recommendations/c-products/custom-entity-attributes.md): [!DNL Recommendations]に渡す製品またはコンテンツ情報を定義します。
+* [ フィード ](/help/main/c-recommendations/c-products/feeds.md): エンティティまたはコンテンツの情報をレコメンデーションに取り込みます。
+* [ カタログ検索](/help/main/c-recommendations/c-products/catalog-search.md): カタログ内のアイテムを検索します。
+* [ コレクション ](/help/main/c-recommendations/c-products/collections.md): コレクションを設定します。 [!DNL Recommendations] アクティビティの作成時に、各エクスペリエンスのコレクションが選択されます。
 * [除外](/help/main/c-recommendations/c-products/exclusions.md)：特定の項目がレコメンデーションに表示されないようにします。 除外は、アカウント内のすべてのアクティビティに適用されます。

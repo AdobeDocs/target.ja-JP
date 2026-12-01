@@ -5,6 +5,7 @@ title: Recommendationsの設定を行うには、どうすればよいですか�
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 5dbae0d9-897f-4e0a-b013-0e9ad6654150
 TQID: 'https://experienceleague.adobe.com/cv-jSXG4lc-kTUwbPj-EWgDa-PLNtdAHMWJDgzbGhYk'
 product_v2:
@@ -25,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '133'
 ht-degree: 14%
@@ -48,4 +49,4 @@ ht-degree: 14%
 * サムネールのベース URLを指定
 * カスタム属性キーの設定
 
-詳しくは、**[!DNL Adobe Target]開発者ガイド**&#x200B;の「[推奨事項の計画と実装](https://experienceleague.adobe.com/ja/docs/target-dev/developer/recommendations){target=_blank}」を参照してください。
+詳しくは、**[!DNL Adobe Target]開発者ガイド**&#x200B;の「[推奨事項の計画と実装](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}」を参照してください。

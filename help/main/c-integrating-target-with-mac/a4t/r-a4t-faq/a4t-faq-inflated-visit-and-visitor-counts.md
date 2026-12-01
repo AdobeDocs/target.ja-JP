@@ -3,6 +3,8 @@ keywords: FAQ;よくある質問;analytics for target;A4T;水増し;訪問;訪�
 description: Analyticsを[!DNL Target] （A4T）に使用する際に、訪問者の訪問数と訪問者数の増加に関する質問に対する回答を検索します。 「部分的なデータ」を最小化する方法について説明します。
 title: A4Tを使用したインフレート訪問と訪問者数に関するFAQはどこで見つけることができますか？
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: e936b1f6-dc72-4ab2-9bb5-169d1710edbe
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '211'
 ht-degree: 69%
