@@ -112,7 +112,7 @@ A4Tの場合、[Welchのt-test](https://en.wikipedia.org/wiki/Welch%27s_t-test){
 
 1. **[!UICONTROL ツール]**／**[!UICONTROL Data Warehouse]** をクリックします。
 
-1. 「**[!UICONTROL Data Warehouse リクエスト]**」タブで、各フィールドに記入します。 各フィールドについて詳しくは、[Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html) の「Data Warehouse の説明」を参照してください。
+1. 「**[!UICONTROL Data Warehouse リクエスト]**」タブで、各フィールドに記入します。 各フィールドについて詳しくは、[Data Warehouse](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse.html?lang=ja) の「Data Warehouse の説明」を参照してください。
 
    +++ Data Warehouse リクエストフィールド
 
@@ -151,7 +151,7 @@ A4Tの場合、[Welchのt-test](https://en.wikipedia.org/wiki/Welch%27s_t-test){
 
 [!DNL Data Warehouse] について詳しくは、[!DNL Analytics] のヘルプドキュメントの以下のリンクを参照してください。
 
-* [Data Warehouse リクエストの作成](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html)
-* [Data Warehouseのベストプラクティス](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse-bp.html)
+* [Data Warehouse リクエストの作成](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/t-dw-create-request.html?lang=ja)
+* [Data Warehouseのベストプラクティス](https://experienceleague.adobe.com/docs/analytics/export/data-warehouse/data-warehouse-bp.html?lang=ja)
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-reporting.md}}

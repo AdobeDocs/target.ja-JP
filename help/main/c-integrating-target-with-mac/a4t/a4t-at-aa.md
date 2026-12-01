@@ -57,7 +57,7 @@ ht-degree: 4%
 
 ## 始める前に {#before-you-begin}
 
-A/B テストおよびエクスペリエンスのターゲット設定アクティビティ [&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)で使用するには、A4Tを実装する必要があります。 `analyticsLogging = client_side`を使用する場合、`sessionId`値も[!DNL Analytics]に渡す必要があります。 詳しくは、*Adobe Target開発者ガイド*&#x200B;の「[Analytics for Target （A4T） レポート &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}」を参照してください。
+A/B テストおよびエクスペリエンスのターゲット設定アクティビティ [&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)で使用するには、A4Tを実装する必要があります。 `analyticsLogging = client_side`を使用する場合、`sessionId`値も[!DNL Analytics]に渡す必要があります。 詳しくは、*Adobe Target開発者ガイド*&#x200B;の「[Analytics for Target （A4T） レポート &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=ja){target=_blank}」を参照してください。
 
 ## アクティビティの設定 {#set-up-activity}
 
@@ -189,7 +189,7 @@ A/B テストおよびエクスペリエンスのターゲット設定アクテ�
 
 [!DNL Analytics]が[!UICONTROL 自動ターゲット &#x200B;] アクティビティのデータソースである場合、セッションは6時間が経過した後に終了します。 6時間後に発生したコンバージョンはカウントされません。
 
-詳しくは、*分析ツールガイド*&#x200B;の「[&#x200B; アトリビューションモデルとルックバックウィンドウ &#x200B;](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html)」を参照してください。
+詳しくは、*分析ツールガイド*&#x200B;の「[&#x200B; アトリビューションモデルとルックバックウィンドウ &#x200B;](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=ja)」を参照してください。
 
 +++
 

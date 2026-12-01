@@ -64,7 +64,7 @@ ht-degree: 8%
 
 1. アクティビティが作成されたページから、[!DNL Adobe Experience Platform Debugger]を開きます。
 
-   デバッガーがインストールされていない場合は、[Adobe Experience Platform Debuggerの概要](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html)を参照してください。
+   デバッガーがインストールされていない場合は、[Adobe Experience Platform Debuggerの概要](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=ja)を参照してください。
 
 1. 左側のナビゲーションメニューで「**[!UICONTROL Analytics]**」をクリックします。 [!DNL Analytics] トラッキングサーバーは、デバッガーの&#x200B;**[!UICONTROL ホスト名]** セクションにあります。
 

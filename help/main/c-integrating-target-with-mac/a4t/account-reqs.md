@@ -56,7 +56,7 @@ ht-degree: 10%
 
 [!DNL Analytics]と[!DNL Target]のユーザーアカウントは、Adobe IDにリンクする必要があります。
 
-詳しくは、[組織とアカウントリンク &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=en)を参照してください。
+詳しくは、[組織とアカウントリンク &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=ja)を参照してください。
 
 ### Experience Cloud グループのメンバーシップを設定します。
 

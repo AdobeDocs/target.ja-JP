@@ -45,7 +45,7 @@ ht-degree: 2%
 
 [!DNL Adobe Journey Optimizer]で作成されたオファー決定は、**[!UICONTROL Visual Experience Composer]** （VEC）または&#x200B;**[!UICONTROL Form-Based Composer]**&#x200B;のいずれかを使用して[!DNL Target]のインバウンドチャネルで訪問者にパーソナライズされたオファーをテストして配信するために、[!DNL Target]のアクティビティ（**[!UICONTROL A/B テスト]**&#x200B;または&#x200B;**[!UICONTROL Experience Targeting]**）に追加できます。
 
-[!DNL Adobe Journey Optimizer]とオファーの決定について詳しくは、[Journey Optimizerの使用を開始](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html)および[意思決定管理について](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html)を参照してください。
+[!DNL Adobe Journey Optimizer]とオファーの決定について詳しくは、[Journey Optimizerの使用を開始](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html?lang=ja)および[意思決定管理について](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=ja)を参照してください。
 
 ## 要件 {#requirements}
 
@@ -98,7 +98,7 @@ ht-degree: 2%
 
 1. VECの右側にある&#x200B;**[!UICONTROL オファー決定を追加]** パネルで、目的のサンドボックスを選択し、**[!UICONTROL オファー決定を選択]**&#x200B;をクリックします。
 
-   [!DNL Adobe Experience Platform]の[&#x200B; サンドボックス &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank}は、インスタンスを仮想環境に分割します。 例えば、実稼動環境とステージング環境が存在する場合があります。 [!DNL Adobe Journey Optimizer]の[&#x200B; プレースメント &#x200B;](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank}は、適切なオファーコンテンツを適切な場所に表示するのに役立ちます。
+   [!DNL Adobe Experience Platform]の[&#x200B; サンドボックス &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html?lang=ja){target=_blank}は、インスタンスを仮想環境に分割します。 例えば、実稼動環境とステージング環境が存在する場合があります。 [!DNL Adobe Journey Optimizer]の[&#x200B; プレースメント &#x200B;](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html?lang=ja){target=_blank}は、適切なオファーコンテンツを適切な場所に表示するのに役立ちます。
 
    オファー決定を追加ダイアログボックスの![&#x200B; サンドボックスと配置ドロップダウンリスト &#x200B;](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 

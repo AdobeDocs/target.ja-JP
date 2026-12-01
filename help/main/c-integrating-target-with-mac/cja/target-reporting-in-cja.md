@@ -70,10 +70,10 @@ ht-degree: 12%
 |---|---|
 | Access | ユーザーと会社の両方が[!DNL Customer Journey Analytics]および[!DNL Target]へのアクセス権を持っている必要があります。 いずれかのソリューションへのアクセス権を取得するには、組織の管理者またはアカウント担当者にお問い合わせください。 |
 | [!DNL Target] の役割 | [!DNL Customer Journey Analytics]件のレポートで[!DNL Target]件のアクティビティを作成するには、[!DNL Target]の&#x200B;**[!UICONTROL 承認者]**&#x200B;または&#x200B;**[!UICONTROL 編集者]**&#x200B;の役割が必要です。 [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905) アカウントについては、[役割と権限の指定](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)を参照してください。 [Target Premium](/help/main/c-intro/intro.md#premium) アカウントの場合は、[役割と権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions)を参照してください。 |
-| [!DNL Adobe Experience Platform] の役割 | [!DNL Customer Journey Analytics]をレポートソースとして使用して[!DNL Target] アクティビティを設定するには、ユーザーが[!DNL Adobe Experience Platform]の役割の一部である必要があります。 詳細については、[で役割を追加 [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank}を参照してください |
-| 実装 | 推奨される実装方法は、[[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/experience-platform){target=_blank}および[!DNL Target]を[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}を通じて実装することです。 |
+| [!DNL Adobe Experience Platform] の役割 | [!DNL Customer Journey Analytics]をレポートソースとして使用して[!DNL Target] アクティビティを設定するには、ユーザーが[!DNL Adobe Experience Platform]の役割の一部である必要があります。 詳細については、[で役割を追加 [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/ja/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank}を参照してください |
+| 実装 | 推奨される実装方法は、[[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/ja/docs/experience-platform){target=_blank}および[!DNL Target]を[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/ja/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}を通じて実装することです。 |
 
-[!DNL Adobe Experience Platform Web SDK]が現在実装されていない場合は、[[!DNL Adobe Analytics]  ソース接続](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics)を作成して、データを[!DNL Adobe Experience Platform]に取り込むことができます。 この方法では、[!DNL Customer Journey Analytics]で使用される[!DNL Adobe Experience Platform] サンドボックスと一緒に[!DNL Analytics] レポートスイートを選択する必要があります。
+[!DNL Adobe Experience Platform Web SDK]が現在実装されていない場合は、[[!DNL Adobe Analytics]  ソース接続](https://experienceleague.adobe.com/ja/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics)を作成して、データを[!DNL Adobe Experience Platform]に取り込むことができます。 この方法では、[!DNL Customer Journey Analytics]で使用される[!DNL Adobe Experience Platform] サンドボックスと一緒に[!DNL Analytics] レポートスイートを選択する必要があります。
 
 レポート設定ダイアログボックスの![&#x200B; サンドボックスオプション &#x200B;](/help/main/c-integrating-target-with-mac/cja/assets/aep-sandbox.png)
 
@@ -83,7 +83,7 @@ ht-degree: 12%
 
 ## サポートされているアクティビティのタイプ {#supported-activities}
 
-[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}または[at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/overview){target=_blank} JavaScript ライブラリを使用する場合、次のアクティビティタイプがサポートされます。
+[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/ja/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}または[at.js](https://experienceleague.adobe.com/ja/docs/target-dev/developer/client-side/at-js-implementation/overview){target=_blank} JavaScript ライブラリを使用する場合、次のアクティビティタイプがサポートされます。
 
 | アクティビティのタイプ | 対応? | データビューはサポートされていますか？ |
 |--- |--- |--- |
@@ -105,7 +105,7 @@ ht-degree: 12%
 * どちらか 1 つのレポートソースを選びます。 1つのアクティビティのデータを複数のレポートソースに収集することはできません。
 * [!DNL Customer Journey Analytics]がレポートソースとして設定されている場合、レポート用のサンドボックスを求めるプロンプトが表示されます。 手動トラフィック分割または&#x200B;**[!UICONTROL 自動配分]**&#x200B;を使用するA/B アクティビティの場合、データビューと[!DNL Customer Journey Analytics]指標も[!DNL Target]で選択できます。 これらの選択オプションは、**[!UICONTROL エクスペリエンスのターゲット設定]**、**[!UICONTROL 多変量テスト]**&#x200B;または&#x200B;**[!UICONTROL 推奨事項]**&#x200B;のアクティビティでは使用できません。 設定中は、ユーザーがアクセスできるサンドボックスとデータビューのみが表示されます。
 * 既存の[!DNL Target] アクティビティは引き続き[!DNL Target] データ収集を使用し、この統合を有効にしても影響を受けません。
-* タイミングに関するご質問は、[待ち時間に関する考慮事項](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-overview/cja-faq#latency){target=_blank}を参照してください。
+* タイミングに関するご質問は、[待ち時間に関する考慮事項](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-overview/cja-faq#latency){target=_blank}を参照してください。
 
 ## [!DNL Customer Journey Analytics] をレポートソースとして使用するアクティビティの作成 {#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source}
 
@@ -131,7 +131,7 @@ ht-degree: 12%
 
    データ ビューは、**[!UICONTROL 自動配分]**&#x200B;活動に必要です。 手動でトラフィックを分割するA/B アクティビティの場合はオプションです。
 
-   詳しくは、[&#x200B; データビュー](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-views)を参照してください。
+   詳しくは、[&#x200B; データビュー](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-dataviews/data-views)を参照してください。
 
 1. 目標指標を指定します。 次のいずれかのオプションを選択します。
 
@@ -153,7 +153,7 @@ ht-degree: 12%
 
    ![新しい接続リンクを[!DNL Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/assets/create-connection.png)に作成
 
-1. アクティビティ用に選択した同じ[!DNL Adobe Experience Platform] サンドボックスを含む、正しい情報を使用して[接続とデータ設定](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/overview){target=_blank}を構成します。
+1. アクティビティ用に選択した同じ[!DNL Adobe Experience Platform] サンドボックスを含む、正しい情報を使用して[接続とデータ設定](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-connections/overview){target=_blank}を構成します。
 
 1. データストリームの設定時に使用されたイベントデータセットを追加します。
 
@@ -163,7 +163,7 @@ ht-degree: 12%
 
 1. イベントデータセットを設定します。
 
-   詳しくは、[&#x200B; データセットの追加と設定](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/create-connection#add-dataset){target=_blank}を参照してください。
+   詳しくは、[&#x200B; データセットの追加と設定](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-connections/create-connection#add-dataset){target=_blank}を参照してください。
 
 1. **[!UICONTROL Key]** フィールドを「key」とし、**[!UICONTROL Matching]** キーフィールドを次のパスに設定して、ルックアップデータセットを設定します。
 
@@ -181,7 +181,7 @@ ht-degree: 12%
 
 1. データビューを設定し、作成された接続を指していることを確認します。
 
-   詳しくは、[&#x200B; データビューの作成または編集](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview){target=_blank}を参照してください。
+   詳しくは、[&#x200B; データビューの作成または編集](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-dataviews/create-dataview){target=_blank}を参照してください。
 
 1. [!DNL Customer Journey Analytics]の[!DNL Target] データを正しく表示するには、ルックアップデータセットから次のフィールドをディメンションとして追加します（**[!UICONTROL Experience ID]**&#x200B;と&#x200B;**[!UICONTROL Activity ID]**&#x200B;を含む）。
 
@@ -196,7 +196,7 @@ ht-degree: 12%
 
    永続性が設定されていない場合、[!DNL Customer Journey Analytics]は[!DNL Target] エクスペリエンスと同じイベントで発生する指標のみをリンクします。 例えば、訪問者がホームページで[!DNL Target] エクスペリエンスを見た場合、後のページで購入した訪問者の収益指標は[!DNL Target] アクティビティに関連付けられません。
 
-   永続性について詳しくは、[永続性](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}を参照してください。
+   永続性について詳しくは、[永続性](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}を参照してください。
 
 1. **[!UICONTROL 実験]** パネルで[!DNL Target] ディメンションを使用するには、次のコンテキストラベルを設定します。
 
@@ -217,7 +217,7 @@ ht-degree: 12%
 
 1. [!DNL Customer Journey Analytics]で、実験パネルを作成し、**[!UICONTROL 実験]** ドロップダウンメニューからアクティビティを選択します。
 
-   詳しくは、[実験パネル &#x200B;](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation?lang=en#use){target=_blank}を参照してください。
+   詳しくは、[実験パネル &#x200B;](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-workspace/panels/experimentation?lang=en#use){target=_blank}を参照してください。
 
    Customer Journey Analyticsの![実験パネル &#x200B;](/help/main/c-integrating-target-with-mac/cja/assets/experimentation-panel.png)
 
@@ -227,10 +227,10 @@ ht-degree: 12%
 
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-   **[!UICONTROL 実験]** パネルは、実験のパフォーマンスを理解するのに役立つ豊富なデータとビジュアライゼーションのセットを返します。 詳しくは、[[!UICONTROL &#x200B; パネル出力]](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation#panel-output){target=_blank}を参照してください。
+   **[!UICONTROL 実験]** パネルは、実験のパフォーマンスを理解するのに役立つ豊富なデータとビジュアライゼーションのセットを返します。 詳しくは、[[!UICONTROL &#x200B; パネル出力]](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-workspace/panels/experimentation#panel-output){target=_blank}を参照してください。
 
    ![実験](/help/main/c-integrating-target-with-mac/cja/assets/experimentation.png)
 
-**[!UICONTROL 実験]** パネルに、成功指標&#x200B;**[!UICONTROL コンバージョン]**、**[!UICONTROL 上昇率]**、**[!UICONTROL 信頼性]**&#x200B;の列に0が表示されている場合、成功指標は[!DNL Target] アクティビティと同じイベントで発生しない可能性があります。 [永続性](#set-up-data-views)が[!DNL Target] ディメンションに対して有効になっているかどうか、およびユースケースに適しているかどうかを確認します。 詳しくは、[永続性](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}を参照してください。
+**[!UICONTROL 実験]** パネルに、成功指標&#x200B;**[!UICONTROL コンバージョン]**、**[!UICONTROL 上昇率]**、**[!UICONTROL 信頼性]**&#x200B;の列に0が表示されている場合、成功指標は[!DNL Target] アクティビティと同じイベントで発生しない可能性があります。 [永続性](#set-up-data-views)が[!DNL Target] ディメンションに対して有効になっているかどうか、およびユースケースに適しているかどうかを確認します。 詳しくは、[永続性](https://experienceleague.adobe.com/ja/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-cja-target-reporting-in-cja.md}}

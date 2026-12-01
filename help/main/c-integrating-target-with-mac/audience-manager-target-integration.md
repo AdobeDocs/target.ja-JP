@@ -37,7 +37,7 @@ ht-degree: 0%
 
 [!DNL Target]/[!DNL Audience Manager]統合により、[!DNL Audience Manager] セグメントを[!DNL Target]に送信できるようになります。
 
-詳しくは、[統合 [!DNL Audience Manager] と [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html)を参照してください。
+詳しくは、[統合 [!DNL Audience Manager] と [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=ja)を参照してください。
 
 ## ビデオ：[!DNL Target]と[!DNL Adobe Audience Manager]の統合（3:06） {#video}
 

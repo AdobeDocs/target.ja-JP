@@ -45,8 +45,8 @@ ht-degree: 5%
 
 | 要件 | 詳細 |
 |---|---|
-| [!DNL Adobe Target] | [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium)は[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}を使用して実装されました。 この機能は、[!DNL Target Standard] ライセンスでは利用できないか、[!DNL Target]がat.jsまたはその他の[!DNL Target] SDKで実装されている場合は利用できません。 |
-| [!DNL Adobe Journey Optimizer] | [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/ajo-home){target=_blank} をクリックしてレポートスイートを変更することもできます。 |
+| [!DNL Adobe Target] | [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium)は[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/ja/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}を使用して実装されました。 この機能は、[!DNL Target Standard] ライセンスでは利用できないか、[!DNL Target]がat.jsまたはその他の[!DNL Target] SDKで実装されている場合は利用できません。 |
+| [!DNL Adobe Journey Optimizer] | [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/ajo-home){target=_blank} をクリックしてレポートスイートを変更することもできます。 |
 
 ## 使用例 {#sample-use-cases}
 

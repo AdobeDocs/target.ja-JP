@@ -62,8 +62,8 @@ ht-degree: 15%
 
 | バージョン | ドキュメント |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [Adobe Targetとの統合](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
-| Adobe Developer | [Adobe I/Oを使用したAdobe Targetとの統合](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html){target=_blank} |
+| [!DNL AEM] as a Cloud Service | [Adobe Targetとの統合](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
+| Adobe Developer | [Adobe I/Oを使用したAdobe Targetとの統合](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html?lang=ja){target=_blank} |
 | [!DNL AEM] 6.5 | [Adobe AnalyticsおよびAdobe Targetへのオプトイン &#x200B;](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/opt-in.html?lang=ja){target=_blank} |
 
 ### 手順 2：エクスペリエンスフラグメントを作成する
@@ -91,7 +91,7 @@ ht-degree: 15%
 
 | バージョン | ドキュメント |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [ エクスペリエンスフラグメント [[!UICONTROL をAdobe Target]](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank}に書き出しています] |
+| [!DNL AEM] as a Cloud Service | [ エクスペリエンスフラグメント [[!UICONTROL をAdobe Target]](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank}に書き出しています] |
 | [!DNL AEM] 6.5 | [&#x200B; エクスペリエンスフラグメントをTargetに書き出し](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/experience-fragments-target.html?lang=ja){target=_blank} |
 
 ## [!DNL Target]件のアクティビティで[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を使用 {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}

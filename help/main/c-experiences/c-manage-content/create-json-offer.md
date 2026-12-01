@@ -50,7 +50,7 @@ JSON オファーには、次の情報が適用されます。
 
 * JSON オファーは現在、[!UICONTROL A/B テスト &#x200B;]、[!UICONTROL Automated Personalization] （AP）、[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティでのみ使用できます。
 * JSON オファーは、[&#x200B; フォームベースのアクティビティ &#x200B;](/help/main/c-experiences/form-experience-composer.md)でのみ使用できます。
-* JSON オファーは、[&#x200B; サーバーサイド APIとMobile Node.js、Java、.NET、およびPython SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}を使用して直接取得できます。
+* JSON オファーは、[&#x200B; サーバーサイド APIとMobile Node.js、Java、.NET、およびPython SDK](https://experienceleague.adobe.com/ja/docs/target-dev/developer/server-side/server-side-overview){target=_blank}を使用して直接取得できます。
 * ブラウザーでは、`setJson` アクションでアクションをフィルタリングすることで、[getOffer （） &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}を通じてat.js 1.2.3以降でのみ、JSON オファーを取得できます。
 * JSON オファーは、文字列ではなくネイティブの JSON オブジェクトとして配信されます。 これらのオブジェクトの消費者は、文字列として処理してJSON オブジェクトに変換する必要がなくなりました。
 * HTML オファーなどの他のオファーとは異なり、JSON オファーは視覚的ではないため、自動的には適用されません。 開発者は、[getOffer （） &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}でオファーを明示的に取得するコードを記述する必要があります。
