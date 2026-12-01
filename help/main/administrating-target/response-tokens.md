@@ -463,6 +463,6 @@ ttMeta プラグインと同様のデバッグ機能は、HTML ページに次�
 >
 >ビデオは`option.name`と`option.id`について言及しており、それぞれ`offer.name`と`offer.id`に置き換えられています。
 
->[!VIDEO](https://video.tv.adobe.com/v/23253/)
+>[!VIDEO](https://video.tv.adobe.com/v/34066?captions=jpn)
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}
