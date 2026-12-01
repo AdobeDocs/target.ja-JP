@@ -35,7 +35,7 @@ ht-degree: 14%
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Analytics]を[!DNL Adobe Target] （A4T）のレポートソースとして使用すると、[!DNL Target]件のアクティビティの[!DNL Analytics]件のレポートにアクセスできます。 アクティビティのレポートは、[!DNL Analytics]と[!DNL Target]の両方で表示できます。 [!DNL Target]の[!DNL Analytics]に関するベストプラクティスのレポートについては、[このAdobe Express ページ ](https://express.adobe.com/page/Lo3Spm4oBOvwF/)を参照してください。
+[!DNL Adobe Analytics]を[!DNL Adobe Target] （A4T）のレポートソースとして使用すると、[!DNL Target]件のアクティビティの[!DNL Analytics]件のレポートにアクセスできます。 アクティビティのレポートは、[!DNL Analytics]と[!DNL Target]の両方で表示できます。 [!DNL Target]の[!DNL Analytics]に関するベストプラクティスのレポートについては、[このAdobe Express ページ &#x200B;](https://express.adobe.com/page/Lo3Spm4oBOvwF/)を参照してください。
 
 ## 概要 {#section_035A62D65608423285D8A5A54731E2C5}
 
@@ -58,9 +58,9 @@ A4T統合が有効になると、[!DNL Analytics]はA4T レポートに複数の
 | ディメンション | 説明 |
 |---|---|
 | **[!UICONTROL ターゲットの分析]** | 統合を通じて渡される親ID。 このディメンションの形式は`Activity ID:Experience ID:3rd ID`です。 他のディメンションはこのディメンションの分類です。 |
-| **[!UICONTROL ターゲットアクティビティ]** | Target ]**ディメンションの**[!UICONTROL  Analyticsの分類。 |
-| **[!UICONTROL ターゲットエクスペリエンス]** | Target ]**ディメンションの**[!UICONTROL  Analyticsの分類。 |
-| **[!UICONTROL ターゲットアクティビティ]** > **[!UICONTROL エクスペリエンス]** | Target ]**ディメンションの**[!UICONTROL  Analyticsの分類。 |
+| **[!UICONTROL ターゲットアクティビティ]** | Target **ディメンションの** Analyticsの分類。 |
+| **[!UICONTROL ターゲットエクスペリエンス]** | Target **ディメンションの** Analyticsの分類。 |
+| **[!UICONTROL ターゲットアクティビティ]** > **[!UICONTROL エクスペリエンス]** | Target **ディメンションの** Analyticsの分類。 |
 | **[!UICONTROL 3rd ID]** | 無視することができます。 |
 
 ### 指標
@@ -76,7 +76,7 @@ A4T統合が有効になると、[!DNL Analytics]はA4T レポートに複数の
 >
 >[!DNL Analytics]の&#x200B;**[!UICONTROL ターゲットアクティビティ]** レポートに、アクティビティのリストではなく「未指定」がリストされている場合は、プロビジョニングされたアカウントへの更新が必要です。 この問題を解決するには、カスタマーケアにお問い合わせください。
 
-詳細な情報と例については、Adobe Experience Leagueが提供する[AnalyticsとTarget：分析のベストプラクティス ](https://express.adobe.com/page/Lo3Spm4oBOvwF/)のチュートリアルを開いてください。
+詳細な情報と例については、Adobe Experience Leagueが提供する[AnalyticsとTarget：分析のベストプラクティス &#x200B;](https://express.adobe.com/page/Lo3Spm4oBOvwF/)のチュートリアルを開いてください。
 
 ## [!DNL Target]のレポート {#section_C0D1F17F88374B6690BF904D7B83B42E}
 

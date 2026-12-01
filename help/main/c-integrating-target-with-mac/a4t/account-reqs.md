@@ -56,7 +56,7 @@ ht-degree: 10%
 
 [!DNL Analytics]と[!DNL Target]のユーザーアカウントは、Adobe IDにリンクする必要があります。
 
-詳しくは、[組織とアカウントリンク ](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=en)を参照してください。
+詳しくは、[組織とアカウントリンク &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=en)を参照してください。
 
 ### Experience Cloud グループのメンバーシップを設定します。
 
@@ -74,7 +74,7 @@ ht-degree: 10%
 
    次の図は、すべてのレポートスイートにアクセスできる製品プロファイルを示しています。
 
-   ![Admin Console権限タブ ](/help/main/c-integrating-target-with-mac/a4t/assets/permissions-tab.png)
+   ![Admin Console権限タブ &#x200B;](/help/main/c-integrating-target-with-mac/a4t/assets/permissions-tab.png)
 
 1. **[!UICONTROL Web サービス アクセス]** グループへのアクセスを構成します。 このアクセスは、[!DNL Target]のレポートソースとして[!DNL Analytics]を使用するために必要です。
 

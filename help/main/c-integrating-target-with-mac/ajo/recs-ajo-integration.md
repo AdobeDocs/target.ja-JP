@@ -56,7 +56,7 @@ ht-degree: 5%
 
 カートの放棄後、[!DNL Adobe Journey Optimizer]からパーソナライズされたメールが送信されます。 このユースケースは、顧客がweb サイトにアクセスし、ショッピングカートに商品を追加し、購入プロセスを完了することなくサイトを離れることに基づいています。
 
-指定された期間（数時間または1日）が経過すると、[!DNL Journey Optimizer]のカスタムアクションは、[!DNL Target Recommendations]に電話して、[ カートベースのレコメンデーション ](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md) アルゴリズムを使用して、放棄されたショッピングカートの内容を決定します。 その後、[!DNL Journey Optimizer]は、購入プロセスが完了しなかったことを知らせるパーソナライズされた電子メールを、放棄されたアイテムの画像とリンクとともに訪問者に送信します。
+指定された期間（数時間または1日）が経過すると、[!DNL Journey Optimizer]のカスタムアクションは、[!DNL Target Recommendations]に電話して、[&#x200B; カートベースのレコメンデーション &#x200B;](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md) アルゴリズムを使用して、放棄されたショッピングカートの内容を決定します。 その後、[!DNL Journey Optimizer]は、購入プロセスが完了しなかったことを知らせるパーソナライズされた電子メールを、放棄されたアイテムの画像とリンクとともに訪問者に送信します。
 
 例えば、訪問者がアパレル企業のweb サイトにアクセスし、ショッピングカートに冬用のコート 2枚とスウェットシャツ 1枚を追加したとします。 訪問者はその後、気が散ってweb サイトを離れたり、購入に自信がなくブラウザーやアプリを閉じたりします。
 
@@ -64,7 +64,7 @@ ht-degree: 5%
 
 サイト訪問後に[!DNL Adobe Journey Optimizer]から一括メールが送信され、どの項目が表示されたかを訪問者に通知します。 このユースケースは、訪問者がweb サイトにアクセスし、さまざまな商品を閲覧し、ショッピングカートに商品を追加することなくサイトやアプリを離れることに基づいています。
 
-指定された期間が経過すると、各訪問者の[!DNL Adobe Experience Cloud Identifier] （ECID）、各訪問者の[!DNL Target] プロファイル、および[ ユーザーベースの](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md) アルゴリズムを使用して、各訪問者が閲覧した項目を決定するために[!DNL Target Recommendations]に対してカスタムアクションが呼び出されます。 [!DNL Journey Optimizer]次に、[!DNL Adobe Journey Optimizer]は、資格のあるオーディエンスの各メンバーに、訪問者が閲覧したアイテムへの画像とリンクを含むパーソナライズされた電子メールを送信して、訪問者に再訪問と購入を依頼します。
+指定された期間が経過すると、各訪問者の[!DNL Adobe Experience Cloud Identifier] （ECID）、各訪問者の[!DNL Target] プロファイル、および[&#x200B; ユーザーベースの](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md) アルゴリズムを使用して、各訪問者が閲覧した項目を決定するために[!DNL Target Recommendations]に対してカスタムアクションが呼び出されます。 [!DNL Journey Optimizer]次に、[!DNL Adobe Journey Optimizer]は、資格のあるオーディエンスの各メンバーに、訪問者が閲覧したアイテムへの画像とリンクを含むパーソナライズされた電子メールを送信して、訪問者に再訪問と購入を依頼します。
 
 このシナリオでは、**[!UICONTROL Experience Cloud訪問者ID]** （ECID）と各訪問者の[!DNL Target] プロファイルの内容を使用して、最近表示されたアルゴリズムに基づいてレコメンデーションを生成します。
 
@@ -74,6 +74,6 @@ ht-degree: 5%
 
 [!DNL Adobe Journey Optimizer]は、サイト訪問後に適格な訪問者に一括メールを送信して、人気のあるアイテムを提案します。 このユースケースは、訪問者がweb サイトにアクセスしたものの、特定の項目が表示されなかったことに基づいています。 特定のオーディエンスに適格なすべての訪問者にメールが一括で送信されます。
 
-例えば、訪問者は特定の時計を閲覧しません。 例えば、訪問者がサイト内をクリックし、カテゴリーページやブログ記事を閲覧したとします。 その結果、[!DNL Target] プロファイルには、最近閲覧した項目に関する特定の情報がありません。 このような状況では、[!DNL Target Recommendations]は[ バックアップの推奨事項](/help/main/c-recommendations/c-algorithms/backup-recs.md)を使用して、web サイト上の人気アイテムの画像とリンクを含むメールを[!DNL Journey Optimizer]が送信して、訪問者が再訪問して購入できるようにします。
+例えば、訪問者は特定の時計を閲覧しません。 例えば、訪問者がサイト内をクリックし、カテゴリーページやブログ記事を閲覧したとします。 その結果、[!DNL Target] プロファイルには、最近閲覧した項目に関する特定の情報がありません。 このような状況では、[!DNL Target Recommendations]は[&#x200B; バックアップの推奨事項](/help/main/c-recommendations/c-algorithms/backup-recs.md)を使用して、web サイト上の人気アイテムの画像とリンクを含むメールを[!DNL Journey Optimizer]が送信して、訪問者が再訪問して購入できるようにします。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-recs-ajo-integration.md}}

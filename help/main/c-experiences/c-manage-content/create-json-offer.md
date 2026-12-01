@@ -42,18 +42,18 @@ ht-degree: 3%
 
 >[!ENDSHADEBOX]
 
-JSON オファーは、[!UICONTROL  フォームベースのExperience Composer]で使用するために、[!DNL Adobe Target]の[!UICONTROL  オファーライブラリ ]で作成されます。 フォームベースのアクティビティでは、SPA フレームワークまたはサーバーサイド統合で使用するために、[!DNL Target]決定でJSON形式でオファーを送信する必要があるユースケースをサポートしています。
+JSON オファーは、[!UICONTROL &#x200B; フォームベースのExperience Composer]で使用するために、[!DNL Adobe Target]の[!UICONTROL &#x200B; オファーライブラリ &#x200B;]で作成されます。 フォームベースのアクティビティでは、SPA フレームワークまたはサーバーサイド統合で使用するために、[!DNL Target]決定でJSON形式でオファーを送信する必要があるユースケースをサポートしています。
 
 ## JSONの考慮事項
 
 JSON オファーには、次の情報が適用されます。
 
-* JSON オファーは現在、[!UICONTROL A/B テスト ]、[!UICONTROL Automated Personalization] （AP）、[!UICONTROL  エクスペリエンスのターゲット設定] （XT）アクティビティでのみ使用できます。
-* JSON オファーは、[ フォームベースのアクティビティ ](/help/main/c-experiences/form-experience-composer.md)でのみ使用できます。
-* JSON オファーは、[ サーバーサイド APIとMobile Node.js、Java、.NET、およびPython SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}を使用して直接取得できます。
-* ブラウザーでは、`setJson` アクションでアクションをフィルタリングすることで、[getOffer （） ](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}を通じてat.js 1.2.3以降でのみ、JSON オファーを取得できます。
+* JSON オファーは現在、[!UICONTROL A/B テスト &#x200B;]、[!UICONTROL Automated Personalization] （AP）、[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティでのみ使用できます。
+* JSON オファーは、[&#x200B; フォームベースのアクティビティ &#x200B;](/help/main/c-experiences/form-experience-composer.md)でのみ使用できます。
+* JSON オファーは、[&#x200B; サーバーサイド APIとMobile Node.js、Java、.NET、およびPython SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}を使用して直接取得できます。
+* ブラウザーでは、`setJson` アクションでアクションをフィルタリングすることで、[getOffer （） &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}を通じてat.js 1.2.3以降でのみ、JSON オファーを取得できます。
 * JSON オファーは、文字列ではなくネイティブの JSON オブジェクトとして配信されます。 これらのオブジェクトの消費者は、文字列として処理してJSON オブジェクトに変換する必要がなくなりました。
-* HTML オファーなどの他のオファーとは異なり、JSON オファーは視覚的ではないため、自動的には適用されません。 開発者は、[getOffer （） ](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}でオファーを明示的に取得するコードを記述する必要があります。
+* HTML オファーなどの他のオファーとは異なり、JSON オファーは視覚的ではないため、自動的には適用されません。 開発者は、[getOffer （） &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}でオファーを明示的に取得するコードを記述する必要があります。
 
 ## JSON オファーの作成 {#section_BB9C72D59DEA4EFB97A906AE7569AD7A}
 
@@ -67,7 +67,7 @@ JSON オファーは、[!DNL Target]決定がSPA フレームワークまたは�
 
 1. オファーの名前を入力します。
 
-1. （条件付き） [[!DNL Target Premium]  アカウント ](/help/main/c-intro/intro.md#premium)の場合、[ ワークスペース ](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace)を選択します。
+1. （条件付き） [[!DNL Target Premium]  アカウント &#x200B;](/help/main/c-intro/intro.md#premium)の場合、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace)を選択します。
 1. （条件付き）プロファイル属性を選択します。
 
    Real-Time CDP プロファイル属性は、[!DNL Target]と共有して、HTMLおよびJSON オファーで使用できます。 [Real-Time CDP プロファイル属性を [!DNL Target]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#rtcdp-profile-attributes)と共有するを参照してください。
@@ -78,11 +78,11 @@ JSON オファーは、[!DNL Target]決定がSPA フレームワークまたは�
 
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-[!UICONTROL Offers] ライブラリにJSON オファーのみを表示するには、**[!UICONTROL フィルターを表示]** アイコン （![ フィルターを表示アイコン ](/help/main/assets/icons/Filter.svg)）をクリックし、**[!UICONTROL JSON オファー]** チェックボックスを選択します。
+[!UICONTROL Offers] ライブラリにJSON オファーのみを表示するには、**[!UICONTROL フィルターを表示]** アイコン （![&#x200B; フィルターを表示アイコン &#x200B;](/help/main/assets/icons/Filter.svg)）をクリックし、**[!UICONTROL JSON オファー]** チェックボックスを選択します。
 
 ## アクション配列の構造 {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
 
-JSON オファーは、[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)で作成されたアクティビティでのみサポートされます。 現在、JSON オファーは、ダイレクト APIまたはSDK呼び出しでのみ使用できます。
+JSON オファーは、[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)で作成されたアクティビティでのみサポートされます。 現在、JSON オファーは、ダイレクト APIまたはSDK呼び出しでのみ使用できます。
 
 成功コールバックに渡されるアクションは、オブジェクトの配列です。 例えば、1つのJSON オファーに次のコンテンツを含めることができます。
 

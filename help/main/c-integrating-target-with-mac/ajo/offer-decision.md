@@ -55,7 +55,7 @@ ht-degree: 2%
 |---|---|
 | 実装 | [!DNL Adobe Target Standard]または[!DNL Adobe Target Premium]が[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank}を使用して実装されました。 [!DNL Target]がat.jsまたはその他の[!DNL Target] SDKで実装されている場合、この機能は使用できません。 |
 | [!DNL Adobe Journey Optimizer] | [!DNL Adobe Journey Optimizer Ultimate] （AJO + Offer Decisioning）、または[!DNL Adobe Experience Platform]と&#x200B;**[!UICONTROL Offer Decisioning]** application service アドオン。 |
-| アクティビティのタイプ | [!DNL Target]/[!DNL Adobe Journey Optimizer]統合では、[手動&#x200B;**[!UICONTROL A/B テスト ]**](/help/main/c-activities/t-test-ab/test-ab.md#types)および[**[!UICONTROL  エクスペリエンスのターゲット設定]**](/help/main/c-activities/t-experience-target/experience-target.md) （XT）アクティビティのみをサポートしています。 この機能は、他のアクティビティタイプでは使用できません。 |
+| アクティビティのタイプ | [!DNL Target]/[!DNL Adobe Journey Optimizer]統合では、[手動&#x200B;**[!UICONTROL A/B テスト &#x200B;]**](/help/main/c-activities/t-test-ab/test-ab.md#types)および[**[!UICONTROL &#x200B; エクスペリエンスのターゲット設定]**](/help/main/c-activities/t-experience-target/experience-target.md) （XT）アクティビティのみをサポートしています。 この機能は、他のアクティビティタイプでは使用できません。 |
 
 ## 使用例 {#sample-use-cases}
 
@@ -82,35 +82,35 @@ ht-degree: 2%
 
 パーソナライズされたオファーをテストして配信するには、[!DNL Target] アクティビティのエクスペリエンスにオファー決定を追加します。
 
-1. **[!UICONTROL Visual Experience Composer]** （VEC）で手動&#x200B;**[!UICONTROL A/B テスト]**&#x200B;または&#x200B;**[!UICONTROL Experience Targeting]** （XT）アクティビティを編集または作成する際に、ページ要素をクリックして[ オプションメニュー](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)を表示します。
+1. **[!UICONTROL Visual Experience Composer]** （VEC）で手動&#x200B;**[!UICONTROL A/B テスト]**&#x200B;または&#x200B;**[!UICONTROL Experience Targeting]** （XT）アクティビティを編集または作成する際に、ページ要素をクリックして[&#x200B; オプションメニュー](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)を表示します。
 
-   Visual Experience Composerの![ オプション メニュー](assets/options-menu1.png)
+   Visual Experience Composerの![&#x200B; オプション メニュー](assets/options-menu1.png)
 
    >[!NOTE]
    >
-   >**[!UICONTROL Offer Decisions]**&#x200B;を使用するエクスペリエンスは、[**[!UICONTROL  フォームベースのExperience Composer]**](/help/main/c-experiences/form-experience-composer.md)でも作成できます。
+   >**[!UICONTROL Offer Decisions]**&#x200B;を使用するエクスペリエンスは、[**[!UICONTROL &#x200B; フォームベースのExperience Composer]**](/help/main/c-experiences/form-experience-composer.md)でも作成できます。
 
 1. 「**[!UICONTROL コンテンツを置き換え]**」をクリックし、「**[!UICONTROL オファー決定]**」をクリックします。
 
-   **[!UICONTROL オファー決定]** オプションは、[手動&#x200B;**[!UICONTROL A/B テスト ]**](/help/main/c-activities/t-test-ab/test-ab.md#types)または[**[!UICONTROL  エクスペリエンスのターゲット設定]**](/help/main/c-activities/t-experience-target/experience-target.md) （XT）アクティビティの編集または作成時にのみ使用できます。 このオプションは、他のアクティビティタイプでは使用できません。 メニューで使用できるオプションは、選択した要素によって異なります。
+   **[!UICONTROL オファー決定]** オプションは、[手動&#x200B;**[!UICONTROL A/B テスト &#x200B;]**](/help/main/c-activities/t-test-ab/test-ab.md#types)または[**[!UICONTROL &#x200B; エクスペリエンスのターゲット設定]**](/help/main/c-activities/t-experience-target/experience-target.md) （XT）アクティビティの編集または作成時にのみ使用できます。 このオプションは、他のアクティビティタイプでは使用できません。 メニューで使用できるオプションは、選択した要素によって異なります。
 
-   Visual Experience Composerの![ オプション メニュー](assets/options-menu.png)
+   Visual Experience Composerの![&#x200B; オプション メニュー](assets/options-menu.png)
 
 1. VECの右側にある&#x200B;**[!UICONTROL オファー決定を追加]** パネルで、目的のサンドボックスを選択し、**[!UICONTROL オファー決定を選択]**&#x200B;をクリックします。
 
-   [!DNL Adobe Experience Platform]の[ サンドボックス ](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank}は、インスタンスを仮想環境に分割します。 例えば、実稼動環境とステージング環境が存在する場合があります。 [!DNL Adobe Journey Optimizer]の[ プレースメント ](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank}は、適切なオファーコンテンツを適切な場所に表示するのに役立ちます。
+   [!DNL Adobe Experience Platform]の[&#x200B; サンドボックス &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank}は、インスタンスを仮想環境に分割します。 例えば、実稼動環境とステージング環境が存在する場合があります。 [!DNL Adobe Journey Optimizer]の[&#x200B; プレースメント &#x200B;](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank}は、適切なオファーコンテンツを適切な場所に表示するのに役立ちます。
 
-   オファー決定を追加ダイアログボックスの![ サンドボックスと配置ドロップダウンリスト ](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
+   オファー決定を追加ダイアログボックスの![&#x200B; サンドボックスと配置ドロップダウンリスト &#x200B;](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 
 1. 目的のオファーのプレースメントとオファーの決定を選択し、**[!UICONTROL 追加]**&#x200B;をクリックします。
 
-   ![ オファー決定ダイアログボックスを選択](/help/main/c-integrating-target-with-mac/ajo/assets/select-offer-decision.png)
+   ![&#x200B; オファー決定ダイアログボックスを選択](/help/main/c-integrating-target-with-mac/ajo/assets/select-offer-decision.png)
 
 1. Web サイトがVECに表示され、新しく作成されたオファー決定が&#x200B;**[!UICONTROL 変更]** パネルに表示されます。 **[!UICONTROL オファー決定]** レールの下部にある&#x200B;**[!UICONTROL オファーのプレビュー]**&#x200B;の下にあるオファーをクリックすると、オファーの決定を確認できます。
 
    <!--You can examine the various offers contained in the offer by clicking the appropriate icon at the bottom of the [!UICONTROL Offer Preview] dialog box, including the fallback offer. A fallback offer is the default offer displayed when a visitor is not eligible for any of the personalized offers in the collection.-->
 
-   ![ オファープレビュー](assets/offer-preview2.png)
+   ![&#x200B; オファープレビュー](assets/offer-preview2.png)
 
 1. 3部構成のガイド付きワークフローの&#x200B;**[!UICONTROL ターゲティング]**&#x200B;および&#x200B;**[!UICONTROL 目標と設定]**&#x200B;の手順を完了して、アクティビティの作成を完了します。
 
@@ -122,9 +122,9 @@ ht-degree: 2%
 
 オファーの決定を操作する際には、次の情報を考慮してください。
 
-* [[!UICONTROL  レポートソースとしてのAnalytics]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）は、オファー決定がアクティビティで使用されている場合は使用できません。 アクティビティでオファーの決定が使用されている場合、アクティビティの設定中に&#x200B;**[!UICONTROL 目標と設定]** ページのレポートソースとして[!DNL Target]を選択します。
-* text/html コンテンツタイプのオファーは、deliveryURL コンテンツ配信をサポートしていません。 deliveryURLは、[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)でのみサポートされます。この場合、クライアントはコンテンツの明示的な取得と作成を担当します。
+* [[!UICONTROL &#x200B; レポートソースとしてのAnalytics]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）は、オファー決定がアクティビティで使用されている場合は使用できません。 アクティビティでオファーの決定が使用されている場合、アクティビティの設定中に&#x200B;**[!UICONTROL 目標と設定]** ページのレポートソースとして[!DNL Target]を選択します。
+* text/html コンテンツタイプのオファーは、deliveryURL コンテンツ配信をサポートしていません。 deliveryURLは、[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)でのみサポートされます。この場合、クライアントはコンテンツの明示的な取得と作成を担当します。
 * [!DNL Target] レポートでは、オファー決定レベルのレポートは提供されていません。
-* オファー決定を含む[!DNL Target]個のエクスペリエンスの[QA リンク ](/help/main/c-activities/c-activity-qa/activity-qa.md)を視覚化すると、これらのオファー決定の[!DNL Adobe Journey Optimizer]で設定された頻度の上限に影響します。
+* オファー決定を含む[!DNL Target]個のエクスペリエンスの[QA リンク &#x200B;](/help/main/c-activities/c-activity-qa/activity-qa.md)を視覚化すると、これらのオファー決定の[!DNL Adobe Journey Optimizer]で設定された頻度の上限に影響します。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-offer-decision.md}}

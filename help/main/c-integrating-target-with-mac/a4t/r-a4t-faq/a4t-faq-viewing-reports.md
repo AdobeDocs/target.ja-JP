@@ -34,7 +34,7 @@ ht-degree: 29%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;では、[!DNL Analytics]が[!DNL Target] （A4T）のレポートソースとして使用される場合のレポートの表示に関するよくある質問に対する回答を説明します。これには、[!DNL Analysis Workspace] カウントとアトリビューション、永続性、[!UICONTROL 自動ターゲット ] アクティビティが含まれます。
+**このページ：**&#x200B;では、[!DNL Analytics]が[!DNL Target] （A4T）のレポートソースとして使用される場合のレポートの表示に関するよくある質問に対する回答を説明します。これには、[!DNL Analysis Workspace] カウントとアトリビューション、永続性、[!UICONTROL 自動ターゲット &#x200B;] アクティビティが含まれます。
 
 >[!ENDSHADEBOX]
 
@@ -44,9 +44,9 @@ ht-degree: 29%
 
 +++ Analysis WorkspaceでのTarget アクティビティデータの表示
 
-[!DNL Analysis Workspace]を使用して、[!DNL Target]のアクティビティとエクスペリエンスを分析できます。 「[Analytics for Target」パネル ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=ja)には、3つの成功指標に対する上昇率と信頼性が表示されます。 テーブルとビジュアライゼーションを使用して、データをさらに分析できます。
+[!DNL Analysis Workspace]を使用して、[!DNL Target]のアクティビティとエクスペリエンスを分析できます。 「[Analytics for Target」パネル &#x200B;](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=ja)には、3つの成功指標に対する上昇率と信頼性が表示されます。 テーブルとビジュアライゼーションを使用して、データをさらに分析できます。
 
-詳細な情報と例については、[!UICONTROL Adobe Experience League]が提供する[AnalyticsとTarget：分析に関するベストプラクティスのチュートリアル ](https://express.adobe.com/page/Lo3Spm4oBOvwF/)を開いてください。
+詳細な情報と例については、[!UICONTROL Adobe Experience League]が提供する[AnalyticsとTarget：分析に関するベストプラクティスのチュートリアル &#x200B;](https://express.adobe.com/page/Lo3Spm4oBOvwF/)を開いてください。
 
 +++
 
@@ -127,7 +127,7 @@ A4T レポートで指標を標準化するには、いくつかのオプショ�
 
 A/B テストを実行すると、[Welchのt-test](https://en.wikipedia.org/wiki/Welch%27s_t-test){target=_blank} （信頼指標）を使用してテストの勝者を選択します。その場合、仮定の1つは、固定時間範囲が存在することです。 このテストは、固定されたサンプルサイズが観察されない限り、統計的に有効ではありません。
 
-**[!UICONTROL ユニーク訪問者]**&#x200B;指標が異なるのは、[!DNL Analytics]と[!DNL Target]で、実際のテストよりも短い期間が表示されている場合のみです。 サンプルサイズに達していない場合、テストの信頼性は低くなります。 詳しくは、[Evan Millerのweb サイト ](https://www.evanmiller.org/index.html)の[A/B テストを実行しない方法](https://www.evanmiller.org/how-not-to-run-an-ab-test.html)を参照してください。
+**[!UICONTROL ユニーク訪問者]**&#x200B;指標が異なるのは、[!DNL Analytics]と[!DNL Target]で、実際のテストよりも短い期間が表示されている場合のみです。 サンプルサイズに達していない場合、テストの信頼性は低くなります。 詳しくは、[Evan Millerのweb サイト &#x200B;](https://www.evanmiller.org/index.html)の[A/B テストを実行しない方法](https://www.evanmiller.org/how-not-to-run-an-ab-test.html)を参照してください。
 
 **[!UICONTROL ユニーク訪問者]**&#x200B;指標には、テストに暴露され、指定された期間にサイトを訪問したユーザーの数が表示されます。 そうした人々は、テストを構成する一部であり、カウントされる必要があります。 1週間に公開されたユーザーの数のみを表示するには、アクティビティのインプレッションを持つ訪問者のセグメントを作成して、レポートに適用します。
 
@@ -200,7 +200,7 @@ A/B テストを実行すると、[Welchのt-test](https://en.wikipedia.org/wiki
 
 両方のエクスペリエンスはコンバージョンの前に見られたので、両方とも注文に「クレジット」を取得します。 しかし、システム内で1つの注文のみが行われ、合計はそれを反映しています。 [!DNL Target] レポートでは、[!DNL Target] アクティビティを別のアクティビティに対して適用して、どのアクティビティがより成功したかを確認することはできないので、ユーザーが見たすべてのアクティビティがクレジットを獲得したとは関係ありません。 1つのアクティビティ内の2つの項目の結果が比較されます。 ユーザーが同じアクティビティで異なるエクスペリエンスを見ることはできないので、注文クレジットのクロスコンタミネーションは懸念されません。
 
-詳しくは、*Analytics管理者ガイド*&#x200B;の「[ コンバージョン変数（eVar） ](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=ja)」を参照してください。
+詳しくは、*Analytics管理者ガイド*&#x200B;の「[&#x200B; コンバージョン変数（eVar） &#x200B;](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=ja)」を参照してください。
 
 +++
 
@@ -214,7 +214,7 @@ A/B テストを実行すると、[Welchのt-test](https://en.wikipedia.org/wiki
 
 +++ 目標の指標に対して詳細設定にアクセスできない
 
-レポートソース（A4T）として[!DNL Analytics]を使用するアクティビティの場合、目標指標は、アクティビティ ]**および**[!UICONTROL &#x200B;すべてのインプレッション ]**の設定で**[!UICONTROL &#x200B;増分数とユーザーを維持を使用します。 これらの設定は、*変更できません*。
+レポートソース（A4T）として[!DNL Analytics]を使用するアクティビティの場合、目標指標は、アクティビティ **および**&#x200B;[!UICONTROL &#x200B;すべてのインプレッション &#x200B;]&#x200B;**の設定で**&#x200B;増分数とユーザーを維持を使用します。 これらの設定は、*変更できません*。
 
 詳細については、[指標の定義 – A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)の「目標の指標に対してアクセスできない詳細設定」を参照してください。
 
@@ -244,7 +244,7 @@ A/B テストを実行すると、[Welchのt-test](https://en.wikipedia.org/wiki
 
 * 一般的に、ベストプラクティスとして、レポートウィンドウはアクティビティの開始日から開始する必要があります。
 * レポートのウィンドウ外でコンバージョンが発生した場合、コンバージョンは[!DNL Analytics]に表示されません。
-* [!UICONTROL 自動ターゲット ] アクティビティのトラフィックの「ターゲット設定」部分で、訪問者は、あるセッションから次のセッションまで、異なるエクスペリエンスが表示される場合があります。 例えば、訪問者のプロファイルやコンテキストが変更された可能性があり、[!DNL Target]のマシンラーニングアルゴリズムにより、訪問者が新しいエクスペリエンスでコンバージョンする可能性が高いと判断されます。 訪問者がエクスペリエンスから次のエクスペリエンスに移動すると、訪問回数は、表示されるエクスペリエンスごとに増加します。 これは、通常のA/B テスト活動とは異なり、エクスペリエンスは訪問を通じて訪問者に固定されます。
+* [!UICONTROL 自動ターゲット &#x200B;] アクティビティのトラフィックの「ターゲット設定」部分で、訪問者は、あるセッションから次のセッションまで、異なるエクスペリエンスが表示される場合があります。 例えば、訪問者のプロファイルやコンテキストが変更された可能性があり、[!DNL Target]のマシンラーニングアルゴリズムにより、訪問者が新しいエクスペリエンスでコンバージョンする可能性が高いと判断されます。 訪問者がエクスペリエンスから次のエクスペリエンスに移動すると、訪問回数は、表示されるエクスペリエンスごとに増加します。 これは、通常のA/B テスト活動とは異なり、エクスペリエンスは訪問を通じて訪問者に固定されます。
 * 1 人の訪問者の複数の訪問をまたいで複数のエクスペリエンスが表示される場合、コンバージョンは常に訪問者が最後に閲覧したエクスペリエンスに関連付けられます。 また、前述のように、訪問回数は、訪問者が閲覧したエクスペリエンスごとに増加します。 これにより、[!DNL Adobe Analytics]件のレポートで&#x200B;**[!UICONTROL ターゲット設定]** ディメンションのエクスペリエンスを表示する際に、エクスペリエンスごとのコンバージョン率を人工的に低下させる可能性があります。
 
 +++

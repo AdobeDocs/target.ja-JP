@@ -46,7 +46,7 @@ ht-degree: 9%
 ### アクティビティ名
 
 * [!DNL Analytics]がレポートソースとして使用されている場合、アクティビティ名に「%」文字を含めることはできません。
-* A4T レポートを使用している別々の[ ワークスペース ](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)の2つのアクティビティでは、同じアクティビティ名を使用しないでください。
+* A4T レポートを使用している別々の[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)の2つのアクティビティでは、同じアクティビティ名を使用しないでください。
 
 ### アクティビティの目標 {#activity-goal}
 
@@ -70,9 +70,9 @@ ht-degree: 9%
 
 1. アクティビティのタイプを選択して、アクティビティの設定を開始します。
 
-   **[!UICONTROL 自動配分]**&#x200B;または&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティを作成するには、[自動配分と自動ターゲット アクティビティのA4T サポート ](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)を参照してください。
+   **[!UICONTROL 自動配分]**&#x200B;または&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティを作成するには、[自動配分と自動ターゲット アクティビティのA4T サポート &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)を参照してください。
 
-1. アクティビティ作成フローの&#x200B;**[!UICONTROL 設定]** ステップで、**[!UICONTROL Adobe Analytics]**を選択し、会社を指定します。
+1. アクティビティ作成フローの&#x200B;**[!UICONTROL 設定]** ステップで、**[!UICONTROL Adobe Analytics]**&#x200B;を選択し、会社を指定します。
    ![](assets/campaign_creation_1.png)
 
 1. レポートスイートを選択します。
@@ -83,7 +83,7 @@ ht-degree: 9%
 
    **アカウントは正しく設定されていますが、使用できるレポートスイートはありません。** [!DNL Analytics]会社を確認してください。 [!DNL Adobe Experience Cloud] アカウントが複数の[!DNL Analytics]企業に関連付けられている場合は、[!DNL Target]からログアウトし、適切な企業の[!DNL Analytics]にログインします。 次に[!DNL Target]に戻り、レポートスイートが読み込まれます。
 
-   **想定されるレポートスイートが表示されません。** [!DNL Target]に接続するようにプロビジョニングされたレポートスイートのみが選択できます。 最初にログアウトして[!DNL Adobe Experience Cloud]に再度ログインしてから、もう一度やり直してください。 リストに1つ以上のレポートスイートが見つからない場合は、[ カスタマーケアにお問い合わせください](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
+   **想定されるレポートスイートが表示されません。** [!DNL Target]に接続するようにプロビジョニングされたレポートスイートのみが選択できます。 最初にログアウトして[!DNL Adobe Experience Cloud]に再度ログインしてから、もう一度やり直してください。 リストに1つ以上のレポートスイートが見つからない場合は、[&#x200B; カスタマーケアにお問い合わせください](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
 
    +++
 
@@ -91,7 +91,7 @@ ht-degree: 9%
 
 1. エクスペリエンスの定義。
 
-1. アクティビティの目標を指定します。 [!DNL Analytics]指標セレクターで使用できる[!DNL Analytics]指標はすべて選択できます。 詳しくは、[ アクティビティ目標](#activity-goal)を参照してください。
+1. アクティビティの目標を指定します。 [!DNL Analytics]指標セレクターで使用できる[!DNL Analytics]指標はすべて選択できます。 詳しくは、[&#x200B; アクティビティ目標](#activity-goal)を参照してください。
 
 1. 「**[!UICONTROL 保存]**」をクリックします。
 

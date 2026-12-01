@@ -51,7 +51,7 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->リモートオファーは、**[!UICONTROL オファー]**/**[!UICONTROL コードオファー]** ページまたは[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)で作成できます。 [!UICONTROL Visual Experience Composer] （VEC）では作成または適用できません。これは、[!DNL Target]要求の場所にコンテンツが挿入されているためです。これは、グローバル [!DNL Target]要求には適していない可能性が高いためです。
+>リモートオファーは、**[!UICONTROL オファー]**/**[!UICONTROL コードオファー]** ページまたは[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)で作成できます。 [!UICONTROL Visual Experience Composer] （VEC）では作成または適用できません。これは、[!DNL Target]要求の場所にコンテンツが挿入されているためです。これは、グローバル [!DNL Target]要求には適していない可能性が高いためです。
 
 ## リモートオファーのベストプラクティス {#section_7718512D08E14121B6F6B8C38134F4BC}
 
@@ -65,20 +65,20 @@ ht-degree: 6%
 
 * 次の場所では、リモートオファーはサポートされていません。
 
-  * [ プレミアム機能](/help/main/c-intro/intro.md#premium):Automated Personalization（AP）、自動ターゲット、および推奨事項
+  * [&#x200B; プレミアム機能](/help/main/c-intro/intro.md#premium):Automated Personalization（AP）、自動ターゲット、および推奨事項
   * VECに依存し、VECはリモート オファーをサポートしないMultivariate Testing（MVT）
 
 * オファーが[!DNL Target]要求と同じドメインに存在する場合、**[!UICONTROL オンサイトキャッシュ]** オプションを使用すると、オファーの場所の相対URLを許可できます。 アクティビティがステージングサーバーから実稼動環境に移動しても、URLを手動で変更することなくコンテンツにアクセスできます。
 
 * サーバーによって動的に生成されたデータを含むテストの場合は、**[!UICONTROL オンサイト動的]** オプションが適切な選択肢になる可能性があります。
 * 既存のリモートオファーコンテンツの外観のみをテストするには、[!UICONTROL Visual Experience Composer]を使用して、コンテンツ管理システムから返されるコンテンツの外観を変更します。
-* [ リモート オファー選択マトリックス ](#reference_B23BEDD29DDD47709A7651AFD27E776B)は、特定のケースに最適なオファーの種類を選択するのに役立ちます。 ご不明な点は、アカウント担当者にお問い合わせください。
+* [&#x200B; リモート オファー選択マトリックス &#x200B;](#reference_B23BEDD29DDD47709A7651AFD27E776B)は、特定のケースに最適なオファーの種類を選択するのに役立ちます。 ご不明な点は、アカウント担当者にお問い合わせください。
 
-## [!UICONTROL  オンサイトキャッシュ ]および[!UICONTROL  オンサイト動的] URL {#url-type}
+## [!UICONTROL &#x200B; オンサイトキャッシュ &#x200B;]および[!UICONTROL &#x200B; オンサイト動的] URL {#url-type}
 
 リモートオファーのURL タイプによって、コンテンツが[!DNL Target]から提供されるか、それをホストするシステムから提供されるかが決まります。
 
-### [!UICONTROL  オンサイトキャッシュ済み] URL {#onsite-cached}
+### [!UICONTROL &#x200B; オンサイトキャッシュ済み] URL {#onsite-cached}
 
 キャッシュされたリモート オファーのコンテンツは[!DNL Target]から提供されます。
 
@@ -88,7 +88,7 @@ ht-degree: 6%
 
 キャッシュされたリモートオファーは、絶対URLまたは相対URLを受け入れます。
 
-### [!UICONTROL  オンサイトの動的] URL {#onsite-dynamic}
+### [!UICONTROL &#x200B; オンサイトの動的] URL {#onsite-dynamic}
 
 動的なリモート オファーは、[!DNL Target]からではなく、コンテンツ管理システムまたは他のシステムから提供されます。
 
@@ -124,7 +124,7 @@ ht-degree: 6%
 | オファーの URL | 絶対的または相対的 | 相対 |
 | リクエストするコンピューター | Adobe サーバー | 訪問者のCookieを保持する訪問者のコンピューター |
 
-## [!UICONTROL  コードオファー] ページからリモートオファーを作成します {#create-from-code-offers}
+## [!UICONTROL &#x200B; コードオファー] ページからリモートオファーを作成します {#create-from-code-offers}
 
 [!UICONTROL Code Offers] ページで作成されたリモート オファーは、CMSまたは別のシステムでホストされているコンテンツを参照するため、[!DNL Target]はアクティビティでこのコンテンツを配信できます。
 
@@ -137,9 +137,9 @@ ht-degree: 6%
 
    わかりやすい名前を付けると、[!UICONTROL Offers] ライブラリでオファーをすばやく見つけることができます。
 
-1. （条件付き） [[!DNL Target Premium]  アカウント ](/help/main/c-intro/intro.md#premium)の場合、[ ワークスペース ](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)を選択します。
+1. （条件付き） [[!DNL Target Premium]  アカウント &#x200B;](/help/main/c-intro/intro.md#premium)の場合、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)を選択します。
 
-1. URL タイプ（**[!UICONTROL オンサイトキャッシュ]**&#x200B;または&#x200B;**[!UICONTROL オンサイトダイナミック]**）を選択します。 [ オンサイトのキャッシュ済みURLとオンサイトの動的URL](#url-type)を参照してください。
+1. URL タイプ（**[!UICONTROL オンサイトキャッシュ]**&#x200B;または&#x200B;**[!UICONTROL オンサイトダイナミック]**）を選択します。 [&#x200B; オンサイトのキャッシュ済みURLとオンサイトの動的URL](#url-type)を参照してください。
 
    ![1つのリダイレクトオファーを選択し、「追加」ボタンをクリックしたリダイレクトオファーダイアログの変更](assets/remote_offer_1.png)
 
@@ -147,13 +147,13 @@ ht-degree: 6%
 
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-## [!UICONTROL  フォームベースのExperience Composer]でリモートオファーを作成する {#create-from-form-composer}
+## [!UICONTROL &#x200B; フォームベースのExperience Composer]でリモートオファーを作成する {#create-from-form-composer}
 
-[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)でアクティビティを構築している間に、リモートオファーを作成して、ホストされているコンテンツをそのアクティビティの場所で直接使用することもできます。
+[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)でアクティビティを構築している間に、リモートオファーを作成して、ホストされているコンテンツをそのアクティビティの場所で直接使用することもできます。
 
 1. アクティビティの作成中に、**[!UICONTROL コンテンツ]** セクションを表示する場所を選択します。
 
-1. **[!UICONTROL コンテンツ]** ドロップダウンリストをクリックし、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン ](/help/main/assets/icons/MoreSmallList.svg)）をクリックしてから、**[!UICONTROL リモートオファーの変更]**&#x200B;をクリックします。
+1. **[!UICONTROL コンテンツ]** ドロップダウンリストをクリックし、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックしてから、**[!UICONTROL リモートオファーの変更]**&#x200B;をクリックします。
 
    ![1つのリダイレクトオファーを選択し、「追加」ボタンをクリックしたリダイレクトオファーダイアログの変更](assets/remote_offer_3.png)
 
@@ -165,9 +165,9 @@ ht-degree: 6%
 
    わかりやすい名前を付けると、[!UICONTROL Assets] ライブラリでオファーをすばやく見つけることができます。
 
-1. （条件付き） [[!DNL Target Premium]  アカウント ](/help/main/c-intro/intro.md#premium)の場合、[ ワークスペース ](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)を選択します。
+1. （条件付き） [[!DNL Target Premium]  アカウント &#x200B;](/help/main/c-intro/intro.md#premium)の場合、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)を選択します。
 
-1. URL タイプ（**[!UICONTROL オンサイトキャッシュ]**&#x200B;または&#x200B;**[!UICONTROL オンサイトダイナミック]**）を選択します。 [ オンサイトのキャッシュ済みURLとオンサイトの動的URL](#url-type)を参照してください。
+1. URL タイプ（**[!UICONTROL オンサイトキャッシュ]**&#x200B;または&#x200B;**[!UICONTROL オンサイトダイナミック]**）を選択します。 [&#x200B; オンサイトのキャッシュ済みURLとオンサイトの動的URL](#url-type)を参照してください。
 
    ![1つのリダイレクトオファーを選択し、「追加」ボタンをクリックしたリダイレクトオファーダイアログの変更](assets/remote_offer_1.png)
 
@@ -177,15 +177,15 @@ ht-degree: 6%
 
 ## アクティビティでのリモートオファーの使用 {#use-remote-offers}
 
-[[!UICONTROL  フォームベースのExperience Composer]](/help/main/c-experiences/form-experience-composer.md)を使用して、リモートのオファーを適用します。これは、エクスペリエンスとオファーを作成するための視覚的ではないインターフェイスです。 このコンポーザーは、[!UICONTROL Visual Experience Composer]が利用できない場合や実用的でない場合（例：リモートオファーを使用するエクスペリエンスを作成する場合など）、[!UICONTROL A/B テスト ]、[!UICONTROL Experience Targeting] （XT）、[!UICONTROL Automated Personalization] （AP）、[!UICONTROL Recommendations]の各アクティビティで便利です。 現在、[!UICONTROL Visual Experience Composer] （VEC）ではリモート オファーを適用できません。
+[[!UICONTROL &#x200B; フォームベースのExperience Composer]](/help/main/c-experiences/form-experience-composer.md)を使用して、リモートのオファーを適用します。これは、エクスペリエンスとオファーを作成するための視覚的ではないインターフェイスです。 このコンポーザーは、[!UICONTROL Visual Experience Composer]が利用できない場合や実用的でない場合（例：リモートオファーを使用するエクスペリエンスを作成する場合など）、[!UICONTROL A/B テスト &#x200B;]、[!UICONTROL Experience Targeting] （XT）、[!UICONTROL Automated Personalization] （AP）、[!UICONTROL Recommendations]の各アクティビティで便利です。 現在、[!UICONTROL Visual Experience Composer] （VEC）ではリモート オファーを適用できません。
 
-1. [!UICONTROL  フォームベースのExperience Composer]でアクティビティを作成または編集します。
+1. [!UICONTROL &#x200B; フォームベースのExperience Composer]でアクティビティを作成または編集します。
 
-   詳細な手順については、[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)を参照してください。
+   詳細な手順については、[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)を参照してください。
 
 1. 場所を指定し、必要に応じてオーディエンスの絞り込みを追加します。
 
-1. **[!UICONTROL コンテンツ]** ドロップダウンリストをクリックし、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン ](/help/main/assets/icons/MoreSmallList.svg)）をクリックしてから、**[!UICONTROL リモートオファーの変更]**&#x200B;をクリックします。
+1. **[!UICONTROL コンテンツ]** ドロップダウンリストをクリックし、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックしてから、**[!UICONTROL リモートオファーの変更]**&#x200B;をクリックします。
 
    ![1つのリダイレクトオファーを選択し、「追加」ボタンをクリックしたリダイレクトオファーダイアログの変更](assets/remote_offer_3.png)
 

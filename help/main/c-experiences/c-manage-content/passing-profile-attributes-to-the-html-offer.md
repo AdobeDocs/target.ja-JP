@@ -48,7 +48,7 @@ ht-degree: 14%
 
 ## 例
 
-at.js 2.xでは、プロファイルパラメーターは[targetPageParams （） ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html?lang=ja)を持つページ読み込み要求で渡されます。
+at.js 2.xでは、プロファイルパラメーターは[targetPageParams （） &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html?lang=ja)を持つページ読み込み要求で渡されます。
 
 ```javascript
 targetPageParams = function() {
@@ -80,7 +80,7 @@ targetPageParams = function() {
 
 デバッグの目的では、`${campaign.name}`、`${campaign.id}`、`${campaign.recipe.name}`、`${campaign.recipe.id}`、`${offer.name}`、`${offer.id}`などの情報をコンソールに記録できます。
 
-[!DNL Recommendations]個のデザインについては、[ デザインの概要](/help/main/c-recommendations/c-design-overview/design-overview.md)の追加例を参照してください。
+[!DNL Recommendations]個のデザインについては、[&#x200B; デザインの概要](/help/main/c-recommendations/c-design-overview/design-overview.md)の追加例を参照してください。
 
 ## 実装
 

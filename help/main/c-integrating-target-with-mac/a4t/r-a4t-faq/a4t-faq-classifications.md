@@ -1,6 +1,6 @@
 ---
 keywords: faq；よくある質問；targetの分析；a4T；分類；分類インポーター；tnt後アクション；イベントコード
-description: 分類とTarget ] （A4T）の[!UICONTROL Analyticsの使用に関する質問に対する回答を検索します。
+description: 分類とTarget  （A4T）のAnalyticsの使用に関する質問に対する回答を検索します。
 title: 分類 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User
@@ -33,7 +33,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-分類インポーター[!UICONTROL を使用して分類をダウンロードすると、`post_tnt_action`値をアクティビティ名と照合できます。 ]このページでは、TNT文字列の形式について説明します。
+分類インポーター[!UICONTROL を使用して分類をダウンロードすると、`post_tnt_action`値をアクティビティ名と照合できます。 &#x200B;]このページでは、TNT文字列の形式について説明します。
 
 ## 分類をダウンロード
 
@@ -50,7 +50,7 @@ TNT文字列の形式は、アクティビティタイプによって異なり�
 | 標準&#x200B;**[!UICONTROL A/B テスト]**&#x200B;および&#x200B;**[!UICONTROL エクスペリエンスのターゲット設定]** （XT） | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL 自動配分]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-`targettype`と`algorithmId`の値は、[!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット ] アクティビティで使用される内部識別子です。
+`targettype`と`algorithmId`の値は、[!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット &#x200B;] アクティビティで使用される内部識別子です。
 
 `event`の値は次のいずれかです。
 
@@ -65,6 +65,6 @@ TNT文字列の形式は、アクティビティタイプによって異なり�
 
 ## 分類ファイルの読み込み
 
-分類ファイルは、[ ブラウザー読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)または[FTP読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)を使用して、UIから頻繁に読み込むことができます。 エンジニアリングサービスは、クリックストリームデータフィードとともにルックアップテーブルとしてファイルを取得するためにも使用できます。
+分類ファイルは、[&#x200B; ブラウザー読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)または[FTP読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)を使用して、UIから頻繁に読み込むことができます。 エンジニアリングサービスは、クリックストリームデータフィードとともにルックアップテーブルとしてファイルを取得するためにも使用できます。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

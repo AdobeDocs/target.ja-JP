@@ -74,7 +74,7 @@ ht-degree: 8%
 
 1. アクティビティが作成されたページから、ブラウザーの開発者ツールを開きます。 Google Chromeで、右上隅の3つの垂直方向の省略記号> **その他のツール** > **開発者ツール**&#x200B;をクリックします。
 
-   ![Chrome開発者向けツール ](/help/main/c-integrating-target-with-mac/a4t/assets/chrome-dev-tools.png)
+   ![Chrome開発者向けツール &#x200B;](/help/main/c-integrating-target-with-mac/a4t/assets/chrome-dev-tools.png)
 
 1. 「**[!UICONTROL ネットワーク]**」タブをクリックします。
 
