@@ -3,6 +3,8 @@ keywords: 概要
 description: '[!UICONTROL 多変量テスト &#x200B;] （MVT）アクティビティの概要を表示すると、[!DNL Adobe Target]でのアクティビティの概要が視覚的に表示されます。'
 title: '[!UICONTROL 多変量テスト &#x200B;] （MVT）アクティビティの概要を表示するにはどうすればよいですか？'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 8fcbd296-a1a9-42a1-ae46-edc861fc036a
 TQID: 'https://experienceleague.adobe.com/qPe34s7dkRzaGLO-ZUhiTxu3Dz5NUpVk7nBRLQBz7ZM'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '162'
 ht-degree: 9%

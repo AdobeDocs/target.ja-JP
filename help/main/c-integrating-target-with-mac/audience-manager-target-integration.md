@@ -1,8 +1,10 @@
 ---
 keywords: セグメント；オーディエンス；aam;audience manager;adobe audience manager；統合；統合
 description: TargetとAudience Managerの統合を使用して、Audience Manager（AAM）セグメントをAdobe Targetに送信する方法を説明します。
-title: ' [!DNL Target] をAdobe Audience Manager （AAM）と統合するにはどうすればよいですか？'
+title: '[!DNL Target]をAdobe Audience Manager （AAM）と統合するにはどうすればよいですか？'
 feature: Integrations
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 6dd93d39-c4f6-4048-9433-76ddc6763bfd
 TQID: https://experienceleague.adobe.com/zypQwyOuzg2yHCl2SLKpUMtbYE6HIyrIeNGEROqghhs
 product_v2:
@@ -20,20 +22,18 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 75
+source-wordcount: '77'
 ht-degree: 0%
-
 ---
-
 # [!DNL Target]と[!DNL Adobe Audience Manager]の統合（AAM）
 
 [!DNL Target]/[!DNL Audience Manager]統合では、[!DNL Audience Manager] セグメントを[!DNL Target]に送信できます。
 
 詳しくは、*[!DNL Audience Manager]ユーザーガイド*&#x200B;の「[統合 [!DNL Audience Manager] と [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=ja)」を参照してください。
 
-## ビデオ：[!DNL Target]と[!DNL Adobe Audience Manager] （3:06）の統合
+## ビデオ：[!DNL Target]と[!DNL Adobe Audience Manager]の統合（3:06）
 
 >[!VIDEO](https://video.tv.adobe.com/v/3421745?captions=jpn)
 

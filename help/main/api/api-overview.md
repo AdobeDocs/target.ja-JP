@@ -4,6 +4,7 @@ description: Admin、Delivery、Reporting、Profile APIなど、Adobe [!DNL Targ
 title: '[!DNL Target] APIとSDK ドキュメントはどこで確認できますか？'
 feature: APIs/SDKs
 role: Developer
+level: Intermediate
 exl-id: 2a0232cc-9a6a-42f4-afb6-4b3e2b13939c
 TQID: 'https://experienceleague.adobe.com/rMCbMps-rUEzRuGXFTejWKnFhWqH11t7YQE3JYlqje4'
 product_v2:
@@ -27,7 +28,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '186'
 ht-degree: 3%

@@ -5,7 +5,6 @@ title: Adobe Target MCP サーバーの基本を学ぶ
 description: 前提条件、クライアント設定、トラブルシューティングなど、Adobe Target MCP サーバーをAI アシスタントに接続する方法について説明します。
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -24,9 +23,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '743'
 ht-degree: 0%
 ---
 # [!DNL Adobe Target] MCP サーバーの基本を学ぶ {#target-mcp-get-started}
@@ -159,3 +158,5 @@ OAuth トークンは、各リクエストのAdobe IMSに対して検証され�
 * [MCP サーバーツールリファレンス](target-mcp-tools-reference.md)
 * [モデル コンテキスト プロトコル ドキュメント](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [[!DNL Adobe Target]管理者API リファレンス](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-get-started.md}}

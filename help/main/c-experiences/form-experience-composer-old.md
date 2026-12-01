@@ -3,6 +3,8 @@ keywords: フォームベースの experience composer; フォームベースの
 description: Adobe [!DNL Target] フォームベースのExperience Composerを使用して、視覚的ではないエクスペリエンスを作成する方法を説明します。 VECが使用できない場合、または使用できない場合は、このコンポーザーを使用します。
 title: フォームベースのExperience Composerの使用方法を教えてください。
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: b39680ca-97f2-4fca-8fdd-bea7ed8010de
     internal-label: Form based Experience Composer
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '890'
 ht-degree: 40%

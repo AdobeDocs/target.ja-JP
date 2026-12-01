@@ -1,9 +1,11 @@
 ---
 keywords: 最適化；パーソナライゼーション；adobe journey optimizer;ajo；ユースケース；シナリオ；web；コードベース
 description: Adobe Journey Optimizerで最も効果的な最適化ユースケースを実装する方法について説明します。
-title: ' [!DNL Adobe Journey Optimizer] における最適化のユースケースの上位 – webおよびコードベースのチャネル'
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#beta newtab=true" tooltip=" [!DNL Adobe Target] のベータ版機能とは"
+title: '[!DNL Adobe Journey Optimizer]における最適化の主なユースケース - webおよびコードベースのチャネル'
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#beta newtab=true" tooltip="[!DNL Adobe Target]のBeta機能について。"
 feature: Integrations
+role: User
+level: Beginner, Intermediate
 hide: true
 hidefromtoc: true
 exl-id: a00b4732-2740-4b35-a1c5-1ef2d78fecff
@@ -21,13 +23,11 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 198
-ht-degree: 9%
-
+source-wordcount: '198'
+ht-degree: 7%
 ---
-
 # [!DNL Adobe Journey Optimizer]の主要な最適化ユースケース - webおよびコードベースのチャネル
 
 webおよびコードベースのチャネルで最大の効果を得るために、[!DNL Adobe Journey Optimizer]で最も効果的な最適化ユースケースを実装する方法について説明します。 デジタルマーケティングの取り組みを強化するための実用的な戦略とベストプラクティスを紹介します。

@@ -1,8 +1,10 @@
 ---
 keywords: 概要およびリファレンス
-description: ' [!DNL Adobe Target]で訪問者プロファイルの有効期限が切れるタイミングについて詳しく説明します。'
+description: '[!DNL Adobe Target]で訪問者プロファイルの有効期限が切れるタイミングについて詳しく説明します。'
 title: 訪問者プロファイルの有効期間と延長は何ですか？
 feature: Audiences
+role: Admin
+level: Beginner
 exl-id: 70cb5e3b-ed6d-450d-8c6e-f1bfe8d26e54
 TQID: https://experienceleague.adobe.com/yMfacKgQthOmpfhFiuO-jGGPWZh5VrliOSi0TQ-uis0
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 147
+source-wordcount: '147'
 ht-degree: 62%
-
 ---
-
 # 訪問者プロファイルの有効期間
 
 デフォルトでは、[!DNL Adobe Target]の訪問者プロファイルは、その訪問者の非アクティブ状態が14日後に期限切れになります。 このプロファイル有効期間は延長できます。

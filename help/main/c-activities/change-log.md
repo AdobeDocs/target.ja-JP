@@ -3,6 +3,8 @@ keywords: アクティビティの変更ログ；変更ログ
 description: Adobe [!DNL Target]のアクティビティの変更ログにアクセスして、アクティビティを変更したユーザーと変更がいつ発生したかの記録を表示します。
 title: アクティビティの変更ログを表示するにはどうすればよいですか？
 feature: Activities
+role: User, Developer
+level: Beginner
 exl-id: 72a901c1-4fba-4044-b72b-393cab56b936
 TQID: 'https://experienceleague.adobe.com/YmadzVwbj4Hy1bk3Q7a0hp9oZ7-lSgl12ImQaEsiDwU'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '220'
 ht-degree: 10%

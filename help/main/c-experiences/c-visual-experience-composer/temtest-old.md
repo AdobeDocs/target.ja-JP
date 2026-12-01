@@ -3,6 +3,8 @@ keywords: テンプレートテスト;テンプレート;類似のページと�
 description: Adobe [!DNL Target] Visual Experience Composer （VEC）を使用して、同じ構造の複数のページ、または同じテンプレート要素を含む複数のページに同じエクスペリエンスを含める方法を説明します。
 title: 同様のページに同じエクスペリエンスを含めることはできますか？
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 4ea95794-496c-4eff-96ec-8a9d1f732c4a
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '625'
 ht-degree: 32%

@@ -3,7 +3,7 @@ keywords: リリースノート、プレリリースノート、今後の機能�
 description: Adobe Target の以前のリリースに含まれる機能、拡張機能、修正のリストを表示します。
 title: 以前のリリースにはどのような機能が含まれていますか。
 feature: Release Notes
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: d3be5a0b3925c78cf468c89aa3fc3ee82c32b7c1
 workflow-type: tm+mt
 source-wordcount: '72491'
 ht-degree: 54%
@@ -2936,7 +2936,7 @@ at.js リリースについて詳しくは、*Adobe Target 開発者ガイド*&#
 
 | 機能 | 詳細 |
 | --- | --- |
-| [!UICONTROL Visual Experience Composer] （VEC） | [Web コンポーネント](https://developer.mozilla.org/ja/docs/Web/Web_Components)のサポートを追加しました。 パーソナライズされたエクスペリエンスとオファーを、カスタム要素およびカスタム要素内の要素に対して作成し、テストできます。<br>詳しくは、「[Visual Experience Composer オプション](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#custom)」を参照してください。 |
+| [!UICONTROL Visual Experience Composer] （VEC） | [Web コンポーネント](https://developer.mozilla.org/ja/docs/Web/Web_Components)のサポートを追加しました。 パーソナライズされたエクスペリエンスとオファーを、カスタム要素およびカスタム要素内の要素に対して作成し、テストできます。<br>詳しくは、「[Visual Experience Composer オプション](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)」を参照してください。 |
 
 ### [!DNL Target Standard/Premium] 21.10.4（2021年10月21日（PT））
 
@@ -3546,7 +3546,7 @@ at.js のこのバージョンおよび過去のバージョンについて詳�
 
 | 機能／拡張機能 | 説明 |
 | --- | --- |
-| Visual Experience Composer（VEC） | **新しい VEC メニューオプション**：VEC でページ要素をクリックすると、その要素のタイプで利用可能なメニューのオプションが表示されます。<ul><li>[!UICONTROL &#x200B; スタイル/背景] オプションを使用して、選択した要素の背景画像と色を変更できるようになりました。 （TGT-15001）</li></ul>[&#x200B; ビジュアルエクスペリエンスオプション &#x200B;](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#styles)の&#x200B;*スタイル*&#x200B;を参照してください。<br>**クリックトラッキングの改善**: VECおよびシングルページアプリケーション（SPA） VEC内でクリックトラッキングを設定するプロセスが改善されました。<ul><li>クリックの追跡で使用する要素を選択する際に、すべての使用可能な要素の名前が右側の変更パネルに表示され、すばやく簡単に目的の要素を選択できます。</li><li>3部構成のガイド付きアクティビティワークフローの[!UICONTROL 目標と設定] ページには、クリックの追跡に選択された要素の数を表す数値が表示されます。 この数にマウスポインターを置くと、すべての選択された要素の名前が表示されます。 （TGT-33878）</li></ul>[クリックの追跡](/help/main/c-activities/r-success-metrics/click-tracking.md)を参照してください。 |
+| Visual Experience Composer（VEC） | **新しい VEC メニューオプション**：VEC でページ要素をクリックすると、その要素のタイプで利用可能なメニューのオプションが表示されます。<ul><li>[!UICONTROL &#x200B; スタイル/背景] オプションを使用して、選択した要素の背景画像と色を変更できるようになりました。 （TGT-15001）</li></ul>[&#x200B; ビジュアルエクスペリエンスオプション &#x200B;](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)の&#x200B;*スタイル*&#x200B;を参照してください。<br>**クリックトラッキングの改善**: VECおよびシングルページアプリケーション（SPA） VEC内でクリックトラッキングを設定するプロセスが改善されました。<ul><li>クリックの追跡で使用する要素を選択する際に、すべての使用可能な要素の名前が右側の変更パネルに表示され、すばやく簡単に目的の要素を選択できます。</li><li>3部構成のガイド付きアクティビティワークフローの[!UICONTROL 目標と設定] ページには、クリックの追跡に選択された要素の数を表す数値が表示されます。 この数にマウスポインターを置くと、すべての選択された要素の名前が表示されます。 （TGT-33878）</li></ul>[クリックの追跡](/help/main/c-activities/r-success-metrics/click-tracking.md)を参照してください。 |
 | シングルページアプリケーション Visual Experience Composer （SPA VEC） | **ガイドによるワークフロー**：新しいガイドによるワークフローを使用すると、シングルページアプリ用にアクティビティを正常に実行するには、ページ配信ルール設定をどのように設定する必要があるかを理解できます。 （TGT-33718） <br> [&#x200B; シングルページアプリ （SPA） Visual Experience Composer](/help/main/c-experiences/spa-visual-experience-composer.md#page-delivery-settings)を参照してください。<br>**変更の複製**: SPA VECを使用して変更を定義し、その変更を複製して、シングルページアプリの他のビューで使用できるようになりました。 （TGT-33882）<br>[シングルページアプリケーション（SPA）の Visual Experience Composer](/help/main/c-experiences/spa-visual-experience-composer.md) を参照してください。 |
 | ![Premium バッジ](/help/main/assets/premium.png) Automated Personalization（AP）と自動ターゲット | **特定のエクスペリエンスをコントロールとして**：AP または自動ターゲットアクティビティを作成する際、コントロールとして使用するエクスペリエンスを選択できます。 この機能を使用すると、アクティビティで設定されたトラフィック配分率に基づいて、コントロールトラフィック全体を特定のエクスペリエンスにルーティングできます。 その後、そのエクスペリエンスへのコントロールトラフィックに対するパーソナライズされたトラフィックのパフォーマンスレポートを評価できます。 現在のコントロール オプション（ランダムに提供されるエクスペリエンス）は、引き続き使用できます。 （TGT-32801、TGT-26572、およびTGT-26571） <br>詳しくは、[Automated Personalizationまたは自動ターゲットアクティビティのコントロールを選択](/help/main/c-activities/t-automated-personalization/experience-as-control.md)を参照してください。<br>**Personalization インサイトレポート**：訪問者が特定の場所にある特定のコンテンツを見たときに、マーケターにとって使いやすい属性の命名規則が、より意味のある情報を提供します。 （TGT-33421、TGT-34957）<br>[Target パーソナライゼーションアルゴリズムのデータ収集](/help/main/c-activities/t-automated-personalization/ap-data.md)を参照してください。 |
 | ![Premium バッジ](/help/main/assets/premium.png) レコメンデーション | 「最近表示したアイテム」ロジックを作成する際、「以前購入された品目をレコメンデーション」切替スイッチを使用できます。 （TGT-34030）<br>詳しくは、「条件の作成」の[最近表示された項目](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#previously-purchased)を参照してください。 |
@@ -3589,7 +3589,7 @@ at.js 2.1.0 に、以下の魅力的な機能が追加されました。
 
 | 機能／拡張機能 | 説明 |
 | --- | --- |
-| [!UICONTROL Visual Experience Composer] | [!UICONTROL Visual Experience Composer] （VEC）には、作業をより迅速かつ効率的にするための次の機能強化が含まれています。<ul><li>クリック追跡の設定時に DOM パス機能が使用できるようになりました。<br>詳しくは、[クリックの追跡](/help/main/c-activities/r-success-metrics/click-tracking.md#considerations)を参照してください。</li><li>スタイルパネルを使用すると、選択した要素の既存のスタイルの値を表示または編集できます。 その他のスタイルを追加することもできます。<br> スタイルパネルにアクセスするには、VEC内からページ要素をクリックし、[!UICONTROL 編集] > [!UICONTROL &#x200B; スタイル &#x200B;]をクリックします。<br> スタイルパネルは、VECの右側に表示されます。 このパネルには、編集または選択した要素に追加できるスタイルのリストが含まれています。 リアルタイム CSS エディターを使用すると、カスケーディングスタイルシート（CSS）を使用している場合や開発者からコードを受け取った場合に、変更を表示したりスタイルを追加したりできます。<br>詳しくは、*Visual Experience Composer オプション*&#x200B;の[スタイル](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#styles)を参照してください。</li><li>リッチテキストエディターで、ネストされたHTML5要素がサポートされるようになりました。<br>HTML5の仕様により、ネストするタグの新しい組み合わせが可能になります。 以前のバージョンのリッチテキストエディターでは、HTML5 の仕様で許可されている新しいタグのネストをサポートしていませんでした。 その結果、VEC で選択されたネストされた要素が正しく処理されず、必要のない HTML の変更が行われていました。 （TGT-33618）<br>詳しくは、*Visual Experience Composer オプション*&#x200B;の[テキスト／HTML の編集](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#edit-text-html)を参照してください。</li> |
+| [!UICONTROL Visual Experience Composer] | [!UICONTROL Visual Experience Composer] （VEC）には、作業をより迅速かつ効率的にするための次の機能強化が含まれています。<ul><li>クリック追跡の設定時に DOM パス機能が使用できるようになりました。<br>詳しくは、[クリックの追跡](/help/main/c-activities/r-success-metrics/click-tracking.md#considerations)を参照してください。</li><li>スタイルパネルを使用すると、選択した要素の既存のスタイルの値を表示または編集できます。 その他のスタイルを追加することもできます。<br> スタイルパネルにアクセスするには、VEC内からページ要素をクリックし、[!UICONTROL 編集] > [!UICONTROL &#x200B; スタイル &#x200B;]をクリックします。<br> スタイルパネルは、VECの右側に表示されます。 このパネルには、編集または選択した要素に追加できるスタイルのリストが含まれています。 リアルタイム CSS エディターを使用すると、カスケーディングスタイルシート（CSS）を使用している場合や開発者からコードを受け取った場合に、変更を表示したりスタイルを追加したりできます。<br>詳しくは、*Visual Experience Composer オプション*&#x200B;の[スタイル](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)を参照してください。</li><li>リッチテキストエディターで、ネストされたHTML5要素がサポートされるようになりました。<br>HTML5の仕様により、ネストするタグの新しい組み合わせが可能になります。 以前のバージョンのリッチテキストエディターでは、HTML5 の仕様で許可されている新しいタグのネストをサポートしていませんでした。 その結果、VEC で選択されたネストされた要素が正しく処理されず、必要のない HTML の変更が行われていました。 （TGT-33618）<br>詳しくは、*Visual Experience Composer オプション*&#x200B;の[テキスト／HTML の編集](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)を参照してください。</li> |
 
 #### 機能強化、修正、変更点
 
@@ -3839,7 +3839,7 @@ target/r_release-notes-2018.xml
   </tr> 
   <tr> 
    <td colname="col1"> <p>Visual Experience Composer（VEC） </p> </td> 
-   <td colname="col2"> <p>（VEC）に「<span class="wintitle">前に挿入</span>」アクションを追加しました。 これは、以前からある「<span class="wintitle">後ろに挿入</span>」と同様のオプションです。 ページの要素を選択するときに「<span class="wintitle">前に挿入</span>」をクリックすると、画像、HTML、テキストのどれを挿入するかを選択できます。 挿入された要素は、選択した要素の前に表示されます。 （TGT-30473）<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local">Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>（VEC）に「<span class="wintitle">前に挿入</span>」アクションを追加しました。 これは、以前からある「<span class="wintitle">後ろに挿入</span>」と同様のオプションです。 ページの要素を選択するときに「<span class="wintitle">前に挿入</span>」をクリックすると、画像、HTML、テキストのどれを挿入するかを選択できます。 挿入された要素は、選択した要素の前に表示されます。 （TGT-30473）<a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local">Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -3880,7 +3880,7 @@ target/r_release-notes-2018.xml
    <td colname="col2"> <p> 
      <ul id="ul_406B95728467496CA6CC5892F88B69FE"> 
       <li id="li_6D717868FB204A3A95832E709773B424"> <p>変更パネルを Target UI の側辺に沿って垂直に、または下部へ水平にドッキングできるようになりました。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#concept_B3A6E9EE3A60406DB640E205EA1745B5" format="dita" scope="local">変更</a>を参照してください。 </p> </li> 
-      <li id="li_27750AFBCB3E4CB8B0B53592B2447E59"> <p>さまざまな VEC アクションがグループ化され、作業をすばやく効率的に進められるようになりました。 （TGT-30472） </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </li> 
+      <li id="li_27750AFBCB3E4CB8B0B53592B2447E59"> <p>さまざまな VEC アクションがグループ化され、作業をすばやく効率的に進められるようになりました。 （TGT-30472） </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </li> 
       <li id="li_27FEBEE245E64ADF9ADF561C6CBBDE8F"> <p>編集ウィンドウが大きくなったことで、オファーを効率的に編集できるようになりました。 （TGT-31052） </p> </li> 
      </ul> </p> </td> 
   </tr> 
@@ -4342,7 +4342,7 @@ Recommendations ダウンロード API を使用して、スプレッドシー�
    <td colname="col2"> <p> 
      <ul id="ul_BD0C5B260E7E4F139FBC1FBA286C0B81"> 
       <li id="li_FCDBABE6C5034A3596F5BBF024245FB9"> <p>オファーライブラリにフォームベースの Experience Composer で使用する JSON オファーを作成できるようになりました。 <a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D" format="dita" scope="local">JSON オファーの作成</a>を参照してください。 （TGT-27064） </p> </li> 
-      <li id="li_5500AE7DCF4146E88E4619382CE8E836"> <p>それぞれのオファーの定義ポップアップカードで、コードオファーを参照するアクティビティを表示できるようになりました。 この機能は画像オファーには適用されません。 <a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local">オファー</a>を参照してください。 （TGT-26277） </p> </li> 
+      <li id="li_5500AE7DCF4146E88E4619382CE8E836"> <p>それぞれのオファーの定義ポップアップカードで、コードオファーを参照するアクティビティを表示できるようになりました。 この機能は画像オファーには適用されません。 <a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">オファー</a>を参照してください。 （TGT-26277） </p> </li> 
      </ul> </p> </td> 
   </tr> 
   <tr> 
@@ -4460,8 +4460,8 @@ Recommendations ダウンロード API を使用して、スプレッドシー�
    <td colname="col1"> <p>オファー </p> </td> 
    <td colname="col2"> <p> 
      <ul id="ul_667DDEDDC5284C8393F8BCA5CD9EF12A"> 
-      <li id="li_E00DB93297EC4100B46E42D867757DAA"> <p>オファーを開かなくても、オファーライブラリのポップアップカードでオファー定義の詳細を確認できるようになりました。 （TGT-26377） </p> <p> <img src="assets/offer-card.png" id="image_1980AE8E9BED424085CC482C773C20EC" /> </p> <p>詳しくは、<a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local">オファー</a>を参照してください。 </p> </li> 
-      <li id="li_F71AC4FDAC0E4BEE81D39490E82686C0"> <p>アクティビティを作成するときにオファーセレクターでオファーおよびフォルダーをコピーおよび編集できます。 （TGT-26936） </p> <p> <img src="assets/offer-picker.png" id="image_1077A6C7A8DD40FB9370CB55BD7260E5" /> </p> <p>詳しくは、<a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local">オファー</a>を参照してください。 </p> </li> 
+      <li id="li_E00DB93297EC4100B46E42D867757DAA"> <p>オファーを開かなくても、オファーライブラリのポップアップカードでオファー定義の詳細を確認できるようになりました。 （TGT-26377） </p> <p> <img src="assets/offer-card.png" id="image_1980AE8E9BED424085CC482C773C20EC" /> </p> <p>詳しくは、<a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">オファー</a>を参照してください。 </p> </li> 
+      <li id="li_F71AC4FDAC0E4BEE81D39490E82686C0"> <p>アクティビティを作成するときにオファーセレクターでオファーおよびフォルダーをコピーおよび編集できます。 （TGT-26936） </p> <p> <img src="assets/offer-picker.png" id="image_1077A6C7A8DD40FB9370CB55BD7260E5" /> </p> <p>詳しくは、<a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">オファー</a>を参照してください。 </p> </li> 
      </ul> </p> </td> 
   </tr> 
   <tr> 
@@ -5026,7 +5026,7 @@ Recommendations ダウンロード API を使用して、スプレッドシー�
       <li id="li_EA529EF4EBC2416E9D3B9E7251E7AAAB"> <p>コンテンツページの名前がオファーに変更されました。 また、右側のタブが 2 つになり、コードオファーとイメージオファーが分けられるようになりました。 </p> <p>このリリース以前にコードとイメージを同一フォルダー内に保存していた場合、コードとイメージは Target によって 2 つの重複フォルダーに分けられます。 </p> </li> 
       <li id="li_9574FA6BDCFB4BAB938273BF7F4B21C8"> <p>Target Classic、Adobe Experience Manager（AEM）、Adobe Mobile Services（AMS）および API で作成したオファーは、Target Standard／Premium のユーザーインターフェイスに表示されるようになりました。 Target Classic で作成したオファーは Target Standard／Premium で編集できます。 （TGT-15738） </p> <p> 過去 2 年間（2015 年 1 月以降）にこれらの方法で更新されたオファーが Target Standard／Premium に表示されます。 </p> </li> 
       <li id="li_CAD67C9EBB564525ABD2269D918275F8"> <p>ソースとタイプに基づいてオファーをフィルターできるようになりました。 </p> </li> 
-     </ul> </p> <p>詳しくは、<a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local">オファー</a>を参照してください。 </p> <p>ジオターゲティングの機能が次のように強化されました。 </p> <p> 
+     </ul> </p> <p>詳しくは、<a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local">オファー</a>を参照してください。 </p> <p>ジオターゲティングの機能が次のように強化されました。 </p> <p> 
      <ul id="ul_DD8B50F980B8447A8C37EA96530D8949"> 
       <li id="li_348E04AB29B14E6F83E3A7E7BF7D75B8"> <p>オファーやプラグインなどで <span class="codeph">profile.geolocation</span> の値をトークンとして直接使用することができるようになりました。 （TNT-25967） </p> </li> 
      </ul> </p> <p>詳しくは、<a href="/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670" format="dita" scope="local">地域</a>を参照してください。 </p> </td> 
@@ -5882,11 +5882,11 @@ target/r_release-notes-2015.xml
   </tr> 
   <tr> 
    <td colname="col1"> MVT およびAutomated Personalizationアクティビティに対する Visual Experience Composer での背景色の選択 </td> 
-   <td colname="col2"> <p>Automated Personalizationおよび多変量分析テストアクティビティの編集時に、カラーピッカーを使用して背景色を設定できます。 </p> <p>この機能は、以前は A/B およびエクスペリエンスターゲット設定アクティビティでのみ利用できました。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>Automated Personalizationおよび多変量分析テストアクティビティの編集時に、カラーピッカーを使用して背景色を設定できます。 </p> <p>この機能は、以前は A/B およびエクスペリエンスターゲット設定アクティビティでのみ利用できました。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> MVT およびAutomated Personalizationアクティビティに対する Visual Experience Composer でのリッチテキストおよび HTML の編集 </td> 
-   <td colname="col2"> <p> Automated Personalizationおよび多変量分析テストアクティビティの編集時に、ワードプロセッサーのようなウィンドウでテキストおよび HTML を書式設定します。 </p> <p> この機能は、以前は A/B およびエクスペリエンスターゲット設定アクティビティでのみ利用できました。 </p> <p>これらのアクションは、HTML タグを追加したりスタイルを適用することで、リッチテキストの編集機能を提供します。 任意のアクションに対するリッチテキストエディターでのこれらの変更は、ソースビューで確認できます。 リッチテキストエディターの HTML ボタンを押すと、ソースビューを表示できます。 リッチテキストエディターで追加されたスタイルは、お客様の Web サイトのスタイルに影響する可能性があります。 この場合、ユーザーは、ソースビューに移動して、Web サイトのスタイルに合わせて修正することができます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p> Automated Personalizationおよび多変量分析テストアクティビティの編集時に、ワードプロセッサーのようなウィンドウでテキストおよび HTML を書式設定します。 </p> <p> この機能は、以前は A/B およびエクスペリエンスターゲット設定アクティビティでのみ利用できました。 </p> <p>これらのアクションは、HTML タグを追加したりスタイルを適用することで、リッチテキストの編集機能を提供します。 任意のアクションに対するリッチテキストエディターでのこれらの変更は、ソースビューで確認できます。 リッチテキストエディターの HTML ボタンを押すと、ソースビューを表示できます。 リッチテキストエディターで追加されたスタイルは、お客様の Web サイトのスタイルに影響する可能性があります。 この場合、ユーザーは、ソースビューに移動して、Web サイトのスタイルに合わせて修正することができます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1" class="premium"> <p class="Premium">レコメンデーション </p> <p class="Premium">フォームベースのレコメンデーション </p> </td> 
@@ -5965,11 +5965,11 @@ target/r_release-notes-2015.xml
   </tr> 
   <tr> 
    <td colname="col1"> Visual Experience Composer でのリッチテキストおよび HTML の編集 </td> 
-   <td colname="col2"> <p>Visual Experience Composer で A/B およびエクスペリエンスターゲット設定アクティビティのテキストおよび HTML を編集する際に、テキスト書式オプションを利用できます。 フォントの選択、フォントスタイルの選択、テキストの整列方法の変更およびその他の標準的なテキスト書式オプションの設定が可能です。 HTML を変更する際に、HTML のコードビューとリッチ編集ビューを切り替えることができます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>Visual Experience Composer で A/B およびエクスペリエンスターゲット設定アクティビティのテキストおよび HTML を編集する際に、テキスト書式オプションを利用できます。 フォントの選択、フォントスタイルの選択、テキストの整列方法の変更およびその他の標準的なテキスト書式オプションの設定が可能です。 HTML を変更する際に、HTML のコードビューとリッチ編集ビューを切り替えることができます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> Visual Experience Composer での背景色の選択 </td> 
-   <td colname="col2"> <p>Visual Experience Composer での A/B およびエクスペリエンスターゲット設定アクティビティの編集時に、カラーピッカーを使用して背景色を設定できます。 背景画像が設定されている場合、このオプションは利用できません。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>Visual Experience Composer での A/B およびエクスペリエンスターゲット設定アクティビティの編集時に、カラーピッカーを使用して背景色を設定できます。 背景画像が設定されている場合、このオプションは利用できません。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> アクティビティのアーカイブ </td> 
@@ -6559,7 +6559,7 @@ target/r_release-notes-2014.xml
   </tr> 
   <tr> 
    <td colname="col1"> 要素の挿入 </td> 
-   <td colname="col2"> <p>既存のコンテンツの変更に加えて、ページに任意の種類の要素を追加できるようになりました。 テキスト、コード、リストなどを追加して、テストにまったく異なるエクスペリエンスを作成できます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>既存のコンテンツの変更に加えて、ページに任意の種類の要素を追加できるようになりました。 テキスト、コード、リストなどを追加して、テストにまったく異なるエクスペリエンスを作成できます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -6589,15 +6589,15 @@ target/r_release-notes-2014.xml
   </tr> 
   <tr> 
    <td colname="col1"> 取り消し／やり直し </td> 
-   <td colname="col2"> <p>編集セッション中にアクティビティにおこなった変更を取り消しできます。 また、取り消した変更をやり直しすることもできます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>編集セッション中にアクティビティにおこなった変更を取り消しできます。 また、取り消した変更をやり直しすることもできます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 要素の移動 </td> 
-   <td colname="col2"> <p>ページ上の要素を移動できます。 要素の整列とは異なり、要素の移動では、移動される要素用の場所を空けるために別の要素の位置が調整されることはありません。 移動を細かく調整するには、矢印キーを使用します。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>ページ上の要素を移動できます。 要素の整列とは異なり、要素の移動では、移動される要素用の場所を空けるために別の要素の位置が調整されることはありません。 移動を細かく調整するには、矢印キーを使用します。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 要素のサイズ変更 </td> 
-   <td colname="col2"> <p>ページの要素のサイズを変更できます。 サイズ変更を選択すると、要素の隅にハンドルが表示され、その隅をドラッグしてサイズを変更できます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
+   <td colname="col2"> <p>ページの要素のサイズを変更できます。 サイズ変更を選択すると、要素の隅にハンドルが表示され、その隅をドラッグしてサイズを変更できます。 </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> Visual Experience Composer のオプション</a>を参照してください。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> オーディエンスの設定時の場所のターゲット化 </td> 

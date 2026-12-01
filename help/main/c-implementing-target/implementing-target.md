@@ -6,6 +6,7 @@ short-description: Adobe Targetを使用する前に、サイトに実装する�
 title: '[!DNL Target]を実装するにはどうすればよいですか？'
 feature: Implementation
 role: Developer
+level: Intermediate
 exl-id: 2ad3d33c-467c-48fc-8aa2-4d5c21708a71
 TQID: https://experienceleague.adobe.com/pEZjyHqDzkSlDyOpKIqcYs8ru3j5s5hOjPYrWC18woo
 product_v2:
@@ -27,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '213'
 ht-degree: 10%

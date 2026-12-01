@@ -3,9 +3,9 @@ user-guide-title: Adobe Target ビジネス実践者ガイド
 breadcrumb-title: Target ガイド
 user-guide-description: Web サイト、アプリ、ソーシャルチャネルをまたいで顧客体験をパーソナライズし、収益を増やす方法について説明します。
 feature-set: Target
-source-git-commit: d917e1b4f0d3c70eccd6c5fa1df5f799093f1f41
+source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
 workflow-type: tm+mt
-source-wordcount: '1335'
+source-wordcount: '1338'
 ht-degree: 71%
 ---
 
@@ -256,7 +256,7 @@ ht-degree: 71%
   + オファー {#offers}
     + [オファーの概要](c-experiences/c-manage-content/manage-content.md)
     + [オファーフォルダーの作成](c-experiences/c-manage-content/create-content-folder.md)
-    + [コンテンツのアップロード](c-experiences/c-manage-content/assets-upload.md)
+    + [画像オファーのアップロードまたは削除](c-experiences/c-manage-content/assets-upload.md)
     + [リダイレクトオファーの作成](c-experiences/c-manage-content/offer-redirect.md)
     + [リモートオファーを作成](c-experiences/c-manage-content/about-remote-offers.md)
     + [JSON オファーの作成](c-experiences/c-manage-content/create-json-offer.md)

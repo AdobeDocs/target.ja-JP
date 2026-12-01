@@ -3,6 +3,8 @@ keywords: リモートオファー；リモートオファー選択マトリッ�
 description: Adobe [!DNL Target]でリモートオファーを使用して、外部コンテンツ（CMSまたはその他のシステムのコンテンツ）をホストする方法を説明します。 リモートオファーを利用する理由。
 title: リモートオファーの作成方法
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1107'
 ht-degree: 38%
