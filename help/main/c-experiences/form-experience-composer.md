@@ -151,6 +151,6 @@ ht-degree: 4%
 * **[!UICONTROL Visual Experience Composer]**&#x200B;の代わりに&#x200B;**[!UICONTROL フォームベースのExperience Composer]**&#x200B;を使用するタイミングについて説明します。
 * 絞り込みを使用して場所をターゲットにします。
 
->[!VIDEO](https://video.tv.adobe.com/v/17390)
+>[!VIDEO](https://video.tv.adobe.com/v/3507881?captions=jpn)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

@@ -136,7 +136,7 @@ Analytics目標指標のリストで「レポート指標」ドロップダウ�
 * A4Tの仕組み
 * A4Tの前提条件
 
->[!VIDEO](https://video.tv.adobe.com/v/17384)
+>[!VIDEO](https://video.tv.adobe.com/v/3421727?captions=jpn)
 
 ### Analytics / Adobe Target統合（A4T） （40:33） ![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
 
