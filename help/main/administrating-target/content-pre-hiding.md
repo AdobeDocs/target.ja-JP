@@ -4,6 +4,7 @@ description: コンテンツの事前非表示で、アカウントレベルの�
 title: パーソナライズされた体験を実現するためのコンテンツの事前非表示
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
@@ -13,9 +14,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a12dea5df94b20aecd8bf30da62646d01b0b07fe
+source-git-commit: 97bd22453250c6025600854059d3d948781c4c63
 workflow-type: tm+mt
-source-wordcount: '591'
+source-wordcount: '594'
 ht-degree: 1%
 ---
 # パーソナライズされた体験を実現するためのコンテンツの事前非表示
@@ -32,7 +33,7 @@ ht-degree: 1%
 
 1. [!DNL Target]は、ライブ [!UICONTROL Visual Experience Composer]および[!UICONTROL 拡張Experience Composer] アクティビティからルールセットを構築します。 ルールセットには、配信が変更される可能性のあるセレクターと地域が一覧表示されます。
 
-   [!UICONTROL &#x200B; フォームベースのComposer] アクティビティはサポートされていません。
+   [!UICONTROL  フォームベースのコンポーザー] アクティビティ、カスタムコード、リダイレクトエクスペリエンスはサポートされていません。
 
 1. ライブラリは、Adobe CDNからルールセットを取得し、パーソナライズされたコンテンツの読み込み中にのみ一致する要素を事前に非表示にします。
 
@@ -56,7 +57,7 @@ ht-degree: 1%
 
 1. 「**[!UICONTROL Save]**」をクリックします。 これにより、ちらつき管理設定がインスタンスに適用されます。
 
-1. 有効になったら、**[!UICONTROL ダウンロード]**&#x200B;をクリックし、ページ `<head>`にファイルを追加して、[!DNL at.js]または[!DNL Web SDK]の前に読み込みます。 実装の手順について詳しくは、「[SDKのコンテンツの事前非表示](https://experienceleague.adobe.com/ja/docs/target-dev/developer/client-side/prehide-sdk)」を参照してください。
+1. 有効になったら、**[!UICONTROL ダウンロード]**&#x200B;をクリックし、ページ `<head>`にファイルを追加して、[!DNL at.js]または[!DNL Web SDK]の前に読み込みます。 実装の手順について詳しくは、「[SDKのコンテンツの事前非表示](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk)」を参照してください。
 
    ![](assets/content-pre-hiding-2.png)
 
@@ -85,3 +86,5 @@ ht-degree: 1%
 アクティビティの公開時または非アクティブ化が完了すると、ルールセットが更新され、事前非表示が維持され、ローンチごとにページコードが編集されることなく、実際に配信されるものと一致します。
 
 訪問者側では、ライブラリはページが読み込まれるたびにAdobe CDNからルールセットを取得し、パーソナライズされたコンテンツの準備が整うまで、必要な場合にのみ一致する要素を事前に非表示にします。
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}
