@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '257'
+source-wordcount: '266'
 ht-degree: 0%
 ---
 # 画像オファーのアップロードまたは削除 {#upload-image-offers}
@@ -43,16 +43,18 @@ ht-degree: 0%
 1. 追加する画像を参照して選択し、**[!UICONTROL 開く]**&#x200B;をクリックします。
 1. 必要に応じて、画像のファイル名を編集し、**[!UICONTROL アップロード]**&#x200B;をクリックします。
 
-## 画像オファーまたはフォルダーの削除
+## 画像オファーまたはフォルダーの削除 {#delete-image-offers}
 
 削除すると、画像オファーまたはフォルダーがライブラリから削除されます。 イメージオファーまたはフォルダーを削除するには：
 
-1. （条件付き） [!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替えるには、コンテンツライブラリの右上隅にある[!UICONTROL &#x200B; カード表示] アイコン （![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL &#x200B; リスト表示] アイコン （![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）をクリックします。
+1. （条件付き） [!UICONTROL  カード表示]と[!UICONTROL  リスト表示]を切り替えるには、コンテンツライブラリの右上隅にある[!UICONTROL  カード表示] アイコン （![ カード表示アイコン ](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL  リスト表示] アイコン （![ リスト表示アイコン ](/help/main/assets/icons/ViewList.svg)）をクリックします。
 1. 画像のオファーまたはフォルダーを選択します。
 
-   * [!UICONTROL &#x200B; カード表示]で、画像のオファーまたはフォルダーにカーソルを合わせ、**[!UICONTROL 選択]** アイコン （![選択アイコン &#x200B;](/help/main/assets/icons/CheckmarkCircleOutline.svg)）をクリックします。
-   * [!UICONTROL &#x200B; リスト表示]で、リストの左側にあるサムネールをクリックします。
+   * [!UICONTROL  カード表示]で、画像のオファーまたはフォルダーにカーソルを合わせ、**[!UICONTROL 選択]** アイコン （![選択アイコン ](/help/main/assets/icons/CheckmarkCircleOutline.svg)）をクリックします。
+   * [!UICONTROL  リスト表示]で、リストの左側にあるサムネールをクリックします。
 
-1. **[!UICONTROL 削除]** アイコン （![削除アイコン &#x200B;](/help/main/assets/icons/DeleteOutline.svg)）をクリックします。
+1. **[!UICONTROL 削除]** アイコン （![削除アイコン ](/help/main/assets/icons/DeleteOutline.svg)）をクリックします。
+
+フォルダーを削除する前に、[ アイテムを削除する際の考慮事項](/help/main/c-experiences/c-manage-content/assets-working.md#delete)を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

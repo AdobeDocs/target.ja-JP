@@ -1,7 +1,7 @@
 ---
 keywords: Faq，よくある質問，Analytics For Target，セグメント，A4T，レポートの共有
-description: Analytics for [!DNL Target] （A4T）を使用する際の指標、オーディエンス、レポートの共有に関するFAQを検索します。 A4Tを使用すると、Analytics レポートをAdobe [!DNL Target]のアクティビティに使用できます。
-title: A4Tで指標、オーディエンス、レポートを共有するFAQはどこにありますか？
+description: Analytics for [!DNL Target] （A4T）を使用する際の指標、オーディエンス、レポートの共有に関するFAQを検索します。 A4Tは、[!DNL Target]件のアクティビティに対するAnalytics レポートを有効にします。
+title: 指標、オーディエンス、レポートの共有 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User, Admin
 level: Intermediate
@@ -24,29 +24,33 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 65%
+source-wordcount: '249'
+ht-degree: 8%
 ---
-# 指標、オーディエンス、レポートの共有 - A4T FAQ
+# 指標、オーディエンス、レポートの共有 - A4T FAQ {#a4t-faq-sharing-metrics-audiences-reports}
 
-このトピックには、Analytics を Target のレポートソースとして使用する（A4T）場合の指標、オーディエンス、レポートの共有に関するよくある質問に対する回答が含まれています。
+>[!BEGINSHADEBOX]
 
-## ユーザーのためにレポートをキュレート（共有）するにはどうしたらよいですか？ {#section_24176388591A488C86F972213CD6A123}
+**このページ：** [!DNL Analytics]が[!DNL Target] （A4T）のレポートソースとして使用される場合の、指標、オーディエンス、レポートの共有に関するよくある質問に対する回答を説明します。
 
-+++回答
-異なるユーザーグループ用にテストのビューを作成して、テスト結果を簡単に考察できるようにしたいと思うことはよくあります。 Analytics では、レポートの現在のビュー（指標、データ範囲、セグメントなどのデータ）を保存するブックマークを作成できます。
+>[!ENDSHADEBOX]
 
-詳しくは、[&#x200B; ブックマークマネージャー](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=ja)を参照してください。
+このページでは、[!DNL Adobe Analytics]が[!DNL Adobe Target] （A4T）のレポートソースとして使用される場合の、指標、オーディエンス、レポートの共有に関するよくある質問に回答します。
+
++++ 異なるユーザーグループ向けのレポートのキュレーション
+
+多くの場合、テスト結果を簡単に確認できるように、異なるユーザーグループ向けにテストのビューが作成されます。 [!DNL Analytics]では、ブックマークを作成して、指標、日付範囲、セグメント、その他のデータを含むレポートの現在のビューを保存できます。
+
+詳しくは、[ ブックマークマネージャー](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html)を参照してください。
 
 +++
 
-## 指標およびセグメントが最適化チームと共有されていることを確認するにはどうしたらよいですか？ {#section_38BCA134A2F64C21B670CBD4491B7099}
++++ 最適化チームとの指標とセグメントの共有
 
-+++回答
-特別な指標およびセグメントをテストに使用している場合、最適化チームのためのユーザーグループを作成することを検討します。 これらの指標およびセグメントを個別のメンバーではなくグループと共有して、全員がセグメントおよび指標にアクセスできるようにします。 管理者だけがグループと共有できます。
+テストで特別な指標やセグメントを使用する場合は、最適化チーム用のユーザーグループを作成することを検討してください。 これらの指標とセグメントを個々のメンバーではなくグループと共有し、すべてのメンバーがセグメントと指標にアクセスできるようにします。 管理者だけがグループと共有できます。
 
-[&#x200B; セグメントの共有](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=ja)および[計算指標の共有](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=ja)を参照してください。
+詳しくは、[ セグメントの共有](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html)および[計算指標の共有](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html)を参照してください。
 
 +++

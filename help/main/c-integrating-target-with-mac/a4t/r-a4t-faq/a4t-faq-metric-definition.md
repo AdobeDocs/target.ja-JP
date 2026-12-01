@@ -1,7 +1,7 @@
 ---
 keywords: FAQ;よくある質問;analytics for target;A4T;指標;指標の定義
-description: '[!DNL Target] （A4T）の指標の定義とAnalyticsの使用に関する質問に対する回答を検索します。 A4Tでは、Analytics レポートをAdobe [!DNL Target]のアクティビティと共に使用できます。'
-title: A4Tを使用した指標定義に関する情報はどこで入手できますか？
+description: '[!DNL Target] （A4T）の指標の定義とAnalyticsの使用に関する質問に対する回答を検索します。 A4Tは、[!DNL Target]件のアクティビティに対するAnalytics レポートを有効にします。'
+title: 指標の定義 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -18,46 +18,48 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '369'
-ht-degree: 44%
+source-wordcount: '361'
+ht-degree: 11%
 ---
-# 指標の定義 - A4T FAQ
+# 指標の定義 - A4T FAQ {#a4t-faq-metric-definition}
 
-このトピックには、指標の定義に関してよく寄せられる質問に対する回答と、[!DNL Adobe Analytics]を[!DNL Adobe Target] （A4T）のレポートソースとして使用する回答が含まれています。
+>[!BEGINSHADEBOX]
 
-## アクティビティメンバーシップの期限切れとは何ですか？ 訪問者がアクティビティにエントリしてから、アクティビティが再度表示されない場合、そのアクティビティでアクションがカウントされるまでにどのくらいの時間がかかりますか？ {#section_41B4958F33534E4B96DEE0C981227A79}
+**このページ：**&#x200B;では、[!DNL Analytics]が[!DNL Target] （A4T）のレポートソースとして使用される場合の、指標の定義に関するよくある質問に対する回答を説明します。
 
-+++回答
-アクティビティのデフォルトの有効期限は、訪問者のアクティビティでの最後のインタラクションの後、90 日です。 この設定は、必要に応じてClientCareで調整できます。 この設定は、すべてのアクティビティでグローバルなので、1 つの事例のために調整することはしないでください。
+>[!ENDSHADEBOX]
+
+このページでは、[!DNL Adobe Analytics]が[!DNL Adobe Target] （A4T）のレポートソースとして使用される場合の、指標の定義に関するよくある質問に回答します。
+
++++ アクティビティメンバーシップの有効期限
+
+アクティビティのデフォルトの有効期限は、訪問者とアクティビティとの最後のインタラクションから90日後です。 訪問者がアクティビティを再度表示しない場合でも、訪問者のアクションは、それまでのアクティビティでカウントされます。 この設定は、必要に応じてクライアントケアで調整できます。 この設定は、すべてのアクティビティでグローバルなので、1 つの事例のために調整することはしないでください。
 
 +++
 
-## 目標の指標を設定する際に、詳細設定オプションにアクセスできないのはなぜですか？ {#adv-settings}
++++ 目標の指標に対して詳細設定にアクセスできない
 
-+++回答
-[!UICONTROL 詳細設定] オプションは、[!DNL Analytics]をレポートソース （A4T）として使用するアクティビティでは使用できません。
+**[!UICONTROL 詳細設定]** オプションは、[!DNL Analytics]をレポートソース （A4T）として使用するアクティビティでは使用できません。
 
-A4Tを使用するアクティビティの場合、目標指標は常に「[!UICONTROL 増分数とアクティビティ内のユーザーを保持]」と「[!UICONTROL すべてのインプレッション &#x200B;]」の設定を使用します。 これらの設定は、*変更できません*。
+A4Tを使用するアクティビティの場合、目標指標は常に&#x200B;**[!UICONTROL アクティビティ内の増分数とユーザーの保持]**&#x200B;および&#x200B;**[!UICONTROL すべてのインプレッション]**&#x200B;設定を使用します。 これらの設定は、*変更できません*。
 
-A4T以外のアクティビティの場合は、[詳細設定オプション &#x200B;](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B)を使用して、成功の測定方法を管理できます。 依存関係の追加、アクティビティでユーザーを保持するか削除するかの選択、参加者ごとに 1 回指標をカウントするか、すべてのインプレッションで指標をカウントするかの選択などのオプションがあります。 以下に示すように、A4T以外のアクティビティで[!UICONTROL 詳細設定] オプションにアクセスするには、垂直省略記号> [!UICONTROL 詳細設定]をクリックします。
+A4T以外のアクティビティの場合、[詳細設定オプション ](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B)で成功の測定方法を管理します。 オプションには、依存関係の追加、ユーザーをアクティビティに留めるかユーザーを削除するかの選択、およびエントラントごとに指標を1回だけカウントするか、すべてのインプレッションでカウントするかの選択が含まれます。 以下に示すように、A4T以外のアクティビティでは、**[!UICONTROL 詳細設定]** オプションにアクセスするには、垂直省略記号> **[!UICONTROL 詳細設定]**&#x200B;をクリックします。
 
 ![詳細設定](/help/main/c-activities/r-success-metrics/assets/advanced-settings.png)
 
 +++
 
-## 計算指標とは何ですか。また、私が使用していたSiteCatalyst:Event mboxをどのように置き換えますか？ {#section_D59F4719E6B94758A2187427C17F8EF3}
++++ 計算指標とSiteCatalyst:Event mbox
 
-+++回答
-計算指標を使用すると、セグメントまたは数値計算から算出されるカスタム指標を作成できます。 従来は、`evar27=shoes` でイベントが `purchase` の `SiteCatlayst:Event` mbox を使用していたかもしれませんが、現在は、`evar27=shoes` のセグメントを作成して、セグメントが適用されたイベントが `purchase` の計算指標を作成できます。 これらの指標は、アクティビティの開始後でも、いつでも作成できます。 このため、これらの指標を Analytics の任意のレポートで使用できます。
+計算指標セグメントや数学的計算から導き出されたカスタム指標を作成できます。 以前は、`evar27=shoes`とイベントが`purchase`の場所で`SiteCatalyst:Event` mboxが使用されていました。 これで、セグメントが`evar27=shoes`の場所に作成され、イベントが`purchase`の場所に計算指標が作成され、セグメントが適用されます。 これらの指標は、アクティビティの開始後でも、いつでも作成できます。 次に、[!DNL Analytics]の任意のレポートで使用できます。
 
 +++
 
-## A4T では、コンバージョンを複数のキャンペーンによるものだと考えますか？ {#section_7F15C727206440CD86B3A8CE77087DF9}
++++ 複数のキャンペーンへのコンバージョンのアトリビューション
 
-+++回答
-はい、「完全配分」設定を使用します。
+はい、「完全配分」設定を使用すると、A4Tは複数のキャンペーンにコンバージョンを割り当てます。
 
 +++
 

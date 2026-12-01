@@ -1,7 +1,7 @@
 ---
 keywords: analytics トラッキングサーバー；A4T;Adobe Experience Cloud デバッガー；Adobe Experience Platform デバッガー；レポートソース；開発者ツール
-description: 古いバージョンのat.jsを使用している場合は、[!DNL Target] （A4T）用にAnalyticsを使用するアクティビティにAnalytics トラッキングサーバーを指定する方法を説明します。
-title: Analytics トラッキングサーバーの使用方法を教えてください。
+description: Analytics for [!DNL Target] （A4T）を古いバージョンのat.jsで使用するアクティビティにAnalytics トラッキングサーバーを指定する方法について説明します。
+title: Analytics トラッキングサーバーの使用
 feature: Analytics for Target (A4T)
 role: User, Developer
 level: Intermediate
@@ -25,75 +25,73 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '710'
-ht-degree: 17%
+source-wordcount: '550'
+ht-degree: 8%
 ---
-# [!DNL Analytics] トラッキングサーバーの使用
+# [!DNL Analytics] トラッキングサーバーの使用 {#analytics-tracking-server}
 
-古いバージョンのat.jsを使用している場合は、[!DNL Adobe Target] （A4T）に[!DNL Adobe Analytics]を使用するアクティビティに[!DNL Analytics] トラッキングサーバーを指定する必要があります。
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、A4T アクティビティに[!DNL Analytics]追跡サーバーを指定する必要がある場合、その識別方法と入力する場所について説明します。
+
+>[!ENDSHADEBOX]
+
+古いバージョンのat.jsで[!DNL Adobe Target] （A4T）の[!DNL Adobe Analytics]を使用するアクティビティには、[!DNL Analytics] トラッキングサーバーが必要です。 [!DNL Target]からのデータが[!DNL Analytics]の正しい場所に確実に送信されるようにするには、A4Tでは、[!DNL Target]からのすべての呼び出しで[!DNL Analytics] トラッキングサーバーを送信する必要があります。 複数のトラッキングサーバーを使用する実装の場合は、ブラウザーの[!DNL Adobe Experience Platform Debugger]または開発者ツールを使用して、アクティビティに適したトラッキングサーバーを判断します。
 
 >[!NOTE]
 >
->at.js バージョン 0.9.1 （またはそれ以降）を使用している場合は、アクティビティの作成中にトラッキングサーバーを指定する必要はありません。 at.js ライブラリは、トラッキングサーバーの値を自動的に [!DNL Target] へ送信します。 アクティビティの作成時には、[!UICONTROL 目標および設定]ページの「[!UICONTROL トラッキングサーバー]」フィールドを空白にできます。
->
->[!DNL Target] チームは、at.js 1.*x*&#x200B;とat.js 2.*x*&#x200B;の両方をサポートしています。 いずれかのメジャーバージョンのat.jsの最新のアップデートにアップグレードして、サポートされているバージョンを実行していることを確認します。 詳しくは、[at.js のバージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。
+>at.js バージョン 0.9.1 （またはそれ以降）を使用したアクティビティの作成中に、トラッキングサーバーを指定する必要はありません。 at.js ライブラリはトラッキングサーバーの値を自動的に[!DNL Target]に送信するため、**[!UICONTROL 目標と設定]** ページの&#x200B;**[!UICONTROL トラッキングサーバー]** フィールドは、アクティビティの作成中に空のままにすることができます。
 
-[!DNL Target]からのデータが[!DNL Analytics]の正しい場所に確実に送信されるようにするには、A4Tでは、[!DNL Target]からのすべての呼び出しで[!DNL Analytics] トラッキングサーバーを送信する必要があります。 複数のトラッキングサーバーを使用する実装の場合は、[!DNL Adobe Experience Platform Debugger]またはブラウザーの開発者ツールを使用して、アクティビティに適したトラッキングサーバーを決定します。
+[!DNL Target] チームは、at.js 1.*x*&#x200B;とat.js 2.*x*&#x200B;の両方をサポートしています。 いずれかのメジャーバージョンのat.jsの最新のアップデートにアップグレードして、サポートされているバージョンが実行されていることを確認します。 詳しくは、[at.js のバージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。
 
-## [!DNL Adobe Experience Platform Debugger]を使用して[!DNL Analytics] トラッキングサーバーを取得する
+## サーバータイプのトラッキング {#tracking-server-types}
 
-デバッガーは、アクティビティが配信されるページで表示され、正しいトラッキングサーバーを選択していることを確認する必要があります。 アカウントごとにデフォルトのトラッキングサーバーを指定することもできます。 デフォルトを指定または変更するには、カスタマーケアへのお問い合わせ。
+リクエストのホスト名は、トラッキングサーバーを識別します。 次の表に、トラッキングサーバーの種類を示します。
 
-1. アクティビティを作成しているページから、[!DNL Adobe Experience Platform Debugger]を開きます。
+| タイプ | それをどのように認識するか | 例 |
+|---|---|---|
+| ファーストパーティトラッキングサーバー | リクエストのホスト名がページのドメインと一致します。 | `adobe.com`では、`adobe.com`が1st パーティ追跡サーバーです。 |
+| サードパーティ追跡サーバー | ホスト名は通常`[company].sc.omtrdc.net`で、companyは会社名で、常に`sc.omtrdc.net`で終わります。 | `[company].sc.omtrdc.net` |
+| CNAMEの実装 | CNAME ファーストパーティ追跡サーバー。 | https （セキュア）要求の`sstats.adobe.com`。 http （安全でない） ページの`stats.adobe.com`。 |
 
-   デバッガーをインストールしていない場合は、[Adobe Experience Platform Debuggerの概要](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=ja)を参照してください。
+## トラッキングサーバーを探す {#find-tracking-server}
 
-1. 左側のナビゲーションメニューで「**[!UICONTROL Analytics]**」をクリックします。
+アクティビティが配信されるページでトラッキングサーバーを表示して、正しいトラッキングサーバーが選択されていることを確認します。 デフォルトのトラッキングサーバーを各アカウントに指定することもできます。 デフォルトを指定または変更するには、カスタマーケアへのお問い合わせ。
+
+### デバッガーの使用 {#use-debugger}
+
+1. アクティビティが作成されたページから、[!DNL Adobe Experience Platform Debugger]を開きます。
+
+   デバッガーがインストールされていない場合は、[Adobe Experience Platform Debuggerの概要](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html)を参照してください。
+
+1. 左側のナビゲーションメニューで「**[!UICONTROL Analytics]**」をクリックします。 [!DNL Analytics] トラッキングサーバーは、デバッガーの&#x200B;**[!UICONTROL ホスト名]** セクションにあります。
 
    ![Screen_DebuggerTrackServ画像](assets/Screen_DebuggerTrackServ.png)
 
-   [!DNL Analytics] トラッキングサーバーは、デバッガーの[!UICONTROL &#x200B; ホスト名] セクションにあります。
+### ブラウザーの開発者用ツールの使用 {#use-developer-tools}
 
-   * **ファーストパーティ追跡サーバー**：要求のホスト名が使用中のドメインと一致する場合、それはファーストパーティ追跡サーバーです。 例えば、`adobe.com`を使用している場合、`adobe.com`は1st パーティトラッキングサーバーです。
-   * **サードパーティ追跡サーバー**: サードパーティ追跡サーバーは通常`[company].sc.omtrdc.net`です。会社は会社名ですが、常に`sc.omtrdc.net`で終わります。
-   * **CNAME実装**: `sstats.adobe.com`は、https （セキュア）リクエストのCNAME ファーストパーティ追跡サーバーの例です。 `stats.adobe.com`は、http （非セキュア）ページに対するCNAME ファーストパーティリクエストの例です。
+1. アクティビティが作成されたページから、ブラウザーの開発者ツールを開きます。 Google Chromeで、右上隅の3つの垂直方向の省略記号> **その他のツール** > **開発者ツール**&#x200B;をクリックします。
 
-1. フィールドの内容すべてをコピーします。
-
-1. アクティビティの&#x200B;**[!UICONTROL 目標と設定]**&#x200B;画面の&#x200B;**[!UICONTROL レポート設定]** セクションで、**[!UICONTROL トラッキングサーバー]** フィールドにトラッキングサーバー情報を貼り付けます。
-
-   >[!NOTE]
-   >
-   >「[!UICONTROL &#x200B; トラッキングサーバー]」フィールドを使用するには、アクティビティの「[!UICONTROL Analytics」をレポートSource]として選択します。
-
-## ブラウザーの開発者ツールを使用して[!DNL Analytics]追跡サーバーを取得します
-
-開発者ツールは、アクティビティが配信されるページで表示され、適切なトラッキングサーバーを選択できることが確認されます。 アカウントごとにデフォルトのトラッキングサーバーを指定することもできます。 デフォルトを指定または変更するには、カスタマーケアへのお問い合わせ。
-
-1. アクティビティを作成するページで、ブラウザーのデベロッパーツールを開きます（Google Chromeで、右上隅の3つの縦長の省略記号をクリックして、その他のツール/デベロッパーツール）。
-
-   ![Chrome開発者向けツール &#x200B;](/help/main/c-integrating-target-with-mac/a4t/assets/chrome-dev-tools.png)
+   ![Chrome開発者向けツール ](/help/main/c-integrating-target-with-mac/a4t/assets/chrome-dev-tools.png)
 
 1. 「**[!UICONTROL ネットワーク]**」タブをクリックします。
 
-1. `/ss,`にフィルターを適用して、[!DNL Analytics]要求を表示します。
+1. `/ss,`にフィルターを適用して、[!DNL Analytics]要求を表示します。 トラッキングサーバーは、リクエストのホスト名です。
 
    ![Chrome開発者向けツールと/ss検索](/help/main/c-integrating-target-with-mac/a4t/assets/chrome-search.png)
 
-   トラッキングサーバーは、リクエストのホスト名です。
+## トラッキングサーバーに入る {#enter-tracking-server}
 
-   * **ファーストパーティ追跡サーバー**：要求のホスト名が使用中のドメインと一致する場合、それはファーストパーティ追跡サーバーです。 例えば、`adobe.com`を使用している場合、`adobe.com`は1st パーティトラッキングサーバーです。
-   * **サードパーティ追跡サーバー**: サードパーティ追跡サーバーは通常`[company].sc.omtrdc.net`です。会社は会社名ですが、常に`sc.omtrdc.net`で終わります。
-   * **CNAME実装**: `sstats.adobe.com`は、https （セキュア）リクエストのCNAME ファーストパーティ追跡サーバーの例です。 `stats.adobe.com`は、http （非セキュア）ページに対するCNAME ファーストパーティリクエストの例です。
+トラッキングサーバーを識別したら、アクティビティの設定に入力します。
 
 1. フィールドの内容すべてをコピーします。
 
-1. アクティビティの&#x200B;**[!UICONTROL 目標と設定]**&#x200B;画面の&#x200B;**[!UICONTROL レポート設定]** セクションで、**[!UICONTROL トラッキングサーバー]** フィールドにトラッキングサーバー情報を貼り付けます。
+1. アクティビティの&#x200B;**[!UICONTROL 目標と設定]** ページの&#x200B;**[!UICONTROL レポート設定]** セクションで、**[!UICONTROL トラッキングサーバー]** フィールドにトラッキングサーバー情報を貼り付けます。
 
    >[!NOTE]
    >
-   >「[!UICONTROL &#x200B; トラッキングサーバー]」フィールドを使用するには、アクティビティの「[!UICONTROL Analytics」をレポートSource]として選択します。
+   >「**[!UICONTROL Analytics]**」をアクティビティの「**[!UICONTROL レポートSource]**」として選択し、**[!UICONTROL トラッキングサーバー]** フィールドを使用できるようにします。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

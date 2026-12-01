@@ -1,7 +1,7 @@
 ---
 keywords: faq；よくある質問；analytics for target;a4T;sitecatalyst;campaign>recipe;test&target；統合
 description: 従来のSiteCatalyst to Test&Target統合と[!DNL Target] （A4T）のAnalyticsの使用に関してよく寄せられる質問に対する回答を検索します。
-title: SiteCatalystとTest&Targetの統合に関するFAQはどこで確認できますか？
+title: 以前の SiteCatalyst の Test&Target への統合 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -20,22 +20,26 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '169'
-ht-degree: 39%
+source-wordcount: '155'
+ht-degree: 12%
 ---
-# 以前の SiteCatalyst の Test&amp;Target への統合 - A4T FAQ
+# 以前の SiteCatalyst の Test&amp;Target への統合 - A4T FAQ {#a4t-faq-old-integration}
 
-このトピックには、従来のSiteCatalystをTest&amp;Target統合に使用し、[!DNL Adobe Analytics]を[!DNL Adobe Target] （A4T）のレポートソースとして使用することについて頻繁に寄せられる質問に対する回答が含まれています。
+>[!BEGINSHADEBOX]
 
-## Analytics にアクティビティレポートとキャンペーン／手法レポートが表示されるのはなぜですか？ {#section_ECF18A7E759A4E7F93553DB187A677E9}
+**このページ：**&#x200B;では、アクティビティ レポートとキャンペーン/レシピ レポートの両方が[!DNL Analytics]に表示される理由と、従来のレポートをオフにする方法について説明します。
 
-+++回答
-SiteCatalyst から Test&amp;Target への統合（古い統合）と、Analytics for Target（A4T）は異なります。
+>[!ENDSHADEBOX]
 
-アクティビティレポートは新しい A4T 統合向けのレポートです。
+SiteCatalyst to Test&amp;Target統合（古い統合）と[!DNL Analytics for Target] （A4T）は異なる統合です。 [!DNL Adobe Analytics]には、それぞれ独自のレポートがあります。
 
-キャンペーン/レシピ レポートは、従来のSiteCatelystとTest&amp;Targetの統合を対象としています。 このレポートを無効にしたい場合は、ClientCare までお問い合わせください。 すぐにレポートをオフにできます。 レポートは非表示ですが、基礎となるデータが再度有効にする必要がある場合は、引き続き利用可能です。
+| レポート | 統合 |
+|---|---|
+| アクティビティ | 新しいA4T統合： |
+| キャンペーン/レシピ | 従来のSiteCatalystからTest&amp;Targetへの統合。 |
 
-+++
+## キャンペーン/レシピ レポートをオフにする
+
+クライアントケアに連絡して、キャンペーン/レシピレポートをオフにします。 クライアントケアは、レポートをすぐにオフにできます。 レポートは非表示ですが、レポートを再度有効にする必要がある場合は、基礎となるデータは引き続き使用できます。

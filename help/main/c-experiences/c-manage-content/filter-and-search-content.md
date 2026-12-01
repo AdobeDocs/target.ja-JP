@@ -1,7 +1,7 @@
 ---
 keywords: コンテンツライブラリ；アセット；検索；フィルター
-description: '[!UICONTROL Offers] ライブラリでコードと画像オファーを検索する方法について説明します。'
-title: オファーライブラリでコンテンツを検索するにはどうすればよいですか？
+description: '[!UICONTROL Offers] ライブラリのキーワードでコード オファーと画像オファーを検索する方法と、フィルターを使用して結果を絞り込む方法について説明します。'
+title: コンテンツの検索とフィルター
 feature: Experiences and Offers
 role: User
 level: Beginner
@@ -19,49 +19,58 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '281'
+source-wordcount: '373'
 ht-degree: 0%
 ---
-# コンテンツの検索とフィルター
+# コンテンツの検索とフィルター {#search-offers}
 
-[!DNL Adobe Target]の[!UICONTROL Offers] ライブラリで、キーワードでアセットを検索します。
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、[!DNL Adobe Target]の[!UICONTROL Offers] ライブラリで、キーワードでコード オファーと画像オファーを検索する方法と、フィルターで結果を絞り込む方法について説明します。
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target]の[!UICONTROL  オファー] ライブラリをキーワードで検索して、コード オファーと画像オファーを検索できます。 フィルターは結果を絞り込みます。
 
 ## キーワードによるコードオファーの検索
 
+「[!UICONTROL  コードオファー]」ページのキーワード検索では、名前またはAEMのパスとタグによってコードオファーが検索されます。
+
 1. 「**[!UICONTROL オファー]**」 > 「**[!UICONTROL コードオファー]**」をクリックします。
-1. **[!UICONTROL 検索先]** ボックスに目的のキーワードを入力します。
+1. 「**[!UICONTROL 検索先]**」ボックスにキーワードを入力します。
 
-   ドロップダウンを使用して、[!UICONTROL &#x200B; オファー名]、[!UICONTROL AEM パス &#x200B;]、または[!UICONTROL AEM タグ &#x200B;]でフィルタリングできます。
+   ボックスの横にあるドロップダウンリストで、検索を&#x200B;**[!UICONTROL オファー名]**、**[!UICONTROL AEM パス]**、または&#x200B;**[!UICONTROL AEM タグ]**&#x200B;に制限します。
 
-   [!UICONTROL &#x200B; フィルターを表示] アイコン ![&#x200B; フィルターを表示アイコン &#x200B;](/help/main/assets/icons/Filter.svg)をクリックして、[!UICONTROL Type]、[!UICONTROL Source]、および[!UICONTROL AEM Type] オプションを使用してフィルターを実行し、検索をさらに絞り込むこともできます。
+   ![1つのリダイレクトオファーを選択し、「追加」ボタンをクリックしたリダイレクトオファーダイアログの変更](assets/offers_edit.png)
+
+1. （オプション）検索を絞り込むには、**[!UICONTROL フィルターを表示]** アイコン （![ フィルターを表示アイコン ](/help/main/assets/icons/Filter.svg)）をクリックし、**[!UICONTROL Type]**、**[!UICONTROL Source]**、または&#x200B;**[!UICONTROL AEM Type]**&#x200B;でフィルタリングします。
 
 ## キーワードによる画像オファーの検索 {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
+[!UICONTROL 画像オファー] ページでキーワード検索を行うと、画像オファーが見つかり、検索ペインのフィルターによってファイルのプロパティ、ステータス、スコアで結果が絞り込まれます。
+
 1. 「**[!UICONTROL オファー]**」 > 「**[!UICONTROL 画像オファー]**」をクリックします。
+1. （オプション） [!UICONTROL  カード表示]と[!UICONTROL  リスト表示]を切り替えるには、[!UICONTROL  カード表示] アイコン （![ カード表示アイコン ](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL  オファー] ライブラリの右上隅にある[!UICONTROL  リスト表示] アイコン （![ リスト表示アイコン ](/help/main/assets/icons/ViewList.svg)）をクリックします。
+1. 左上隅の「**[!UICONTROL コンテンツのみ]**」アイコン（![ コンテンツのみアイコン ](/help/main/assets/icons/RailLeft.svg)）をクリックして、検索ボックスを表示します。
+1. 検索ボックスで、アセットを検索するためのキーワードを入力し、**[!UICONTROL Enter]**&#x200B;を押します。
+1. （条件付き）検索を絞り込むには、左側の&#x200B;**[!UICONTROL フィルターとオプション]** ペインを使用します。
 
-1. （オプション） [!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替え、[!UICONTROL &#x200B; カード表示] アイコン （![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL &#x200B; リスト表示] アイコン （![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）を[!UICONTROL &#x200B; アセット &#x200B;] ライブラリの右上隅でクリックします。
-1. 左上隅の「**[!UICONTROL コンテンツのみ]**」アイコン（![&#x200B; コンテンツのみアイコン &#x200B;](/help/main/assets/icons/RailLeft.svg)）をクリックして、検索ボックスを表示します。
-1. 検索ボックスで、検索するアセットのキーワードを入力し、[!UICONTROL Enter]を押します。
-1. （条件付き）左側の&#x200B;**[!UICONTROL フィルターとオプション]** ペインを使用して、検索を絞り込みます。
+   次のフィルターを使用できます。
 
-   次の条件でフィルタリングできます。
-
-   * **[!UICONTROL ファイルの種類]**:
-     * [!UICONTROL 画像]
-     * [!UICONTROL &#x200B; ドキュメント &#x200B;]
-     * [!UICONTROL &#x200B; マルチメディア &#x200B;]
-     * [!UICONTROL &#x200B; アーカイブ &#x200B;]
-   * **[!UICONTROL ファイルサイズ]**：スライダーを使用して、目的のファイルサイズを選択します：[!UICONTROL 最小]、[!UICONTROL 小]、[!UICONTROL Medium]、[!UICONTROL 大]、または[!UICONTROL 最大]。
-   * **[!UICONTROL 最終更新日]**: スライダーを使用して、期間を選択します：[!UICONTROL 最近]、[!UICONTROL 時間]、[!UICONTROL 日]、[!UICONTROL 週]、[!UICONTROL 月]、[!UICONTROL 年]、または[!UICONTROL すべてのAssets]。
-   * **[!UICONTROL 承認ステータス]**: [!UICONTROL 承認済み]または[!UICONTROL 却下]
-   * **[!UICONTROL 有効期限ステータス]**: [!UICONTROL 有効期限]。
-   * **[!UICONTROL 平均評価]**: 1 ～ 5。
-   * **[!UICONTROL 方向]**: [!UICONTROL 水平]、[!UICONTROL 垂直]、または[!UICONTROL 正方形]。
-   * **[!UICONTROL スタイル]**: [!UICONTROL 色]または[!UICONTROL 白黒]。
-   * **[!UICONTROL 使用状況スコア]**: [!UICONTROL 最小] ～ [!UICONTROL 最大]。
-   * **[!UICONTROL インプレッションスコア]**: [!UICONTROL 最小] ～ [!UICONTROL 最大]。
-   * **[!UICONTROL クリックスコア]**: [!UICONTROL 最小] ～ [!UICONTROL 最大]。
+   | フィルタ | 値 |
+   |--- |--- |
+   | **[!UICONTROL ファイルの種類]** | **[!UICONTROL 画像]**、**[!UICONTROL ドキュメント]**、**[!UICONTROL マルチメディア]**、**[!UICONTROL アーカイブ]** |
+   | **[!UICONTROL ファイルサイズ]** | スライダー：**[!UICONTROL 最小]**、**[!UICONTROL 小]**、**[!UICONTROL Medium]**、**[!UICONTROL 大]**、**[!UICONTROL 最大]** |
+   | **[!UICONTROL 最終変更日]** | 期間のスライダー：**[!UICONTROL 最近]**、**[!UICONTROL 時間]**、**[!UICONTROL 日]**、**[!UICONTROL 週]**、**[!UICONTROL 月]**、**[!UICONTROL 年]**、**[!UICONTROL すべてのAssets]** |
+   | **[!UICONTROL 承認ステータス]** | **[!UICONTROL 承認済み]**、**[!UICONTROL 却下]** |
+   | **[!UICONTROL 有効期限ステータス]** | **[!UICONTROL 期限切れ]** |
+   | **[!UICONTROL 平均評価]** | 1 ～ 5 |
+   | **[!UICONTROL 方向]** | **[!UICONTROL 水平]**、**[!UICONTROL 垂直]**、**[!UICONTROL 正方形]** |
+   | **[!UICONTROL スタイル]** | **[!UICONTROL カラー]**、**[!UICONTROL 白黒]** |
+   | **[!UICONTROL 使用状況スコア]** | **[!UICONTROL 最小]** ～ **[!UICONTROL 最大]** |
+   | **[!UICONTROL インプレッションスコア]** | **[!UICONTROL 最小]** ～ **[!UICONTROL 最大]** |
+   | **[!UICONTROL クリックスコア]** | **[!UICONTROL 最小]** ～ **[!UICONTROL 最大]** |
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-filter-and-search-content.md}}

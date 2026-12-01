@@ -1,6 +1,6 @@
 ---
 keywords: コンテンツ;フォルダーの作成;アセット;フォルダーの移動;フォルダーのコピー;フォルダーの削除;フォルダーのダウンロード;フォルダー
-description: コードオファー、画像オファーおよびその他のフォルダーを保持するために、[!UICONTROL &#x200B; オファー] ライブラリでフォルダーを作成する方法について説明します。
+description: コードオファー、画像オファーおよびその他のフォルダーを保持するために、[!UICONTROL  オファー] ライブラリでフォルダーを作成する方法について説明します。
 title: オファーフォルダーの作成
 feature: Experiences and Offers
 role: User
@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -38,18 +38,18 @@ ht-degree: 4%
 
 ## [!UICONTROL Code Offer] フォルダー
 
-コードオファーフォルダーは、「[!UICONTROL &#x200B; コードオファー]」タブのコードオファーを整理します。 1つ作成するには：
+コードオファーフォルダーは、「[!UICONTROL  コードオファー]」タブのコードオファーを整理します。 1つ作成するには：
 
 1. 「**[!UICONTROL オファー]**」 > 「**[!UICONTROL コードオファー]**」をクリックします。
 1. 「**[!UICONTROL フォルダーを作成]**」をクリックします。
 
-![オファーページ](assets/offers-1.png)
+   ![オファーページ](assets/offers-1.png)
 
 1. フォルダーを説明する名前を入力します。
-1. （条件付き）アカウントが[Target Premium](/help/main/c-intro/intro.md#premium)で、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)を使用している場合は、フォルダーのワークスペースを選択します。
+1. （条件付き）アカウントが[Target Premium](/help/main/c-intro/intro.md#premium)で、[ ワークスペース ](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)を使用している場合は、フォルダーのワークスペースを選択します。
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-オファーとフォルダーで使用できるタスクについては、[&#x200B; ライブラリ内のコンテンツの操作](/help/main/c-experiences/c-manage-content/assets-working.md)を参照してください。
+オファーとフォルダーで使用できるタスクについては、[ ライブラリ内のコンテンツの操作](/help/main/c-experiences/c-manage-content/assets-working.md)を参照してください。
 
 ## [!UICONTROL 画像オファー] フォルダー
 
@@ -63,13 +63,13 @@ ht-degree: 4%
 
 1. （オプション）フォルダーに&#x200B;**[!UICONTROL Name]**&#x200B;を入力します。
 1. （オプション）「**[!UICONTROL プライベート]**」を選択して、フォルダーとそのコンテンツを作成者のみに表示します。
-1. （オプション）「**[!UICONTROL リスト表示]**&#x200B;で並べ替え可能」を選択して、作成者や他のユーザーが[!UICONTROL &#x200B; リスト表示]でフォルダーの位置を変更できるようにします。
+1. （オプション）「**[!UICONTROL リスト表示]**&#x200B;で並べ替え可能」を選択して、作成者や他のユーザーが[!UICONTROL  リスト表示]でフォルダーの位置を変更できるようにします。
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
 >[!NOTE]
 >
->画像オファーは、[&#x200B; エンタープライズユーザー権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) モデルの一部ではありません。
+>画像オファーは、[ エンタープライズユーザー権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) モデルの一部ではありません。
 
-オファーとフォルダーで使用できるタスクについては、[&#x200B; ライブラリ内のコンテンツの操作](/help/main/c-experiences/c-manage-content/assets-working.md)を参照してください。
+オファーとフォルダーで使用できるタスクについては、[ ライブラリ内のコンテンツの操作](/help/main/c-experiences/c-manage-content/assets-working.md)を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-content-folder.md}}
