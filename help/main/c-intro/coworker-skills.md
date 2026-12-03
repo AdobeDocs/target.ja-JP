@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 2a60094d269e48a76b0e19613e743038d9316d87
 workflow-type: tm+mt
-source-wordcount: '799'
+source-wordcount: '807'
 ht-degree: 2%
 ---
 
@@ -27,7 +27,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 [!DNL Adobe Target]個のMCP ツールと共同作業者は別々に文書化され、異なる機能を提供します。
 
 * [Target MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md)は、サポートされているアクティビティの種類、パラメーター、権限、読み取りまたは書き込みスコープなど、直接MCP サーバーによって公開される個々のツールを文書化します。
-* [Coworker](https://experienceleague.adobe.com/ja/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)は、機能を組み合わせて追加のワークフローを適用できる、個別の自然言語オーケストレーションレイヤーを提供します。
+* [Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences)は、機能を組み合わせて追加のワークフローを適用できる、個別の自然言語オーケストレーションレイヤーを提供します。
 
 次の表は、関連する機能の大まかな比較です。
 
@@ -47,7 +47,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 
 次のスキルは、**Target** プラグインで利用できます。
 
-* **ターゲットブラウズ**
+* **ターゲットエンティティを参照**
 
   アクティビティ、オーディエンス、オファー、関連する設定など、Target エンティティの読み取り専用の検出、検査、カウントを提供します。
 
@@ -75,7 +75,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 
 >[!ENDSHADEBOX]
 
-* **ターゲットデザイン**
+* **ターゲットエンティティの管理**
 
   アクティビティとオファーの作成と設定、QA URLの生成、オファーコンテンツの作成または最適化を行います。
 
@@ -89,7 +89,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 
 >[!ENDSHADEBOX]
 
-* **ターゲット VEC**
+* **Target Visual Experience Composer**
 
   Visual Experience Composer アクティビティとそのページ配信オーディエンスを作成および編集します。
 
@@ -103,7 +103,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 
 >[!ENDSHADEBOX]
 
-* **ターゲット設定**
+* **ターゲットアクティビティの設定**
 
   A/B テスト、エクスペリエンスのターゲット設定、前提条件、スケジュール設定、QA、アクティベーションなど、Adobe Experience Composerのアクティビティ制作を包括的にサポートします。
 
@@ -131,7 +131,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 
 >[!ENDSHADEBOX]
 
-* **ターゲットストラテジスト**
+* **ターゲット戦略**
 
   過去のTarget データを分析して勝利パターンを特定し、今後のテストを推奨します。
 
@@ -145,7 +145,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 
 >[!ENDSHADEBOX]
 
-* **ターゲットテスト計算**
+* **ターゲットテストサイズの計算**
 
   複数の比較に対応するBonferroni補正により、コンバージョン指標と収益指標のA/B/n サンプルサイズ、期間、検出可能なリフトを計画します。
 
@@ -173,7 +173,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 
 >[!ENDSHADEBOX]
 
-* **Target Audience Composer**
+* **ターゲットオーディエンスを作成**
 
   自然言語の説明や明示的なルールをもとに、ターゲットネイティブのオーディエンスを作成および編集。
 
@@ -187,7 +187,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 
 >[!ENDSHADEBOX]
 
-* **ターゲットのレコメンデーション**
+* **ターゲットレコメンデーションの管理**
 
   Target Recommendations アクティビティと設定を管理し、操作します。
 
@@ -201,7 +201,7 @@ Adobe Targetの実務担当者は、共同作業に必要なスキルを磨き�
 
 >[!ENDSHADEBOX]
 
-* **Target Recommendations Diagnose**
+* **ターゲットの推奨事項を診断**
 
   Recommendationsの配信、設定、カタログ、フィードの問題を診断します。
 
