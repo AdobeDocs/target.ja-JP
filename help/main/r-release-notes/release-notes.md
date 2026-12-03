@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # [!DNL Target] リリースノート（最新）
 
 [!DNL Adobe Target]の最新の機能、機能強化、および修正について説明します。 このリリースノートでは、[!DNL Target] API、SDK、[!DNL Adobe Experience Platform Web SDK]、at.js、および該当する場合はその他のプラットフォームコンポーネントのアップデートについても説明します。
 
 TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されます。
+
+## [!DNL Target Standard/Premium] 26.12.1 （2026年12月10日（PT））
+
+<table>
+<thead>
+<tr>
+<th><strong>オーディエンスおよびオファーライブラリに追加された同僚メニュー</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>組織が[!DNL Coworker]へのアクセス権を持っている場合、<strong> オーディエンス </strong> ライブラリの各オーディエンスと<strong> オファー</strong> ライブラリの各コードオファーには、<strong>同僚に質問</strong> メニューが表示されるようになりました。 選択したオーディエンスまたはオファーに関するプロンプトを表示して[!DNL Coworker]を開く質問を選択するか、最後の項目を選択して、オーディエンスまたはオファーとのチャットをコンテキストとして開始します。</p>
+<ul>
+<li>[!DNL Target]で作成されたオーディエンスの場合、メニューを使用すると、オーディエンスのルールの説明、改善されたコピーの作成、重複するオーディエンスまたは重複するオーディエンスの検索、オーディエンスが使用されている場所の確認が可能になります。 詳しくは、「<a href="../c-target/c-audiences/audiences.md#coworker"> オーディエンスリストから共同作業者を使用する</a>」を参照してください。</li>
+<li>コードオファーの場合、メニューを使用すると、オファーのエラーのチェック、A/B テストのバリエーションの作成、オーディエンスのオファーのパーソナライズ、オファーを別のワークスペースにコピーする、オファーが使用される場所の確認を行うことができます。 詳しくは、「<a href="../c-experiences/c-manage-content/assets-working.md#coworker"> コードオファーライブラリから共同作業者を使用する</a>」を参照してください。</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>問題リファレンス：TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1 （2026年11月12日）
 

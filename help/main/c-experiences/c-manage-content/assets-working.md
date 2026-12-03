@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '756'
-ht-degree: 3%
+source-wordcount: '1028'
+ht-degree: 2%
 ---
 
 # ライブラリ内のコンテンツの操作 {#work-with-offers}
@@ -58,6 +58,23 @@ ht-degree: 3%
 * **[!UICONTROL コピー]**: **[!UICONTROL 詳細アクション]** アイコン > **[!UICONTROL コピー]**&#x200B;をクリックして、オファーをコピーします。 その後、編集されたコピーは、同様の新しいオファーになります。
 * **[!UICONTROL 削除]**: **[!UICONTROL 詳細アクション]** アイコン > **[!UICONTROL 削除]**&#x200B;をクリックして、オファーまたはフォルダーを削除します。 アイテムを削除する際の[考慮事項](#delete)を参照してください。
 * **[!UICONTROL Move]**:「**[!UICONTROL その他のアクション]**」アイコン >**[!UICONTROL Move]**」をクリックし、オファーまたはフォルダーの宛先に移動して、**[!UICONTROL Move]**&#x200B;をクリックします。 例えば、1つ以上のフォルダーを別のフォルダーに移動すると、サブフォルダーが作成されます。
+
+## コードオファーライブラリから同僚を使用する {#coworker}
+
+組織で[!DNL Coworker]にアクセスできる場合、**[!UICONTROL コードオファー]** ページには、各オファーの横に&#x200B;**[!UICONTROL 同僚に質問]** メニューが表示されます。 このメニューは、アクティビティのオファーピッカー、**[!UICONTROL 画像オファー]** ページ、または[!DNL Visual]と[!DNL Offer Decisions]のオファーでは使用できません。
+
+オファーリストの![同僚メニュー](assets/offers_coworker.png){zoomable="yes"}
+
+次のいずれかの項目を選択して、そのオファーに関する質問を含む[!DNL Coworker]を開きます。
+
+* **[!UICONTROL このオファーでエラーを確認する]**: [!DNL Coworker]に、オファーが訪問者に示す内容を説明してもらい、壊れたHTMLまたは無効なJSON、リンクの欠落、解決しないパーソナライゼーショントークンがないか確認してもらいます。 この項目は、HTMLおよびJSON オファー（AEM オファーを含む）で使用できます。
+* **[!UICONTROL A/B テストのバリエーションを書く]**: [!DNL Coworker]様にA/B テスト用のオファーの3つのバリエーションを書いてもらい、それぞれに仮説を付けます。 この項目は、AEM オファーを除き、HTMLおよびJSON オファーで使用できます。
+* **[!UICONTROL オーディエンス向けのパーソナライズ]**: [!DNL Coworker]さんに、オファーに最適な3つのオーディエンスを提案してもらい、それぞれに対するオファーのバージョンを作成してもらいます。 この項目は、AEM オファーを除き、HTMLおよびJSON オファーで使用できます。
+* **[!UICONTROL 別のワークスペースにコピー]**: オファーを別のワークスペースに[!DNL Coworker] コピーして、編集できるようにします。 この項目は、オファーと別のワークスペースを編集できる場合にのみ使用でき、AEMのオファーでは使用できません。
+* **[!UICONTROL このオファーが使用されている場所を確認する]**: [!DNL Coworker]にオファーを使用するアクティビティとエクスペリエンスをリスト化し、オファーの変更が影響を与えるライブアクティビティにフラグを付けます。
+* **[!UICONTROL このオファーについて同僚に質問]**：オファーをコンテキストとして[!DNL Coworker]を開き、独自の質問を行います。
+
+利用可能なスキルについて詳しくは、「[Adobe Targetの共同作業スキル &#x200B;](/help/main/c-intro/coworker-skills.md)」を参照してください。
 
 ## [!UICONTROL 画像オファー] オプション {#image-offers-options}
 
