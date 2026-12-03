@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # [!DNL Target] リリースノート（最新）
 
 [!DNL Adobe Target]の最新の機能、機能強化、および修正について説明します。 このリリースノートでは、[!DNL Target] API、SDK、[!DNL Adobe Experience Platform Web SDK]、at.js、および該当する場合はその他のプラットフォームコンポーネントのアップデートについても説明します。
 
 TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されます。
+
+## [!DNL Target Standard/Premium] 26.12.1 （2026年12月10日（PT））
+
+<table>
+<thead>
+<tr>
+<th><strong>オーディエンスおよびオファーライブラリに追加された同僚メニュー</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>組織が[!DNL Coworker]へのアクセス権を持っている場合、<strong> オーディエンス </strong> ライブラリの各オーディエンスと<strong> オファー</strong> ライブラリの各コードオファーには、<strong>同僚に質問</strong> メニューが表示されるようになりました。 選択したオーディエンスまたはオファーに関するプロンプトを表示して[!DNL Coworker]を開く質問を選択するか、最後の項目を選択して、オーディエンスまたはオファーとのチャットをコンテキストとして開始します。</p>
+<ul>
+<li>[!DNL Target]で作成されたオーディエンスの場合、メニューを使用すると、オーディエンスのルールの説明、改善されたコピーの作成、重複するオーディエンスまたは重複するオーディエンスの検索、オーディエンスが使用されている場所の確認が可能になります。 詳しくは、「<a href="../c-target/c-audiences/audiences.md#coworker"> オーディエンスリストから共同作業者を使用する</a>」を参照してください。</li>
+<li>コードオファーの場合、メニューを使用すると、オファーのエラーのチェック、A/B テストのバリエーションの作成、オーディエンスのオファーのパーソナライズ、オファーを別のワークスペースにコピーする、オファーが使用される場所の確認を行うことができます。 詳しくは、「<a href="../c-experiences/c-manage-content/assets-working.md#coworker"> コードオファーライブラリから共同作業者を使用する</a>」を参照してください。</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>問題リファレンス：TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1 （2026年11月12日）
 
@@ -90,7 +113,7 @@ TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されま�
 
 | 面グラフ | 変更 | 問題 |
 |---|---|---|
-| [!UICONTROL &#x200B; ターゲットの分析] | **A4T レポートが「エラーが発生しました」というエラーで失敗する**<br>&#x200B;新しく追加されたレポートスイートを使用する[!DNL A4T]のアクティビティで、結果ではなく[!DNL Target] レポートに「エラーが発生しました」というエラーが表示される問題を修正しました。 Analytics **で**&#x200B;表示をクリックすると、[!DNL Analytics for Target]分類情報が欠落している「互換性のないレポートスイート」メッセージも表示されました。 | TGT-56389 |
+| [!UICONTROL  ターゲットの分析] | **A4T レポートが「エラーが発生しました」というエラーで失敗する**<br>&#x200B;新しく追加されたレポートスイートを使用する[!DNL A4T]のアクティビティで、結果ではなく[!DNL Target] レポートに「エラーが発生しました」というエラーが表示される問題を修正しました。 Analytics ]**で**[!UICONTROL &#x200B;表示をクリックすると、[!DNL Analytics for Target]分類情報が欠落している「互換性のないレポートスイート」メッセージも表示されました。 | TGT-56389 |
 | [!UICONTROL Visual Experience Composer] （VEC） | **Mboxを介して配信された[!DNL Experience Fragments]のオファー名の代わりにRaw HTMLが表示される**<br> Mboxを介して[!DNL Experience Fragment]が配信された場合に、**[!UICONTROL 変更]** パネルがオファー名の代わりにRaw HTML/コードを表示する問題を修正しました。 | TGT-56241 |
 
 ## 知っておく必要がある時間的制約のある更新 {#time-sensitive}
@@ -110,8 +133,8 @@ TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されま�
 | [リリースノート：Adobe Target Platform Experience Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=ja) | Platform Web SDK の各バージョンの変更点に関する詳細です。 |
 | [at.js のバージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank} | [!DNL Adobe Target] at. js JavaScript ライブラリの各バージョンの変更点についての詳細です。 |
 | [ドキュメントの変更点](/help/main/r-release-notes/doc-change.md) | このリリースノートに含まれていない、このガイドのアップデートに関する詳細情報。 |
-| 以前のリリースの[&#x200B; リリースノート &#x200B;](/help/main/r-release-notes/release-notes-for-previous-releases.md) | Target StandardおよびTarget Premiumの以前のリリースの新機能と機能強化について説明します。 |
-| [Adobe Experience Cloud リリースノート &#x200B;](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja){target=_blank} | Adobe Experience Cloud ソリューションの最新のリリースノート。 |
+| 以前のリリースの[ リリースノート ](/help/main/r-release-notes/release-notes-for-previous-releases.md) | Target StandardおよびTarget Premiumの以前のリリースの新機能と機能強化について説明します。 |
+| [Adobe Experience Cloud リリースノート ](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja){target=_blank} | Adobe Experience Cloud ソリューションの最新のリリースノート。 |
 
 ## プレリリース情報 {#section_5D588F0415A2435B851A4D0113ACA3A0}
 
@@ -119,5 +142,5 @@ TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されま�
 
 | リソース | 詳細 |
 |---|---|
-| [Adobe 優先製品のアップデート](https://www.adobe.com/jp/subscription/priority-product-update.html){target=_blank} | [!DNL Target] およびその他の [!DNL Adobe Experience Cloud] ソリューションに対する今後の製品の機能強化に関する事前通知を受信します。 |
+| [Adobe 優先製品のアップデート](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | [!DNL Target] およびその他の [!DNL Adobe Experience Cloud] ソリューションに対する今後の製品の機能強化に関する事前通知を受信します。 |
 | [Target リリースノート - プレリリース](/help/main/r-release-notes/target-release-notes.md){target=_blank} | プレリリース情報を含む、今月の[!DNL Target] リリースに関する情報。 |

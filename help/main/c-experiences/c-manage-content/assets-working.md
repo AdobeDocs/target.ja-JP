@@ -1,6 +1,6 @@
 ---
 keywords: コンテンツライブラリ;アセット;注釈;コピー;アセットの削除;アセットのダウンロード;コンテンツの編集;カードの共有;コンテンツプロパティの表示
-description: コード オファー、画像オファーおよびフォルダーで使用できるタスクは、[!DNL Adobe Target]の[!UICONTROL &#x200B; オファー] ライブラリで確認できます。
+description: コード オファー、画像オファーおよびフォルダーで使用できるタスクは、[!DNL Adobe Target]の[!UICONTROL  オファー] ライブラリで確認できます。
 title: ライブラリ内のコンテンツの操作
 feature: Experiences and Offers
 role: User
@@ -21,21 +21,21 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '756'
-ht-degree: 3%
+source-wordcount: '1028'
+ht-degree: 2%
 ---
 
 # ライブラリ内のコンテンツの操作 {#work-with-offers}
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;の[!UICONTROL &#x200B; オファー] ライブラリの[!DNL Adobe Target]で、コード オファー、画像オファー、フォルダーで使用できるタスクについて説明します。
+**このページ：**&#x200B;の[!UICONTROL  オファー] ライブラリの[!DNL Adobe Target]で、コード オファー、画像オファー、フォルダーで使用できるタスクについて説明します。
 
 >[!ENDSHADEBOX]
 
-コードのオファー、画像のオファーとそのフォルダーは、[!DNL Adobe Target]の[!UICONTROL &#x200B; オファー] ライブラリで管理されます。 使用可能なタスクには、注釈、コピー、削除、ダウンロード、編集、共有、プロパティの表示などがあります。
+コードのオファー、画像のオファーとそのフォルダーは、[!DNL Adobe Target]の[!UICONTROL  オファー] ライブラリで管理されます。 使用可能なタスクには、注釈、コピー、削除、ダウンロード、編集、共有、プロパティの表示などがあります。
 
 ## オファーライブラリへのアクセス
 
@@ -43,21 +43,38 @@ ht-degree: 3%
 
 1. **[!UICONTROL オファー]**/**[!UICONTROL コードオファー]**&#x200B;または&#x200B;**[!UICONTROL 画像オファー]**&#x200B;をクリックします。
 
-   [!UICONTROL Offers] ライブラリの検索について詳しくは、[&#x200B; コンテンツの検索とフィルター](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)を参照してください。
+   [!UICONTROL Offers] ライブラリの検索について詳しくは、[ コンテンツの検索とフィルター](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)を参照してください。
 
-1. （条件付き）画像オファーの場合、[!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替えるには、ライブラリの右上隅にある[!UICONTROL &#x200B; カード表示] アイコン（![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL &#x200B; リスト表示] アイコン（![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）をクリックします。
+1. （条件付き）画像オファーの場合、[!UICONTROL  カード表示]と[!UICONTROL  リスト表示]を切り替えるには、ライブラリの右上隅にある[!UICONTROL  カード表示] アイコン（![ カード表示アイコン ](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL  リスト表示] アイコン（![ リスト表示アイコン ](/help/main/assets/icons/ViewList.svg)）をクリックします。
 
-使用可能なアクションについては、[&#x200B; コードオファーオプション &#x200B;](#code-offers-options)および[画像オファーオプション &#x200B;](#image-offers-options)を参照してください。
+使用可能なアクションについては、[ コードオファーオプション ](#code-offers-options)および[画像オファーオプション ](#image-offers-options)を参照してください。
 
-## [!UICONTROL &#x200B; コードオファー] オプション {#code-offers-options}
+## [!UICONTROL  コードオファー] オプション {#code-offers-options}
 
-**[!UICONTROL コードオファー]** ページでは、オファーまたはフォルダーに対するアクションは、アイテムの横にある&#x200B;**[!UICONTROL クイック情報]** アイコン（![&#x200B; クイック情報アイコン &#x200B;](/help/main/assets/icons/InfoOutline.svg)）または&#x200B;**[!UICONTROL その他のアクション]** アイコン（![その他のアクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）を通じて利用できます。
+**[!UICONTROL コードオファー]** ページでは、オファーまたはフォルダーに対するアクションは、アイテムの横にある&#x200B;**[!UICONTROL クイック情報]** アイコン（![ クイック情報アイコン ](/help/main/assets/icons/InfoOutline.svg)）または&#x200B;**[!UICONTROL その他のアクション]** アイコン（![その他のアクション アイコン ](/help/main/assets/icons/MoreSmallList.svg)）を通じて利用できます。
 
-* **情報**: **[!UICONTROL クイック情報]** アイコンにはオファーの情報が表示され、**[!UICONTROL 詳細を表示]** リンクにはオファー属性とアクティビティの使用状況が表示されます。 [&#x200B; クイック情報](/help/main/c-experiences/c-manage-content/manage-content.md#section_6B059DD121434E6292CAB393507D010E)を参照してください。
+* **情報**: **[!UICONTROL クイック情報]** アイコンにはオファーの情報が表示され、**[!UICONTROL 詳細を表示]** リンクにはオファー属性とアクティビティの使用状況が表示されます。 [ クイック情報](/help/main/c-experiences/c-manage-content/manage-content.md#section_6B059DD121434E6292CAB393507D010E)を参照してください。
 * **[!UICONTROL 編集]**: **[!UICONTROL 詳細アクション]** アイコン > **[!UICONTROL 編集]**&#x200B;をクリックして、フォルダーまたはオファーを編集します。
 * **[!UICONTROL コピー]**: **[!UICONTROL 詳細アクション]** アイコン > **[!UICONTROL コピー]**&#x200B;をクリックして、オファーをコピーします。 その後、編集されたコピーは、同様の新しいオファーになります。
 * **[!UICONTROL 削除]**: **[!UICONTROL 詳細アクション]** アイコン > **[!UICONTROL 削除]**&#x200B;をクリックして、オファーまたはフォルダーを削除します。 アイテムを削除する際の[考慮事項](#delete)を参照してください。
 * **[!UICONTROL Move]**:「**[!UICONTROL その他のアクション]**」アイコン >**[!UICONTROL Move]**」をクリックし、オファーまたはフォルダーの宛先に移動して、**[!UICONTROL Move]**&#x200B;をクリックします。 例えば、1つ以上のフォルダーを別のフォルダーに移動すると、サブフォルダーが作成されます。
+
+## コードオファーライブラリから同僚を使用する {#coworker}
+
+組織で[!DNL Coworker]にアクセスできる場合、**[!UICONTROL コードオファー]** ページには、各オファーの横に&#x200B;**[!UICONTROL 同僚に質問]** メニューが表示されます。 このメニューは、アクティビティのオファーピッカー、**[!UICONTROL 画像オファー]** ページ、または[!DNL Visual]と[!DNL Offer Decisions]のオファーでは使用できません。
+
+オファーリストの![同僚メニュー](assets/offers_coworker.png){zoomable="yes"}
+
+次のいずれかの項目を選択して、そのオファーに関する質問を含む[!DNL Coworker]を開きます。
+
+* **[!UICONTROL このオファーでエラーを確認する]**: [!DNL Coworker]に、オファーが訪問者に示す内容を説明してもらい、壊れたHTMLまたは無効なJSON、リンクの欠落、解決しないパーソナライゼーショントークンがないか確認してもらいます。 この項目は、HTMLおよびJSON オファー（AEM オファーを含む）で使用できます。
+* **[!UICONTROL A/B テストのバリエーションを書く]**: [!DNL Coworker]様にA/B テスト用のオファーの3つのバリエーションを書いてもらい、それぞれに仮説を付けます。 この項目は、AEM オファーを除き、HTMLおよびJSON オファーで使用できます。
+* **[!UICONTROL オーディエンス向けのパーソナライズ]**: [!DNL Coworker]さんに、オファーに最適な3つのオーディエンスを提案してもらい、それぞれに対するオファーのバージョンを作成してもらいます。 この項目は、AEM オファーを除き、HTMLおよびJSON オファーで使用できます。
+* **[!UICONTROL 別のワークスペースにコピー]**: オファーを別のワークスペースに[!DNL Coworker] コピーして、編集できるようにします。 この項目は、オファーと別のワークスペースを編集できる場合にのみ使用でき、AEMのオファーでは使用できません。
+* **[!UICONTROL このオファーが使用されている場所を確認する]**: [!DNL Coworker]にオファーを使用するアクティビティとエクスペリエンスをリスト化し、オファーの変更が影響を与えるライブアクティビティにフラグを付けます。
+* **[!UICONTROL このオファーについて同僚に質問]**：オファーをコンテキストとして[!DNL Coworker]を開き、独自の質問を行います。
+
+利用可能なスキルについて詳しくは、「[Adobe Targetの共同作業スキル ](/help/main/c-intro/coworker-skills.md)」を参照してください。
 
 ## [!UICONTROL 画像オファー] オプション {#image-offers-options}
 
