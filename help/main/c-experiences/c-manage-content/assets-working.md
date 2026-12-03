@@ -1,6 +1,6 @@
 ---
 keywords: コンテンツライブラリ;アセット;注釈;コピー;アセットの削除;アセットのダウンロード;コンテンツの編集;カードの共有;コンテンツプロパティの表示
-description: コード オファー、画像オファーおよびフォルダーで使用できるタスクは、[!DNL Adobe Target]の[!UICONTROL  オファー] ライブラリで確認できます。
+description: コード オファー、画像オファーおよびフォルダーで使用できるタスクは、[!DNL Adobe Target]の[!UICONTROL &#x200B; オファー] ライブラリで確認できます。
 title: ライブラリ内のコンテンツの操作
 feature: Experiences and Offers
 role: User
@@ -31,11 +31,11 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;の[!UICONTROL  オファー] ライブラリの[!DNL Adobe Target]で、コード オファー、画像オファー、フォルダーで使用できるタスクについて説明します。
+**このページ：**&#x200B;の[!UICONTROL &#x200B; オファー] ライブラリの[!DNL Adobe Target]で、コード オファー、画像オファー、フォルダーで使用できるタスクについて説明します。
 
 >[!ENDSHADEBOX]
 
-コードのオファー、画像のオファーとそのフォルダーは、[!DNL Adobe Target]の[!UICONTROL  オファー] ライブラリで管理されます。 使用可能なタスクには、注釈、コピー、削除、ダウンロード、編集、共有、プロパティの表示などがあります。
+コードのオファー、画像のオファーとそのフォルダーは、[!DNL Adobe Target]の[!UICONTROL &#x200B; オファー] ライブラリで管理されます。 使用可能なタスクには、注釈、コピー、削除、ダウンロード、編集、共有、プロパティの表示などがあります。
 
 ## オファーライブラリへのアクセス
 
@@ -43,17 +43,17 @@ ht-degree: 2%
 
 1. **[!UICONTROL オファー]**/**[!UICONTROL コードオファー]**&#x200B;または&#x200B;**[!UICONTROL 画像オファー]**&#x200B;をクリックします。
 
-   [!UICONTROL Offers] ライブラリの検索について詳しくは、[ コンテンツの検索とフィルター](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)を参照してください。
+   [!UICONTROL Offers] ライブラリの検索について詳しくは、[&#x200B; コンテンツの検索とフィルター](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)を参照してください。
 
-1. （条件付き）画像オファーの場合、[!UICONTROL  カード表示]と[!UICONTROL  リスト表示]を切り替えるには、ライブラリの右上隅にある[!UICONTROL  カード表示] アイコン（![ カード表示アイコン ](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL  リスト表示] アイコン（![ リスト表示アイコン ](/help/main/assets/icons/ViewList.svg)）をクリックします。
+1. （条件付き）画像オファーの場合、[!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替えるには、ライブラリの右上隅にある[!UICONTROL &#x200B; カード表示] アイコン（![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL &#x200B; リスト表示] アイコン（![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）をクリックします。
 
-使用可能なアクションについては、[ コードオファーオプション ](#code-offers-options)および[画像オファーオプション ](#image-offers-options)を参照してください。
+使用可能なアクションについては、[&#x200B; コードオファーオプション &#x200B;](#code-offers-options)および[画像オファーオプション &#x200B;](#image-offers-options)を参照してください。
 
-## [!UICONTROL  コードオファー] オプション {#code-offers-options}
+## [!UICONTROL &#x200B; コードオファー] オプション {#code-offers-options}
 
-**[!UICONTROL コードオファー]** ページでは、オファーまたはフォルダーに対するアクションは、アイテムの横にある&#x200B;**[!UICONTROL クイック情報]** アイコン（![ クイック情報アイコン ](/help/main/assets/icons/InfoOutline.svg)）または&#x200B;**[!UICONTROL その他のアクション]** アイコン（![その他のアクション アイコン ](/help/main/assets/icons/MoreSmallList.svg)）を通じて利用できます。
+**[!UICONTROL コードオファー]** ページでは、オファーまたはフォルダーに対するアクションは、アイテムの横にある&#x200B;**[!UICONTROL クイック情報]** アイコン（![&#x200B; クイック情報アイコン &#x200B;](/help/main/assets/icons/InfoOutline.svg)）または&#x200B;**[!UICONTROL その他のアクション]** アイコン（![その他のアクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）を通じて利用できます。
 
-* **情報**: **[!UICONTROL クイック情報]** アイコンにはオファーの情報が表示され、**[!UICONTROL 詳細を表示]** リンクにはオファー属性とアクティビティの使用状況が表示されます。 [ クイック情報](/help/main/c-experiences/c-manage-content/manage-content.md#section_6B059DD121434E6292CAB393507D010E)を参照してください。
+* **情報**: **[!UICONTROL クイック情報]** アイコンにはオファーの情報が表示され、**[!UICONTROL 詳細を表示]** リンクにはオファー属性とアクティビティの使用状況が表示されます。 [&#x200B; クイック情報](/help/main/c-experiences/c-manage-content/manage-content.md#section_6B059DD121434E6292CAB393507D010E)を参照してください。
 * **[!UICONTROL 編集]**: **[!UICONTROL 詳細アクション]** アイコン > **[!UICONTROL 編集]**&#x200B;をクリックして、フォルダーまたはオファーを編集します。
 * **[!UICONTROL コピー]**: **[!UICONTROL 詳細アクション]** アイコン > **[!UICONTROL コピー]**&#x200B;をクリックして、オファーをコピーします。 その後、編集されたコピーは、同様の新しいオファーになります。
 * **[!UICONTROL 削除]**: **[!UICONTROL 詳細アクション]** アイコン > **[!UICONTROL 削除]**&#x200B;をクリックして、オファーまたはフォルダーを削除します。 アイテムを削除する際の[考慮事項](#delete)を参照してください。
@@ -74,7 +74,7 @@ ht-degree: 2%
 * **[!UICONTROL このオファーが使用されている場所を確認する]**: [!DNL Coworker]にオファーを使用するアクティビティとエクスペリエンスをリスト化し、オファーの変更が影響を与えるライブアクティビティにフラグを付けます。
 * **[!UICONTROL このオファーについて同僚に質問]**：オファーをコンテキストとして[!DNL Coworker]を開き、独自の質問を行います。
 
-利用可能なスキルについて詳しくは、「[Adobe Targetの共同作業スキル ](/help/main/c-intro/coworker-skills.md)」を参照してください。
+利用可能なスキルについて詳しくは、「[Adobe Targetの共同作業スキル &#x200B;](/help/main/c-intro/coworker-skills.md)」を参照してください。
 
 ## [!UICONTROL 画像オファー] オプション {#image-offers-options}
 
