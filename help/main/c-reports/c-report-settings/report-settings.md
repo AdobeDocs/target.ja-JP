@@ -154,7 +154,7 @@ ht-degree: 15%
 
    レポートに使用する環境（ホストグループ）をSelectします。 詳しくは、[ホスト](/help/main/administrating-target/hosts.md#hosts)を参照してください。
 
-   お客様の組織が[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} （AEP）を使用して指標データを[!DNL Target]に送信する場合、AEP データストリームの環境は、[!DNL Target] レポート設定の環境と一致する必要があります。
+   お客様の組織が[Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=ja){target=_blank} （AEP）を使用して指標データを[!DNL Target]に送信する場合、AEP データストリームの環境は、[!DNL Target] レポート設定の環境と一致する必要があります。
 
    +++
 

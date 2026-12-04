@@ -103,7 +103,7 @@ ht-degree: 22%
 
    * **新しいワークスペース （製品プロファイル）:**&#x200B;新しい権限機能の利用を開始するには、[!DNL Admin Console for Enterprise]内に新しいワークスペースを作成し、[!DNL Target] プロパティをワークスペースに割り当てます。
 
-1. [製品設定の作成と管理](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)の手順に従います。
+1. [製品設定の作成と管理](https://helpx.adobe.com/jp/enterprise/help/manage-products-and-configurations.html)の手順に従います。
 
 >[!NOTE]
 >
@@ -123,7 +123,7 @@ ht-degree: 22%
 開発者、アナリスト、マーケター、経営陣などのユーザーグループを作成し、複数のAdobe製品およびワークスペースに権限を割り当てることができます。 新しいチームメンバーの割り当てAdobeの各製品に適切な権限をすべて割り当てることは、チームメンバーを特定のユーザーグループに追加するのと同じくらい簡単です。
 
 1. Admin Consoleで、ページの上部にある「**[!UICONTROL ユーザー]**」タブ/「**[!UICONTROL ユーザーグループ]**」をクリックして、新しいユーザーグループを作成するか、既存のグループを編集します。
-1. [製品構成のユーザーとグループの管理](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)の手順に従います。
+1. [製品構成のユーザーとグループの管理](https://helpx.adobe.com/jp/enterprise/help/manage-products-and-configurations.html)の手順に従います。
 
 ## 手順4：プロパティの作成 {#create-properties}
 
@@ -160,7 +160,7 @@ ht-degree: 22%
 
 1. 前の手順で取得した実装コードを使用して、[!DNL Target]実装を更新します。 [!DNL Target]実装を更新するには、いくつかの方法があります。 例えば、Web ページには次の方法を使用できます。
 
-   * **[!DNL Adobe Experience Platform]:**&#x200B;内のタグの「カスタムパラメーター」を介して詳細については、[Mbox パラメーターの追加](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params)を参照してください。
+   * **[!DNL Adobe Experience Platform]:**&#x200B;内のタグの「カスタムパラメーター」を介して詳細については、[Mbox パラメーターの追加](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=ja#add-mbox-params)を参照してください。
    * **targetPageParamsAll （）関数を使用：** at.js参照の上の`<head>` タグに次のコードを配置します。
 
      ```javascript

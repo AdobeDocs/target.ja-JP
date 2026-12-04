@@ -57,4 +57,4 @@ ht-degree: 16%
 * サムネールのベース URL
 * カスタム属性キー
 
-詳細については、[推奨事項の計画と実装](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}を参照してください。
+詳細については、[推奨事項の計画と実装](https://experienceleague.adobe.com/ja/docs/target-dev/developer/recommendations){target=_blank}を参照してください。

@@ -50,4 +50,4 @@ ht-degree: 5%
 * レポート API
 * Recommendation API
 
-詳しくは、[Target APIの概要](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}を参照してください。
+詳しくは、[Target APIの概要](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=ja){target=_blank}を参照してください。

@@ -54,7 +54,7 @@ ht-degree: 7%
 
 1. エッジ設定ツールを使用して、[!DNL Adobe Experience Platform]にEdge設定を作成します。 設定については、[&#x200B; データストリームの作成と設定](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=ja)を参照してください。
 
-1. [Platform Web SDKをサイトページに](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) インストールし、[configure](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html)します。 SDKは[!DNL Target]個のエクスペリエンスを配信し、トラッキングと分析のために[!DNL Analytics]を適用します。
+1. [Platform Web SDKをサイトページに](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=ja) インストールし、[configure](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=ja)します。 SDKは[!DNL Target]個のエクスペリエンスを配信し、トラッキングと分析のために[!DNL Analytics]を適用します。
 
 1. レポートオプションを有効にします。 [!DNL Target] UIで、**[!UICONTROL 管理]** > **[!UICONTROL レポート]**&#x200B;をクリックし、**[!UICONTROL アクティビティごとに選択]**&#x200B;または&#x200B;**[!UICONTROL Adobe Analytics]**&#x200B;のいずれかを選択します。
 
@@ -71,11 +71,11 @@ ht-degree: 7%
 
 1. [!DNL Adobe Experience Cloud] ソリューション全体でユーザーを識別するExperience Cloud Visitor ID サービスを実装します。 Experience Cloud訪問者IDの必要なバージョンを実装または移行します。
 
-   セットアップ手順については、[Target用Experience Cloud ID サービスの実装](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html)を参照してください。
+   セットアップ手順については、[Target用Experience Cloud ID サービスの実装](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=ja)を参照してください。
 
 1. AppMeasurement for JavaScript または s_code を更新します。 必要なバージョンのappMeasurement.jsを実装または移行します。
 
-   新しい実装については、[JavaScriptの実装の概要](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html)を参照してください。 移行の場合は、[AppMeasurement for JavaScript への移行](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html)を参照してください。
+   新しい実装については、[JavaScriptの実装の概要](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=ja)を参照してください。 移行の場合は、[AppMeasurement for JavaScript への移行](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=ja)を参照してください。
 
 1. at.jsのダウンロードと更新 実稼動アカウントを使用して、必要なバージョンのat.jsを実装または移行します。 コードに変更は必要ありません。
 
@@ -115,7 +115,7 @@ ht-degree: 7%
    }
    ```
 
-   その後、ペイロードは [&#x200B; Data Insertion API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。 自動配分アクティビティと自動ターゲットアクティビティの場合は、sessionIdも転送する必要があります。 詳しくは、[Analytics for Target （A4T） レポート &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}を参照してください。
+   その後、ペイロードは [&#x200B; Data Insertion API](https://helpx.adobe.com/jp/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。 自動配分アクティビティと自動ターゲットアクティビティの場合は、sessionIdも転送する必要があります。 詳しくは、[Analytics for Target （A4T） レポート &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=ja){target=_blank}を参照してください。
 
    +++
 
@@ -175,7 +175,7 @@ ht-degree: 7%
    }
    ```
 
-   その後、ペイロードは [&#x200B; Data Insertion API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。
+   その後、ペイロードは [&#x200B; Data Insertion API](https://helpx.adobe.com/jp/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。
 
    +++
 

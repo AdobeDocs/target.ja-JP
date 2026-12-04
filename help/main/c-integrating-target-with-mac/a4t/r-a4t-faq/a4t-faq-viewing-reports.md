@@ -78,7 +78,7 @@ ht-degree: 29%
 
 1. [!DNL Target] UIで、「**[!UICONTROL Analyticsで表示]**」をクリックします。
 
-1. **[!UICONTROL アクティビティのインプレッション]**&#x200B;列を[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank} レポートに追加します。
+1. **[!UICONTROL アクティビティのインプレッション]**&#x200B;列を[[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=ja){target=_blank} レポートに追加します。
 
 1. **[!UICONTROL アクティビティインプレッション]**&#x200B;列で、**[!UICONTROL ギア]** アイコンをクリックします。
 

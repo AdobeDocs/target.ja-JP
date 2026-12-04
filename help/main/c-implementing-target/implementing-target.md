@@ -50,12 +50,12 @@ ht-degree: 9%
 
 | 実装タイプ | 提供された情報 |
 |---|---|
-| [&#x200B; クライアントサイド &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/overview) | [!DNL Adobe Experience Platform Web SDK]または[!DNL Target Web SDK] （at.js）を使用した実装。 |
-| [&#x200B; サーバーサイド &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview) | Node.js、Java、.NET、Python SDKを使用した実装 |
-| [&#x200B; ハイブリッド &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/hybrid-overview) | クライアントサイド実装とサーバーサイド実装を組み合わせた実装。 |
-| [レコメンデーション](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations) | [Target Premium](/help/main/c-intro/intro.md#premium)のオファーである[!DNL Recommendations]の実装。 |
-| [&#x200B; モバイルアプリ &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/mobile-apps/overview) | [!DNL Adobe Experience Platform Mobile] SDKでの実装。 |
-| [Email](https://experienceleague.adobe.com/en/docs/target-dev/developer/implement-email/overview) | メールでの[!DNL Target]の実装。 |
+| [&#x200B; クライアントサイド &#x200B;](https://experienceleague.adobe.com/ja/docs/target-dev/developer/client-side/overview) | [!DNL Adobe Experience Platform Web SDK]または[!DNL Target Web SDK] （at.js）を使用した実装。 |
+| [&#x200B; サーバーサイド &#x200B;](https://experienceleague.adobe.com/ja/docs/target-dev/developer/server-side/server-side-overview) | Node.js、Java、.NET、Python SDKを使用した実装 |
+| [&#x200B; ハイブリッド &#x200B;](https://experienceleague.adobe.com/ja/docs/target-dev/developer/hybrid-overview) | クライアントサイド実装とサーバーサイド実装を組み合わせた実装。 |
+| [レコメンデーション](https://experienceleague.adobe.com/ja/docs/target-dev/developer/recommendations) | [Target Premium](/help/main/c-intro/intro.md#premium)のオファーである[!DNL Recommendations]の実装。 |
+| [&#x200B; モバイルアプリ &#x200B;](https://experienceleague.adobe.com/ja/docs/target-dev/developer/mobile-apps/overview) | [!DNL Adobe Experience Platform Mobile] SDKでの実装。 |
+| [Email](https://experienceleague.adobe.com/ja/docs/target-dev/developer/implement-email/overview) | メールでの[!DNL Target]の実装。 |
 
 詳しくは、[Adobe Target開発者ガイド &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}を参照してください。 使用可能なAPIについては、[Adobe Target SDKとAPIの基本を学ぶ](/help/main/api/api-overview.md#get-started-api)を参照してください。
 

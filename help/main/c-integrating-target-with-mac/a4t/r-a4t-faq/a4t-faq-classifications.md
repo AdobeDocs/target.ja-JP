@@ -37,7 +37,7 @@ ht-degree: 7%
 
 ## 分類をダウンロード
 
-A4T/TNT文字列の分類は、管理ツール [分類インポーター](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html)からダウンロードできます。 この変数は、書き出しリストで「TNT」と呼ばれます。 ダウンロードされたデータには、アクティビティやエクスペリエンスなどのわかりやすい名前が含まれています。
+A4T/TNT文字列の分類は、管理ツール [分類インポーター](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=ja)からダウンロードできます。 この変数は、書き出しリストで「TNT」と呼ばれます。 ダウンロードされたデータには、アクティビティやエクスペリエンスなどのわかりやすい名前が含まれています。
 
 このルックアップファイルは、[!DNL Adobe]のクリックストリームデータフィードを受け取るお客様に役立ちます。 ファイルは、`post_tnt` および `post_tnt_action` 列のわかりやすい名前を提供します。
 
@@ -65,6 +65,6 @@ TNT文字列の形式は、アクティビティタイプによって異なり�
 
 ## 分類ファイルの読み込み
 
-分類ファイルは、[&#x200B; ブラウザー読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)または[FTP読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)を使用して、UIから頻繁に読み込むことができます。 エンジニアリングサービスは、クリックストリームデータフィードとともにルックアップテーブルとしてファイルを取得するためにも使用できます。
+分類ファイルは、[&#x200B; ブラウザー読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=ja)または[FTP読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=ja)を使用して、UIから頻繁に読み込むことができます。 エンジニアリングサービスは、クリックストリームデータフィードとともにルックアップテーブルとしてファイルを取得するためにも使用できます。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

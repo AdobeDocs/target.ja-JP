@@ -99,7 +99,7 @@ ht-degree: 10%
 >
 >[!DNL Recommendations] ユーザーは、ホストのホストグループを切り替える場合、行動データベースおよび製品データベースを再構築する必要があります。
 >
->[&#x200B; デフォルト環境が [!DNL Adobe Experience Platform]  データストリーム &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}で指定されている場合、この設定は[!DNL Target]の設定を上書きします。
+>[&#x200B; デフォルト環境が [!DNL Adobe Experience Platform]  データストリーム &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=ja#target){target=_blank}で指定されている場合、この設定は[!DNL Target]の設定を上書きします。
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"}の推奨事項：環境（ホストグループ）別にコレクションと除外をフィルタリング {#recs-environment}
 

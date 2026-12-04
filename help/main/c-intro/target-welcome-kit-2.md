@@ -108,7 +108,7 @@ ht-degree: 17%
 
 ### クライアント側
 
-クライアントサイド実装では、[!DNL Target]は、アクティビティに関連付けられたエクスペリエンスをクライアントブラウザーに直接配信します。 ブラウザーは、表示するエクスペリエンスを決定して表示します。 エクスペリエンスは、WYSIWYG エディター、**[!UICONTROL Visual Experience Composer]** （VEC）、または非ビジュアルインターフェイスである&#x200B;**[!UICONTROL フォームベースのExperience Composer]**&#x200B;を使用して作成できます。 [詳細情報](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}
+クライアントサイド実装では、[!DNL Target]は、アクティビティに関連付けられたエクスペリエンスをクライアントブラウザーに直接配信します。 ブラウザーは、表示するエクスペリエンスを決定して表示します。 エクスペリエンスは、WYSIWYG エディター、**[!UICONTROL Visual Experience Composer]** （VEC）、または非ビジュアルインターフェイスである&#x200B;**[!UICONTROL フォームベースのExperience Composer]**&#x200B;を使用して作成できます。 [詳細情報](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=ja){target=_blank}
 
 ### サーバーサイド
 

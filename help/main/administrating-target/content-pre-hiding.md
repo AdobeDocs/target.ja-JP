@@ -56,7 +56,7 @@ ht-degree: 0%
 
 1. 必要に応じて、**[!UICONTROL 事前非表示タイムアウト]**&#x200B;を秒単位で更新します。
 1. **[!UICONTROL 保存]**&#x200B;をクリックして、ちらつき管理設定をインスタンスに適用します。
-1. **[!UICONTROL ダウンロード]**&#x200B;をクリックし、ページ `<head>`にファイルを追加して、[!DNL at.js]または[!DNL Web SDK]より前に読み込むようにします。 実装の手順について詳しくは、「[SDKのコンテンツの事前非表示](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk)」を参照してください。
+1. **[!UICONTROL ダウンロード]**&#x200B;をクリックし、ページ `<head>`にファイルを追加して、[!DNL at.js]または[!DNL Web SDK]より前に読み込むようにします。 実装の手順について詳しくは、「[SDKのコンテンツの事前非表示](https://experienceleague.adobe.com/ja/docs/target-dev/developer/client-side/prehide-sdk)」を参照してください。
 
    ![](assets/content-pre-hiding-2.png)
 
