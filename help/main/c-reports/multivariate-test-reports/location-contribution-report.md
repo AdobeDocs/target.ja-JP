@@ -1,7 +1,7 @@
 ---
 keywords: mvt、多変量分析テスト、場所の貢献度レポート
 description: 各要素と各オファーのパフォーマンスを示すAdobe [!DNL Target] [!UICONTROL Experience Targeting] アクティビティの場所の貢献度レポートの使用方法について説明します。
-title: '[!UICONTROL 多変量テスト ]のアクティビティに[!UICONTROL 場所の貢献度] レポートを使用するにはどうすればよいですか？'
+title: '[!UICONTROL 多変量テスト &#x200B;]のアクティビティに[!UICONTROL 場所の貢献度] レポートを使用するにはどうすればよいですか？'
 feature: Reports
 role: User
 level: Intermediate
@@ -33,7 +33,7 @@ ht-degree: 10%
 
 **[!UICONTROL 場所の貢献度]** レポートは、多変量分析テスト （MVT） アクティビティの各要素と各オファーのパフォーマンスを示します。 レポートの上部には、指標、開始日と終了日、レポートで使用されるオーディエンスが表示されます。 これらの要素は変更できます。
 
-レポートを表示するには、アクティビティの「**[!UICONTROL レポート]**」タブにある「**[!UICONTROL 場所の貢献度]** （![場所の貢献度アイコン ](/help/main/assets/icons/LocationContribution.svg)）」アイコンをクリックします。 その他のビューとレポートについては、[ レポートの表示](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B)を参照してください。
+レポートを表示するには、アクティビティの「**[!UICONTROL レポート]**」タブにある「**[!UICONTROL 場所の貢献度]** （![場所の貢献度アイコン &#x200B;](/help/main/assets/icons/LocationContribution.svg)）」アイコンをクリックします。 その他のビューとレポートについては、[&#x200B; レポートの表示](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B)を参照してください。
 
 ## 注意点
 
@@ -51,13 +51,13 @@ ht-degree: 10%
 
 最初のテーブルには、各要素の相対的な影響度が表示されます。 オファーを追加した要素のうち、最もコンバージョン率が高い要素を示します。
 
-![影響度グラフと要素表を含む場所の貢献度レポート ](/help/main/c-reports/assets/locationcontributiontop.png)
+![影響度グラフと要素表を含む場所の貢献度レポート &#x200B;](/help/main/c-reports/assets/locationcontributiontop.png)
 
 ### オファーテーブル
 
 2 つ目のテーブルには、オファーレベルのレポートが表示されます。 各要素における各オファーのコンバージョン率、上昇率、信頼性を示しています。 この表は、どのオファーが最も効果的かを判断するのに役立ちます。 2番目の列には、オファーと1つの標準化に対して選択した指標（コンバージョン率、RPV、AOV、注文、エンゲージメント指標）の値が表示されます。
 
-![ オファーのテーブルを含む場所の貢献度レポート ](/help/main/c-reports/assets/locationcontributionbottom.png)
+![&#x200B; オファーのテーブルを含む場所の貢献度レポート &#x200B;](/help/main/c-reports/assets/locationcontributionbottom.png)
 
 ## トレーニングビデオ: MVTテストの作成
 

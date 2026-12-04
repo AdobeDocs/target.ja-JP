@@ -113,7 +113,7 @@ XT アクティビティには、常にコントロールエクスペリエン�
 
 | 原因 | 確認すべきこと |
 |--- |--- |
-| レポート設定で正しい環境が選択されていません | レポート設定で正しい環境（[ ホストグループ ](/help/main/administrating-target/hosts.md)）が選択されていることを確認します。 開発環境を選択すると、レポートデータが使用できない場合があります。 環境について詳しくは、[ホスト](/help/main/administrating-target/hosts.md#hosts)を参照してください。 |
+| レポート設定で正しい環境が選択されていません | レポート設定で正しい環境（[&#x200B; ホストグループ &#x200B;](/help/main/administrating-target/hosts.md)）が選択されていることを確認します。 開発環境を選択すると、レポートデータが使用できない場合があります。 環境について詳しくは、[ホスト](/help/main/administrating-target/hosts.md#hosts)を参照してください。 |
 | コントロールエクスペリエンスにトラフィックが割り当てられていない | トラフィックを制御エクスペリエンスとして使用します。 **[!UICONTROL Automated Personalization]** （AP）アクティビティを更新し、制御エクスペリエンスをトラフィックを受け取るエクスペリエンスに変更する方法について詳しくは、[制御エクスペリエンスの選択](/help/main/c-activities/t-automated-personalization/experience-as-control.md)を参照してください。 |
 
 レポート設定でいずれかの原因を修正するには：
@@ -143,7 +143,7 @@ XT アクティビティには、常にコントロールエクスペリエン�
 これらのベストプラクティスに従い、トラフィックの分割が時間の経過とともに正規化されない場合は、次の点を確認してください。
 
 * 最新のat.js ライブラリを使用していますか？ 現在のバージョンと関連するリリースノートについて詳しくは、[at.js バージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。
-* リダイレクトテストですか？ ページに適用されるタグのタイミングが正しくないと、特に[!DNL Analytics]が[!DNL Target] アクティビティのデータソースである場合、トラフィックの分割が不均等になる可能性があります。 Analytics for Target （A4T）を使用したリダイレクトアクティビティでのトラフィック分布の不均等を修正する方法について詳しくは、[ リダイレクトオファー – A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)を参照してください。
+* リダイレクトテストですか？ ページに適用されるタグのタイミングが正しくないと、特に[!DNL Analytics]が[!DNL Target] アクティビティのデータソースである場合、トラフィックの分割が不均等になる可能性があります。 Analytics for Target （A4T）を使用したリダイレクトアクティビティでのトラフィック分布の不均等を修正する方法について詳しくは、[&#x200B; リダイレクトオファー – A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)を参照してください。
 
 +++
 

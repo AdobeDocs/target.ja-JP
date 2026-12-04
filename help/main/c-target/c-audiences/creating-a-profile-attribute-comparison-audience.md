@@ -27,11 +27,11 @@ ht-degree: 55%
 ---
 # プロファイル属性比較オーディエンスの作成
 
-[!DNL Adobe Target]でオーディエンスを定義して、[ オーディエンスライブラリ ](/help/main/c-target/c-audiences/audiences.md)または[ アクティビティのみのオーディエンス ](/help/main/c-target/creating-activity-only-audience.md)の2つのプロファイル属性を比較します。 より大きい、より小さい、または等しい演算子を使用して、2 つの異なるプロファイル属性の値を動的に比較するオーディエンスを定義します。
+[!DNL Adobe Target]でオーディエンスを定義して、[&#x200B; オーディエンスライブラリ &#x200B;](/help/main/c-target/c-audiences/audiences.md)または[&#x200B; アクティビティのみのオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md)の2つのプロファイル属性を比較します。 より大きい、より小さい、または等しい演算子を使用して、2 つの異なるプロファイル属性の値を動的に比較するオーディエンスを定義します。
 
 >[!NOTE]
 >
->この機能は、[[!UICONTROL 訪問者プロファイル ]](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md#concept_E972690B9A4C4372A34229FA37EDA38E) カテゴリでのみ使用できます。
+>この機能は、[[!UICONTROL 訪問者プロファイル &#x200B;]](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md#concept_E972690B9A4C4372A34229FA37EDA38E) カテゴリでのみ使用できます。
 
 ## 概要 {#section_303CBC78194D49A2A004945D425441E1}
 
@@ -75,7 +75,7 @@ ht-degree: 55%
 
 1. 「**[!UICONTROL Done]**」をクリックします。
 
-## トレーニングビデオ ![概要バッジ ](/help/main/assets/overview.png) {#section_3BB8DBF3418F4520B3E274B6F40AF8F3}
+## トレーニングビデオ ![概要バッジ &#x200B;](/help/main/assets/overview.png) {#section_3BB8DBF3418F4520B3E274B6F40AF8F3}
 
 この機能を使用できるシナリオと詳細情報については、次のビデオを視聴してください。
 

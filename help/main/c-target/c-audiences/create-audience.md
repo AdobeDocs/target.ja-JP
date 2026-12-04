@@ -1,6 +1,6 @@
 ---
 keywords: オーディエンス、オーディエンスルール、オーディエンスの作成、オーディエンスの作成
-description: カスタマイズしたオーディエンスを作成し、アクティビティで使用するために[!DNL Adobe Target] [!UICONTROL  オーディエンス ] ライブラリに保存する方法について説明します。
+description: カスタマイズしたオーディエンスを作成し、アクティビティで使用するために[!DNL Adobe Target] [!UICONTROL &#x200B; オーディエンス &#x200B;] ライブラリに保存する方法について説明します。
 title: オーディエンスの構築方法を教えてください。
 feature: Audiences
 role: User
@@ -53,7 +53,7 @@ ht-degree: 47%
 
    または
 
-   既存のオーディエンスをコピーするには、**[!UICONTROL オーディエンス]** リストから、コピーするオーディエンスの&#x200B;**[!UICONTROL その他のアクション]** アイコン（![その他のアクション アイコン ](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。 これにより、そのオーディエンスを編集して類似のオーディエンスを作成することができます。
+   既存のオーディエンスをコピーするには、**[!UICONTROL オーディエンス]** リストから、コピーするオーディエンスの&#x200B;**[!UICONTROL その他のアクション]** アイコン（![その他のアクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。 これにより、そのオーディエンスを編集して類似のオーディエンスを作成することができます。
 
 1. 一意でわかりやすいオーディエンス名と、オプションの説明を入力します。
 
@@ -67,15 +67,15 @@ ht-degree: 47%
 
 1. 左側の&#x200B;**[!UICONTROL 属性]** リストから目的の属性をオーディエンスビルダーペインにドラッグ&amp;ドロップします。
 
-   ![属性をドラッグ&amp;ドロップ ](assets/drag-attribute.png)
+   ![属性をドラッグ&amp;ドロップ &#x200B;](assets/drag-attribute.png)
 
-   各ルールタイプには、独自のパラメーターがあります。 各タイプのオーディエンスルールの設定について詳しくは、[ オーディエンスのカテゴリ ](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#concept_E3A77E42F1644503A829B5107B20880D)を参照してください。
+   各ルールタイプには、独自のパラメーターがあります。 各タイプのオーディエンスルールの設定について詳しくは、[&#x200B; オーディエンスのカテゴリ &#x200B;](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#concept_E3A77E42F1644503A829B5107B20880D)を参照してください。
 
 1. ルールパラメーターを定義します。
 
    例えば、次のオーディエンスは、[!DNL Macintosh] オペレーティングシステムを使用してユタ州からの訪問者をターゲットにしています。
 
-   ![ ユタ州/Macintosh オーディエンス ](assets/adience-builder.png)
+   ![&#x200B; ユタ州/Macintosh オーディエンス &#x200B;](assets/adience-builder.png)
 
 1. （条件付き）目的の属性の追加と定義を続行します。
 
@@ -85,7 +85,7 @@ ht-degree: 47%
 
    処理遅延の数秒後に、新しく作成したオーディエンスがリストに表示されます。 オーディエンスがすぐにリストに表示されない場合は、オーディエンスを検索するか、リストを更新してください。
 
-## トレーニングビデオ：オーディエンスの作成![概要バッジ ](/help/main/assets/overview.png)
+## トレーニングビデオ：オーディエンスの作成![概要バッジ &#x200B;](/help/main/assets/overview.png)
 
 このビデオでは、オーディエンスの作成について説明します。
 

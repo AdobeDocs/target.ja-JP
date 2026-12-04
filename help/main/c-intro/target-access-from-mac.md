@@ -64,7 +64,7 @@ ht-degree: 21%
 
 1. 最初の言語（プライマリ）を選択し、必要に応じて二番目の言語を選択します。
 
-   [!DNL Target] UIは、[ サポートされている言語](#supported-languages)に記載されている言語で使用できます。 通知は、より多くの言語で利用できます。
+   [!DNL Target] UIは、[&#x200B; サポートされている言語](#supported-languages)に記載されている言語で使用できます。 通知は、より多くの言語で利用できます。
 
 1. 「**[!UICONTROL Save]**」をクリックします。
 1. [!DNL Adobe Experience Cloud]または[!DNL Target]からログアウトし、もう一度ログインして変更内容を有効にします。

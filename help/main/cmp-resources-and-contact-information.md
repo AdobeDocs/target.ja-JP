@@ -44,7 +44,7 @@ Target の機能の学習に役立つ追加のリソースと、Target につい
 
 **[!UICONTROL Adobe Target コミュニティ]**&#x200B;をご覧ください。インサイトと共同作業のためのハブです。
 
-**[!UICONTROL Adobe Target コミュニティ フォーラム ]は**すべての[!DNL Adobe Targe]tに対するアクセス先です。 このコミュニティは、始めたばかりでも、熟練の実務担当者でも、次のような貴重な機会を提供します。
+**[!UICONTROL Adobe Target コミュニティ フォーラム &#x200B;]は**&#x200B;すべての[!DNL Adobe Targe]tに対するアクセス先です。 このコミュニティは、始めたばかりでも、熟練の実務担当者でも、次のような貴重な機会を提供します。
 
 * **[!DNL Target]の機能**&#x200B;について：ベストプラクティスを学び、[!DNL Target]の新しい使い方を見つけます。
 * **連携して共同作業**：仲間や[!DNL Adobe]人のエキスパートとエンゲージして、インサイトを共有し、課題を一緒に解決します。
@@ -73,9 +73,9 @@ Target の機能の学習に役立つ追加のリソースと、Target につい
 |--- |--- |
 | [at.jsのヒントと概要](https://helpx.adobe.com/jp/customer-care-office-hours/target/at-js-1x-Tips-and-Overview.html)<br>59:12<br>2019年6月26日 | 学習者<ul><li>at.js を使用する利点</li><li>at.js の設定</li><li>ちらつき処理</li><li>at.js のデバッグ</li><li>既知の問題</li><li>FAQ</li></ul>詳しくは、[at.js の仕組み](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}を参照してください。 |
 | [Target Premium Workspaces](https://helpx.adobe.com/jp/customer-care-office-hours/target/premium-workspaces.html)<br>27:49<br>2018年9月4日 | 学習者<ul><li>Workspace（製品プロファイル）の作成</li><li>プロパティの作成</li><li>ユーザーの追加</li><li>実装の更新</li></ul>詳しくは、[Enterprise ユーザー権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)を参照してください。 |
-| [Visual Experience Composer （VEC） ](https://helpx.adobe.com/jp/customer-care-office-hours/target/visual-experience-composer.html)<br>50:23<br>2017年12月 | 学習者<ul><li>VEC の仕組み</li><li>VEC で一般的な問題を回避する方法</li><li>VEC で使用できる回避策</li></ul>このガイドについて詳しくは、[エクスペリエンス](/help/main/c-experiences/experiences.md)を参照してください。 |
-| [Adobe Target: Analytics/Target Integration （A4T） ](https://helpx.adobe.com/jp/customer-care-office-hours/target/analytics-target-A4T-integration.html)<br> 40:33<br>2018年1月 | 学習者<ul><li>統合を設定し、統合が機能することを検証する方法 </li><li>統合の仕組み</li><li>Analytics での使用に最適なレポートの詳細</li><li>A4T に関するよくある質問への回答</li></ul>このガイドの詳細については、[Adobe Analytics as the Reporting Source for Adobe Target （A4T） ](/help/main/c-integrating-target-with-mac/a4t/a4t.md)を参照してください。 |
-| [at.js：利点と実装のベストプラクティス ](https://helpx.adobe.com/jp/customer-care-office-hours/target/at-js-advantages-implementation-best-practices.html)<br>26:43<br>2018年4月 | 学習者 <ul><li>at.js ライブラリの仕組み</li><li>非推奨の mbox.js と比較した at.js のメリット</li><li>at.js によるちらつきの制御方法</li><li>at.js でのエラー処理</li><li>デバッグ手法</li><li>既知の問題と今後のロードマップ</li></ul> |
+| [Visual Experience Composer （VEC） &#x200B;](https://helpx.adobe.com/jp/customer-care-office-hours/target/visual-experience-composer.html)<br>50:23<br>2017年12月 | 学習者<ul><li>VEC の仕組み</li><li>VEC で一般的な問題を回避する方法</li><li>VEC で使用できる回避策</li></ul>このガイドについて詳しくは、[エクスペリエンス](/help/main/c-experiences/experiences.md)を参照してください。 |
+| [Adobe Target: Analytics/Target Integration （A4T） &#x200B;](https://helpx.adobe.com/jp/customer-care-office-hours/target/analytics-target-A4T-integration.html)<br> 40:33<br>2018年1月 | 学習者<ul><li>統合を設定し、統合が機能することを検証する方法 </li><li>統合の仕組み</li><li>Analytics での使用に最適なレポートの詳細</li><li>A4T に関するよくある質問への回答</li></ul>このガイドの詳細については、[Adobe Analytics as the Reporting Source for Adobe Target （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md)を参照してください。 |
+| [at.js：利点と実装のベストプラクティス &#x200B;](https://helpx.adobe.com/jp/customer-care-office-hours/target/at-js-advantages-implementation-best-practices.html)<br>26:43<br>2018年4月 | 学習者 <ul><li>at.js ライブラリの仕組み</li><li>非推奨の mbox.js と比較した at.js のメリット</li><li>at.js によるちらつきの制御方法</li><li>at.js でのエラー処理</li><li>デバッグ手法</li><li>既知の問題と今後のロードマップ</li></ul> |
 
 >[!NOTE]
 >
@@ -91,7 +91,7 @@ Target の機能の学習に役立つ追加のリソースと、Target につい
 
 Target を使用していて問題や疑問点が出てきた場合は、いくつかの方法でお問い合わせいただけます。
 
-ご質問については、[Adobe Target コミュニティ ](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}のAdobe Target エキスパートにお問い合わせください。
+ご質問については、[Adobe Target コミュニティ &#x200B;](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}のAdobe Target エキスパートにお問い合わせください。
 
 技術的な問題やバグ報告については、カスタマーケアまでご連絡ください。 カスタマーケアに電話でお問い合わせの際は、1-800-497-0335 までおかけください。 米国以外のフリーダイヤルの電話番号は、[Adobe Digital Marketing カスタマーケア地域別電話番号ページ](https://helpx.adobe.com/jp/contact/dma-external/DMACustomeCareRegionalPhoneNumbers.html)をご覧ください。 製品選択メニューで 3 を押すと、Target チームの担当者につながります。
 

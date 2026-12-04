@@ -75,7 +75,7 @@ ht-degree: 15%
   * 例外はケースバイケースでレビューされます。
   * トグルの非推奨化に対する遅延は、ブロッカーの問題が解決される間、短期間（数日）のみ付与されます。
 
-ご不明な点がある場合や、この移行中に問題が発生すると予想される場合は、[Adobe カスタマーケア ](/help/main/cmp-resources-and-contact-information.md#/help/main/cmp-resources-and-contact-information.md)にお問い合わせください。
+ご不明な点がある場合や、この移行中に問題が発生すると予想される場合は、[Adobe カスタマーケア &#x200B;](/help/main/cmp-resources-and-contact-information.md#/help/main/cmp-resources-and-contact-information.md)にお問い合わせください。
 
 ### UI の切替スイッチの動作の制限 {#limitations}
 
@@ -90,7 +90,7 @@ ht-degree: 15%
 * [[!DNL Target] UI の更新に関する FAQ](/help/main/c-intro/updated-ui-faq.md)：この FAQ では、ナビゲーションの変更、機能の場所、一時的な UI バージョンの切替スイッチの非推奨（廃止予定）など、新しい [!DNL Target] UI と **[!UICONTROL Visual Experience Composer]**（VEC）に関するよくある質問について説明します。 マーケター、開発者、管理者のいずれであっても、このFAQは、スムーズに移行し、更新されたUIを最大限に活用するのに役立ちます。
 * [[!DNL Target Standard/Premium]  25.2.1（2025年2月17日（PT））リリースノート](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2)：[!DNL Target] の&#x200B;**[!UICONTROL アクティビティ]**、**[!UICONTROL レコメンデーション]**、**[!UICONTROL Visual Experience Composer]**（VEC）に関する主な UI の変更の概要について説明します。
 * [[!DNL Target Standard/Premium]  25.1.1（2025年1月9日（PT））リリースノート](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1)：[!DNL Target] の&#x200B;**[!UICONTROL オファーライブラリ]** に関する主な UI の変更の概要について説明します。
-* [ [!DNL Target]  UI ](/help/main/c-intro/understand-the-target-ui.md)について：[!DNL Target] に慣れるための概要と、より詳細な情報と手順を説明するリンクを提供します。
+* [&#x200B; [!DNL Target]  UI &#x200B;](/help/main/c-intro/understand-the-target-ui.md)について：[!DNL Target] に慣れるための概要と、より詳細な情報と手順を説明するリンクを提供します。
 * [[!UICONTROL Visual Experience Composer] の変更](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)：[!DNL Adobe Target Standard/Premium] 25.2.1 リリース（2015年2月17日（PT））では、更新された **[!UICONTROL Visual Experience Composer]**（VEC）が導入されています。 この記事では、VEC のレガシーバージョンと更新されたバージョンの違いについて説明します。
 * [[!UICONTROL Visual Experience Composer] オプション](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)：この記事では、更新された VEC UI とそのオプションについて説明します。
 
@@ -103,7 +103,7 @@ ht-degree: 15%
 
 * [[!DNL Target Standard/Premium]  25.1.1（2025年1月9日（PT））リリースノート](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1)：[!DNL Target] の&#x200B;**[!UICONTROL オファーライブラリ]** に関する主な UI の変更の概要について説明します。
 
-* [ [!DNL Target]  UI ](/help/main/c-intro/understand-the-target-ui.md)について：[!DNL Target] に慣れるための概要と、より詳細な情報と手順を説明するリンクを提供します。
+* [&#x200B; [!DNL Target]  UI &#x200B;](/help/main/c-intro/understand-the-target-ui.md)について：[!DNL Target] に慣れるための概要と、より詳細な情報と手順を説明するリンクを提供します。
 
 * [[!UICONTROL Visual Experience Composer] の変更](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md)：[!DNL Adobe Target Standard/Premium] 25.2.1 リリース（2015年2月17日（PT））では、更新された **[!UICONTROL Visual Experience Composer]**（VEC）が導入されています。 この記事では、VEC のレガシーバージョンと更新されたバージョンの違いについて説明します。
 
@@ -111,7 +111,7 @@ ht-degree: 15%
 
 +++
 
-## 更新されたUIは、現在のすべての[!DNL Target]のお客様、[!UICONTROL 標準]および[!UICONTROL  プレミアム ]に対して使用できますか？
+## 更新されたUIは、現在のすべての[!DNL Target]のお客様、[!UICONTROL 標準]および[!UICONTROL &#x200B; プレミアム &#x200B;]に対して使用できますか？
 
 +++詳細
 更新されたUIは、[!DNL Target]のお客様、**[!UICONTROL Standard]**&#x200B;および&#x200B;**[!UICONTROL Premium]**&#x200B;すべてに使用できます。 アップグレードされたライセンスやSKUは必要ありません。
@@ -180,7 +180,7 @@ UI バージョン トグルの使用には、新しいアクティビティの�
 
 +++
 
-## [!UICONTROL  コンポーネント ]、[!UICONTROL 変更]、[!UICONTROL  プロパティ ]のレールを折りたたんで、[!UICONTROL  デザイン ] パネルを拡大できますか？ {#collapse}
+## [!UICONTROL &#x200B; コンポーネント &#x200B;]、[!UICONTROL 変更]、[!UICONTROL &#x200B; プロパティ &#x200B;]のレールを折りたたんで、[!UICONTROL &#x200B; デザイン &#x200B;] パネルを拡大できますか？ {#collapse}
 
 +++詳細
 
@@ -188,26 +188,26 @@ UI バージョン トグルの使用には、新しいアクティビティの�
 
 >[!NOTE]
 >
->**[!UICONTROL コンポーネントを表示]** アイコン （![ コンポーネントを表示アイコン ](/help/main/assets/icons/Add.svg)）と&#x200B;**[!UICONTROL 変更を表示]** アイコン （![変更を表示パネル ](/help/main/assets/icons/History.svg)）は、適切なオプションを表示するための切り替えスイッチとして機能します。
+>**[!UICONTROL コンポーネントを表示]** アイコン （![&#x200B; コンポーネントを表示アイコン &#x200B;](/help/main/assets/icons/Add.svg)）と&#x200B;**[!UICONTROL 変更を表示]** アイコン （![変更を表示パネル &#x200B;](/help/main/assets/icons/History.svg)）は、適切なオプションを表示するための切り替えスイッチとして機能します。
 
-**[!UICONTROL  コンポーネント ] レール**&#x200B;を折りたたむ
+**[!UICONTROL &#x200B; コンポーネント &#x200B;] レール**&#x200B;を折りたたむ
 
-**[!UICONTROL コンポーネント]** パネルを折りたたんで&#x200B;**[!UICONTROL デザイン]** キャンバスを拡大し、**[!UICONTROL コンポーネント]** パネルを開いている間に、（![ コンポーネントを表示アイコン ](/help/main/assets/icons/Add.svg)）アイコンをクリックします。
+**[!UICONTROL コンポーネント]** パネルを折りたたんで&#x200B;**[!UICONTROL デザイン]** キャンバスを拡大し、**[!UICONTROL コンポーネント]** パネルを開いている間に、（![&#x200B; コンポーネントを表示アイコン &#x200B;](/help/main/assets/icons/Add.svg)）アイコンをクリックします。
 
-**変更] パネル**&#x200B;を折りたたむ[!UICONTROL 
+**変更 パネル**&#x200B;を折りたたむ
 
 **[!UICONTROL 変更]** レールを折りたたんで&#x200B;**[!UICONTROL デザイン]** キャンバスを拡大し、**[!UICONTROL 変更]** レールを開いている間に、**[!UICONTROL 変更]**&#x200B;を表示アイコン （![変更を表示](/help/main/assets/icons/History.svg)）をクリックします。
 
-**[!UICONTROL  プロパティ ] レール**&#x200B;を折りたたむ
+**[!UICONTROL &#x200B; プロパティ &#x200B;] レール**&#x200B;を折りたたむ
 
-**[!UICONTROL プロパティ]** レールを折りたたんで&#x200B;**[!UICONTROL デザイン]** キャンバスを拡大するには、レールの右側にある&#x200B;**[!UICONTROL プロパティの表示/非表示]** アイコン （![ プロパティ アイコン ](/help/main/assets/icons/Propertie.svg)）をクリックして、**[!UICONTROL プロパティ]** レールを折りたたむか表示します。
+**[!UICONTROL プロパティ]** レールを折りたたんで&#x200B;**[!UICONTROL デザイン]** キャンバスを拡大するには、レールの右側にある&#x200B;**[!UICONTROL プロパティの表示/非表示]** アイコン （![&#x200B; プロパティ アイコン &#x200B;](/help/main/assets/icons/Propertie.svg)）をクリックして、**[!UICONTROL プロパティ]** レールを折りたたむか表示します。
 
 +++
 
-## [!UICONTROL  ドラフトとして保存]および[!UICONTROL 同期]の状態は引き続き利用できますか？
+## [!UICONTROL &#x200B; ドラフトとして保存]および[!UICONTROL 同期]の状態は引き続き利用できますか？
 
 +++詳細
-ユーザーインターフェイスの最新の更新により、**[!UICONTROL ドラフトとして保存]**&#x200B;および&#x200B;**[!UICONTROL 同期]**&#x200B;状態は使用できなくなります。 詳しくは、「[ フィルターをアクティビティリストに適用する](/help/main/c-activities/activities.md#filters)」のステータスを参照してください。
+ユーザーインターフェイスの最新の更新により、**[!UICONTROL ドラフトとして保存]**&#x200B;および&#x200B;**[!UICONTROL 同期]**&#x200B;状態は使用できなくなります。 詳しくは、「[&#x200B; フィルターをアクティビティリストに適用する](/help/main/c-activities/activities.md#filters)」のステータスを参照してください。
 
 +++
 
@@ -228,7 +228,7 @@ UI バージョン トグルの使用には、新しいアクティビティの�
 ## 更新されたUIのオファープレビューリンクはどうなりましたか？
 
 +++詳細
-**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;のプレビューリンクは、選択したフラグメントに対応する情報アイコン（![情報アイコン ](/help/main/assets/icons/InfoOutline.svg)）をクリックすると表示される&#x200B;**[!UICONTROL クイック情報]** ポップオーバーで利用できます。
+**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;のプレビューリンクは、選択したフラグメントに対応する情報アイコン（![情報アイコン &#x200B;](/help/main/assets/icons/InfoOutline.svg)）をクリックすると表示される&#x200B;**[!UICONTROL クイック情報]** ポップオーバーで利用できます。
 
 +++
 
@@ -247,7 +247,7 @@ UI バージョン トグルの使用には、新しいアクティビティの�
 許可リストに加えるできるIP アドレスについて詳しくは、次の記事を参照してください。
 
 * **Enhanced Experience Composer （EEC）**: [EECは、パブリック IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)でアクセスできない内部QA URLを読み込みません
-* **[!UICONTROL Recommendations]**: Recommendations フィード処理サーバーで使用される[IP アドレス ](/help/main/c-recommendations/c-recommendations-faq/ip-addresses-marketing-cloud.md)を参照してください。
+* **[!UICONTROL Recommendations]**: Recommendations フィード処理サーバーで使用される[IP アドレス &#x200B;](/help/main/c-recommendations/c-recommendations-faq/ip-addresses-marketing-cloud.md)を参照してください。
 
 +++
 
@@ -256,7 +256,7 @@ UI バージョン トグルの使用には、新しいアクティビティの�
 +++詳細
 環境は、お客様が最後に使用した環境にデフォルトで設定されます。 環境を切り替えるには、**[!UICONTROL カタログ検索]** UIの右上隅にある&#x200B;**[!UICONTROL 環境]** セレクターを使用します。
 
-![環境スイッチ ](/help/main/c-intro/assets/environmnent.png)
+![環境スイッチ &#x200B;](/help/main/c-intro/assets/environmnent.png)
 
 +++
 

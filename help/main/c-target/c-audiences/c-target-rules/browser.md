@@ -40,9 +40,9 @@ ht-degree: 35%
 >
 >[!DNL Target] Standard/Premium 24.3.1 （2024年3月4～6日）以降、`Browser:iPad`や`Browser:iPhone`など、Target UIを使用して作成された組み込みオーディエンスが更新され、`profile.mobile.deviceVendor`、`profile.mobile.isMobilePhone`、および`profile.mobile.isTablet`を使用して[!DNL iPad]および[!DNL iPhone]に対して適切なターゲティングが実行されるようになりました。
 >
->このアップデートでは、お客様側でのアクションは必要ありません。 [!DNL Target] UIのラベルは今後変更され、これらの変更が行われた際に[[!DNL Target]  リリースノート（最新） ](/help/main/r-release-notes/release-notes.md)に発表されます。
+>このアップデートでは、お客様側でのアクションは必要ありません。 [!DNL Target] UIのラベルは今後変更され、これらの変更が行われた際に[[!DNL Target]  リリースノート（最新） &#x200B;](/help/main/r-release-notes/release-notes.md)に発表されます。
 >
->回避策の設定については、以下の[!UICONTROL  ブラウザー]のオーディエンス属性の [!DNL iPad] および [!DNL iPhone] の[更新（2024年4月30日） ](#updates)を参照してください。
+>回避策の設定については、以下の[!UICONTROL &#x200B; ブラウザー]のオーディエンス属性の [!DNL iPad] および [!DNL iPhone] の[更新（2024年4月30日） &#x200B;](#updates)を参照してください。
 
 ブラウザーをターゲットにするには、2 つの方法があります。
 
@@ -52,7 +52,7 @@ ht-degree: 35%
 
      このオプションは、特定のブラウザーを使用する訪問者のみをアクティビティのターゲットにします。
 
-     ![Chrome ユーザーのターゲティング ](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![Chrome ユーザーのターゲティング &#x200B;](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **カスタマイズされたブラウザーのオーディエンス ルール：** カスタマイズされたオーディエンスを使用すると、複数のブラウザーをターゲットにしたり、特定のブラウザー、ブラウザーのバージョン、ブラウザーの言語に対するルールや除外を設定したりできます。 この機能は、ブラウザーの属性に基づいてアクティビティをターゲティングする際に大きな柔軟性を提供します。
 
@@ -60,7 +60,7 @@ ht-degree: 35%
   1. オーディエンスに名前を付け、オプションの説明を追加します。
   1. **[!UICONTROL ブラウザー]**&#x200B;をオーディエンスビルダーにドラッグ&amp;ドロップします。
 
-     ![ ルール > ブラウザー](assets/target_browser.png)
+     ![&#x200B; ルール > ブラウザー](assets/target_browser.png)
 
   1. 「**[!UICONTROL 選択]**」をクリックして、次のいずれかのオプションを選択します。
 
@@ -136,7 +136,7 @@ ht-degree: 35%
 
 複数のオプションは、OR を使用して接続できます。
 
-## トレーニングビデオ：オーディエンスの作成![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
+## トレーニングビデオ：オーディエンスの作成![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 
@@ -145,9 +145,9 @@ ht-degree: 35%
 
 >[!VIDEO](https://video.tv.adobe.com/v/17392)
 
-## [!UICONTROL  ブラウザー]のオーディエンス属性の[!DNL iPad]と[!DNL iPhone]の更新（2024年4月30日） {#updates}
+## [!UICONTROL &#x200B; ブラウザー]のオーディエンス属性の[!DNL iPad]と[!DNL iPhone]の更新（2024年4月30日） {#updates}
 
-[!DNL Adobe Target]を使用すると、特定のブラウザーまたはブラウザーのオプションを使用してページにアクセスしたユーザーを含む、複数のカテゴリ属性](/help/main/c-target/c-audiences/c-target-rules/target-rules.md)のいずれかを[ ターゲットにできます。
+[!DNL Adobe Target]を使用すると、特定のブラウザーまたはブラウザーのオプションを使用してページにアクセスしたユーザーを含む、複数のカテゴリ属性[&#128279;](/help/main/c-target/c-audiences/c-target-rules/target-rules.md)のいずれかを ターゲットにできます。
 
 [!DNL Target] Standard/Premium 24.3.1 （2024年3月4～6日）以降、`Browser:iPad`や`Browser:iPhone`など、Target UIを使用して作成された組み込みオーディエンスが更新され、`profile.mobile.deviceVendor`、`profile.mobile.isMobilePhone`および`profile.mobile.isTablet`を使用して[!DNL iPad]および[!DNL iPhone]に適切なターゲティングが実行されるようになりました。
 
@@ -185,7 +185,7 @@ JavaScript オーディエンスは、[!DNL Target Classic] UIで非推奨とな
 
 * **For browser does not match iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL が]** **[!UICONTROL Apple]**&#x200B;と&#x200B;**[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]**&#x200B;のOr コンテナが&#x200B;**[!UICONTROL false]**&#x200B;に一致しません。
 
-  ![ タブレットではありません](/help/main/r-release-notes/assets/tablet-false.png)
+  ![&#x200B; タブレットではありません](/help/main/r-release-notes/assets/tablet-false.png)
 
 ### プロファイルスクリプトを使用して作成されたオーディエンス {#profile-scripts}
 

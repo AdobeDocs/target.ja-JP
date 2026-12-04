@@ -42,15 +42,15 @@ ht-degree: 6%
 
 {{permissions-update}}
 
-**[!UICONTROL レポート]**&#x200B;設定ページにアクセスするには、**[!UICONTROL 管理]** > **[!UICONTROL レポート ].**&#x200B;をクリックします
+**[!UICONTROL レポート]**&#x200B;設定ページにアクセスするには、**[!UICONTROL 管理]** > **[!UICONTROL レポート &#x200B;].**&#x200B;をクリックします
 
 >[!NOTE]
 >
->設定を除外するタイムゾーン、通貨、およびIP アドレスは、[!DNL Target] レポートを使用するアクティビティに適用されます。 これらの設定は、[Analytics for Target （A4T） ](/help/main/c-integrating-target-with-mac/a4t/a4t.md)または[!DNL Customer Journey Analytics]をレポートソースとして使用するアクティビティには適用されません。
+>設定を除外するタイムゾーン、通貨、およびIP アドレスは、[!DNL Target] レポートを使用するアクティビティに適用されます。 これらの設定は、[Analytics for Target （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md)または[!DNL Customer Journey Analytics]をレポートソースとして使用するアクティビティには適用されません。
 
-![ レポートページ ](/help/main/administrating-target/assets/reporting.png)
+![&#x200B; レポートページ &#x200B;](/help/main/administrating-target/assets/reporting.png)
 
-このページでは、[ レポートソリューション ](#solution)に加えて、次の設定を使用できます。
+このページでは、[&#x200B; レポートソリューション &#x200B;](#solution)に加えて、次の設定を使用できます。
 
 * **レポートのタイムゾーン：** レポートに使用するタイムゾーンを指定します。
 * **レポート用の通貨：** レポートに使用する通貨を指定します。
@@ -82,10 +82,10 @@ ht-degree: 6%
 
 一部のアクティビティタイプには例外があります。
 
-* **[!UICONTROL Automated Personalization]** （AP）：選択したレポートソースに関係なく、作成とアクティブ化が許可されます。 [!DNL Analytics] （[Adobe Analytics as the reporting source for Adobe Target （A4T） ](/help/main/c-integrating-target-with-mac/a4t/a4t.md)）または[!DNL Customer Journey Analytics] （[Adobe Customer Journey Analytics as the reporting source](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)）がアクティビティに選択されている場合、AP アクティビティはサポートされません。 どちらか一方がレポートソースとして指定されている場合でも、[!DNL Target]はAP アクティビティのレポートソースとして使用されます。
+* **[!UICONTROL Automated Personalization]** （AP）：選択したレポートソースに関係なく、作成とアクティブ化が許可されます。 [!DNL Analytics] （[Adobe Analytics as the reporting source for Adobe Target （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md)）または[!DNL Customer Journey Analytics] （[Adobe Customer Journey Analytics as the reporting source](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)）がアクティビティに選択されている場合、AP アクティビティはサポートされません。 どちらか一方がレポートソースとして指定されている場合でも、[!DNL Target]はAP アクティビティのレポートソースとして使用されます。
 * **[!UICONTROL 自動ターゲット]**：作成とアクティブ化は、アカウントレベルで選択されたレポートソースに関係なく許可されます。 アクティビティのレポートソースとして[!DNL Customer Journey Analytics]が選択されている場合、自動ターゲットアクティビティはサポートされません。 自動ターゲットアクティビティのレポートソースとして[!DNL Customer Journey Analytics]を指定すると、[!DNL Target]または[!DNL Analytics]をレポートソースとして使用できます。
-* **[!UICONTROL 自動割り当て]**：これらのアクティビティは、レポートソースとして[!DNL Customer Journey Analytics]を使用できます。 [ レポートソースとして [!DNL Customer Journey Analytics] を使用するアクティビティを作成する](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source)を参照してください。
+* **[!UICONTROL 自動割り当て]**：これらのアクティビティは、レポートソースとして[!DNL Customer Journey Analytics]を使用できます。 [&#x200B; レポートソースとして [!DNL Customer Journey Analytics] を使用するアクティビティを作成する](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source)を参照してください。
 
-サポートされているアクティビティのマトリックスについては、[!DNL Analytics] （A4T）の[ サポートされているアクティビティタイプ ](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA)および[!DNL Customer Journey Analytics]の[ サポートされているアクティビティタイプ ](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities)を参照してください。
+サポートされているアクティビティのマトリックスについては、[!DNL Analytics] （A4T）の[&#x200B; サポートされているアクティビティタイプ &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA)および[!DNL Customer Journey Analytics]の[&#x200B; サポートされているアクティビティタイプ &#x200B;](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities)を参照してください。
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

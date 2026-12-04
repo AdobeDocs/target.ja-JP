@@ -84,7 +84,7 @@ at.js 1.8.0+ および at.js 2.x+ は、Adobe Audience Manager（AAM）パラメ
 
 >[!IMPORTANT]
 >
->A4Tを使用する前に、統合のアカウントをプロビジョニングする必要があります。 プロビジョニングをリクエストするには、[Marketing Cloud統合プロビジョニングフォーム ](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}を使用します。 プロビジョニングのプロセスには、最大で 5 営業日かかる場合があります。
+>A4Tを使用する前に、統合のアカウントをプロビジョニングする必要があります。 プロビジョニングをリクエストするには、[Marketing Cloud統合プロビジョニングフォーム &#x200B;](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}を使用します。 プロビジョニングのプロセスには、最大で 5 営業日かかる場合があります。
 
 ### 共有オーディエンス {#shared-audiences}
 
@@ -127,7 +127,7 @@ A4Tが正しく機能するためには、A4T アクティビティがコンテ�
 
 * 訪問者ID サービスが実装されます。
 
-[ トラブルシューティング ](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)の場合、[!DNL Analytics]回のヒット時に補足IDが存在することを確認します。
+[&#x200B; トラブルシューティング &#x200B;](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)の場合、[!DNL Analytics]回のヒット時に補足IDが存在することを確認します。
 
 ## クライアントサイド分析ログ {#client-side}
 

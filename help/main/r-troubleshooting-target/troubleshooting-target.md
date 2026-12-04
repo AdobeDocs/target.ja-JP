@@ -59,7 +59,7 @@ ht-degree: 37%
 
 [[!DNL Target] 最適化とパーソナライゼーションに関するFAQ](/help/main/c-intro/cmp-target-standard-cheatsheet.md)では、アクティビティ、オーディエンス、コンテンツ、エクスペリエンス、レポート、および[!DNL Visual Experience Composer] （VEC）に関する一般的な質問に回答します。
 
-Adobe カスタマーケア チームが主導するイニシアチブである「Office Hours」ビデオは、[Adobe AnalyticsのReporting Source for Adobe Target （A4T） ](/help/main/c-integrating-target-with-mac/a4t/a4t.md)および[Visual Experience Composer （VEC） ](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)で利用できます。
+Adobe カスタマーケア チームが主導するイニシアチブである「Office Hours」ビデオは、[Adobe AnalyticsのReporting Source for Adobe Target （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md)および[Visual Experience Composer （VEC） &#x200B;](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)で利用できます。
 
 ## アクティビティ
 
@@ -67,14 +67,14 @@ Adobe カスタマーケア チームが主導するイニシアチブである�
 
 | アクティビティタイプ | リソース |
 |---|---|
-| 一般 | [ アクティビティのトラブルシューティング ](/help/main/c-activities/c-troubleshooting-activities/troubleshooting-activities.md) |
+| 一般 | [&#x200B; アクティビティのトラブルシューティング &#x200B;](/help/main/c-activities/c-troubleshooting-activities/troubleshooting-activities.md) |
 | A/B テスト | [9つの一般的なA/B テストの落とし穴とその回避方法](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md) |
 | 自動配分 | [自動割り当てFAQ](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#faq) |
-| 自動ターゲット | [ パーソナライズされたエクスペリエンスの自動ターゲット ](/help/main/c-activities/auto-target/auto-target-to-optimize.md)<br>[自動ターゲットのトラブルシューティングとFAQ](/help/main/c-activities/auto-target/auto-target-troubleshooting-faqs.md) |
-| Automated Personalization（AP） | [Automated Personalization FAQ](/help/main/c-activities/t-automated-personalization/automated-personalization-faq.md)<br>[Automated Personalizationのトラブルシューティング ](/help/main/c-activities/t-automated-personalization/ap-trouble.md)<br>[Automated Personalizationの概要レポート ](/help/main/c-reports/personalization-reports/reports-ap.md) |
-| 自動ターゲットとAP | [Personalization インサイトレポート ](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) |
-| 多変量分析テスト（MVT） | [多変量テストのベストプラクティス ](/help/main/c-activities/c-multivariate-testing/best-practices.md)<br>[多変量テストのトラブルシューティング ](/help/main/c-activities/c-multivariate-testing/best-practices.md#follow-up)<br>[ テストを成功させるために必要なトラフィックの見積もり](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/traffic-estimator.md) |
-| レコメンデーション | [おすすめのFAQ](/help/main/c-recommendations/c-recommendations-faq/recommendations-faq.md)<br>[ デザイン FAQ](/help/main/c-recommendations/c-design-overview/template-faq.md) |
+| 自動ターゲット | [&#x200B; パーソナライズされたエクスペリエンスの自動ターゲット &#x200B;](/help/main/c-activities/auto-target/auto-target-to-optimize.md)<br>[自動ターゲットのトラブルシューティングとFAQ](/help/main/c-activities/auto-target/auto-target-troubleshooting-faqs.md) |
+| Automated Personalization（AP） | [Automated Personalization FAQ](/help/main/c-activities/t-automated-personalization/automated-personalization-faq.md)<br>[Automated Personalizationのトラブルシューティング &#x200B;](/help/main/c-activities/t-automated-personalization/ap-trouble.md)<br>[Automated Personalizationの概要レポート &#x200B;](/help/main/c-reports/personalization-reports/reports-ap.md) |
+| 自動ターゲットとAP | [Personalization インサイトレポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) |
+| 多変量分析テスト（MVT） | [多変量テストのベストプラクティス &#x200B;](/help/main/c-activities/c-multivariate-testing/best-practices.md)<br>[多変量テストのトラブルシューティング &#x200B;](/help/main/c-activities/c-multivariate-testing/best-practices.md#follow-up)<br>[&#x200B; テストを成功させるために必要なトラフィックの見積もり](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/traffic-estimator.md) |
+| レコメンデーション | [おすすめのFAQ](/help/main/c-recommendations/c-recommendations-faq/recommendations-faq.md)<br>[&#x200B; デザイン FAQ](/help/main/c-recommendations/c-design-overview/template-faq.md) |
 
 ## エクスペリエンス、コンテンツ、オーディエンス
 

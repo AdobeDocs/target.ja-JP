@@ -34,7 +34,7 @@ ht-degree: 22%
 オーディエンスは、ターゲット設定を利用できるあらゆる場所で使用されます。 アクティビティをターゲティングする場合は、次のオプションがあります。
 
 * **[!UICONTROL オーディエンス]** リストから再利用可能なオーディエンスを選択します
-* [ アクティビティ固有のオーディエンス ](/help/main/c-target/creating-activity-only-audience.md)を作成してターゲティングします
+* [&#x200B; アクティビティ固有のオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md)を作成してターゲティングします
 * [複数のオーディエンスを組み合わせて](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5)し、高度なオーディエンスを作成します
 
 [!DNL Adobe Analytics]が収集したオーディエンスデータを、[!DNL Target]およびその他[!DNL Adobe Experience Cloud] アプリケーションでのリアルタイムのターゲティングとパーソナライゼーションに使用することもできます。 [Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ja)を参照してください。
@@ -44,13 +44,13 @@ ht-degree: 22%
 * **ターゲティングオーディエンス：**&#x200B;異なるタイプの訪問者に異なるコンテンツを配信するために使用されます。
 * **レポートオーディエンス：**&#x200B;異なるタイプの訪問者が同じコンテンツにどのように反応するかを決定して、テスト結果を分析するために使用します。
 
-  [!DNL Target] では、レポートソースとして [!DNL Target] を使用する場合にのみ、レポート用オーディエンスを設定できます。 [Adobe Analyticsをレポートソース ](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）として使用する場合は、[!DNL Analytics]内でレポートオーディエンスを設定する必要があります。
+  [!DNL Target] では、レポートソースとして [!DNL Target] を使用する場合にのみ、レポート用オーディエンスを設定できます。 [Adobe Analyticsをレポートソース &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）として使用する場合は、[!DNL Analytics]内でレポートオーディエンスを設定する必要があります。
 
-## [!UICONTROL  オーディエンス ] リストの使用 {#use-list}
+## [!UICONTROL &#x200B; オーディエンス &#x200B;] リストの使用 {#use-list}
 
 **[!UICONTROL オーディエンス]**&#x200B;リストにアクセスするには、上部のメニューバーで「**[!UICONTROL オーディエンス]**」をクリックします。
 
-![[!UICONTROL  オーディエンス ] リスト ](assets/audiences_list.png)
+![[!UICONTROL &#x200B; オーディエンス &#x200B;] リスト &#x200B;](assets/audiences_list.png)
 
 **[!UICONTROL オーディエンス]**&#x200B;のリストには、アクティビティで使用できるオーディエンスが含まれています。 **[!UICONTROL オーディエンス]** リストを使用して、オーディエンスを作成、編集、複製、コピー、または結合します。 [!DNL Adobe Target] APIまたは[[!DNL Adobe Target] MCP サーバー](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md)経由で作成されたオーディエンスを含め、あらゆるオーディエンスを編集できます。 このリストには、オーディエンスが作成されたソースも表示されます。
 
@@ -80,7 +80,7 @@ ht-degree: 22%
 
 「**[!UICONTROL フィルター]**」ボタンを使用して、**[!UICONTROL オーディエンス]** リストをソース別にフィルタリングします：[!DNL Adobe Target]、[!DNL Adobe Target Classic]、[!DNL Experience Cloud]、および[!DNL Adobe Experience Platform]。
 
-[!UICONTROL  オーディエンス ] リスト ](assets/filters.png)の![ フィルターオプション
+[!UICONTROL &#x200B; オーディエンス &#x200B;] リスト ![&#128279;](assets/filters.png)の フィルターオプション
 
 「**[!UICONTROL オーディエンスを検索]**」ボックスを使用して、**[!UICONTROL オーディエンス]** リストを検索します。 オーディエンス名の一部で検索したり、特定の文字列を引用符で囲んだりすることも可能です。
 
@@ -88,7 +88,7 @@ ht-degree: 22%
 
 ## オーディエンスリストからの同僚の使用 {#coworker}
 
-組織で[!DNL Coworker]にアクセスできる場合、[!UICONTROL  オーディエンス ]のリストには、[!DNL Target]で作成された各オーディエンスの横に&#x200B;**[!UICONTROL 同僚に質問]** メニューが表示されます。 このメニューは、読み込まれたオーディエンス、アクティビティのみのオーディエンス、またはアクティビティのオーディエンスピッカーには使用できません。
+組織で[!DNL Coworker]にアクセスできる場合、[!UICONTROL &#x200B; オーディエンス &#x200B;]のリストには、[!DNL Target]で作成された各オーディエンスの横に&#x200B;**[!UICONTROL 同僚に質問]** メニューが表示されます。 このメニューは、読み込まれたオーディエンス、アクティビティのみのオーディエンス、またはアクティビティのオーディエンスピッカーには使用できません。
 
 オーディエンスリストの![同僚メニュー](assets/audience_coworker.png){zoomable="yes"}
 
@@ -101,7 +101,7 @@ ht-degree: 22%
 * **[!UICONTROL このオーディエンスについて同僚に質問]**：オーディエンスをコンテキストとして[!DNL Coworker]を開き、独自の質問を行います。
 
 
-利用可能なスキルについて詳しくは、「[Adobe Targetの共同作業スキル ](/help/main/c-intro/coworker-skills.md)」を参照してください。
+利用可能なスキルについて詳しくは、「[Adobe Targetの共同作業スキル &#x200B;](/help/main/c-intro/coworker-skills.md)」を参照してください。
 
 ## オーディエンス定義の表示 {#section_11B9C4A777E14D36BA1E925021945780}
 
@@ -117,9 +117,9 @@ ht-degree: 22%
 
 オーディエンス定義カードには、オーディエンスのタイプ、ソース、属性が表示されます。 「**[!UICONTROL 詳細を表示]**」をクリックして、そのオーディエンスを参照する他のアクティビティ（該当する場合）を表示します。 アクティビティの&#x200B;**[!UICONTROL 概要]** ページからオーディエンス定義カードを表示している場合は、**[!UICONTROL オーディエンス使用状況]**&#x200B;をクリックします。
 
-オーディエンスの使用状況に関する情報は、オーディエンスの編集中に他のアクティビティに誤って影響を与えないようにするのに役立ちます。 情報には、**[!UICONTROL ライブアクティビティ]**、**[!UICONTROL 非アクティブアクティビティ]**、**[!UICONTROL アーカイブ済みアクティビティ]**&#x200B;および&#x200B;**[!UICONTROL アクティビティの同期]**&#x200B;が含まれます。 この機能は、すべてのオーディエンス（ライブラリオーディエンスおよび[ アクティビティ専用オーディエンス ](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)）で使用できます。
+オーディエンスの使用状況に関する情報は、オーディエンスの編集中に他のアクティビティに誤って影響を与えないようにするのに役立ちます。 情報には、**[!UICONTROL ライブアクティビティ]**、**[!UICONTROL 非アクティブアクティビティ]**、**[!UICONTROL アーカイブ済みアクティビティ]**&#x200B;および&#x200B;**[!UICONTROL アクティビティの同期]**&#x200B;が含まれます。 この機能は、すべてのオーディエンス（ライブラリオーディエンスおよび[&#x200B; アクティビティ専用オーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)）で使用できます。
 
-オーディエンスが[別のオーディエンス ](/help/main/c-target/combining-multiple-audiences.md)と結合され、結合されたオーディエンスを使用してアクティビティを作成する場合、両方のオーディエンスの使用情報には、新しく作成されたアクティビティが一覧表示されます。
+オーディエンスが[別のオーディエンス &#x200B;](/help/main/c-target/combining-multiple-audiences.md)と結合され、結合されたオーディエンスを使用してアクティビティを作成する場合、両方のオーディエンスの使用情報には、新しく作成されたアクティビティが一覧表示されます。
 
 ![audience_definition_list_usage image](assets/audience_definition_list_usage.png)
 
@@ -148,7 +148,7 @@ Keep the following points in mind as you work with imported audiences:
 
 詳しくは、[からオーディエンスを使用 [!DNL Adobe Experience Platform]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#aep)を参照してください。
 
-## トレーニングビデオ：オーディエンスの使用![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
+## トレーニングビデオ：オーディエンスの使用![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
 
 このビデオでは、オーディエンスの使用に関する情報が説明されています。
 

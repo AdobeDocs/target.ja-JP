@@ -75,7 +75,7 @@ ht-degree: 20%
 
 ### アクティビティのタイプ {#activity-types}
 
-[!DNL Target]には、複数のアクティビティ タイプが含まれています。 次の表に、各タイプの概要と、詳細を示すリンクを示します。 最適なアクティビティの種類を選ぶために、[!DNL Target]部門は[Adobe Target アクティビティガイド ](/help/main/c-activities/target-activities-guide.md)も作成しました。
+[!DNL Target]には、複数のアクティビティ タイプが含まれています。 次の表に、各タイプの概要と、詳細を示すリンクを示します。 最適なアクティビティの種類を選ぶために、[!DNL Target]部門は[Adobe Target アクティビティガイド &#x200B;](/help/main/c-activities/target-activities-guide.md)も作成しました。
 
 | アクティビティタイプ | 説明 |
 |---|---|
@@ -90,7 +90,7 @@ ht-degree: 20%
 
 >[!NOTE]
 >
->レコメンデーションは、A/B テスト（自動配分と自動ターゲットを含む）およびエクスペリエンスのターゲティングアクティビティに含めることができるようになりました。 [オファーとしてのレコメンデーション](/help/main/c-recommendations/recommendations-as-an-offer.md)を参照してください。 この機能を使用するには、[Target Premium ライセンス ](/help/main/c-intro/intro.md#premium)が必要です。
+>レコメンデーションは、A/B テスト（自動配分と自動ターゲットを含む）およびエクスペリエンスのターゲティングアクティビティに含めることができるようになりました。 [オファーとしてのレコメンデーション](/help/main/c-recommendations/recommendations-as-an-offer.md)を参照してください。 この機能を使用するには、[Target Premium ライセンス &#x200B;](/help/main/c-intro/intro.md#premium)が必要です。
 
 ## 場所 {#locations}
 
@@ -147,7 +147,7 @@ ht-degree: 20%
 | カスタムセグメント | キャンペーン固有セグメントとも呼ばれます。 Target Classicのキャンペーンに固有。 キャンペーンの一部として作成され、他のキャンペーンで再利用することはできません。 |
 | 共有オーディエンス | [!DNL Adobe Experience Cloud]個のソリューション間で共有できます。 例については、[オーディエンス](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ja) を参照してください。 |
 
-訪問者プロファイルがサイトへの訪問者に関する情報を追跡する方法について詳しくは、[訪問者プロファイル ](/help/main/c-target/c-visitor-profile/visitor-profile.md)を参照してください。
+訪問者プロファイルがサイトへの訪問者に関する情報を追跡する方法について詳しくは、[訪問者プロファイル &#x200B;](/help/main/c-target/c-visitor-profile/visitor-profile.md)を参照してください。
 
 ## トレーニングビデオ {#training-videos}
 

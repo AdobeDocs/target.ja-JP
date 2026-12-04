@@ -60,7 +60,7 @@ ht-degree: 12%
 
 >[!IMPORTANT]
 >
->この統合は、Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）の[[!UICONTROL Adobe Analyticsと同じではありません。 実装とサポートされるアクティビティタイプは異なり、統合にはA4Tのような事前定義済みのレポートは含まれません。 アクティビティレポートは[!DNL Customer Journey Analytics]に組み込む必要があります。 この統合を[!DNL Target] アクティビティに使用する前に、このページをよく読んでください。
+>この統合は、Target[&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）のAdobe Analyticsと同じではありません。 実装とサポートされるアクティビティタイプは異なり、統合にはA4Tのような事前定義済みのレポートは含まれません。 アクティビティレポートは[!DNL Customer Journey Analytics]に組み込む必要があります。 この統合を[!DNL Target] アクティビティに使用する前に、このページをよく読んでください。
 
 ## 始める前に {#before-you-begin}
 
@@ -75,7 +75,7 @@ ht-degree: 12%
 
 [!DNL Adobe Experience Platform Web SDK]が現在実装されていない場合は、[[!DNL Adobe Analytics]  ソース接続](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics)を作成して、データを[!DNL Adobe Experience Platform]に取り込むことができます。 この方法では、[!DNL Customer Journey Analytics]で使用される[!DNL Adobe Experience Platform] サンドボックスと一緒に[!DNL Analytics] レポートスイートを選択する必要があります。
 
-レポート設定ダイアログボックスの![ サンドボックスオプション ](/help/main/c-integrating-target-with-mac/cja/assets/aep-sandbox.png)
+レポート設定ダイアログボックスの![&#x200B; サンドボックスオプション &#x200B;](/help/main/c-integrating-target-with-mac/cja/assets/aep-sandbox.png)
 
 >[!NOTE]
 >
@@ -111,9 +111,9 @@ ht-degree: 12%
 
 [!DNL Customer Journey Analytics] をレポートソースとして使用する [!DNL Target] アクティビティの作成は、通常の [!DNL Target] アクティビティの設定と似ています。 このワークフローは、**[!UICONTROL 自動割り当て]** A/B テストを含め、前の表でサポートされているすべてのアクティビティタイプに適用されます。
 
-[!DNL Target]は、アカウントで作成されたすべてのアクティビティ（**[!UICONTROL 管理]** > **[!UICONTROL レポート]** > **[!UICONTROL レポート Experience Cloud ソリューション]**）に[!DNL Customer Journey Analytics]でレポートを使用するように設定することもできます。 詳しくは、[ レポートの設定 [!DNL Target]](/help/main/administrating-target/reporting.md#solution)を参照してください。
+[!DNL Target]は、アカウントで作成されたすべてのアクティビティ（**[!UICONTROL 管理]** > **[!UICONTROL レポート]** > **[!UICONTROL レポート Experience Cloud ソリューション]**）に[!DNL Customer Journey Analytics]でレポートを使用するように設定することもできます。 詳しくは、[&#x200B; レポートの設定 [!DNL Target]](/help/main/administrating-target/reporting.md#solution)を参照してください。
 
-1. **[!UICONTROL アクティビティ]** リストから、**[!UICONTROL アクティビティを作成]**&#x200B;をクリックし、アクティビティタイプ（[ サポートされているアクティビティタイプ ](#supported-activities)に従う）を選択して、アクティビティの設定を開始します。
+1. **[!UICONTROL アクティビティ]** リストから、**[!UICONTROL アクティビティを作成]**&#x200B;をクリックし、アクティビティタイプ（[&#x200B; サポートされているアクティビティタイプ &#x200B;](#supported-activities)に従う）を選択して、アクティビティの設定を開始します。
 
 1. 3部構成のアクティビティ作成ワークフローの&#x200B;**[!UICONTROL 目標と設定]** ページで、レポートソースとして&#x200B;**[!DNL Customer Journey Analytics]**&#x200B;を選択します。
 
@@ -123,7 +123,7 @@ ht-degree: 12%
    >
    >[!DNL Target] アクティビティがライブになった後は、レポートソースを変更できません。
 
-1. [!DNL Customer Journey Analytics] レポートに使用するデータに一致する[!DNL Adobe Experience Platform] サンドボックスを選択します。 ドロップダウンリストには、ユーザーがアクセスできるサンドボックスのみが表示されます。 アクセス可能なサンドボックスが1つ以上リストにない場合は、サンドボックスへのアクセスを確認します。 問題が解決しない場合は、[ カスタマーケア ](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)にお問い合わせください。
+1. [!DNL Customer Journey Analytics] レポートに使用するデータに一致する[!DNL Adobe Experience Platform] サンドボックスを選択します。 ドロップダウンリストには、ユーザーがアクセスできるサンドボックスのみが表示されます。 アクセス可能なサンドボックスが1つ以上リストにない場合は、サンドボックスへのアクセスを確認します。 問題が解決しない場合は、[&#x200B; カスタマーケア &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)にお問い合わせください。
 
    ![サンドボックスオプションを選択](/help/main/c-integrating-target-with-mac/cja/assets/sandbox.png)
 
@@ -131,7 +131,7 @@ ht-degree: 12%
 
    データ ビューは、**[!UICONTROL 自動配分]**&#x200B;活動に必要です。 手動でトラフィックを分割するA/B アクティビティの場合はオプションです。
 
-   詳しくは、[ データビュー](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-views)を参照してください。
+   詳しくは、[&#x200B; データビュー](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-views)を参照してください。
 
 1. 目標指標を指定します。 次のいずれかのオプションを選択します。
 
@@ -147,7 +147,7 @@ ht-degree: 12%
 
 ## [!DNL Customer Journey Analytics] 接続の設定 {#set-up-connection}
 
-[!DNL Target] アクティビティを作成したら、[!DNL Customer Journey Analytics]を設定して、レポート用のデータを取得する必要があります。 設定は、標準の[!DNL Customer Journey Analytics]接続ワークフローに従います。 既存の接続を使用できます。この場合、[ データビューの設定](#set-up-data-views)にスキップします。
+[!DNL Target] アクティビティを作成したら、[!DNL Customer Journey Analytics]を設定して、レポート用のデータを取得する必要があります。 設定は、標準の[!DNL Customer Journey Analytics]接続ワークフローに従います。 既存の接続を使用できます。この場合、[&#x200B; データビューの設定](#set-up-data-views)にスキップします。
 
 1. [!DNL Customer Journey Analytics]で、**[!UICONTROL データ管理]** > **[!UICONTROL 接続]**&#x200B;に移動し、**[!UICONTROL 新しい接続の作成]**&#x200B;をクリックします。
 
@@ -163,7 +163,7 @@ ht-degree: 12%
 
 1. イベントデータセットを設定します。
 
-   詳しくは、[ データセットの追加と設定](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/create-connection#add-dataset){target=_blank}を参照してください。
+   詳しくは、[&#x200B; データセットの追加と設定](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/create-connection#add-dataset){target=_blank}を参照してください。
 
 1. **[!UICONTROL Key]** フィールドを「key」とし、**[!UICONTROL Matching]** キーフィールドを次のパスに設定して、ルックアップデータセットを設定します。
 
@@ -181,7 +181,7 @@ ht-degree: 12%
 
 1. データビューを設定し、作成された接続を指していることを確認します。
 
-   詳しくは、[ データビューの作成または編集](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview){target=_blank}を参照してください。
+   詳しくは、[&#x200B; データビューの作成または編集](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview){target=_blank}を参照してください。
 
 1. [!DNL Customer Journey Analytics]の[!DNL Target] データを正しく表示するには、ルックアップデータセットから次のフィールドをディメンションとして追加します（**[!UICONTROL Experience ID]**&#x200B;と&#x200B;**[!UICONTROL Activity ID]**&#x200B;を含む）。
 
@@ -211,23 +211,23 @@ ht-degree: 12%
 
 アクティビティがライブになり、接続とデータビューの設定が完了すると、レポート用のデータが[!DNL Customer Journey Analytics]で利用できるようになります。 [!DNL Target]のアクティビティの「**[!UICONTROL レポート]**」タブから、**[!UICONTROL Customer Journey Analyticsで表示]**&#x200B;を使用して、分析用に[!DNL Customer Journey Analytics]を開きます。 現在、このリンクは[!DNL Customer Journey Analytics] ホームページにリダイレクトされています。
 
-![CJA レポート リンク ](/help/main/c-integrating-target-with-mac/cja/assets/report-link.png)
+![CJA レポート リンク &#x200B;](/help/main/c-integrating-target-with-mac/cja/assets/report-link.png)
 
 アクティビティの目標指標として&#x200B;**[!UICONTROL Customer Journey Analytics指標を使用]**&#x200B;を選択した場合、成功指標を事前に定義する必要はありません。 成功指標は、**[!UICONTROL 実験]** パネルが設定され、選択した[!DNL Customer Journey Analytics]指標から上昇率と信頼性が計算されたときに選択されます。
 
 1. [!DNL Customer Journey Analytics]で、実験パネルを作成し、**[!UICONTROL 実験]** ドロップダウンメニューからアクティビティを選択します。
 
-   詳しくは、[実験パネル ](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation?lang=en#use){target=_blank}を参照してください。
+   詳しくは、[実験パネル &#x200B;](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation?lang=en#use){target=_blank}を参照してください。
 
-   Customer Journey Analyticsの![実験パネル ](/help/main/c-integrating-target-with-mac/cja/assets/experimentation-panel.png)
+   Customer Journey Analyticsの![実験パネル &#x200B;](/help/main/c-integrating-target-with-mac/cja/assets/experimentation-panel.png)
 
    >[!IMPORTANT]
    >
-   >アクティビティが&#x200B;**[!UICONTROL 実験]** ドロップダウンリストに表示されない場合は、正しいデータビューが選択されており、[!DNL Target] ディメンションに必要なコンテキストラベルが含まれていることを確認します（[ データビューの設定](#set-up-data-views)の手順4を参照）。
+   >アクティビティが&#x200B;**[!UICONTROL 実験]** ドロップダウンリストに表示されない場合は、正しいデータビューが選択されており、[!DNL Target] ディメンションに必要なコンテキストラベルが含まれていることを確認します（[&#x200B; データビューの設定](#set-up-data-views)の手順4を参照）。
 
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-   **[!UICONTROL 実験]** パネルは、実験のパフォーマンスを理解するのに役立つ豊富なデータとビジュアライゼーションのセットを返します。 詳しくは、[[!UICONTROL  パネル出力]](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation#panel-output){target=_blank}を参照してください。
+   **[!UICONTROL 実験]** パネルは、実験のパフォーマンスを理解するのに役立つ豊富なデータとビジュアライゼーションのセットを返します。 詳しくは、[[!UICONTROL &#x200B; パネル出力]](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation#panel-output){target=_blank}を参照してください。
 
    ![実験](/help/main/c-integrating-target-with-mac/cja/assets/experimentation.png)
 

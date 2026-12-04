@@ -57,7 +57,7 @@ ht-degree: 8%
 
 * **[!UICONTROL アクティビティ]** リストです。[!DNL Target]が開いたときのデフォルトのビューです。 詳しくは、[アクティビティ](/help/main/c-activities/activities.md)を参照してください。
 
-* **[!UICONTROL オーディエンス]**: オーディエンスを作成し、**[!UICONTROL オーディエンス]** リストで既存のオーディエンスを管理します。 詳しくは、[ オーディエンスの作成](/help/main/c-target/c-audiences/create-audience.md)を参照してください。
+* **[!UICONTROL オーディエンス]**: オーディエンスを作成し、**[!UICONTROL オーディエンス]** リストで既存のオーディエンスを管理します。 詳しくは、[&#x200B; オーディエンスの作成](/help/main/c-target/c-audiences/create-audience.md)を参照してください。
 
   +++ アクティビティについて詳しく見る
 
@@ -85,7 +85,7 @@ ht-degree: 8%
 
   +++
 
-* **[!UICONTROL 管理]**: **[!UICONTROL 管理]** ページにアクセスして[!DNL Target]を管理します。 詳しくは、[ ターゲットの管理の概要](/help/main/administrating-target/administrating-target.md)を参照してください。
+* **[!UICONTROL 管理]**: **[!UICONTROL 管理]** ページにアクセスして[!DNL Target]を管理します。 詳しくは、[&#x200B; ターゲットの管理の概要](/help/main/administrating-target/administrating-target.md)を参照してください。
 
   +++ 管理設定について詳しく見る
 
@@ -106,9 +106,9 @@ ht-degree: 8%
 | **[!UICONTROL 組織]** | Select複数の組織がある場合は、別の組織を選択します。 |
 | **[!UICONTROL Beta フィードバック]** | （条件付き） **[!UICONTROL Beta フィードバック]** アイコンは、公式の[!DNL Target] Beta プログラムの参加者に表示できます。 フィードバックを提供するには、説明を入力し、該当するファイルまたはスクリーンショットと必要に応じて追加の詳細を含め、**[!UICONTROL 送信]**&#x200B;をクリックします。 |
 | **[!UICONTROL 組織]** | （条件付き） *組織*&#x200B;は、管理者がグループとユーザーを設定し、[!DNL Adobe Experience Cloud]でのシングルサインオンを制御できるようにするエンティティです。 [!DNL Experience Cloud]のすべての製品とソリューションにまたがり、最も多くの場合は企業ですが、企業には多くの組織があります。 会社に複数の組織がある場合は、**[!UICONTROL 組織]** ドロップダウンリストから目的の組織を選択します。 |
-| [!DNL Coworker] ![同僚アイコン ](/help/main/c-intro/assets/coworker-icon.png) | （条件付き）組織が権限を付与している場合は、[!DNL Coworker]を使用します。 Adobe Target](/help/main/c-intro/coworker-skills.md)の[同僚のスキルを参照してください。 |
-| **[!UICONTROL ヘルプ]** ![ ヘルプアイコン ](/help/main/assets/icons/HelpOutline.svg) | 情報、ビデオ、ブログなどにアクセスして、[!DNL Target]をより効果的に使用できるようにします。 そこから、サポートチケットの作成、サポート電話番号の検索、Twitterを通じた質問、フィードバックの提供を行って、[!DNL Target] チームに作業の状況を伝えることができます。<br>![ ヘルプ ](/help/main/c-intro/assets/help.png) |
-| **[!UICONTROL 通知]** ![通知アイコン ](/help/main/assets/icons/Bell.svg) | リクエスト、通知、通知を表示できます。 [ リクエスト、通知、通知](#notifications-announcements)を参照してください。 |
+| [!DNL Coworker] ![同僚アイコン &#x200B;](/help/main/c-intro/assets/coworker-icon.png) | （条件付き）組織が権限を付与している場合は、[!DNL Coworker]を使用します。 Adobe Target[&#128279;](/help/main/c-intro/coworker-skills.md)の同僚のスキルを参照してください。 |
+| **[!UICONTROL ヘルプ]** ![&#x200B; ヘルプアイコン &#x200B;](/help/main/assets/icons/HelpOutline.svg) | 情報、ビデオ、ブログなどにアクセスして、[!DNL Target]をより効果的に使用できるようにします。 そこから、サポートチケットの作成、サポート電話番号の検索、Twitterを通じた質問、フィードバックの提供を行って、[!DNL Target] チームに作業の状況を伝えることができます。<br>![&#x200B; ヘルプ &#x200B;](/help/main/c-intro/assets/help.png) |
+| **[!UICONTROL 通知]** ![通知アイコン &#x200B;](/help/main/assets/icons/Bell.svg) | リクエスト、通知、通知を表示できます。 [&#x200B; リクエスト、通知、通知](#notifications-announcements)を参照してください。 |
 | アプリスイッチャー | ユーザーが利用できる[!DNL Adobe Experience Cloud] ソリューションにアクセスします。<br>![アプリ切り替えツール](/help/main/c-intro/assets/apps.png) |
 | プロファイル | プロファイルアバターをクリックして[!DNL Adobe Experience Cloud]の環境設定を編集するか、[!DNL Target]からログアウトします。 [!DNL Adobe] プロファイルには、そこからアクセスまたは編集することもできます。<br>![プロファイルアバター](/help/main/c-intro/assets/change-language.png) |
 
@@ -116,11 +116,11 @@ ht-degree: 8%
 
 **[!UICONTROL リクエスト]**、**[!UICONTROL 通知]**、**[!UICONTROL お知らせ]**&#x200B;のパネルを使用すると、ユーザーはすべての[!DNL Adobe Target]に関する最新の情報を入手できます。 通知は、[!DNL Adobe Experience Cloud]個のソリューションと[!DNL Target]個のイベントのステータスを報告し、通知はユーザーに対して障害イベントとメンテナンスイベントを警告します。
 
-ヘッダーの&#x200B;**[!UICONTROL 通知]** アイコン （![通知アイコン ](/help/main/assets/icons/Bell.svg)）をクリックして、**[!UICONTROL リクエスト]**、**[!UICONTROL 通知]**、**[!UICONTROL 通知]**&#x200B;のタブを含むパネルを開きます。
+ヘッダーの&#x200B;**[!UICONTROL 通知]** アイコン （![通知アイコン &#x200B;](/help/main/assets/icons/Bell.svg)）をクリックして、**[!UICONTROL リクエスト]**、**[!UICONTROL 通知]**、**[!UICONTROL 通知]**&#x200B;のタブを含むパネルを開きます。
 
-![ 通知 ](assets/notifications.png)
+![&#x200B; 通知 &#x200B;](assets/notifications.png)
 
-### [!UICONTROL  リクエスト ]
+### [!UICONTROL &#x200B; リクエスト &#x200B;]
 
 **[!UICONTROL リクエスト]** パネルには、[!DNL Adobe]の製品とソリューション、他のユーザーとの共同作業、その他の関連する更新に関する重要な情報が表示されます。
 
@@ -138,9 +138,9 @@ ht-degree: 8%
 
 これらの通知はすべて設定可能です。 [!DNL Recommendations]は[!DNL Target Premium]機能であり、[!DNL Target Standard]では使用できません。
 
-個々の通知を読み取り済みとしてマークするには、通知にカーソルを合わせて、**[!UICONTROL 読み取り済みとしてマーク]** （![読み取り済みアイコン ](/help/main/assets/icons/CheckmarkCircle.svg)）アイコンをクリックします。 すべての通知を既読としてマークしたり、すべての通知を表示したりするには、パネルの下部にある「**[!UICONTROL 既読としてマーク]**」または「**[!UICONTROL すべて表示]**」をクリックします。
+個々の通知を読み取り済みとしてマークするには、通知にカーソルを合わせて、**[!UICONTROL 読み取り済みとしてマーク]** （![読み取り済みアイコン &#x200B;](/help/main/assets/icons/CheckmarkCircle.svg)）アイコンをクリックします。 すべての通知を既読としてマークしたり、すべての通知を表示したりするには、パネルの下部にある「**[!UICONTROL 既読としてマーク]**」または「**[!UICONTROL すべて表示]**」をクリックします。
 
-もう一度通知するようにリマインダーを設定するには、通知にカーソルを合わせて、**[!UICONTROL 一時停止]** （![一時停止アイコン ](/help/main/assets/icons/Clock.svg)）アイコンをクリックします。 次に、通知を受け取るタイミング（5分、15分、1時間、または明日）を選択します。
+もう一度通知するようにリマインダーを設定するには、通知にカーソルを合わせて、**[!UICONTROL 一時停止]** （![一時停止アイコン &#x200B;](/help/main/assets/icons/Clock.svg)）アイコンをクリックします。 次に、通知を受け取るタイミング（5分、15分、1時間、または明日）を選択します。
 
 ### 発表
 
@@ -150,9 +150,9 @@ ht-degree: 8%
 
 通知設定は、[!DNL Target]件の通知を配信する方法とタイミングを制御します。
 
-1. **[!UICONTROL 環境設定を編集]** （![環境設定を編集アイコン ](/help/main/assets/icons/Setting.svg)）アイコンをクリックし、左側のパネルの&#x200B;**[!UICONTROL 通知]**&#x200B;をクリックします。
+1. **[!UICONTROL 環境設定を編集]** （![環境設定を編集アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）アイコンをクリックし、左側のパネルの&#x200B;**[!UICONTROL 通知]**&#x200B;をクリックします。
 
-   ![環境設定の編集アイコン ](assets/edit_pref.png)
+   ![環境設定の編集アイコン &#x200B;](assets/edit_pref.png)
 
 1. **[!UICONTROL Target]**&#x200B;で、通知する方法を選択します。
 
@@ -170,7 +170,7 @@ ht-degree: 8%
 
    これらのアラートは、ブラウザーの右上隅に数秒間表示されます。 優先度の高いカテゴリ、すべてのカテゴリを表示するか、すべての通知ポップアップを非表示にするかを選択します。 通知が却下されるまで表示されたままにするか、通知期間を設定するかを設定することもできます。
 
-   ![環境設定の編集アイコン ](assets/edit_pref_2.png)
+   ![環境設定の編集アイコン &#x200B;](assets/edit_pref_2.png)
 
 1. Select通知メールを受信する頻度：
 

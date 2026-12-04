@@ -38,7 +38,7 @@ source-wordcount: '2045'
 ht-degree: 20%
 ---
 
-# [!UICONTROL Personalization インサイト ] レポートの基本を学ぶ {#get-started-personalization-insights}
+# [!UICONTROL Personalization インサイト &#x200B;] レポートの基本を学ぶ {#get-started-personalization-insights}
 
 >[!BEGINSHADEBOX]
 
@@ -46,7 +46,7 @@ ht-degree: 20%
 
 >[!ENDSHADEBOX]
 
-**[!UICONTROL Automated Personalization]** （AP）および&#x200B;**[!UICONTROL 自動ターゲット]** （AT）アクティビティのユーザーは、次の2つの特殊なレポートを利用できます。[**[!UICONTROL 自動セグメント ]**レポート ](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)および[**[!UICONTROL 重要属性]** レポート ](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 APおよびAT アクティビティの背後にある[!DNL Target]個のパーソナライゼーションモデルが、訪問者のトラフィックをどのようにパーソナライズするかについての詳細な情報を提供します。 これらのモデルのベースとなるのは、[ ランダムフォレスト アルゴリズム ](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)です。
+**[!UICONTROL Automated Personalization]** （AP）および&#x200B;**[!UICONTROL 自動ターゲット]** （AT）アクティビティのユーザーは、次の2つの特殊なレポートを利用できます。[**[!UICONTROL 自動セグメント &#x200B;]**&#x200B;レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)および[**[!UICONTROL 重要属性]** レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 APおよびAT アクティビティの背後にある[!DNL Target]個のパーソナライゼーションモデルが、訪問者のトラフィックをどのようにパーソナライズするかについての詳細な情報を提供します。 これらのモデルのベースとなるのは、[&#x200B; ランダムフォレスト アルゴリズム &#x200B;](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)です。
 
 2つの&#x200B;**[!UICONTROL Personalization インサイト]** レポートを利用できます。
 
@@ -69,13 +69,13 @@ ht-degree: 20%
 
     次に例を示します。
 
-    ![ ターゲットレポート > コンバージョン ](/help/main/c-reports/assets/conversion.png)
+    ![&#x200B; ターゲットレポート > コンバージョン &#x200B;](/help/main/c-reports/assets/conversion.png)
 
   * [!DNL Analytics] レポート > [!DNL Conversion]
 
     次に例を示します。
 
-    ![分析レポート > コンバージョン ](/help/main/c-reports/assets/analytics-reporting-conversion.png)
+    ![分析レポート > コンバージョン &#x200B;](/help/main/c-reports/assets/analytics-reporting-conversion.png)
 
   * [!DNL Analytics] レポート > **[!UICONTROL Analytics指標を使用]** > **[!UICONTROL 訪問コンバージョン率を最大化]**
 
@@ -87,7 +87,7 @@ ht-degree: 20%
 
 * **[!UICONTROL Personalization インサイト]** レポートは、**[!UICONTROL レポート指標]** ドロップダウンリストから&#x200B;**[!UICONTROL プライマリ目標]**&#x200B;が選択されている場合にのみ使用できます。
 
-* **[!UICONTROL Personalization インサイト]** レポートは、[ デフォルト環境](/help/main/administrating-target/hosts.md)でのみサポートされています。
+* **[!UICONTROL Personalization インサイト]** レポートは、[&#x200B; デフォルト環境](/help/main/administrating-target/hosts.md)でのみサポートされています。
 
 * **[!UICONTROL Personalization インサイト]** レポートは、**[!UICONTROL ライブ]**&#x200B;状態で、少なくとも15日間アクティブ化されトラフィックを受信したアクティビティに対してのみ生成されます。
 
@@ -95,21 +95,21 @@ ht-degree: 20%
 
 両方のレポートは、アクティビティがアクティブ化されてから15日後に、アクティビティの「**[!UICONTROL レポート]**」タブで利用できます。
 
-1. **[!UICONTROL アクティビティ]**&#x200B;をクリックし、リストから目的の[Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview)または[自動ターゲット ](/help/main/c-activities/auto-target/auto-target-to-optimize.md) アクティビティをクリックします。
+1. **[!UICONTROL アクティビティ]**&#x200B;をクリックし、リストから目的の[Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview)または[自動ターゲット &#x200B;](/help/main/c-activities/auto-target/auto-target-to-optimize.md) アクティビティをクリックします。
 
-   アクティビティの長いリストをフィルターするには、[ レポートの表示](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B)を参照してください。
+   アクティビティの長いリストをフィルターするには、[&#x200B; レポートの表示](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B)を参照してください。
 
 1. 「**[!UICONTROL レポート]**」をクリックします。
 
-   ![ ターゲットレポート > コンバージョン ](/help/main/c-reports/assets/personalize_report.png)
+   ![&#x200B; ターゲットレポート > コンバージョン &#x200B;](/help/main/c-reports/assets/personalize_report.png)
 
-1. [Automated Personalizationの概要](/help/main/c-reports/personalization-reports/reports-ap.md)または[自動ターゲットの概要](/help/main/c-reports/personalization-reports/auto-target-summary-report.md) レポートが表示され、アクティビティのパフォーマンスに関する情報が最初の画面アイコンで表示されます。 追加の2つのアイコンは、2つの&#x200B;**[!UICONTROL Personalization インサイト]** レポートを表します。**[!UICONTROL 自動セグメント]** （![自動セグメントレポート ](/help/main/assets/icons/AutomatedSegment.svg)）と&#x200B;**[!UICONTROL 重要な属性]** （![重要な属性アイコン ](/help/main/assets/icons/ViewList.svg)）。 **[!UICONTROL 自動ターゲット]**&#x200B;には、**[!UICONTROL 概要]** レポートのグラフィック表示に追加のグラフアイコンがあります。
+1. [Automated Personalizationの概要](/help/main/c-reports/personalization-reports/reports-ap.md)または[自動ターゲットの概要](/help/main/c-reports/personalization-reports/auto-target-summary-report.md) レポートが表示され、アクティビティのパフォーマンスに関する情報が最初の画面アイコンで表示されます。 追加の2つのアイコンは、2つの&#x200B;**[!UICONTROL Personalization インサイト]** レポートを表します。**[!UICONTROL 自動セグメント]** （![自動セグメントレポート &#x200B;](/help/main/assets/icons/AutomatedSegment.svg)）と&#x200B;**[!UICONTROL 重要な属性]** （![重要な属性アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）。 **[!UICONTROL 自動ターゲット]**&#x200B;には、**[!UICONTROL 概要]** レポートのグラフィック表示に追加のグラフアイコンがあります。
 
    >[!IMPORTANT]
    >
    >**[!UICONTROL Personalization インサイト]**&#x200B;のレポートは、アクティビティをアクティブ化してから少なくとも15日後まで利用できません。 この初期の期間では、レポートにアクセスしたり、そのアイコンをクリックしたりすることはできません。 15日が経過すると、アクティビティに十分なパーソナライズされたトラフィックがあると仮定して、レポートを使用できます。
 
-   ![ ターゲットレポート > コンバージョン ](/help/main/c-reports/assets/personalize_report_2.png)
+   ![&#x200B; ターゲットレポート > コンバージョン &#x200B;](/help/main/c-reports/assets/personalize_report_2.png)
 
 1. アクティビティをアクティブ化してから15日後、表示するレポートのアイコンをクリックします。
 
@@ -121,16 +121,16 @@ ht-degree: 20%
 
 1. レポートデータを確認します。
 
-1. （オプション）「**[!UICONTROL ダウンロード]**」（![ ダウンロードアイコン ](/help/main/assets/icons/Download.svg)）アイコンをクリックして、[Excelやその他のツールでの分析用に、CSV形式](/help/main/c-reports/c-report-settings/report-settings.md#report-toolbar)でレポートをダウンロードします。
+1. （オプション）「**[!UICONTROL ダウンロード]**」（![&#x200B; ダウンロードアイコン &#x200B;](/help/main/assets/icons/Download.svg)）アイコンをクリックして、[Excelやその他のツールでの分析用に、CSV形式](/help/main/c-reports/c-report-settings/report-settings.md#report-toolbar)でレポートをダウンロードします。
 
    UIのレポートには選択情報が含まれ、CSVのダウンロードには追加情報が含まれます。 各報告書の詳細は別紙に掲載しています。
 
-## [!UICONTROL Personalization インサイト ]の属性を解釈 {#section_B5C45E723EC941BDA2A7A642EEB30E4D}
+## [!UICONTROL Personalization インサイト &#x200B;]の属性を解釈 {#section_B5C45E723EC941BDA2A7A642EEB30E4D}
 
 APまたはAT モデルで使用される&#x200B;**[!UICONTROL Personalization インサイト]** レポートで表される属性には、次の2種類があります。
 
 * **Target:** [!DNL Target]によって自動的に収集された属性は、基本データセットを使用して、**[!UICONTROL Personalization インサイト]**&#x200B;に反映されるAPおよびAT アクティビティでパーソナライゼーションアルゴリズムを構築します。 データ型、属性の例、および&#x200B;**[!UICONTROL Personalization Insights]**&#x200B;の命名規則については、[Target Personalization Algorithms](/help/main/c-activities/t-automated-personalization/ap-data.md)のデータ収集を参照してください。 これらの属性は考慮されますが、個々のアクティビティのモデルでは、最終的なモデルでそれらのすべてを使用するわけではありません。
-* **Targetに渡された属性：** 「[Target Personalization アルゴリズムのデータのアップロード ](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)」を参照してください。
+* **Targetに渡された属性：** 「[Target Personalization アルゴリズムのデータのアップロード &#x200B;](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)」を参照してください。
 
 [!DNL Target]には、APおよびAT アクティビティでパーソナライゼーション アルゴリズムを構築するために使用される基本データセットを強化するために、追加のデータを渡すための多くの方法が用意されています。
 
@@ -153,7 +153,7 @@ APまたはAT モデルで使用される&#x200B;**[!UICONTROL Personalization �
 **[!UICONTROL Personalization インサイト]** レポートがまだアクティビティで利用できない理由がいくつかあります。
 
 * アクティビティをアクティブ化してから15日未満が経過しています。
-* 指定した期間中、アクティビティに十分なトラフィックがありませんでした。 15日が経過すると、パーソナライゼーションモデルを構築するのに十分なパーソナライズされたトラフィック ](/help/main/c-activities/auto-target/auto-target-to-optimize.md#section_BA4D83BE40F14A96BE7CBC7C7CF2A8FB)がアクティビティ内に存在する場合は、レポートを使用できます。[
+* 指定した期間中、アクティビティに十分なトラフィックがありませんでした。 15日が経過すると、パーソナライゼーションモデルを構築するのに十分なパーソナライズされたトラフィック [&#128279;](/help/main/c-activities/auto-target/auto-target-to-optimize.md#section_BA4D83BE40F14A96BE7CBC7C7CF2A8FB)がアクティビティ内に存在する場合は、レポートを使用できます。
 * お客様のアクティビティに売上高最適化目標があります。 現時点では、**[!UICONTROL パーソナライゼーションインサイト]**&#x200B;は、コンバージョン最適化目標のアクティビティにのみ使用できます。 Adobeは、今後のリリースで収益最適化の目標アクティビティのサポートを追加する予定です。
 
 +++
@@ -180,7 +180,7 @@ APまたはAT モデルで使用される&#x200B;**[!UICONTROL Personalization �
 
 +++ Personalization Insightsはどのように作成されますか？
 
-**[!UICONTROL パーソナライゼーションインサイト]**&#x200B;は、MAGIX（Model Agnostic Globally Interpretable Explanations）と呼ばれる、アドビの特許出願中の手法を使用して作成されます。 MAGIXについて詳しくは、[arXiv.org web サイト ](https://arxiv.org/abs/1706.07160)に掲載されているAdobeのリサーチチームが公開した論文をご覧ください。
+**[!UICONTROL パーソナライゼーションインサイト]**&#x200B;は、MAGIX（Model Agnostic Globally Interpretable Explanations）と呼ばれる、アドビの特許出願中の手法を使用して作成されます。 MAGIXについて詳しくは、[arXiv.org web サイト &#x200B;](https://arxiv.org/abs/1706.07160)に掲載されているAdobeのリサーチチームが公開した論文をご覧ください。
 
 +++
 
@@ -218,7 +218,7 @@ AP モデルとAT モデルは、ユーザーの行動、トレーニング レ�
 
 +++
 
-## トレーニングビデオ：Personalization インサイトレポートの使用![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
+## トレーニングビデオ：Personalization インサイトレポートの使用![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/25601/)
 

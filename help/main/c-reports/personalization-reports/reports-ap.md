@@ -40,7 +40,7 @@ ht-degree: 9%
 
 >[!NOTE]
 >
->**[!UICONTROL Automated Personalization]**&#x200B;は、[!DNL Target Premium] ソリューションの一部として利用できます。 [Target Premium ライセンス ](/help/main/c-intro/intro.md#premium)を持たない[!DNL Target Standard]には含まれていません。
+>**[!UICONTROL Automated Personalization]**&#x200B;は、[!DNL Target Premium] ソリューションの一部として利用できます。 [Target Premium ライセンス &#x200B;](/help/main/c-intro/intro.md#premium)を持たない[!DNL Target Standard]には含まれていません。
 
 ## レポートの表示
 
@@ -50,20 +50,20 @@ ht-degree: 9%
 
 1. **[!UICONTROL レポート]** メニューにアクセスします。
 
-1. （オプション）「**[!UICONTROL ダウンロード]**」（![ ダウンロードアイコン ](/help/main/assets/icons/Download.svg)）アイコンをクリックして、サマリービュー（コントロールとターゲットトラフィックの比較など）をダウンロードし、利用可能なすべての成功指標で分類します。
+1. （オプション）「**[!UICONTROL ダウンロード]**」（![&#x200B; ダウンロードアイコン &#x200B;](/help/main/assets/icons/Download.svg)）アイコンをクリックして、サマリービュー（コントロールとターゲットトラフィックの比較など）をダウンロードし、利用可能なすべての成功指標で分類します。
 
 **[!UICONTROL Automated Personalization]** では次のレポートを利用できます。
 
 | レポート | 詳細 |
 |--- |--- |
-| **[!UICONTROL アクティビティレベル]** | [ アクティビティレベルのレポート ](#section_6F72FC5C790B4492B3DCECBFFA971337)を参照してください。 |
-| **[!UICONTROL オファーレベル]** | [ オファーレベルレポート ](#section_CAA6409879E349C6906E2BE8156D87A1)を参照してください。 |
-| **[!UICONTROL 自動セグメント]** | [Personalization インサイトレポート ](#personalization-insights-reports)を参照してください。 |
-| **[!UICONTROL 重要な属性]** | [Personalization インサイトレポート ](#personalization-insights-reports)を参照してください。 |
+| **[!UICONTROL アクティビティレベル]** | [&#x200B; アクティビティレベルのレポート &#x200B;](#section_6F72FC5C790B4492B3DCECBFFA971337)を参照してください。 |
+| **[!UICONTROL オファーレベル]** | [&#x200B; オファーレベルレポート &#x200B;](#section_CAA6409879E349C6906E2BE8156D87A1)を参照してください。 |
+| **[!UICONTROL 自動セグメント]** | [Personalization インサイトレポート &#x200B;](#personalization-insights-reports)を参照してください。 |
+| **[!UICONTROL 重要な属性]** | [Personalization インサイトレポート &#x200B;](#personalization-insights-reports)を参照してください。 |
 
 レポートを開くアイコンは、次の図で強調表示されています。
 
-ビューアイコンがハイライト表示されたAutomated Personalization アクティビティの![ レポートツールバー](/help/main/c-reports/assets/summary-report-ap.png)
+ビューアイコンがハイライト表示されたAutomated Personalization アクティビティの![&#x200B; レポートツールバー](/help/main/c-reports/assets/summary-report-ap.png)
 
 ## アクティビティレベルレポート {#section_6F72FC5C790B4492B3DCECBFFA971337}
 
@@ -82,11 +82,11 @@ ht-degree: 9%
 | 時計 | アルゴリズムモデルはまだ構築中です。 |
 | チェックマーク | 基本アルゴリズムが確立されました。 |
 
-オファーは[ レポートグループ ](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)内に表示でき、これらのレポートグループは折りたたんで展開できます。 テーブルの&#x200B;**[!UICONTROL コントロール]**&#x200B;または&#x200B;**[!UICONTROL ターゲット]**&#x200B;をクリックして、オファーではなくレポートグループによってロールアップされた情報を表示します。
+オファーは[&#x200B; レポートグループ &#x200B;](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)内に表示でき、これらのレポートグループは折りたたんで展開できます。 テーブルの&#x200B;**[!UICONTROL コントロール]**&#x200B;または&#x200B;**[!UICONTROL ターゲット]**&#x200B;をクリックして、オファーではなくレポートグループによってロールアップされた情報を表示します。
 
 ## パーソナライゼーションインサイトレポート {#personalization-insights-reports}
 
-**[!UICONTROL 自動セグメント]**&#x200B;と&#x200B;**[!UICONTROL 重要な属性]** アイコンは、2つの&#x200B;**[!UICONTROL Personalization インサイト]** レポートを開きます。 **[!UICONTROL 自動セグメント]** レポートは、[!DNL Target]のパーソナライゼーションモデルで定義された自動セグメントが、アクティビティ内のオファーとエクスペリエンスにどのように反応したかを示します。 **[!UICONTROL 重要な属性]** レポートには、モデルに影響を与えた上位の属性とその相対的な重要度が表示されます。 詳細については、[自動セグメント レポート ](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)および[重要な属性レポート ](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)を参照してください。
+**[!UICONTROL 自動セグメント]**&#x200B;と&#x200B;**[!UICONTROL 重要な属性]** アイコンは、2つの&#x200B;**[!UICONTROL Personalization インサイト]** レポートを開きます。 **[!UICONTROL 自動セグメント]** レポートは、[!DNL Target]のパーソナライゼーションモデルで定義された自動セグメントが、アクティビティ内のオファーとエクスペリエンスにどのように反応したかを示します。 **[!UICONTROL 重要な属性]** レポートには、モデルに影響を与えた上位の属性とその相対的な重要度が表示されます。 詳細については、[自動セグメント レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)および[重要な属性レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)を参照してください。
 
 ## アクティビティレベルとオファーレベルのデータの違い
 

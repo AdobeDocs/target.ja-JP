@@ -42,7 +42,7 @@ ht-degree: 5%
 
 >[!ENDSHADEBOX]
 
-[Adobe Target開発者ガイド ](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}には、[!DNL Target]を実装し、SDKとAPIを使用するために必要な情報が含まれています。 実装の種類（クライアントサイド、サーバーサイド、ハイブリッド、レコメンデーション、モバイルアプリ、電子メール）については、[Targetの実装の基本を学ぶ](/help/main/c-implementing-target/implementing-target.md#get-started-implementing)を参照してください。
+[Adobe Target開発者ガイド &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}には、[!DNL Target]を実装し、SDKとAPIを使用するために必要な情報が含まれています。 実装の種類（クライアントサイド、サーバーサイド、ハイブリッド、レコメンデーション、モバイルアプリ、電子メール）については、[Targetの実装の基本を学ぶ](/help/main/c-implementing-target/implementing-target.md#get-started-implementing)を参照してください。
 
 [!DNL Adobe Target]個のAPIをタイプに応じてグループ化できます：
 

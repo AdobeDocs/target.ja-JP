@@ -36,7 +36,7 @@ ht-degree: 5%
 
 >[!ENDSHADEBOX]
 
-最初のタスクは、招待を受け取り、招待を承認して[!DNL Target] アカウントをリンクし、**[!UICONTROL 承認者]**&#x200B;の役割を割り当てることです。 これらのタスクの後、[ ユーザーの管理](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)の説明に従って、[!DNL Target Standard]または[!DNL Target Premium]のユーザーを設定します。
+最初のタスクは、招待を受け取り、招待を承認して[!DNL Target] アカウントをリンクし、**[!UICONTROL 承認者]**&#x200B;の役割を割り当てることです。 これらのタスクの後、[&#x200B; ユーザーの管理](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)の説明に従って、[!DNL Target Standard]または[!DNL Target Premium]のユーザーを設定します。
 
 アカウントのデフォルトを設定する準備ができたら、[Targetの管理の基本を学ぶ](/help/main/administrating-target/administrating-target.md)を参照してください。 UIで&#x200B;**[!UICONTROL 管理]**&#x200B;を見つける方法については、[UI](/help/main/c-intro/understand-the-target-ui.md)の理解を参照してください。 [!DNL Target] 
 

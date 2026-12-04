@@ -45,7 +45,7 @@ ht-degree: 10%
 
 +++ 別々のワークスペースにある2つのアクティビティの同じアクティビティ名
 
-A4T レポートを使用している別々の[ ワークスペース ](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)の2つのアクティビティに対して、同じアクティビティ名を使用しないでください。
+A4T レポートを使用している別々の[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)の2つのアクティビティに対して、同じアクティビティ名を使用しないでください。
 
 これは、[!DNL Target]がレポートソースである場合はサポートされますが、2つのアクティビティに同じアクティビティ名を使用することは、**[!UICONTROL Analytics for Target]**&#x200B;がレポートソースである場合はサポートされません。
 
@@ -53,7 +53,7 @@ A4T レポートを使用している別々の[ ワークスペース ](/help/ma
 
 +++ 目標の指標に対して詳細設定にアクセスできない
 
-レポートソース（A4T）として[!DNL Analytics]を使用するアクティビティの場合、目標指標は、アクティビティ ]**および**[!UICONTROL &#x200B;すべてのインプレッション ]**の設定で**[!UICONTROL &#x200B;増分数とユーザーを維持を使用します。 これらの設定は、*変更できません*。
+レポートソース（A4T）として[!DNL Analytics]を使用するアクティビティの場合、目標指標は、アクティビティ **および**&#x200B;[!UICONTROL &#x200B;すべてのインプレッション &#x200B;]&#x200B;**の設定で**&#x200B;増分数とユーザーを維持を使用します。 これらの設定は、*変更できません*。
 
 詳細については、[指標の定義 – A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-metric-definition.md)の「目標の指標に対してアクセスできない詳細設定」を参照してください。
 
@@ -69,7 +69,7 @@ A4T レポートを使用している別々の[ ワークスペース ](/help/ma
 
 1. **[!UICONTROL レポートに使用する Experience Cloud ソリューション]**&#x200B;ドロップダウンリストで、「**[!UICONTROL アクティビティごとに選択]**」を選択します。
 
-   ![ アクティビティごとの選択画像](assets/select-per-activity.png)
+   ![&#x200B; アクティビティごとの選択画像](assets/select-per-activity.png)
 
 次に、**[!UICONTROL レポート Source]** ドロップダウンリストが、**[!UICONTROL 目標と設定]**&#x200B;画面でアクティビティの作成と編集のために有効になります。
 
@@ -79,7 +79,7 @@ A4T レポートを使用している別々の[ ワークスペース ](/help/ma
 
 +++ 作成したばかりのアクティビティにはデータが入りません
 
-アクティビティが作成されると、[!DNL Target]は分類ファイルを[!DNL Analytics]に送信します。 [!DNL Analytics]はデータを取得および処理していますが、分類ファイルが更新されるまで、レポートにそれが表示されません。 このプロセスが完了するには24～72時間かかる場合があります。 72時間後もデータが表示されない場合は、[ クライアントケアにお問い合わせください](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
+アクティビティが作成されると、[!DNL Target]は分類ファイルを[!DNL Analytics]に送信します。 [!DNL Analytics]はデータを取得および処理していますが、分類ファイルが更新されるまで、レポートにそれが表示されません。 このプロセスが完了するには24～72時間かかる場合があります。 72時間後もデータが表示されない場合は、[&#x200B; クライアントケアにお問い合わせください](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
 
 アクティビティの開始日がわかると、アクティビティを数日前に作成し、アクティビティが保存されたときに分類を送信できます。 こうすることで、開始時にレポートにデータが表示されます。 データが[!DNL Analytics]で処理されるまでに45 ～ 90分かかることに注意してください。
 

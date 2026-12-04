@@ -61,12 +61,12 @@ ht-degree: 9%
 
 **[!UICONTROL 一般設定]** セクションで、VECを開くときに使用されるデフォルトを設定します。
 
-![一般設定セクション ](/help/main/administrating-target/assets/general-settings.png)
+![一般設定セクション &#x200B;](/help/main/administrating-target/assets/general-settings.png)
 
 以下の設定を使用できます。
 
 * **既定のURL:**&#x200B;新しいアクティビティ用にエクスペリエンスが設定されるたびに&#x200B;**[!UICONTROL Visual Experience Composer]**&#x200B;が開く、ホームページなどの既定のページ。 デフォルトのURLが設定されていない場合、作成時に各アクティビティにURLを入力する必要があります。
-* **Enhanced Experience Composerを有効にする：** iFrameを使いこなしているサイトや、コンテンツが混在しているサイトでの編集が可能です。 一部のサイトは、拡張バージョンと互換性がない場合があります。 元の&#x200B;**[!UICONTROL Visual Experience Composer]**&#x200B;に戻すには、このオプションの選択を解除します。 サイトでのアクティビティの配信はこの選択の影響を受けません。 **[!UICONTROL Enhanced Experience Composer]**&#x200B;は、[!DNL Safari]ではサポートされていません。 詳しくは、[Visual Experience Composer のトラブルシューティング](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md)を参照してください。 **[!UICONTROL Enhanced Experience Composer]**&#x200B;は、アクティビティレベルでも有効にできます。 [ アクティビティレベルで拡張Experience Composerを有効にする方法について説明します](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md)。
+* **Enhanced Experience Composerを有効にする：** iFrameを使いこなしているサイトや、コンテンツが混在しているサイトでの編集が可能です。 一部のサイトは、拡張バージョンと互換性がない場合があります。 元の&#x200B;**[!UICONTROL Visual Experience Composer]**&#x200B;に戻すには、このオプションの選択を解除します。 サイトでのアクティビティの配信はこの選択の影響を受けません。 **[!UICONTROL Enhanced Experience Composer]**&#x200B;は、[!DNL Safari]ではサポートされていません。 詳しくは、[Visual Experience Composer のトラブルシューティング](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md)を参照してください。 **[!UICONTROL Enhanced Experience Composer]**&#x200B;は、アクティビティレベルでも有効にできます。 [&#x200B; アクティビティレベルで拡張Experience Composerを有効にする方法について説明します](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md)。
 * **混在コンテンツの読み込み：** **[!UICONTROL 拡張Experience Composer]** （EEC）でweb サイトを開く際に混在コンテンツを有効にします。 このオプションを有効にすると、[!DNL Target] プロキシサーバーを介して静的リソースを読み込むオーバーヘッドを回避できます。 このオプションは、例えば次のような場合に役立ちます。
   * サイトのコンテンツセキュリティポリシー（CSP）ヘッダーを使用すると、EECが有効になっている場合に、プロキシサーバーなしで混在コンテンツを読み込むことができます。
   * JavaScriptや画像などのプロキシ経由での読み込みに時間がかかるため、HTTP web サイトではEECでの読み込み時間が増加します。
@@ -80,7 +80,7 @@ ht-degree: 9%
 
 エクスペリエンスをプレビューする際に使用するデバイスを追加します。 各デバイスにはオーディエンスが関連付けられています。
 
-![ モバイルビューポート設定セクション ](/help/main/administrating-target/assets/mobile-viewport-configuration.png)
+![&#x200B; モバイルビューポート設定セクション &#x200B;](/help/main/administrating-target/assets/mobile-viewport-configuration.png)
 
 モバイルビューポートを追加するには、次の手順を実行します。
 
@@ -88,13 +88,13 @@ ht-degree: 9%
 1. モバイルビューポートのわかりやすい名前を指定し、幅と高さを指定して、目的のオペレーティングシステムを選択します。
 1. 「**[!UICONTROL Save]**」をクリックします。
 
-プレビューとオーディエンスの詳細については、[ レスポンシブエクスペリエンスにモバイルビューポートを使用する方法](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md)を参照してください。
+プレビューとオーディエンスの詳細については、[&#x200B; レスポンシブエクスペリエンスにモバイルビューポートを使用する方法](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md)を参照してください。
 
 ## CSS セレクター {#css}
 
 [!DNL Target]で CSS セレクターを生成する方法を指定します。
 
-![CSS セレクターセクション ](/help/main/administrating-target/assets/css-selectors.png)
+![CSS セレクターセクション &#x200B;](/help/main/administrating-target/assets/css-selectors.png)
 
 これらのオプションは、[!DNL Target]がサイトの構造を理解し、コンテンツ配信に適したCSS セレクターを生成するのに役立ちます。 デフォルトで、[!DNL Target]はページ上の要素 ID に基づいてセレクターを生成します。 サイトで使用するIDが少ない場合、または同じページでIDが重複する場合は、クラスを使用することをお勧めします。
 

@@ -1,6 +1,6 @@
 ---
 keywords: アクティビティ url;url；別のurl
-description: A/B、エクスペリエンスのターゲット設定、または多変量テスト アクティビティで[!UICONTROL  アクティビティ URL]を設定して、テスト ページを定義し、正確なテスト デザインを確保する方法を説明します。
+description: A/B、エクスペリエンスのターゲット設定、または多変量テスト アクティビティで[!UICONTROL &#x200B; アクティビティ URL]を設定して、テスト ページを定義し、正確なテスト デザインを確保する方法を説明します。
 title: A/B、エクスペリエンスのターゲット設定、または多変量テストアクティビティのアクティビティ URLは何ですか？
 feature: A/B Tests
 role: User
@@ -47,7 +47,7 @@ ht-degree: 25%
 
 ## 別のページを表示 {#different-page}
 
-デフォルトでは、VECまたは[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)は、[Visual Experience Composer設定](/help/main/administrating-target/visual-experience-composer-set-up.md)で指定されたページを開きます。 アクティビティ作成中に、異なるページを指定することもできます。
+デフォルトでは、VECまたは[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)は、[Visual Experience Composer設定](/help/main/administrating-target/visual-experience-composer-set-up.md)で指定されたページを開きます。 アクティビティ作成中に、異なるページを指定することもできます。
 
 VECが開いた後に別のページを表示するには：
 

@@ -62,7 +62,7 @@ ht-degree: 19%
 | ライセンス | [!DNL Target] UIのタブ | 手順 |
 |---|---|---|
 | [!DNL Target Standard] | **[!UICONTROL ユーザー]** タブが表示されます（**[!UICONTROL 管理]** > **[!UICONTROL ユーザー]**）。 **[!UICONTROL プロパティ]** タブが表示されません（**[!UICONTROL 管理]** > **[!UICONTROL プロパティ]**）。 | このページの次のセクションの手順に従って、ユーザーを追加し、[!DNL Adobe Admin Console]で権限を割り当てます。 |
-| [!DNL Target Premium] | **[!UICONTROL プロパティ]** タブが表示されます（**[!UICONTROL 管理]** > **[!UICONTROL プロパティ]**）。 **[!UICONTROL ユーザー]** タブが表示されません（**[!UICONTROL 管理]** > **[!UICONTROL ユーザー]**）。 | [ エンタープライズユーザー権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)および[ エンタープライズ権限](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)の手順に従って、ユーザーを追加し、[!DNL Adobe Admin Console]で権限を割り当てます。 |
+| [!DNL Target Premium] | **[!UICONTROL プロパティ]** タブが表示されます（**[!UICONTROL 管理]** > **[!UICONTROL プロパティ]**）。 **[!UICONTROL ユーザー]** タブが表示されません（**[!UICONTROL 管理]** > **[!UICONTROL ユーザー]**）。 | [&#x200B; エンタープライズユーザー権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)および[&#x200B; エンタープライズ権限](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)の手順に従って、ユーザーを追加し、[!DNL Adobe Admin Console]で権限を割り当てます。 |
 
 次の図は、[!DNL Target Premium] アカウントの&#x200B;**[!UICONTROL 管理]** ページを示しています。
 

@@ -127,7 +127,7 @@ ht-degree: 47%
 
 ## [!DNL Target Premium] {#premium}
 
-[!BADGE  プレミアム ]{type=Positive}
+[!BADGE &#x200B; プレミアム &#x200B;]{type=Positive}
 
 [!DNL Target Premium]は、[!DNL Target Standard]にプレミアム機能を追加するためのライセンスを必要とする高度な製品です。 [!DNL Target] ガイドのすべての[!DNL Target Premium]記事には、各ページの上部または影響を受けるテキストの近くにある&#x200B;**[!UICONTROL Premium]** バッジが含まれています。 **[!UICONTROL Premium]** バッジはクリック可能で、このセクションにリンクしています。
 
@@ -138,8 +138,8 @@ ht-degree: 47%
 | [**[!UICONTROL Automated Personalization]**](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview)（AP） | 高度なマシンラーニングアルゴリズムを使用して、パーソナライズされたエクスペリエンスを提供し、デジタルインタラクションのコンバージョン率を向上させます。 APは訪問者のアクティビティを記録し、類似の訪問者にコンテンツをターゲティングするためのプロファイルを構築します。 個人および人口向けのコンテンツに対する反応を追跡し、モデリングを利用して、既知のあらゆる情報にもとづいて各訪問者を自動的にターゲティングします。 APは完全に自動化され、最小限の人間の分析で継続的に学習します。 訪問者が興味を持ちそうな商品を決定するモデルを構築し、訪問者プロファイルに情報を収集して保存します。 複数のアルゴリズムが、自社のシステムに最適なモデルを実現します。 |
 | [**[!UICONTROL 自動ターゲット]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | 高度なマシンラーニング（機械学習）を利用して、マーケターが定義したエクスペリエンスを識別し、パフォーマンスを向上。 その後、個々の顧客プロファイルや、類似のプロファイルを持つ以前の訪問者の行動にもとづいて、各訪問者に最もカスタマイズされた体験を提供します。 **[!UICONTROL 自動ターゲット]**&#x200B;は、コンテンツのパーソナライズとコンバージョンの促進に役立ちます。 |
 | [**[!UICONTROL レコメンデーション]**](/help/main/c-recommendations/recommendations.md) | 過去のユーザーアクティビティにもとづいて、顧客が興味を持ちそうな商品やコンテンツを自動的に表示するアクティビティ。 **[!UICONTROL 推奨事項]**&#x200B;は、顧客が知らない可能性のある関連項目に顧客を誘導するのに役立ちます。 [推奨事項の例](#recommendations-examples)を参照してください。 |
-| [**[!UICONTROL  オファーとしてのレコメンデーション ]**](/help/main/c-recommendations/recommendations-as-an-offer.md) | **[!UICONTROL A/B テスト]**、**[!UICONTROL 自動割り当て]**、**[!UICONTROL 自動ターゲット]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティ内に推奨事項を含めることができます。 [オファーとしてのレコメンデーション](#recommendations-as-an-offer)を参照してください。 |
-| [**[!UICONTROL Enterprise ユーザーの権限]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#enterprise-permissions) | 異なるプロジェクトを作成し、各プロジェクトに対して1人のユーザーに異なる権限を割り当てることができます。 [ エンタープライズユーザー権限](#enterprise-user-permissions)を参照してください。 |
+| [**[!UICONTROL &#x200B; オファーとしてのレコメンデーション &#x200B;]**](/help/main/c-recommendations/recommendations-as-an-offer.md) | **[!UICONTROL A/B テスト]**、**[!UICONTROL 自動割り当て]**、**[!UICONTROL 自動ターゲット]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティ内に推奨事項を含めることができます。 [オファーとしてのレコメンデーション](#recommendations-as-an-offer)を参照してください。 |
+| [**[!UICONTROL Enterprise ユーザーの権限]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#enterprise-permissions) | 異なるプロジェクトを作成し、各プロジェクトに対して1人のユーザーに異なる権限を割り当てることができます。 [&#x200B; エンタープライズユーザー権限](#enterprise-user-permissions)を参照してください。 |
 
 ### 推奨事項の例 {#recommendations-examples}
 
@@ -153,7 +153,7 @@ ht-degree: 47%
 
 ### オファーとしてのレコメンデーション {#recommendations-as-an-offer}
 
-[**[!UICONTROL  オファーとしてのレコメンデーション ]**](/help/main/c-recommendations/recommendations-as-an-offer.md)を使用すると、**[!UICONTROL A/B テスト]**、**[!UICONTROL 自動配分]**、**[!UICONTROL 自動ターゲット]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティ内にレコメンデーションを含めることができます。 次の機能を提供します。
+[**[!UICONTROL &#x200B; オファーとしてのレコメンデーション &#x200B;]**](/help/main/c-recommendations/recommendations-as-an-offer.md)を使用すると、**[!UICONTROL A/B テスト]**、**[!UICONTROL 自動配分]**、**[!UICONTROL 自動ターゲット]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティ内にレコメンデーションを含めることができます。 次の機能を提供します。
 
 * 同じアクティビティ内のレコメンデーションと非レコメンデーションのコンテンツをテストおよびターゲット設定します。
 * 複数のレコメンデーションの順序を含め、ページ上のレコメンデーションの配置を試します。
@@ -162,7 +162,7 @@ ht-degree: 47%
 
 ### Enterprise ユーザーの権限 {#enterprise-user-permissions}
 
-[**[!UICONTROL  エンタープライズ ユーザー権限]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#enterprise-permissions)を使用すると、異なるプロジェクト（[!DNL Adobe Admin Console for Enterprise]の「製品プロファイル」と呼ばれます）を作成できます。 1人のユーザーに異なる権限を割り当てて、各プロジェクトに対するユーザーのアクセス権を定義できます。
+[**[!UICONTROL &#x200B; エンタープライズ ユーザー権限]**](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#enterprise-permissions)を使用すると、異なるプロジェクト（[!DNL Adobe Admin Console for Enterprise]の「製品プロファイル」と呼ばれます）を作成できます。 1人のユーザーに異なる権限を割り当てて、各プロジェクトに対するユーザーのアクセス権を定義できます。
 
 これらのプロジェクトは、[!DNL Adobe Analytics]でのレポートスイートの動作と比較できます。 各プロジェクトは、プロパティのセットに適用する特定の役割を持つ特定のユーザーを持つことができます。 その結果、ユーザーの表示、編集、承認、および公開アクセスを制限できます。 地域、環境（開発／ステージ／実稼動）、チャネル、その他のカスタム条件に基づいて、ユーザーを制限できます。
 
@@ -190,7 +190,7 @@ Betaの機能について説明する[!DNL Target] ガイドの記事には、�
 
 [Adobe Target ウェルカムキット](/help/main/c-intro/target-welcome-kit.md)
 
-## トレーニングビデオ：アクティビティタイプ （9:03） ![概要バッジ ](/help/main/assets/overview.png)
+## トレーニングビデオ：アクティビティタイプ （9:03） ![概要バッジ &#x200B;](/help/main/assets/overview.png)
 
 次のビデオでは、[!DNL Target Standard/Premium] で使用できるアクティビティタイプと、サイトの目標を達成するため [!DNL Target] でおこなう 3 ステップのガイド付きワークフローを説明します。 ビデオを視聴した後、次のことができます。
 

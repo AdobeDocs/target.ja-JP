@@ -69,18 +69,18 @@ ht-degree: 14%
 [!DNL Target]は、[!DNL Experience Platform Web SDK]またはat.jsを通じてweb サイトと統合します。
 
 * **[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}:**&#x200B;このクライアントサイドのJavaScript ライブラリを使用すると、[!DNL Adobe Experience Cloud]のお客様は[!DNL Experience Platform Edge Network]を通じて様々なサービスと対話できます。 [!DNL Adobe]様は、新しい[!DNL Target]のお客様が[!DNL Experience Platform Web SDK]を実装することを推奨しています。
-* **[at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/how-to-deployatjs){target=_blank}:**&#x200B;この[!DNL Target]の実装ライブラリは、web実装のページ読み込み時間を改善し、シングルページアプリケーションのより優れたオプションを提供します。 ライブラリは新しい機能で頻繁に更新されるので、[!DNL Adobe]では、すべてのat.js ユーザー[を最新バージョン ](https://experienceleague-review.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}に更新することをお勧めします。
+* **[at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/how-to-deployatjs){target=_blank}:**&#x200B;この[!DNL Target]の実装ライブラリは、web実装のページ読み込み時間を改善し、シングルページアプリケーションのより優れたオプションを提供します。 ライブラリは新しい機能で頻繁に更新されるので、[!DNL Adobe]では、すべてのat.js ユーザー[を最新バージョン &#x200B;](https://experienceleague-review.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}に更新することをお勧めします。
 
 >[!NOTE]
 >
 >mbox.js ライブラリは、[!DNL Target]のレガシー実装であり、2021年3月31日をもってサポートされなくなりました。 **[!UICONTROL Experience Platform Web SDK]** （推奨）または最新バージョンのat.jsにアップグレードします。
 
-例えば、グローバルヘッダー内など、サイトのすべてのページで&#x200B;**[!UICONTROL Experience Platform Web SDK]**&#x200B;またはat.jsを参照します。 または、Adobe Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home){target=_blank}の[ タグを使用して[!DNL Target]を実装します。
+例えば、グローバルヘッダー内など、サイトのすべてのページで&#x200B;**[!UICONTROL Experience Platform Web SDK]**&#x200B;またはat.jsを参照します。 または、Adobe Experience Platform[&#128279;](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home){target=_blank}の タグを使用して[!DNL Target]を実装します。
 
 次のリソースには、[!DNL Experience Platform Web SDK]またはat.jsの実装に関する詳細な情報が含まれています。
 
 * [[!DNL Adobe Experience Platform Web SDK] 拡張機能](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/sdk/overview.html?lang=ja){target=_blank}
-* [ [!DNL Adobe Experience Platform]を使用して [!DNL Target] を実装](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch){target=_blank}
+* [&#x200B; [!DNL Adobe Experience Platform]を使用して [!DNL Target] を実装](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-using-adobe-launch){target=_blank}
 
 訪問者が[!DNL Target]用に最適化されたページをリクエストするたびに、リアルタイムのリクエストがターゲティングシステムに送信され、提供するコンテンツが決定されます。 このリクエストは、マーケターが管理するアクティビティとエクスペリエンスによって管理され、ページが読み込まれるたびに実行されます。 コンテンツはサイト訪問者一人ひとりをターゲットにすることで、レスポンス率、獲得率、売上を最大化します。 コンテンツをパーソナライズすることで、訪問者の反応やインタラクション、購買を促進できます。
 
@@ -189,7 +189,7 @@ The following information helps you understand the counting strategy used for [!
 
 ## SEO フレンドリーなテスト {#seo}
 
-[!DNL Adobe Target] はテストのための検索エンジンガイドラインに従っています。 [!DNL Google]はユーザーテストを推奨し、A/Bおよび&#x200B;**[!UICONTROL Multivariate Testing]**&#x200B;はオーガニック検索エンジンのランキングに影響を与えないと述べています。 詳しくは、[Googleのドキュメント ](https://developers.google.com/search/docs/crawling-indexing/website-testing)を参照してください。
+[!DNL Adobe Target] はテストのための検索エンジンガイドラインに従っています。 [!DNL Google]はユーザーテストを推奨し、A/Bおよび&#x200B;**[!UICONTROL Multivariate Testing]**&#x200B;はオーガニック検索エンジンのランキングに影響を与えないと述べています。 詳しくは、[Googleのドキュメント &#x200B;](https://developers.google.com/search/docs/crawling-indexing/website-testing)を参照してください。
 
 * **クローキングなし：** クローキングでは、ボットを特定して別のコンテンツを入力することにより、1つのコンテンツのセットをユーザーに表示し、別のセットを検索エンジンボットに表示します。
 
@@ -205,7 +205,7 @@ The following information helps you understand the counting strategy used for [!
 
   [!DNL Adobe]は、検索エンジンのガイドラインに完全に準拠するためのソリューションを積極的に探しています。 テスト用に個別のURLを必要とするクライアントの場合、[!DNL Adobe]は、規範的なタグを正しく実装することで、関連するリスクが軽減されると考えています。
 
-* **必要な期間のみ実験を実行：** [!DNL Adobe]は、統計的有意性に到達するために必要な時間として「必要な期間」を定義します。 [!DNL Target]には、テストがこのポイントに達したタイミングを判断するためのベストプラクティスと[!DNL Adobe Target] [ サンプルサイズ計算](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6)が用意されています。 [!DNL Adobe]は、勝つテストのハードコードされた実装をテストワークフローに組み込み、適切なリソースを割り当てることをお勧めします。
+* **必要な期間のみ実験を実行：** [!DNL Adobe]は、統計的有意性に到達するために必要な時間として「必要な期間」を定義します。 [!DNL Target]には、テストがこのポイントに達したタイミングを判断するためのベストプラクティスと[!DNL Adobe Target] [&#x200B; サンプルサイズ計算](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6)が用意されています。 [!DNL Adobe]は、勝つテストのハードコードされた実装をテストワークフローに組み込み、適切なリソースを割り当てることをお勧めします。
 
   [!DNL Target]を使用して勝者テストを「公開」することは、恒久的なソリューションとしては推奨されません。 勝者テストが常に100%のユーザーに対して公開されている場合、このアプローチは、勝者テストをハードコーディングしながら一時的に使用できます。
 

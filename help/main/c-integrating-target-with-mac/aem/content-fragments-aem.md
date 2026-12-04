@@ -1,7 +1,7 @@
 ---
 keywords: エクスペリエンス;json;AEM;Adobe Experience Manager;Adobe Target への書き出し;コンテンツフラグメント;フラグメント;CF;cf;ヘッドレス;パーソナライゼーション;実験
-description: '[!DNL Adobe Target]のアクティビティで[!DNL Adobe Experience Manager] [!UICONTROL  コンテンツフラグメント ]を使用する方法について説明します。'
-title: AEM [!UICONTROL  コンテンツフラグメント ]
+description: '[!DNL Adobe Target]のアクティビティで[!DNL Adobe Experience Manager] [!UICONTROL &#x200B; コンテンツフラグメント &#x200B;]を使用する方法について説明します。'
+title: AEM [!UICONTROL &#x200B; コンテンツフラグメント &#x200B;]
 feature: Integrations
 role: User, Admin
 level: Intermediate
@@ -29,7 +29,7 @@ workflow-type: tm+mt
 source-wordcount: '661'
 ht-degree: 13%
 ---
-# AEM [!UICONTROL  コンテンツフラグメント ] {#aem-content-fragments}
+# AEM [!UICONTROL &#x200B; コンテンツフラグメント &#x200B;] {#aem-content-fragments}
 
 >[!BEGINSHADEBOX]
 
@@ -45,18 +45,18 @@ ht-degree: 13%
 
 この機能には[!DNL Adobe Experience Manager as a Cloud Service]個のお客様のアカウントが必要なので、[[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=ja){target=_blank}を使用する必要があります。 アカウント担当者は、この機能を使用するための要件を満たしていることを確認するのに役立ちます。
 
-統合を有効にし、認証の詳細を取得するには、[Adobe Target カスタマーケア ](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)にお問い合わせください。
+統合を有効にし、認証の詳細を取得するには、[Adobe Target カスタマーケア &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)にお問い合わせください。
 
-## [!DNL AEM]で[!UICONTROL  コンテンツフラグメント ]を設定 {#section_745C8EFE29F547A2958FDBF61A5ADF7B}
+## [!DNL AEM]で[!UICONTROL &#x200B; コンテンツフラグメント &#x200B;]を設定 {#section_745C8EFE29F547A2958FDBF61A5ADF7B}
 
 **[!UICONTROL コンテンツフラグメント]**&#x200B;を書き出して[!DNL Target]のアクティビティで使用するには、[!DNL AEM]でいくつかの事前手順を実行する必要があります。 次のドキュメントでは、それらについて説明します。
 
 | タスク | ドキュメント |
 |---|---|
-| **[!UICONTROL コンテンツフラグメント]**&#x200B;を[!DNL Target]にエクスポートしています | [ コンテンツフラグメントをAdobe Targetに書き出し](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=ja){target=_blank} |
-| **[!UICONTROL コンテンツフラグメント]**&#x200B;のデザイン、作成、キュレーション、公開 | [[!UICONTROL  コンテンツフラグメント ]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=ja){target=_blank}および[ コンテンツフラグメントの操作](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=ja){target=_blank} |
+| **[!UICONTROL コンテンツフラグメント]**&#x200B;を[!DNL Target]にエクスポートしています | [&#x200B; コンテンツフラグメントをAdobe Targetに書き出し](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=ja){target=_blank} |
+| **[!UICONTROL コンテンツフラグメント]**&#x200B;のデザイン、作成、キュレーション、公開 | [[!UICONTROL &#x200B; コンテンツフラグメント &#x200B;]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=ja){target=_blank}および[&#x200B; コンテンツフラグメントの操作](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=ja){target=_blank} |
 
-## [!DNL Target]件のアクティビティで[!UICONTROL  コンテンツフラグメント ]を使用 {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
+## [!DNL Target]件のアクティビティで[!UICONTROL &#x200B; コンテンツフラグメント &#x200B;]を使用 {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
 
 上記のタスクを実行すると、[!DNL Target]の&#x200B;**[!UICONTROL オファー]** ページに&#x200B;**[!UICONTROL コンテンツフラグメント]**&#x200B;が表示されます。
 
@@ -75,23 +75,23 @@ ht-degree: 13%
 
 ![コンテンツフラグメントタイプでのフィルタリング：Target UI の HTML または JSON](/help/main/c-integrating-target-with-mac/aem/assets/fragment-types.png)
 
-**[!UICONTROL コンテンツフラグメント]**&#x200B;に関する追加情報を表示するには、リスト内のコンテンツフラグメントにカーソルを合わせ、**[!UICONTROL 表示]** アイコン ![情報アイコン ](/help/main/assets/icons/InfoOutline.svg)をクリックします。 情報には、**[!UICONTROL 名前]**、**[!UICONTROL 種類]**、**[!UICONTROL オファーID]**、**[!UICONTROL オファーパス]**&#x200B;および最後の変更が含まれます。 「**[!UICONTROL 詳細を表示]**」をクリックして、このオファーを参照するアクティビティを表示します。
+**[!UICONTROL コンテンツフラグメント]**&#x200B;に関する追加情報を表示するには、リスト内のコンテンツフラグメントにカーソルを合わせ、**[!UICONTROL 表示]** アイコン ![情報アイコン &#x200B;](/help/main/assets/icons/InfoOutline.svg)をクリックします。 情報には、**[!UICONTROL 名前]**、**[!UICONTROL 種類]**、**[!UICONTROL オファーID]**、**[!UICONTROL オファーパス]**&#x200B;および最後の変更が含まれます。 「**[!UICONTROL 詳細を表示]**」をクリックして、このオファーを参照するアクティビティを表示します。
 
 ### アクティビティでのコンテンツフラグメントの使用 {#consume-fragments}
 
-**[!UICONTROL コンテンツフラグメント]**&#x200B;は、[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)のみを使用して、[!DNL Target]のアクティビティで使用できます。 *コンテンツフラグメント&#x200B;]**は[!DNL Target]でJSONとして書き出され、[VEC](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)を使用して作成されたアクティビティでは使用できないため、**[!UICONTROL Visual Experience Composer ]**（VEC）を使用して[!DNL Target] アクティビティで*1を消費することはできません。**[!UICONTROL 
+**[!UICONTROL コンテンツフラグメント]**&#x200B;は、[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)のみを使用して、[!DNL Target]のアクティビティで使用できます。 *コンテンツフラグメント&#x200B;**は[!DNL Target]でJSONとして書き出され、[VEC](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)を使用して作成されたアクティビティでは使用できないため、**&#x200B;[!UICONTROL Visual Experience Composer &#x200B;]&#x200B;**（VEC）を使用して[!DNL Target] アクティビティで*1を消費することはできません。**
 
 >[!TIP]
 >
 >**[!UICONTROL コンテンツフラグメント]**&#x200B;で人工知能、機械学習、レコメンデーションを使用：
 >
->* [!DNL Target]のAIおよびML機能を完全に使用するには、**[!UICONTROL A/B テスト]** アクティビティの作成中に[自動配分](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview)または[自動ターゲット ](/help/main/c-activities/auto-target/auto-target-to-optimize.md)を選択します。
+>* [!DNL Target]のAIおよびML機能を完全に使用するには、**[!UICONTROL A/B テスト]** アクティビティの作成中に[自動配分](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview)または[自動ターゲット &#x200B;](/help/main/c-activities/auto-target/auto-target-to-optimize.md)を選択します。
 >
->* **[!UICONTROL コンテンツフラグメント]**&#x200B;は、[!DNL Recommendations]のアクティビティではサポートされていません。 ただし、レコメンデーションに&#x200B;**[!UICONTROL コンテンツフラグメント]**&#x200B;を使用するには、**[!UICONTROL A/B テスト]** アクティビティ（**[!UICONTROL 自動配分]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]**&#x200B;を含む）または&#x200B;**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティを作成し、[ オファーとしてレコメンデーションを含める](/help/main/c-recommendations/recommendations-as-an-offer.md)。
+>* **[!UICONTROL コンテンツフラグメント]**&#x200B;は、[!DNL Recommendations]のアクティビティではサポートされていません。 ただし、レコメンデーションに&#x200B;**[!UICONTROL コンテンツフラグメント]**&#x200B;を使用するには、**[!UICONTROL A/B テスト]** アクティビティ（**[!UICONTROL 自動配分]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]**&#x200B;を含む）または&#x200B;**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティを作成し、[&#x200B; オファーとしてレコメンデーションを含める](/help/main/c-recommendations/recommendations-as-an-offer.md)。
 
 次の手順では、**[!UICONTROL フォームベースのExperience Composer]**&#x200B;のエクスペリエンスに&#x200B;**[!UICONTROL コンテンツフラグメント]**&#x200B;を挿入します。
 
-1. [!DNL Target]で、[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)でエクスペリエンスを作成または編集する際に、[!DNL AEM] コンテンツを挿入するページ上の場所を選択し、**[!UICONTROL コンテンツフラグメントを変更]**&#x200B;を選択して、**[!UICONTROL コンテンツフラグメントを変更]** リストを表示します。
+1. [!DNL Target]で、[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)でエクスペリエンスを作成または編集する際に、[!DNL AEM] コンテンツを挿入するページ上の場所を選択し、**[!UICONTROL コンテンツフラグメントを変更]**&#x200B;を選択して、**[!UICONTROL コンテンツフラグメントを変更]** リストを表示します。
 
    **[!UICONTROL コンテンツフラグメント]**&#x200B;のリストには、[!DNL AEM]で作成されたコンテンツが表示され、[!DNL Target]内からネイティブに利用できるようになりました。
 

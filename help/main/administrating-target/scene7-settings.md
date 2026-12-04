@@ -50,11 +50,11 @@ ht-degree: 3%
 
 ## 統合によって可能になること {#what-it-enables}
 
-**[!UICONTROL Scene7設定]**&#x200B;を設定すると、作成者は[!DNL Target] アクティビティで[!DNL Adobe Experience Cloud] アセットフォルダーにアップロードされた画像を使用できます。 **[!UICONTROL Swap Image offer]** オプションは、[Visual Experience Composerおよびフォームベース Experience Composer](/help/main/c-experiences/experiences.md#experiences-overview)を含むアクティビティワークフローに表示されます。 VECでのスワップ動作については、[Visual Experience Composerのオプション ](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)を参照してください。 この設定が設定されていない場合、アクティビティの作成中に&#x200B;**[!UICONTROL スワップ画像オファー]**&#x200B;を使用できません。
+**[!UICONTROL Scene7設定]**&#x200B;を設定すると、作成者は[!DNL Target] アクティビティで[!DNL Adobe Experience Cloud] アセットフォルダーにアップロードされた画像を使用できます。 **[!UICONTROL Swap Image offer]** オプションは、[Visual Experience Composerおよびフォームベース Experience Composer](/help/main/c-experiences/experiences.md#experiences-overview)を含むアクティビティワークフローに表示されます。 VECでのスワップ動作については、[Visual Experience Composerのオプション &#x200B;](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)を参照してください。 この設定が設定されていない場合、アクティビティの作成中に&#x200B;**[!UICONTROL スワップ画像オファー]**&#x200B;を使用できません。
 
 統合は、Experience Cloud アセットフォルダーからアクティビティの一部であるアセットを配信します。 **not**&#x200B;は、[!DNL Dynamic Media Classic]のすべてのアセットを[!DNL Target]のアクティビティで使用するために公開します。
 
-設定後、**[!UICONTROL Offers]** ライブラリで画像オファーを管理します。 詳しくは、[ コンテンツの管理](/help/main/c-experiences/c-manage-content/manage-content.md)を参照してください。
+設定後、**[!UICONTROL Offers]** ライブラリで画像オファーを管理します。 詳しくは、[&#x200B; コンテンツの管理](/help/main/c-experiences/c-manage-content/manage-content.md)を参照してください。
 
 ## アカウントと認証情報 {#account-and-credentials}
 
@@ -84,7 +84,7 @@ Adobeは、新規[!DNL Target]のお客様または新規ユーザーに対し�
    | **電子メールアドレス** | [!DNL Dynamic Media Classic] （[!DNL Scene7]）へのログインに使用された電子メールアドレス。 |
    | **パスワード** | [!DNL Dynamic Media Classic] （[!DNL Scene7]）へのログインに使用するパスワード。 |
 
-   ![Scene7設定フィールド ](/help/main/administrating-target/assets/scene7-1.png)
+   ![Scene7設定フィールド &#x200B;](/help/main/administrating-target/assets/scene7-1.png)
 
 1. [**[!UICONTROL 送信]**] をクリックします。
 

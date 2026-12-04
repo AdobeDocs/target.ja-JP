@@ -54,9 +54,9 @@ ht-degree: 11%
 
 ## レポートを読む {#section_8E8F997AAAF44A1B9EE06EB6FB652801}
 
-レポートにアクセスするには、[ レポートにアクセス ](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md#access-the-reports)の手順に従い、**[!UICONTROL 重要な属性]** （![重要な属性アイコン ](/help/main/assets/icons/ViewList.svg)）アイコンをクリックします。 このレポートは、アクティビティをアクティブ化してから少なくとも15日後まで利用できません。
+レポートにアクセスするには、[&#x200B; レポートにアクセス &#x200B;](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md#access-the-reports)の手順に従い、**[!UICONTROL 重要な属性]** （![重要な属性アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）アイコンをクリックします。 このレポートは、アクティビティをアクティブ化してから少なくとも15日後まで利用できません。
 
-![重要な属性アイコン ](../assets/attributes_report.png)
+![重要な属性アイコン &#x200B;](../assets/attributes_report.png)
 
 使用可能な日付範囲は、15日、30日、60日です。 レポートをCSV形式でダウンロードすると、ダウンロードには上位100個の属性の完全なリストが含まれますが、UIのレポートには上位10個のみが含まれます。 探している属性がレポートに含まれていない場合、その属性がアクティビティに影響を与えなかったわけではありません。 属性が上位100個の属性のリストを作成しなかったことのみを意味します。
 
@@ -66,7 +66,7 @@ ht-degree: 11%
 
 | 要素 | 詳細 |
 |--- |--- |
-| 棒グラフ | 画面の上部にある多色の棒グラフを使用すると、相対的な重要度スコアを視覚化できます。 各カラーは、テーブル内のそれぞれの属性の横にあるドットにマップされます。 棒グラフの特定の色にカーソルを合わせると、その色が表す属性を確認できます。 上位100属性の重要度スコアは、合計で100%になります。 [!DNL Target] パーソナライゼーションモデルで使用できる属性の追加方法について詳しくは、[Target Personalization アルゴリズムのデータのアップロード ](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)を参照してください。 |
+| 棒グラフ | 画面の上部にある多色の棒グラフを使用すると、相対的な重要度スコアを視覚化できます。 各カラーは、テーブル内のそれぞれの属性の横にあるドットにマップされます。 棒グラフの特定の色にカーソルを合わせると、その色が表す属性を確認できます。 上位100属性の重要度スコアは、合計で100%になります。 [!DNL Target] パーソナライゼーションモデルで使用できる属性の追加方法について詳しくは、[Target Personalization アルゴリズムのデータのアップロード &#x200B;](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)を参照してください。 |
 | モデル属性ランキンググラフ | **モデル属性ランキング**&#x200B;のグラフには、[!DNL Target] パーソナライゼーションモデルが各訪問者に表示するコンテンツを決定した方法で最も重要だった上位10個の属性が含まれています。 重要度スコアは、特定の属性が、上位100個の属性に対して、このアクティビティのパーソナライゼーションモデルにどの程度重要であったかを示します。 |
 
 ## よくある質問 {#section_740910A52FA646B4AC9452F98C2F5719}
@@ -83,7 +83,7 @@ ht-degree: 11%
 
 はい。 **[!UICONTROL モデル API]**&#x200B;は、**[!UICONTROL Automated Personalization]** （AP）および&#x200B;**[!UICONTROL 自動ターゲット]** （AT）アクティビティのマシンラーニングモデルで使用される属性（機能とも呼ばれる）のリストを表示および管理できます。 1つ以上の属性をモデルで使用されないようにするには、Models APIを使用して、これらの属性をモデルブロックリストに追加します。
 
-詳細については、[ モデル APIの概要](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=ja){target=_blank}を参照してください。 APIを使用して属性をブロックするには、[ モデル API](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api-overview.html){target=_blank}を参照してください。
+詳細については、[&#x200B; モデル APIの概要](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=ja){target=_blank}を参照してください。 APIを使用して属性をブロックするには、[&#x200B; モデル API](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api-overview.html){target=_blank}を参照してください。
 
 +++
 

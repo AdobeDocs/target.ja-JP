@@ -1,7 +1,7 @@
 ---
 keywords: ターゲティング;エクスペリエンスのターゲット設定;xt;ランディングページ;ランディングページキャンペーン
-description: '[!DNL Adobe Target]の[!UICONTROL  エクスペリエンスのターゲット設定] （XT）アクティビティを使用して、マーケターが定義した一連のルールと条件に基づいて、特定のオーディエンスにコンテンツを配信する方法を説明します。'
-title: '[!UICONTROL  エクスペリエンスのターゲット設定] （XT）アクティビティとは何ですか？'
+description: '[!DNL Adobe Target]の[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティを使用して、マーケターが定義した一連のルールと条件に基づいて、特定のオーディエンスにコンテンツを配信する方法を説明します。'
+title: '[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティとは何ですか？'
 feature: Experience Targeting
 role: User
 level: Beginner
@@ -32,7 +32,7 @@ workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
 ---
-# [!UICONTROL  エクスペリエンスのターゲット設定]を開始する {#get-started-xt}
+# [!UICONTROL &#x200B; エクスペリエンスのターゲット設定]を開始する {#get-started-xt}
 
 >[!BEGINSHADEBOX]
 
@@ -58,6 +58,6 @@ ht-degree: 2%
 
 >[!VIDEO](https://video.tv.adobe.com/v/22418/)
 
-ビデオを視聴したら、[ エクスペリエンスのターゲット設定アクティビティの作成](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)に進みます。
+ビデオを視聴したら、[&#x200B; エクスペリエンスのターゲット設定アクティビティの作成](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)に進みます。
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}

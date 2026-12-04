@@ -44,15 +44,15 @@ ht-degree: 7%
 
 [!DNL Adobe Target] （A4T）のレポートソースとして[!DNL Adobe Analytics]を実装するには、いくつかの手順が必要です。 手順は、A4Tが[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=ja)と共に実装されるか、at.jsと共に実装されるかによって異なります。
 
-## ![Adobe Experience Platform Web SDK バッジ ](/help/main/assets/platform.png) Adobe Experience Platform Web SDKの実装手順 {#platform}
+## ![Adobe Experience Platform Web SDK バッジ &#x200B;](/help/main/assets/platform.png) Adobe Experience Platform Web SDKの実装手順 {#platform}
 
 次の手順では、Platform Web SDKを使用するサイトに統合をデプロイします。
 
-1. [!DNL Analytics]と[!DNL Target]のプロビジョニングをリクエストします。 A4Tを実装する前に、アカウントをプロビジョニングする必要があります。 [このフォームを使用してプロビジョニングをリクエスト ](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}。
+1. [!DNL Analytics]と[!DNL Target]のプロビジョニングをリクエストします。 A4Tを実装する前に、アカウントをプロビジョニングする必要があります。 [このフォームを使用してプロビジョニングをリクエスト &#x200B;](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}。
 
-1. ユーザー権限を設定します。 [!DNL Analytics]に基づくアクティビティを[!DNL Target]で作成する前に、ユーザーアカウントの要件を満たす必要があります。 [ ユーザー権限の要件](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md)を参照してください。
+1. ユーザー権限を設定します。 [!DNL Analytics]に基づくアクティビティを[!DNL Target]で作成する前に、ユーザーアカウントの要件を満たす必要があります。 [&#x200B; ユーザー権限の要件](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md)を参照してください。
 
-1. エッジ設定ツールを使用して、[!DNL Adobe Experience Platform]にEdge設定を作成します。 設定については、[ データストリームの作成と設定](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=ja)を参照してください。
+1. エッジ設定ツールを使用して、[!DNL Adobe Experience Platform]にEdge設定を作成します。 設定については、[&#x200B; データストリームの作成と設定](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=ja)を参照してください。
 
 1. [Platform Web SDKをサイトページに](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) インストールし、[configure](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html)します。 SDKは[!DNL Target]個のエクスペリエンスを配信し、トラッキングと分析のために[!DNL Analytics]を適用します。
 
@@ -61,13 +61,13 @@ ht-degree: 7%
    * **[!UICONTROL アクティビティごとに選択]**&#x200B;すると、各アクティビティの作成時に[!DNL Target]から[!DNL Analytics]の選択が可能になります。
    * **[!UICONTROL Adobe Analytics]**&#x200B;は、作成されたすべてのアクティビティのレポートソースとして[!DNL Analytics]を設定します。
 
-## ![at.js バッジ ](/help/main/assets/atjs.png) at.jsの実装手順 {#section_73961BAD5BB4430A95E073DE5C026277}
+## ![at.js バッジ &#x200B;](/help/main/assets/atjs.png) at.jsの実装手順 {#section_73961BAD5BB4430A95E073DE5C026277}
 
 次の手順では、at.jsを使用するサイトに統合をデプロイします。 必要なライブラリバージョンは、[実装要件](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#section_A0D2EF18033D4C3997B08A6EBB34C17A)に記載されています。
 
-1. [!DNL Analytics]と[!DNL Target]のプロビジョニングをリクエストします。 [!DNL Analytics]を[!DNL Target]のレポートソースとして実装した後、アカウントをプロビジョニングする必要があります。 [このフォームを使用してプロビジョニングをリクエスト ](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}。
+1. [!DNL Analytics]と[!DNL Target]のプロビジョニングをリクエストします。 [!DNL Analytics]を[!DNL Target]のレポートソースとして実装した後、アカウントをプロビジョニングする必要があります。 [このフォームを使用してプロビジョニングをリクエスト &#x200B;](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}。
 
-1. ユーザー権限を設定します。 [!DNL Analytics] ベースのアクティビティを[!DNL Target]で作成する前に、ユーザーアカウントの要件を満たす必要があります。 [ ユーザー権限の要件](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md)を参照してください。
+1. ユーザー権限を設定します。 [!DNL Analytics] ベースのアクティビティを[!DNL Target]で作成する前に、ユーザーアカウントの要件を満たす必要があります。 [&#x200B; ユーザー権限の要件](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md)を参照してください。
 
 1. [!DNL Adobe Experience Cloud] ソリューション全体でユーザーを識別するExperience Cloud Visitor ID サービスを実装します。 Experience Cloud訪問者IDの必要なバージョンを実装または移行します。
 
@@ -115,13 +115,13 @@ ht-degree: 7%
    }
    ```
 
-   その後、ペイロードは [ Data Insertion API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。 自動配分アクティビティと自動ターゲットアクティビティの場合は、sessionIdも転送する必要があります。 詳しくは、[Analytics for Target （A4T） レポート ](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}を参照してください。
+   その後、ペイロードは [&#x200B; Data Insertion API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。 自動配分アクティビティと自動ターゲットアクティビティの場合は、sessionIdも転送する必要があります。 詳しくは、[Analytics for Target （A4T） レポート &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}を参照してください。
 
    +++
 
    +++ 1回の呼び出しに対するペイロードの送信（オンデマンド）
 
-   グローバル設定が望ましくなく、よりオンデマンドなアプローチが望ましい場合は、at.js関数[getOffers （） ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffers-atjs-2.html){target=_blank}を使用し、**analyticsLogging: &quot;client_side&quot;**&#x200B;を渡します。 この呼び出しにのみ分析ペイロードが返され、[!DNL Target] バックエンドはペイロードを[!DNL Analytics]に転送しません。 このアプローチでは、ペイロードは、at.js [!DNL Target] リクエストごとにデフォルトではなく、指定された場合にのみ返されます。
+   グローバル設定が望ましくなく、よりオンデマンドなアプローチが望ましい場合は、at.js関数[getOffers （） &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffers-atjs-2.html){target=_blank}を使用し、**analyticsLogging: &quot;client_side&quot;**&#x200B;を渡します。 この呼び出しにのみ分析ペイロードが返され、[!DNL Target] バックエンドはペイロードを[!DNL Analytics]に転送しません。 このアプローチでは、ペイロードは、at.js [!DNL Target] リクエストごとにデフォルトではなく、指定された場合にのみ返されます。
 
    次に例を示します。
 
@@ -175,7 +175,7 @@ ht-degree: 7%
    }
    ```
 
-   その後、ペイロードは [ Data Insertion API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。
+   その後、ペイロードは [&#x200B; Data Insertion API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。
 
    +++
 

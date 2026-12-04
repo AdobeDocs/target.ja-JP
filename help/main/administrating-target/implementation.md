@@ -49,6 +49,6 @@ ht-degree: 21%
 
 1. **[!UICONTROL 実装]** ページにアクセスするには、**[!UICONTROL 管理]** > **[!UICONTROL 実装]**&#x200B;をクリックします。
 
-   ![ レポートページ ](/help/main/administrating-target/assets/implementation.png)
+   ![&#x200B; レポートページ &#x200B;](/help/main/administrating-target/assets/implementation.png)
 
-1. このページの設定について詳しくは、「[ タグマネージャーなしでTargetを実装する](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=ja){target=_blank}」を参照してください。
+1. このページの設定について詳しくは、「[&#x200B; タグマネージャーなしでTargetを実装する](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=ja){target=_blank}」を参照してください。

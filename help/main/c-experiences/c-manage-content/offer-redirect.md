@@ -50,13 +50,13 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->* リダイレクトオファーは、**[!UICONTROL オファー]**/**[!UICONTROL コードオファー]** ページまたは[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)で作成できます。 **[!UICONTROL Visual Experience Composer]** （VEC）では作成または適用できません。これは、[!DNL Target]要求の場所にコンテンツが挿入されているためです。これは、グローバル [!DNL Target]要求には適していない可能性が高いためです。
+>* リダイレクトオファーは、**[!UICONTROL オファー]**/**[!UICONTROL コードオファー]** ページまたは[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)で作成できます。 **[!UICONTROL Visual Experience Composer]** （VEC）では作成または適用できません。これは、[!DNL Target]要求の場所にコンテンツが挿入されているためです。これは、グローバル [!DNL Target]要求には適していない可能性が高いためです。
 >
 >* AJAX mbox （`mboxUpdate`）ではリダイレクト オファーを使用できません。
 >
->* [**[!UICONTROL Analyticsをレポートソース ]**](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）として使用するアクティビティでオファーをリダイレクトするには、最小要件を満たす実装が必要であり、さらに重要な情報が適用されます。 [ リダイレクトオファー – A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)を参照してください。
+>* [**[!UICONTROL Analyticsをレポートソース &#x200B;]**](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）として使用するアクティビティでオファーをリダイレクトするには、最小要件を満たす実装が必要であり、さらに重要な情報が適用されます。 [&#x200B; リダイレクトオファー – A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)を参照してください。
 >
->* リダイレクトするエクスペリエンスを設定するには、[URLへのリダイレクト ](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url)を参照してください。
+>* リダイレクトするエクスペリエンスを設定するには、[URLへのリダイレクト &#x200B;](/help/main/c-experiences/c-visual-experience-composer/redirect-offer.md#redirect-to-url)を参照してください。
 
 
 ## リダイレクト URLとオプション {#redirect-url-and-options}
@@ -79,7 +79,7 @@ ht-degree: 1%
 
   ファーストパーティおよびサードパーティのCookieの設定により、ドメインを渡す際にmbox セッション IDを渡す必要はありません。 このIDはサードパーティ Cookieに保持されるため、URLに不要です。
 
-## [!UICONTROL  コードオファー] ページからリダイレクトオファーを作成します {#create-from-code-offers}
+## [!UICONTROL &#x200B; コードオファー] ページからリダイレクトオファーを作成します {#create-from-code-offers}
 
 **[!UICONTROL コードオファー]** ページで作成されたリダイレクトオファーは、訪問者を別のページに送信します。例えば、A/B テストで2つの完全に異なるページを比較します。
 
@@ -87,35 +87,35 @@ ht-degree: 1%
 
 1. 「**[!UICONTROL オファーを作成]**」 > 「**[!UICONTROL オファーをリダイレクト]**」をクリックします。
 
-   「オファーを作成」メニューが開き、「オファーをリダイレクト」がハイライト表示されたオファーページの「![ コードオファー」タブ ](assets/offer_redirect_1.png)
+   「オファーを作成」メニューが開き、「オファーをリダイレクト」がハイライト表示されたオファーページの「![&#x200B; コードオファー」タブ &#x200B;](assets/offer_redirect_1.png)
 
 1. オファーのわかりやすい名前を入力します。
 
    わかりやすい名前を付けると、**[!UICONTROL Assets]** ライブラリでオファーをすばやく見つけることができます。
 
-1. （条件付き） [[!DNL Target Premium]  アカウント ](/help/main/c-intro/intro.md#premium)の場合、[ ワークスペース ](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)を選択します。
+1. （条件付き） [[!DNL Target Premium]  アカウント &#x200B;](/help/main/c-intro/intro.md#premium)の場合、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)を選択します。
 
 1. リダイレクト先のコンテンツまたは宛先の絶対URLを入力します。
 
-1. リダイレクトオファーをカスタマイズするオプションを選択します。 [ リダイレクト URLとオプション ](#redirect-url-and-options)を参照してください。
+1. リダイレクトオファーをカスタマイズするオプションを選択します。 [&#x200B; リダイレクト URLとオプション &#x200B;](#redirect-url-and-options)を参照してください。
 
    ![名前、Workspaceおよびリダイレクト URL フィールドを含むリダイレクト オファーを作成ダイアログと、「すべてのURL パラメーターを含める」および「mbox セッション IDを渡す」トグルが強調表示されている](assets/offer_redirect_2.png)
 
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-## [!UICONTROL  フォームベースのExperience Composer]でリダイレクトオファーを作成します {#create-from-form-composer}
+## [!UICONTROL &#x200B; フォームベースのExperience Composer]でリダイレクトオファーを作成します {#create-from-form-composer}
 
-[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)でアクティビティを構築している間にリダイレクトオファーを作成して、そのアクティビティ内の場所の訪問者を別のページに送信することもできます。
+[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)でアクティビティを構築している間にリダイレクトオファーを作成して、そのアクティビティ内の場所の訪問者を別のページに送信することもできます。
 
 1. アクティビティの作成中に、**[!UICONTROL コンテンツ]** セクションを表示する場所を選択します。
 
-1. **[!UICONTROL コンテンツ]** ドロップダウンリストをクリックし、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン ](/help/main/assets/icons/MoreSmallList.svg)）をクリックしてから、**[!UICONTROL リダイレクトオファーの変更]**&#x200B;をクリックします。
+1. **[!UICONTROL コンテンツ]** ドロップダウンリストをクリックし、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックしてから、**[!UICONTROL リダイレクトオファーの変更]**&#x200B;をクリックします。
 
-   「リダイレクトの変更」オファーがハイライト表示されたフォームベースのExperience Composer内の場所の![ コンテンツメニュー](assets/offer_redirect_3.png)
+   「リダイレクトの変更」オファーがハイライト表示されたフォームベースのExperience Composer内の場所の![&#x200B; コンテンツメニュー](assets/offer_redirect_3.png)
 
 1. 「**[!UICONTROL オファーを作成]**」 > 「**[!UICONTROL オファーをリダイレクト]**」をクリックします。
 
-   ![ オファーを作成メニューを開き、「オファーをリダイレクト」がハイライト表示されたリダイレクトオファーの変更ダイアログ ](assets/offer_redirect_4.png)
+   ![&#x200B; オファーを作成メニューを開き、「オファーをリダイレクト」がハイライト表示されたリダイレクトオファーの変更ダイアログ &#x200B;](assets/offer_redirect_4.png)
 
 1. オファーのわかりやすい名前を入力します。
 
@@ -123,7 +123,7 @@ ht-degree: 1%
 
 1. リダイレクト先のコンテンツまたは宛先の絶対URLを入力します。
 
-1. リダイレクトオファーをカスタマイズするオプションを選択します。 [ リダイレクト URLとオプション ](#redirect-url-and-options)を参照してください。
+1. リダイレクトオファーをカスタマイズするオプションを選択します。 [&#x200B; リダイレクト URLとオプション &#x200B;](#redirect-url-and-options)を参照してください。
 
    ![名前、Workspaceおよびリダイレクト URL フィールドを含むリダイレクト オファーを作成ダイアログと、「すべてのURL パラメーターを含める」および「mbox セッション IDを渡す」トグルが強調表示されている](assets/offer_redirect_2.png)
 
@@ -131,17 +131,17 @@ ht-degree: 1%
 
 ## アクティビティでのリダイレクトオファーの使用 {#use-redirect-offers}
 
-リダイレクトオファーは、エクスペリエンスとオファーを作成するための非ビジュアルなインターフェイスである[[!UICONTROL  フォームベースのExperience Composer]](/help/main/c-experiences/form-experience-composer.md)で適用されます。 このコンポーザーは、**[!UICONTROL Visual Experience Composer]**&#x200B;が利用できない場合や実用的でない場合（リダイレクトオファーを使用するエクスペリエンスを作成する場合など）、**[!UICONTROL A/B テスト]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）、**[!UICONTROL Automated Personalization]** （AP）、**[!UICONTROL Recommendations]**&#x200B;の各アクティビティで便利です。 現在、**[!UICONTROL Visual Experience Composer]** （VEC）ではリダイレクト オファーを適用できません。
+リダイレクトオファーは、エクスペリエンスとオファーを作成するための非ビジュアルなインターフェイスである[[!UICONTROL &#x200B; フォームベースのExperience Composer]](/help/main/c-experiences/form-experience-composer.md)で適用されます。 このコンポーザーは、**[!UICONTROL Visual Experience Composer]**&#x200B;が利用できない場合や実用的でない場合（リダイレクトオファーを使用するエクスペリエンスを作成する場合など）、**[!UICONTROL A/B テスト]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）、**[!UICONTROL Automated Personalization]** （AP）、**[!UICONTROL Recommendations]**&#x200B;の各アクティビティで便利です。 現在、**[!UICONTROL Visual Experience Composer]** （VEC）ではリダイレクト オファーを適用できません。
 
 1. **[!UICONTROL フォームベースのExperience Composer]**&#x200B;でアクティビティを作成または編集します。
 
-   詳細な手順については、[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)を参照してください。
+   詳細な手順については、[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)を参照してください。
 
 1. 場所を指定し、必要に応じてオーディエンスの絞り込みを追加します。
 
-1. **[!UICONTROL コンテンツ]** ドロップダウンリストをクリックし、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン ](/help/main/assets/icons/MoreSmallList.svg)）をクリックしてから、**[!UICONTROL リダイレクトオファーの変更]**&#x200B;をクリックします。
+1. **[!UICONTROL コンテンツ]** ドロップダウンリストをクリックし、**[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックしてから、**[!UICONTROL リダイレクトオファーの変更]**&#x200B;をクリックします。
 
-   「リダイレクトの変更」オファーがハイライト表示されたフォームベースのExperience Composer内の場所の![ コンテンツメニュー](assets/offer_redirect_3.png)
+   「リダイレクトの変更」オファーがハイライト表示されたフォームベースのExperience Composer内の場所の![&#x200B; コンテンツメニュー](assets/offer_redirect_3.png)
 
 1. 「**[!UICONTROL リダイレクトオファーの変更]**」ダイアログボックスでリダイレクトオファーを選択し、**[!UICONTROL 追加]**&#x200B;をクリックします。
 

@@ -59,7 +59,7 @@ ht-degree: 15%
 
    使用可能な設定については、次の節で説明します。
 
-1. **[!UICONTROL ターゲットプリセット]**&#x200B;の横にある「**[!UICONTROL その他のオプション]**」（![その他のオプションアイコン ](/help/main/assets/icons/MoreSmallListVert.svg)）アイコン >**[!UICONTROL 新規として保存]**）をクリックします。
+1. **[!UICONTROL ターゲットプリセット]**&#x200B;の横にある「**[!UICONTROL その他のオプション]**」（![その他のオプションアイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）アイコン >**[!UICONTROL 新規として保存]**）をクリックします。
 
    「**[!UICONTROL プリセットを作成]**」ダイアログボックスが表示されます。
 
@@ -74,11 +74,11 @@ ht-degree: 15%
 1. 既存のプリセットを操作するには、次のいずれかの操作を行います。
 
    * **Select a プリセット：**&#x200B;は、**[!UICONTROL ターゲットプリセット]** ドロップダウンリストから目的のプリセットをSelectします。
-   * **プリセットを編集：** プリセットをSelectしてから、必要に応じてレポートの設定を編集します。 設定を編集して「**[!UICONTROL 保存]**」をクリックすると、プリセット名の後にアスタリスク（&#42;）が表示され、プリセットが変更されたことを示します。 変更から新しいプリセットを作成するには、**[!UICONTROL 詳細オプション]** （![詳細オプションアイコン ](/help/main/assets/icons/MoreSmallListVert.svg)）アイコン > **[!UICONTROL 更新]**&#x200B;をクリックします。
+   * **プリセットを編集：** プリセットをSelectしてから、必要に応じてレポートの設定を編集します。 設定を編集して「**[!UICONTROL 保存]**」をクリックすると、プリセット名の後にアスタリスク（&#42;）が表示され、プリセットが変更されたことを示します。 変更から新しいプリセットを作成するには、**[!UICONTROL 詳細オプション]** （![詳細オプションアイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）アイコン > **[!UICONTROL 更新]**&#x200B;をクリックします。
 
      ![新しいプリセットダイアログボックス](/help/main/c-reports/c-report-settings/assets/report_preset.png)
 
-   * **プリセットを削除します：** プリセットをSelectし、**[!UICONTROL 詳細オプション]** （![詳細オプションアイコン ](/help/main/assets/icons/MoreSmallListVert.svg)）アイコン > **[!UICONTROL 削除]**、次に&#x200B;**[!UICONTROL 削除]**&#x200B;をもう一度クリックして確定します。 削除したプリセットは復元できません。
+   * **プリセットを削除します：** プリセットをSelectし、**[!UICONTROL 詳細オプション]** （![詳細オプションアイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）アイコン > **[!UICONTROL 削除]**、次に&#x200B;**[!UICONTROL 削除]**&#x200B;をもう一度クリックして確定します。 削除したプリセットは復元できません。
 
 ### プリセットエラー処理
 
@@ -96,20 +96,20 @@ ht-degree: 15%
 
 レポートのツールバーでは、レポートの表示内容と、レポートの保存、更新、ダウンロード方法を選択できます。
 
-![ レポートツールバー](/help/main/c-reports/c-report-settings/assets/report-toolbar.png)
+![&#x200B; レポートツールバー](/help/main/c-reports/c-report-settings/assets/report-toolbar.png)
 
 | 番号 | フィールド | 詳細 |
 |--- |--- |--- |
-| 1 | **[!UICONTROL プリセット]** | Select ドロップダウンリストから保存されたプリセット。 [ プリセットの作成と管理](#create-and-manage-presets)を参照してください。 |
-| 2 | **[!UICONTROL その他のオプション]** （![その他のオプション アイコン ](/help/main/assets/icons/MoreSmallListVert.svg)） | **[!UICONTROL 新しい名前で保存]**&#x200B;および&#x200B;**[!UICONTROL 削除]** オプションにアクセスします。 |
-| 3 | **[!UICONTROL レポート指標]** | グラフとグラフに表示する別の[成功指標](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)または複数の指標をSelectします。 デフォルトでは、アクティビティの作成時に成功指標の設定で決定される指標が、主な指標になります。 設定を変更してアクティビティを再度保存すると、レポート用のプライマリ指標が更新されます。 複数の指標の選択について詳しくは、[ レポートで複数の指標を表示](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics)を参照してください。 |
+| 1 | **[!UICONTROL プリセット]** | Select ドロップダウンリストから保存されたプリセット。 [&#x200B; プリセットの作成と管理](#create-and-manage-presets)を参照してください。 |
+| 2 | **[!UICONTROL その他のオプション]** （![その他のオプション アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)） | **[!UICONTROL 新しい名前で保存]**&#x200B;および&#x200B;**[!UICONTROL 削除]** オプションにアクセスします。 |
+| 3 | **[!UICONTROL レポート指標]** | グラフとグラフに表示する別の[成功指標](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)または複数の指標をSelectします。 デフォルトでは、アクティビティの作成時に成功指標の設定で決定される指標が、主な指標になります。 設定を変更してアクティビティを再度保存すると、レポート用のプライマリ指標が更新されます。 複数の指標の選択について詳しくは、[&#x200B; レポートで複数の指標を表示](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics)を参照してください。 |
 | 4 | **[!UICONTROL オーディエンス]** | レポートに表示されるオーディエンスを変更します。 詳しくは、[オーディエンス](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)を参照してください。 |
 | 5 | **[!UICONTROL プリセット日付範囲]** | プリセットの日付範囲を選択します。 [日付範囲](#date-range)を参照してください。 |
 | 6 | **[!UICONTROL 開始日]** | レポートの現在の日付範囲の開始日を表示します。 |
-| 7 | **[!UICONTROL 終了日]** | レポートの現在の日付範囲の終了日を表示します。 **[!UICONTROL カレンダー]** （![ カレンダーアイコン ](/help/main/assets/icons/Calendar.svg)）アイコンをクリックして、新しい&#x200B;**[!UICONTROL 開始]**&#x200B;および&#x200B;**[!UICONTROL 終了]**&#x200B;日を選択します。 |
-| 8 | **[!UICONTROL レポート設定]** （![ レポート設定アイコン ](/help/main/assets/icons/Setting.svg)） | カウント方法、コントロール、環境などを設定します。 [ レポート設定](#section_D99CE462107D45CABE0960F820E1E972)を参照してください。 |
-| 9 | **[!UICONTROL ダウンロード]** （![ ダウンロードアイコン ](/help/main/assets/icons/Download.svg)） | [!DNL .csv]形式のレポートデータをダウンロードして、Excel、Access、またはその他のデータ分析プログラムにすばやくインポートできます。 詳しくは、「[CSV ファイルでのデータのダウンロード](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)」を参照してください。 |
-| 10 | **[!UICONTROL 更新]** （![更新アイコン ](/help/main/assets/icons/Refresh.svg)） | ページ全体、設定、日付範囲を更新せずに、レポートのテーブルとグラフビューを更新します。 |
+| 7 | **[!UICONTROL 終了日]** | レポートの現在の日付範囲の終了日を表示します。 **[!UICONTROL カレンダー]** （![&#x200B; カレンダーアイコン &#x200B;](/help/main/assets/icons/Calendar.svg)）アイコンをクリックして、新しい&#x200B;**[!UICONTROL 開始]**&#x200B;および&#x200B;**[!UICONTROL 終了]**&#x200B;日を選択します。 |
+| 8 | **[!UICONTROL レポート設定]** （![&#x200B; レポート設定アイコン &#x200B;](/help/main/assets/icons/Setting.svg)） | カウント方法、コントロール、環境などを設定します。 [&#x200B; レポート設定](#section_D99CE462107D45CABE0960F820E1E972)を参照してください。 |
+| 9 | **[!UICONTROL ダウンロード]** （![&#x200B; ダウンロードアイコン &#x200B;](/help/main/assets/icons/Download.svg)） | [!DNL .csv]形式のレポートデータをダウンロードして、Excel、Access、またはその他のデータ分析プログラムにすばやくインポートできます。 詳しくは、「[CSV ファイルでのデータのダウンロード](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)」を参照してください。 |
+| 10 | **[!UICONTROL 更新]** （![更新アイコン &#x200B;](/help/main/assets/icons/Refresh.svg)） | ページ全体、設定、日付範囲を更新せずに、レポートのテーブルとグラフビューを更新します。 |
 
 ### 期間 {#section_A410A768403C4E01891F95CB357E63ED}
 
@@ -127,7 +127,7 @@ ht-degree: 15%
 
 使用可能なオプションは、選択したアクティビティタイプによって異なります。 レポート設定を設定するには：
 
-1. **[!UICONTROL レポート設定]** （![ レポート設定アイコン ](/help/main/assets/icons/Setting.svg)）アイコン（**8**）をクリックします。
+1. **[!UICONTROL レポート設定]** （![&#x200B; レポート設定アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）アイコン（**8**）をクリックします。
 
 1. 次のオプションの説明に従って、必要な変更を行います。
 
@@ -139,8 +139,8 @@ ht-degree: 15%
 
    次の注意事項を検討してください。
 
-   * [**[!UICONTROL 自動ターゲット ]**アクティビティ ](/help/main/c-activities/auto-target/auto-target-to-optimize.md)の場合、カウント方法として**[!UICONTROL &#x200B;訪問者&#x200B;]**を選択するオプションはありません。**[!UICONTROL &#x200B;自動ターゲット ]**は、訪問者がプロットできない唯一のアクティビティ タイプです。
-   * [Analyticsをレポートソース （A4T） ](/help/main/c-integrating-target-with-mac/a4t/a4t.md)として使用するアクティビティの場合、訪問者、訪問、またはインプレッションを累積してプロットすることはできません。
+   * [**[!UICONTROL 自動ターゲット &#x200B;]**&#x200B;アクティビティ &#x200B;](/help/main/c-activities/auto-target/auto-target-to-optimize.md)の場合、カウント方法として&#x200B;**[!UICONTROL &#x200B;訪問者&#x200B;]**&#x200B;を選択するオプションはありません。**[!UICONTROL &#x200B;自動ターゲット &#x200B;]**&#x200B;は、訪問者がプロットできない唯一のアクティビティ タイプです。
+   * [Analyticsをレポートソース （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md)として使用するアクティビティの場合、訪問者、訪問、またはインプレッションを累積してプロットすることはできません。
 
    +++
 
@@ -188,10 +188,10 @@ ht-degree: 15%
 
 | 表示 | 詳細 |
 |--- |--- |
-| **[!UICONTROL テーブルビュー]** （![ テーブルビューアイコン ](/help/main/assets/icons/Table.svg)） | レポートを表として表示します。 |
-| **[!UICONTROL グラフ表示]** （![ グラフ表示アイコン ](/help/main/assets/icons/GraphTrend.svg)） | レポートをグラフとして表示します。 |
-| **[!UICONTROL セグメントの自動化]** （![ セグメントの自動化アイコン ](/help/main/assets/icons/AutomatedSegment.svg)） | [自動セグメント レポート ](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)を表示します。 **[!UICONTROL Automated Personalization]** （AP）および&#x200B;**[!UICONTROL 自動ターゲット]** （AT）アクティビティでのみ使用できます。 |
-| **[!UICONTROL 重要な属性]** （![重要な属性アイコン ](/help/main/assets/icons/ViewList.svg)） | [重要属性レポート ](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)を表示します。 **[!UICONTROL Automated Personalization]** （AP）および&#x200B;**[!UICONTROL 自動ターゲット]** （AT）アクティビティでのみ使用できます。 |
+| **[!UICONTROL テーブルビュー]** （![&#x200B; テーブルビューアイコン &#x200B;](/help/main/assets/icons/Table.svg)） | レポートを表として表示します。 |
+| **[!UICONTROL グラフ表示]** （![&#x200B; グラフ表示アイコン &#x200B;](/help/main/assets/icons/GraphTrend.svg)） | レポートをグラフとして表示します。 |
+| **[!UICONTROL セグメントの自動化]** （![&#x200B; セグメントの自動化アイコン &#x200B;](/help/main/assets/icons/AutomatedSegment.svg)） | [自動セグメント レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)を表示します。 **[!UICONTROL Automated Personalization]** （AP）および&#x200B;**[!UICONTROL 自動ターゲット]** （AT）アクティビティでのみ使用できます。 |
+| **[!UICONTROL 重要な属性]** （![重要な属性アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)） | [重要属性レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)を表示します。 **[!UICONTROL Automated Personalization]** （AP）および&#x200B;**[!UICONTROL 自動ターゲット]** （AT）アクティビティでのみ使用できます。 |
 
 ## テーブル表示オプション
 
@@ -206,7 +206,7 @@ ht-degree: 15%
 
 ### 場所の貢献度 {#section_5832F126AC114AE1ABFFF4D9B904393B}
 
-[**[!UICONTROL 場所の貢献度]**](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md) （![場所の貢献度アイコン ](/help/main/assets/icons/LocationContribution.svg)）アイコンをクリックして、レポートを切り替えて、多変量テスト（MVT）アクティビティの場所ごとの貢献度を表示します。
+[**[!UICONTROL 場所の貢献度]**](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md) （![場所の貢献度アイコン &#x200B;](/help/main/assets/icons/LocationContribution.svg)）アイコンをクリックして、レポートを切り替えて、多変量テスト（MVT）アクティビティの場所ごとの貢献度を表示します。
 
 ## グラフ表示オプション
 

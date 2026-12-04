@@ -1,7 +1,7 @@
 ---
 keywords: AEM;Experience Manager;Adobe Experience Manager;統合;エクスペリエンスフラグメント;コンテンツフラグメント
 description: '[!DNL Adobe Target] アクティビティで[!DNL Adobe Experience Manager] エクスペリエンスフラグメントとコンテンツフラグメントを使用する方法について説明します。'
-title: AEM [!UICONTROL  エクスペリエンスフラグメント ]と[!UICONTROL  コンテンツフラグメント ]の使用を開始する
+title: AEM [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]と[!UICONTROL &#x200B; コンテンツフラグメント &#x200B;]の使用を開始する
 feature: Integrations
 role: User
 level: Beginner, Intermediate
@@ -31,7 +31,7 @@ workflow-type: tm+mt
 source-wordcount: '390'
 ht-degree: 12%
 ---
-# AEM [!UICONTROL  エクスペリエンスフラグメント ]と[!UICONTROL  コンテンツフラグメント ]の使用を開始する {#aem-fragments}
+# AEM [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]と[!UICONTROL &#x200B; コンテンツフラグメント &#x200B;]の使用を開始する {#aem-fragments}
 
 >[!BEGINSHADEBOX]
 
@@ -57,8 +57,8 @@ ht-degree: 12%
 
 | フラグメントのタイプ | 要件 | フラグメントを使用できるコンポーザー |
 |---|---|---|
-| **[!UICONTROL エクスペリエンスフラグメント]** | [ エクスペリエンスフラグメントの要件](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md#requirements) | [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) （VEC）と[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md) |
-| **[!UICONTROL コンテンツフラグメント]** | [ コンテンツフラグメントの要件](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md#requirements) | [ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)のみ |
+| **[!UICONTROL エクスペリエンスフラグメント]** | [&#x200B; エクスペリエンスフラグメントの要件](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md#requirements) | [Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) （VEC）と[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md) |
+| **[!UICONTROL コンテンツフラグメント]** | [&#x200B; コンテンツフラグメントの要件](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md#requirements) | [&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)のみ |
 
 **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;と&#x200B;**[!UICONTROL コンテンツフラグメント]**&#x200B;の利用は、アクティビティタイプによって異なります。
 
@@ -67,15 +67,15 @@ ht-degree: 12%
 | [**[!UICONTROL A/B テスト]**](/help/main/c-activities/t-test-ab/test-ab.md) | ○ |
 | [**[!UICONTROL 自動配分]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | ○ |
 | [**[!UICONTROL 自動ターゲット]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | はい |
-| [**[!UICONTROL Automated Personalization ]**（AP） ](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | はい |
-| [**[!UICONTROL  エクスペリエンスのターゲット設定&#x200B;]**（XT） ](/help/main/c-activities/t-experience-target/experience-target.md) | はい |
-| [**[!UICONTROL 多変量テスト ]**（MVT） ](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | × |
+| [**[!UICONTROL Automated Personalization &#x200B;]**（AP） &#x200B;](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | はい |
+| [**[!UICONTROL &#x200B; エクスペリエンスのターゲット設定&#x200B;]**（XT） &#x200B;](/help/main/c-activities/t-experience-target/experience-target.md) | はい |
+| [**[!UICONTROL 多変量テスト &#x200B;]**（MVT） &#x200B;](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | × |
 | [**[!UICONTROL レコメンデーション]**](/help/main/c-recommendations/recommendations.md) | × |
 
 ## エクスペリエンスフラグメントとコンテンツフラグメントの違い {#difference}
 
 [!DNL Adobe Experience Manager] **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;と&#x200B;**[!UICONTROL コンテンツフラグメント]**&#x200B;は表面的には似ているように見えるかもしれませんが、各フラグメントタイプは異なるユースケースで重要な役割を果たします。
 
-**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;と&#x200B;**[!UICONTROL コンテンツフラグメント]**&#x200B;の類似性と相違点、およびそれらを使用するタイミングと方法について詳しくは、[ コンテンツフラグメント ]と[!UICONTROL  エクスペリエンスフラグメント ]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=ja){target=_blank}を参照してください。[!UICONTROL 
+**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;と&#x200B;**[!UICONTROL コンテンツフラグメント]**&#x200B;の類似性と相違点、およびそれらを使用するタイミングと方法について詳しくは、[ コンテンツフラグメント ]と[[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=ja){target=_blank}を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

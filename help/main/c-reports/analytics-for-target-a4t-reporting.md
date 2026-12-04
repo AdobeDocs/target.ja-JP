@@ -33,4 +33,4 @@ ht-degree: 14%
 
 ➡️ [A4T レポートの詳細](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting)
 
-➡️ [Adobe AnalyticsをAdobe Target （A4T） ](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)のレポートソースとして使用する方法について詳しく見る
+➡️ [Adobe AnalyticsをAdobe Target （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)のレポートソースとして使用する方法について詳しく見る

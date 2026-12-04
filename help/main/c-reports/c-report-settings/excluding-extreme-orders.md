@@ -52,9 +52,9 @@ ht-degree: 3%
 アクティビティのレポート設定で「**[!UICONTROL Extreme Valuesを除外]**」トグルをオンにします。
 
 1. **[!UICONTROL 収益]**&#x200B;または&#x200B;**[!UICONTROL エンゲージメント]**&#x200B;指標タイプのアクティビティを開き、**[!UICONTROL レポート]** タブをクリックします。
-1. **[!UICONTROL レポート設定]** （![ レポート設定アイコン ](/help/main/assets/icons/Setting.svg)）アイコンをクリックして、**[!UICONTROL 設定]** ダイアログボックスを開きます。
+1. **[!UICONTROL レポート設定]** （![&#x200B; レポート設定アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）アイコンをクリックして、**[!UICONTROL 設定]** ダイアログボックスを開きます。
 
-   ![極値を除外トグルを含む設定ダイアログボックス ](/help/main/c-reports/c-report-settings/assets/exclude_extreme_values.png)
+   ![極値を除外トグルを含む設定ダイアログボックス &#x200B;](/help/main/c-reports/c-report-settings/assets/exclude_extreme_values.png)
 
 1. 必要に応じて、「**[!UICONTROL Extreme Valuesを除外]**」トグルをオンまたはオフに設定します。
 1. 「**[!UICONTROL 保存]**」をクリックします。

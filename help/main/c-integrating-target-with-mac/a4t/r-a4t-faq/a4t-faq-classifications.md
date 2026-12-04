@@ -1,6 +1,6 @@
 ---
 keywords: faq；よくある質問；targetの分析；a4T；分類；分類インポーター；tnt後アクション；イベントコード
-description: 分類とTarget ] （A4T）の[!UICONTROL Analyticsの使用に関する質問に対する回答を検索します。
+description: 分類とTarget  （A4T）のAnalyticsの使用に関する質問に対する回答を検索します。
 title: 分類 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User
@@ -65,6 +65,6 @@ TNT文字列の形式は、アクティビティタイプによって異なり�
 
 ## 分類ファイルの読み込み
 
-分類ファイルは、[ ブラウザー読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)または[FTP読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)を使用して、UIから頻繁に読み込むことができます。 エンジニアリングサービスは、クリックストリームデータフィードとともにルックアップテーブルとしてファイルを取得するためにも使用できます。
+分類ファイルは、[&#x200B; ブラウザー読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en)または[FTP読み込み](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)を使用して、UIから頻繁に読み込むことができます。 エンジニアリングサービスは、クリックストリームデータフィードとともにルックアップテーブルとしてファイルを取得するためにも使用できます。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

@@ -35,9 +35,9 @@ ht-degree: 17%
 
 複数の指標をレポートに表示する際は、次の点に注意してください。
 
-* 複数の指標を表示する機能は、[A/B テスト ](/help/main/c-activities/t-test-ab/test-ab.md)、[自動割り当て](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)、[自動ターゲット ](/help/main/c-activities/auto-target/auto-target-to-optimize.md)、[ エクスペリエンスのターゲット設定](/help/main/c-activities/t-experience-target/experience-target.md) （XT）アクティビティでのみ使用できます。
-* Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）に[Analyticsを使用するアクティビティのレポートに20個を超える指標を追加することはできません。 A4Tを使用していない&#x200B;*アクティビティの場合は、アクティビティに含まれる指標の数だけレポートに追加できます。*
-* 複数の指標を選択している場合、[ ダウンロードオプション ](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)を使用してレポートをCSVにダウンロードすることはできません。 **[!UICONTROL ダウンロード]** オプションを有効にするには、1つの指標を選択する必要があります。
+* 複数の指標を表示する機能は、[A/B テスト &#x200B;](/help/main/c-activities/t-test-ab/test-ab.md)、[自動割り当て](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)、[自動ターゲット &#x200B;](/help/main/c-activities/auto-target/auto-target-to-optimize.md)、[&#x200B; エクスペリエンスのターゲット設定](/help/main/c-activities/t-experience-target/experience-target.md) （XT）アクティビティでのみ使用できます。
+* Target[&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）にAnalyticsを使用するアクティビティのレポートに20個を超える指標を追加することはできません。 A4Tを使用していない&#x200B;*アクティビティの場合は、アクティビティに含まれる指標の数だけレポートに追加できます。*
+* 複数の指標を選択している場合、[&#x200B; ダウンロードオプション &#x200B;](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)を使用してレポートをCSVにダウンロードすることはできません。 **[!UICONTROL ダウンロード]** オプションを有効にするには、1つの指標を選択する必要があります。
 * 2015年7月[!DNL Target] リリース（2015年7月30日）より前に作成されたアクティビティの複数の指標を表示することはできません。
 
 ## Select指標 {#select-multiple-metrics}

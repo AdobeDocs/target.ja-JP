@@ -58,14 +58,14 @@ ht-degree: 16%
 
 2つのレポートをダウンロードできます。 Selectは、実行する分析と一致するものです。
 
-1. 「**[!UICONTROL アクティビティ]**」をクリックしてから、希望するアクティビティをリストからクリックします。 アクティビティの長いリストをフィルターするには、[ レポートの表示](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B)を参照してください。
+1. 「**[!UICONTROL アクティビティ]**」をクリックしてから、希望するアクティビティをリストからクリックします。 アクティビティの長いリストをフィルターするには、[&#x200B; レポートの表示](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B)を参照してください。
 1. 「**[!UICONTROL レポート]**」タブをクリックします。
-1. **[!UICONTROL ダウンロード]** （![ ダウンロードアイコン ](/help/main/assets/icons/Download.svg)）アイコンをクリックし、[!DNL Excel]およびその他のツールで分析するためにダウンロードするレポートタイプを選択します。
+1. **[!UICONTROL ダウンロード]** （![&#x200B; ダウンロードアイコン &#x200B;](/help/main/assets/icons/Download.svg)）アイコンをクリックし、[!DNL Excel]およびその他のツールで分析するためにダウンロードするレポートタイプを選択します。
 
    * [**[!UICONTROL レポートを CSV に書き出す]**](#section_38BD9743EB254453B5F4A0A6F2720CD3)
    * [**[!UICONTROL 注文の詳細を CSV に書き出す]**](#section_96B3F578F91F4CA3AFE38BACA2A0F11E)
 
-   ![ ダウンロードメニュー](assets/download.png)
+   ![&#x200B; ダウンロードメニュー](assets/download.png)
 
 ## [!UICONTROL レポートを CSV に書き出す] {#section_38BD9743EB254453B5F4A0A6F2720CD3}
 
@@ -78,7 +78,7 @@ ht-degree: 16%
 
 >[!NOTE]
 >
->CSV レポートには生データのみが含まれます。 訪問者あたりの売上高、上昇率、A/B テストに使用された信頼性などの計算指標は含まれていません。 これらの指標を計算するには、[!DNL Target] [信頼性の計算ツール ](/help/main/assets/complete_confidence_calculator.xlsx) Excel ファイルをダウンロードしてアクティビティの値を入力するか、A/Bn テスト ](/help/main/c-reports/statistical-methodology/statistical-calculations.md)で[統計計算を確認します。
+>CSV レポートには生データのみが含まれます。 訪問者あたりの売上高、上昇率、A/B テストに使用された信頼性などの計算指標は含まれていません。 これらの指標を計算するには、[!DNL Target] [信頼性の計算ツール &#x200B;](/help/main/assets/complete_confidence_calculator.xlsx) Excel ファイルをダウンロードしてアクティビティの値を入力するか、A/Bn テスト [&#128279;](/help/main/c-reports/statistical-methodology/statistical-calculations.md)で統計計算を確認します。
 
 ## [!UICONTROL 注文の詳細を CSV に書き出す] {#section_96B3F578F91F4CA3AFE38BACA2A0F11E}
 
@@ -90,7 +90,7 @@ ht-degree: 16%
 | 注文金額 | 「発注」 mboxを挿入した場合に使用できます。 |
 | 注文フラグ | 重複した注文または極端な注文を示します。 注文が極値としてフラグ付けされるタイミングを決定するルールについては、[極値の除外](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#exclude-extreme-values)を参照してください。 |
 | 製品 ID | 製品IDの長さの合計（コンマで連結）は、255文字を超えてはなりません。 それ以外の場合、IDがレポートに正しく表示されません。 例えば、注文にIDが「aa, bb」の商品がある場合、全長は「aa, bb」 = 5です。 |
-| エクスペリエンス | **[!UICONTROL A/B テスト]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）、**[!UICONTROL 多変量テスト]** （MVT）アクティビティの&#x200B;**[!UICONTROL 注文詳細]** レポートでは、**[!UICONTROL エクスペリエンス]**&#x200B;列にエクスペリエンス `localId`が含まれています。 これは、オファートークン `$campaign.recipe.id` からの出力値です。<br>**[!UICONTROL Automated Personalization ]**（AP） アクティビティには**[!UICONTROL  Experience ]**列がありません。**[!UICONTROL  アルゴリズム名&#x200B;]**列は、[!DNL Target]の他の場所で示されているように、「コントロール」と「ターゲット設定」の用語に置き換えられました。<br>**[!UICONTROL Recommendations]** アクティビティは影響を受けませんでした。 |
+| エクスペリエンス | **[!UICONTROL A/B テスト]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）、**[!UICONTROL 多変量テスト]** （MVT）アクティビティの&#x200B;**[!UICONTROL 注文詳細]** レポートでは、**[!UICONTROL エクスペリエンス]**&#x200B;列にエクスペリエンス `localId`が含まれています。 これは、オファートークン `$campaign.recipe.id` からの出力値です。<br>**[!UICONTROL Automated Personalization &#x200B;]**（AP） アクティビティには&#x200B;**[!UICONTROL &#x200B; Experience &#x200B;]**&#x200B;列がありません。**[!UICONTROL &#x200B; アルゴリズム名&#x200B;]**&#x200B;列は、[!DNL Target]の他の場所で示されているように、「コントロール」と「ターゲット設定」の用語に置き換えられました。<br>**[!UICONTROL Recommendations]** アクティビティは影響を受けませんでした。 |
 
 >[!NOTE]
 >

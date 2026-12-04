@@ -74,7 +74,7 @@ ht-degree: 22%
 [!DNL Recommendations] ワークフローが簡略化されています。 視覚的なワークフローでは、複雑なフォームではなく、次の手順に従います。
 
 1. 条件を選択します。
-1. 事前設定済みの[ デザイン ](/help/main/c-recommendations/c-design-overview/create-design.md#create-design)を選択します。
+1. 事前設定済みの[&#x200B; デザイン &#x200B;](/help/main/c-recommendations/c-design-overview/create-design.md#create-design)を選択します。
 1. レコメンデーションの結果をプレビューします。
 
 ## プレビュー表示 {#visual-preview}

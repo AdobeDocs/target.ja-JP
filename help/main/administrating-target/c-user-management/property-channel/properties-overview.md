@@ -62,9 +62,9 @@ ht-degree: 22%
 
 | タスク | で実行 |
 |---|---|
-| [手順1: ユーザーの追加（オプション） ](#add-users) | [!DNL Adobe Admin Console for Enterprise] |
+| [手順1: ユーザーの追加（オプション） &#x200B;](#add-users) | [!DNL Adobe Admin Console for Enterprise] |
 | [手順2: ワークスペース （製品プロファイル）の作成](#create-workspace) | [!DNL Adobe Admin Console for Enterprise] |
-| [手順3: ユーザーグループの作成（オプション） ](#create-user-groups) | [!DNL Adobe Admin Console for Enterprise] |
+| [手順3: ユーザーグループの作成（オプション） &#x200B;](#create-user-groups) | [!DNL Adobe Admin Console for Enterprise] |
 | [手順4: プロパティの作成](#create-properties) | [!DNL Target] UI |
 | [手順5: `at_property` パラメーター](#update-implementation)を含めるように実装を更新します | [!DNL Target] UI、at.js関数、または[!DNL Adobe Experience Platform]のタグ |
 | [手順6：役割と権限の指定](#specify-roles) | [!DNL Adobe Admin Console for Enterprise] |
@@ -152,7 +152,7 @@ ht-degree: 22%
 1. [手順4: プロパティの作成](#create-properties)でクリップボードにコピーした実装コードを使用します。 そのコードが利用できない場合は、もう一度取得します。
 
    1. [!DNL Target]で、**[!UICONTROL 管理]** > **[!UICONTROL プロパティ]**&#x200B;をクリックして、**[!UICONTROL プロパティ]**&#x200B;のリストを表示します。
-   1. 表示するプロパティの&#x200B;**[!UICONTROL 最終更新日]**&#x200B;列にマウスポインターを置き、**[!UICONTROL コード]** アイコン （![ コードアイコン ](/help/main/assets/icons/Code.svg)）をクリックします。
+   1. 表示するプロパティの&#x200B;**[!UICONTROL 最終更新日]**&#x200B;列にマウスポインターを置き、**[!UICONTROL コード]** アイコン （![&#x200B; コードアイコン &#x200B;](/help/main/assets/icons/Code.svg)）をクリックします。
 
       ![プロパティホバーコード](/help/main/administrating-target/c-user-management/property-channel/assets/code_property_new.png)
 

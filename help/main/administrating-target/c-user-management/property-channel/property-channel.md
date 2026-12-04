@@ -70,7 +70,7 @@ ht-degree: 21%
 
 {{permissions-update}}
 
-[!DNL Target Premium]人のお客様は、この記事と[ エンタープライズ権限の設定](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)の手順に従います。 組織に適用されるライセンスを確認するには、[ ユーザーの管理](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)を参照してください。
+[!DNL Target Premium]人のお客様は、この記事と[&#x200B; エンタープライズ権限の設定](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)の手順に従います。 組織に適用されるライセンスを確認するには、[&#x200B; ユーザーの管理](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)を参照してください。
 
 >[!IMPORTANT]
 >
@@ -248,7 +248,7 @@ ht-degree: 21%
 
 +++ アクティビティを別のワークスペースに移動させることはできますか？
 
-アクティビティをワークスペースから別のワークスペースに移動することはできません。 ただし、アクティビティは任意のワークスペースにコピーできますが、レポートデータは引き継がれません。 詳しくは、[ ワークスペースを使用する際のアクティビティのコピーと編集](/help/main/c-activities/edit-activity.md#section_45A92E1DD3934523B07E71EF90C4F8B6)を参照してください。
+アクティビティをワークスペースから別のワークスペースに移動することはできません。 ただし、アクティビティは任意のワークスペースにコピーできますが、レポートデータは引き継がれません。 詳しくは、[&#x200B; ワークスペースを使用する際のアクティビティのコピーと編集](/help/main/c-activities/edit-activity.md#section_45A92E1DD3934523B07E71EF90C4F8B6)を参照してください。
 
 移行前に作成したアクティビティは、編集やプロパティの割り当てがおこなわれない限り、これまでと同じくデフォルトのワークスペースで実行されます。 特定のワークスペースのアクティビティは、そのワークスペースに割り当てられたプロパティを尊重するため、移行前と同じ動作が維持されない場合があります。
 

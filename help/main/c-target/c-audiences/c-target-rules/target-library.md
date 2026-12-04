@@ -27,7 +27,7 @@ ht-degree: 33%
 
 事前定義済みのターゲティングルールに基づいて、[!DNL Adobe Target]を使用してユーザーをターゲティングします。
 
-**[!UICONTROL ターゲットライブラリ]** カテゴリの事前定義済みオーディエンスは、レガシーオーディエンスであり、他のカテゴリに存在します。 詳細とベストプラクティスについては、[ ターゲットとオーディエンスのよくある質問](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D)を参照してください。
+**[!UICONTROL ターゲットライブラリ]** カテゴリの事前定義済みオーディエンスは、レガシーオーディエンスであり、他のカテゴリに存在します。 詳細とベストプラクティスについては、[&#x200B; ターゲットとオーディエンスのよくある質問](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D)を参照してください。
 
 1. [!DNL Target] インターフェイスで、「**[!UICONTROL オーディエンス]**」 > 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
 1. オーディエンスに名前を付け、オプションの説明を追加します。

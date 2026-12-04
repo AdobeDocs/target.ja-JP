@@ -65,7 +65,7 @@ ht-degree: 11%
 
 たとえば、POS システムからの購入データを、訪問者プロファイルに関連付けることができます。 これを行うには、最大200個のオフライン変数を含むCSV ファイルを作成し、ファイルのアップロードを通じて[!DNL Adobe Experience Cloud]に直接アップロードするか、FTPを使用してファイルをホストし、定期的な更新をスケジュールします。 顧客属性が[!DNL Adobe Experience Cloud]に含まれると、[!DNL Adobe Analytics]や[!DNL Target]などの[!DNL Experience Cloud]個のソリューションにマッピングされ、分析、テスト、パーソナライゼーションに利用できるようになります。
 
-詳細な手順については、[ カスタム属性](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/working-with-customer-attributes.html?lang=ja)を参照してください。
+詳細な手順については、[&#x200B; カスタム属性](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/working-with-customer-attributes.html?lang=ja)を参照してください。
 
 **知っておくべきこと：** [!DNL Target]は、さまざまなテクノロジーで適切に動作するオープンで非依存のプラットフォームであるため、CRMまたは購入したデータをさまざまな方法で追加できます。 これにより、自社に最適な手法を選択できます。
 
@@ -87,7 +87,7 @@ ht-degree: 11%
 
 応答トークンを使用すると、管理者は[!DNL Target]からサードパーティ製ツールにデータを取得できます。 これは、アンケートツールで収集したデータに[!DNL Target] データを追加するのに役立ちます。 例えば、調査で、ある母集団のサンプルが「9」のエクスペリエンスをスコアし、別の母集団が「4」のエクスペリエンスをスコアしたことが示された場合、[!DNL Target] データは、エクスペリエンス Aを見た人とエクスペリエンス Bを見た人を示します。応答トークンは、[!DNL Target] データを内部データウェアハウスに書き出すこともできます。 これを行うには、**[!UICONTROL 管理]**&#x200B;をクリックし、目的の応答トークンの横にあるスイッチをオンの位置に切り替えます。 次に、アクティビティを作成します。 すると、データをサードパーティベンダーに転送する準備が整います。 デバッグツールは、[!DNL Target]がデータを書き出していることを確認します。
 
-詳細な手順については、[応答トークン ](/help/main/administrating-target/response-tokens.md)を参照してください。
+詳細な手順については、[応答トークン &#x200B;](/help/main/administrating-target/response-tokens.md)を参照してください。
 
 **役立つヒント：**&#x200B;管理者がサードパーティに関連付けられた応答トークンをアクティベートする前に、開発者はそのサードパーティ企業とのパートナーシップを設定する必要があります。
 
@@ -119,7 +119,7 @@ ht-degree: 11%
 
 **役に立つヒント：** ユーザーを追加する際に、以前に組織にチームメンバーの名前が追加されていない場合（サードパーティの代理店スタッフの場合など）、メールアドレスとパスワードトリガーを入力し、チームのワークスペースに参加するための招待メールを送信します。
 
-[!DNL Target Standard]では、読み取り専用、編集者、承認者の役割を使用して、[3つのレベルのアクセス ](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)を割り当てることができます。
+[!DNL Target Standard]では、読み取り専用、編集者、承認者の役割を使用して、[3つのレベルのアクセス &#x200B;](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)を割り当てることができます。
 
 +++
 
@@ -127,7 +127,7 @@ ht-degree: 11%
 
 カスタマージャーニーの各ページで送料無料などのオファーをテストすることで、web サイトの複数のページで発生するジャーニーにおいて、オファーがどのように機能するのかを明らかにします。
 
-詳細な手順については、[ マルチページアクティビティ ](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md)を参照してください。
+詳細な手順については、[&#x200B; マルチページアクティビティ &#x200B;](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md)を参照してください。
 
 **役立つヒント：** ページ範囲を指定した後にURLを変更すると、エクスペリエンスがリセットされるので、指定したバリエーションは表示されなくなります。 URLを変更する必要がある場合は、エクスペリエンスを再定義します。
 
@@ -137,7 +137,7 @@ ht-degree: 11%
 
 Adobe Experience Versionsなら、ひとつのテストで、必要な数のオーディエンスに対してバリエーションを実行できます。 例えば、送料無料を提供するバナー広告では、3つの異なるオーディエンスを対象としたテストを実施することなく、米国、英国、米国の顧客に対して画像や通貨のバリエーションを提供することができます。
 
-詳細な手順については、[A/B テストでの複数のエクスペリエンスオーディエンス ](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md)を参照してください。
+詳細な手順については、[A/B テストでの複数のエクスペリエンスオーディエンス &#x200B;](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md)を参照してください。
 
 +++
 
@@ -153,7 +153,7 @@ Adobe Experience Versionsなら、ひとつのテストで、必要な数のオ�
 
 予期せぬ天候イベントの影響を受けるお客様など、再びターゲットにされないことが判明しているセグメントをターゲットにする場合、1回限りの使用に対応したオーディエンスライブラリを煩雑にすることなく作業を完了できます。 これにより、繰り返し使用されるオーディエンスを簡単に見つけることができます。
 
-詳細な手順については、[ アクティビティのみのオーディエンスの作成](/help/main/c-target/creating-activity-only-audience.md)を参照してください。
+詳細な手順については、[&#x200B; アクティビティのみのオーディエンスの作成](/help/main/c-target/creating-activity-only-audience.md)を参照してください。
 
 **高度に要求された機能：**&#x200B;お客様から、使い捨てのオーディエンスがオーディエンスライブラリに自動的に保存されないようにする機能が求められました。 ライブラリを整理しておくために、オーディエンスを手動で削除する必要がなくなりました。
 
@@ -179,7 +179,7 @@ Adobe Experience Versionsなら、ひとつのテストで、必要な数のオ�
 * ページのコンバージョン率
 * テストが実行されるまでにどのくらいの時間が必要ですか？テストが完了すると確実に呼び出されます
 
-**役立つヒント：** [!DNL Adobe Target] [ サンプルサイズ計算](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6)を使用して、テストを成功させるために必要なサンプルサイズを決定します。
+**役立つヒント：** [!DNL Adobe Target] [&#x200B; サンプルサイズ計算](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6)を使用して、テストを成功させるために必要なサンプルサイズを決定します。
 
 +++
 
@@ -273,7 +273,7 @@ QA パラメーターを使用するアクティビティを設定する利点�
 
 ## 次の点に注意してください。
 
-次のアイデアは、[第5章：テストとパーソナライゼーション活動のインスピレーション ](/help/main/c-intro/target-welcome-kit-5.md)に進む前に検討する価値があります。
+次のアイデアは、[第5章：テストとパーソナライゼーション活動のインスピレーション &#x200B;](/help/main/c-intro/target-welcome-kit-5.md)に進む前に検討する価値があります。
 
 ### テストを作成するときは意図的に
 

@@ -32,7 +32,7 @@ ht-degree: 33%
 
 >[!ENDSHADEBOX]
 
-Adobe Training Servicesでは、Adobe製品およびソリューションに関するクラスと認定資格（例：[!DNL Adobe Target]）を提供しています。 利用可能なインストラクター主導のコースとオンラインコースの一覧については、[Adobe カスタマートレーニング web サイト ](https://training.adobe.com/training/courses.html#solution=adobeTarget)を参照してください。
+Adobe Training Servicesでは、Adobe製品およびソリューションに関するクラスと認定資格（例：[!DNL Adobe Target]）を提供しています。 利用可能なインストラクター主導のコースとオンラインコースの一覧については、[Adobe カスタマートレーニング web サイト &#x200B;](https://training.adobe.com/training/courses.html#solution=adobeTarget)を参照してください。
 
 詳しくは、地理的地域向けのAdobeトレーニングサービスセンターにお問い合わせください。
 

@@ -1,6 +1,6 @@
 ---
 keywords: コンテンツ;フォルダーの作成;アセット;フォルダーの移動;フォルダーのコピー;フォルダーの削除;フォルダーのダウンロード;フォルダー
-description: コードオファー、画像オファーおよびその他のフォルダーを保持するために、[!UICONTROL  オファー] ライブラリでフォルダーを作成する方法について説明します。
+description: コードオファー、画像オファーおよびその他のフォルダーを保持するために、[!UICONTROL &#x200B; オファー] ライブラリでフォルダーを作成する方法について説明します。
 title: オファーフォルダーの作成
 feature: Experiences and Offers
 role: User
@@ -46,10 +46,10 @@ ht-degree: 4%
    ![オファーページ](assets/offers-1.png)
 
 1. フォルダーを説明する名前を入力します。
-1. （条件付き）アカウントが[Target Premium](/help/main/c-intro/intro.md#premium)で、[ ワークスペース ](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)を使用している場合は、フォルダーのワークスペースを選択します。
+1. （条件付き）アカウントが[Target Premium](/help/main/c-intro/intro.md#premium)で、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)を使用している場合は、フォルダーのワークスペースを選択します。
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-オファーとフォルダーで使用できるタスクについては、[ ライブラリ内のコンテンツの操作](/help/main/c-experiences/c-manage-content/assets-working.md)を参照してください。
+オファーとフォルダーで使用できるタスクについては、[&#x200B; ライブラリ内のコンテンツの操作](/help/main/c-experiences/c-manage-content/assets-working.md)を参照してください。
 
 ## [!UICONTROL 画像オファー] フォルダー
 
@@ -68,8 +68,8 @@ ht-degree: 4%
 
 >[!NOTE]
 >
->画像オファーは、[ エンタープライズユーザー権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) モデルの一部ではありません。
+>画像オファーは、[&#x200B; エンタープライズユーザー権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) モデルの一部ではありません。
 
-オファーとフォルダーで使用できるタスクについては、[ ライブラリ内のコンテンツの操作](/help/main/c-experiences/c-manage-content/assets-working.md)を参照してください。
+オファーとフォルダーで使用できるタスクについては、[&#x200B; ライブラリ内のコンテンツの操作](/help/main/c-experiences/c-manage-content/assets-working.md)を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-create-content-folder.md}}

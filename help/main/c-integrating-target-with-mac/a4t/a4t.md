@@ -70,7 +70,7 @@ at.jsと[!DNL Adobe Experience Platform Web SDK]を使用したA4Tの実装に�
 
 アクティビティのレポートソースとしてA4Tを使用する前に、次の点を確認してください。
 
-* [!DNL Analytics]を[!DNL Target]のレポートソースとして使用するには、ユーザーと会社の両方が[!DNL Analytics]と[!DNL Target]へのアクセス権を持っている必要があります。 いずれかのソリューションを入手するには、[ アカウント担当者にお問い合わせください](/help/main/cmp-resources-and-contact-information.md#concept_34A1CA16F2244D42930BB77846A5ABBB)。
+* [!DNL Analytics]を[!DNL Target]のレポートソースとして使用するには、ユーザーと会社の両方が[!DNL Analytics]と[!DNL Target]へのアクセス権を持っている必要があります。 いずれかのソリューションを入手するには、[&#x200B; アカウント担当者にお問い合わせください](/help/main/cmp-resources-and-contact-information.md#concept_34A1CA16F2244D42930BB77846A5ABBB)。
 * レポートソースはアクティビティごとに設定されます。 [!DNL Target]は引き続きレポート用のデータを収集するので、[!DNL Target]によって収集されたデータに基づいてアクティビティが実行される場合、[!DNL Target] データは引き続き利用できます。
 * 各アクティビティでは、単一のレポートソースを使用します。 両方のソースから同じアクティビティのデータを収集することはできません。
 * A4Tでは、アクティビティで使用できるすべての成功指標は[!DNL Analytics]指標です。 ただし、at.jsでは、目標の指標はmbox呼び出しに基づくことができます。 例えば、[!DNL Target]のすぐに使用できるクリックトラッキング機能はA4Tで使用できるため、[!DNL Analytics]のクリックトラッキングコードを実装する必要はありません。
@@ -79,7 +79,7 @@ at.jsと[!DNL Adobe Experience Platform Web SDK]を使用したA4Tの実装に�
 * アクティビティは、A4Tで1つのmbox ベースの指標のみを使用できます。
 * [!DNL Target]から[!DNL Analytics]までのサーバー間呼び出しでは、アクティビティとエクスペリエンスの情報が[!DNL Analytics]に送信されます。 統合では、[!DNL Target]または[!DNL Analytics]のサーバー呼び出しは追加されません。
 
-  場合によっては、[!DNL Target]から[!DNL Analytics]への分類が失敗するため、アクティビティは[!DNL Analytics]にデータを表示しません。 トラブルシューティングについては、[AnalyticsとTarget統合（A4T）のトラブルシューティング ](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)を参照してください。 詳しくは、[ クライアントケアにお問い合わせください](/help/main/cmp-resources-and-contact-information.md#concept_34A1CA16F2244D42930BB77846A5ABBB)。
+  場合によっては、[!DNL Target]から[!DNL Analytics]への分類が失敗するため、アクティビティは[!DNL Analytics]にデータを表示しません。 トラブルシューティングについては、[AnalyticsとTarget統合（A4T）のトラブルシューティング &#x200B;](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)を参照してください。 詳しくは、[&#x200B; クライアントケアにお問い合わせください](/help/main/cmp-resources-and-contact-information.md#concept_34A1CA16F2244D42930BB77846A5ABBB)。
 
 ## サポートされているアクティビティのタイプ {#section_F487896214BF4803AF78C552EF1669AA}
 
@@ -112,7 +112,7 @@ A4T レポートは[!DNL Target]で利用でき、[!DNL Analytics]でも開く�
 
 次の図は、A4T レポートの&#x200B;**[!UICONTROL グラフ表示]**&#x200B;を示しており、**[!UICONTROL レポート指標]** ドロップダウンリストには、使用可能な[!DNL Analytics]目標の指標が表示されています。
 
-Analytics目標指標のリストで「レポート指標」ドロップダウンリストを開いたA4T レポートの![ グラフ表示](assets/a4t_report_graph2.png)
+Analytics目標指標のリストで「レポート指標」ドロップダウンリストを開いたA4T レポートの![&#x200B; グラフ表示](assets/a4t_report_graph2.png)
 
 以下の図に、A4T レポートの&#x200B;**[!UICONTROL テーブル表示]**&#x200B;を示します。
 
@@ -122,13 +122,13 @@ Analytics目標指標のリストで「レポート指標」ドロップダウ�
 
 ## 分析のベストプラクティスのチュートリアル {#section_3438E6E77A464424B717A4FD333B84B2}
 
-[!DNL Adobe Experience League]が提供する[分析とターゲット：分析のベストプラクティス ](https://express.adobe.com/page/Lo3Spm4oBOvwF/)のチュートリアルでは、A4T データの分析について説明しています。
+[!DNL Adobe Experience League]が提供する[分析とターゲット：分析のベストプラクティス &#x200B;](https://express.adobe.com/page/Lo3Spm4oBOvwF/)のチュートリアルでは、A4T データの分析について説明しています。
 
 ## トレーニングビデオ
 
 次のビデオには、このページの概念に関する詳細が記載されています。
 
-### Analytics for Adobe Target （A4T） （4:32） ![概要バッジ ](/help/main/assets/overview.png)
+### Analytics for Adobe Target （A4T） （4:32） ![概要バッジ &#x200B;](/help/main/assets/overview.png)
 
 このビデオでは、[!DNL Analytics]を[!DNL Target]のレポートソースとして使用して、最適化プログラムの分析を促進する方法を説明します。 カバーしている内容：
 
@@ -138,7 +138,7 @@ Analytics目標指標のリストで「レポート指標」ドロップダウ�
 
 >[!VIDEO](https://video.tv.adobe.com/v/17384)
 
-### Analytics / Adobe Target統合（A4T） （40:33） ![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
+### Analytics / Adobe Target統合（A4T） （40:33） ![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
 
 このビデオは、Adobe カスタマーケア チームが主導するイニシアチブ「[Office Hours](/help/main/cmp-resources-and-contact-information.md#concept_58EA30379D3B48C4848BA2A8C464A5B7)」の録画です。 カバーしている内容：
 

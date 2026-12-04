@@ -45,6 +45,6 @@ ht-degree: 67%
    * **ページタイプ：**&#x200B;ページタイプによって、レコメンデーションが分類しやすくなります。 それぞれのページタイプで選択できるビルトイン条件もあります。
    * **互換性：**&#x200B;選択されたページが必要なデータを渡す条件のみが表示されます。 すべてのページですべての条件が正しく実行されるわけではありません。 現在の品目／現在のカテゴリのレコメンデーションと互換性を持たせるために、ページや mbox には `entity.id` か `entity.categoryId` を渡す必要があります。 通常は、互換性のある条件のみを表示するようにします。 ただし、アクティビティで互換性のない条件を有効にしたい場合は、「**[!UICONTROL 互換性あり]**」チェックボックスのチェックを外します。 このオプションは、設定で無効にするか、有効にすることができます：**[!UICONTROL Recommendations]** > **[!UICONTROL Settings]**。
 
-1. 「**[!UICONTROL 次へ]**」をクリックして、[Select デザイン ](/help/main/c-recommendations/c-design-overview/design-overview.md) ダイアログボックスを表示します。
+1. 「**[!UICONTROL 次へ]**」をクリックして、[Select デザイン &#x200B;](/help/main/c-recommendations/c-design-overview/design-overview.md) ダイアログボックスを表示します。
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-algo-select-rec.md}}

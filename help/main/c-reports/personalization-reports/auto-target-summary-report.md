@@ -40,21 +40,21 @@ ht-degree: 9%
 
 >[!NOTE]
 >
->**[!UICONTROL 自動ターゲット]**&#x200B;は、この [!DNL Target Premium] ソリューションの一部として使用できます。 [Target Premium ライセンス ](/help/main/c-intro/intro.md#premium)を持たない[!DNL Target Standard]には含まれていません。
+>**[!UICONTROL 自動ターゲット]**&#x200B;は、この [!DNL Target Premium] ソリューションの一部として使用できます。 [Target Premium ライセンス &#x200B;](/help/main/c-intro/intro.md#premium)を持たない[!DNL Target Standard]には含まれていません。
 
 ## レポートを表示
 
 レポートは、アクティビティの「**[!UICONTROL レポート]**」タブから利用できます。
 
-1. **[!UICONTROL アクティビティ]** ページで、目的の&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティをクリックします。 アクティビティの長いリストをフィルターするには、[ レポートの表示](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B)を参照してください。
+1. **[!UICONTROL アクティビティ]** ページで、目的の&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティをクリックします。 アクティビティの長いリストをフィルターするには、[&#x200B; レポートの表示](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B)を参照してください。
 1. 「**[!UICONTROL レポート]**」タブをクリックし、表示するビューのアイコンをクリックします。
 
    | アイコン | レポート |
    |--- |--- |
-   | **[!UICONTROL テーブルビュー]** （![ テーブルビューアイコン ](/help/main/assets/icons/Table.svg)） | レポートを表として表示します。 [ テーブルビュー](#table-view)を参照してください。 |
-   | **[!UICONTROL グラフ表示]** （![ グラフ表示アイコン ](/help/main/assets/icons/GraphTrend.svg)） | レポートをグラフとして表示。 [ グラフ表示](#graph-view)を参照してください。 |
-   | **[!UICONTROL セグメントの自動化]** （![ セグメントの自動化レポート ](/help/main/assets/icons/AutomatedSegment.svg)） | [**[!UICONTROL 自動セグメント ]**レポート ](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)。 |
-   | **[!UICONTROL 重要な属性]** （![重要な属性アイコン ](/help/main/assets/icons/ViewList.svg)） | [**[!UICONTROL 重要属性&#x200B;]**レポート ](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 |
+   | **[!UICONTROL テーブルビュー]** （![&#x200B; テーブルビューアイコン &#x200B;](/help/main/assets/icons/Table.svg)） | レポートを表として表示します。 [&#x200B; テーブルビュー](#table-view)を参照してください。 |
+   | **[!UICONTROL グラフ表示]** （![&#x200B; グラフ表示アイコン &#x200B;](/help/main/assets/icons/GraphTrend.svg)） | レポートをグラフとして表示。 [&#x200B; グラフ表示](#graph-view)を参照してください。 |
+   | **[!UICONTROL セグメントの自動化]** （![&#x200B; セグメントの自動化レポート &#x200B;](/help/main/assets/icons/AutomatedSegment.svg)） | [**[!UICONTROL 自動セグメント &#x200B;]**&#x200B;レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)。 |
+   | **[!UICONTROL 重要な属性]** （![重要な属性アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)） | [**[!UICONTROL 重要属性&#x200B;]**&#x200B;レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)。 |
 
 ## テーブル表示 {#table-view}
 
@@ -82,10 +82,10 @@ ht-degree: 9%
 
 ## グラフ表示 {#graph-view}
 
-グラフの2つのドロップダウンリストを使用して、目的の指標、カウント方法などを選択します。 詳細については、[ レポート設定の基本を学ぶ](/help/main/c-reports/c-report-settings/report-settings.md)を参照してください。
+グラフの2つのドロップダウンリストを使用して、目的の指標、カウント方法などを選択します。 詳細については、[&#x200B; レポート設定の基本を学ぶ](/help/main/c-reports/c-report-settings/report-settings.md)を参照してください。
 
 ## パーソナライゼーションインサイトレポート
 
-**[!UICONTROL 自動セグメント]**&#x200B;と&#x200B;**[!UICONTROL 重要な属性]** アイコンは、2つの&#x200B;**[!UICONTROL Personalization インサイト]** レポートを開きます。 **[!UICONTROL 自動セグメント]** レポートは、[!DNL Target]のパーソナライゼーションモデルで定義された自動セグメントが、アクティビティ内のオファーとエクスペリエンスにどのように反応したかを示します。 **[!UICONTROL 重要な属性]** レポートには、モデルに影響を与えた上位の属性とその相対的な重要度が表示されます。 詳しくは、[Personalization インサイトレポート ](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)を参照してください。
+**[!UICONTROL 自動セグメント]**&#x200B;と&#x200B;**[!UICONTROL 重要な属性]** アイコンは、2つの&#x200B;**[!UICONTROL Personalization インサイト]** レポートを開きます。 **[!UICONTROL 自動セグメント]** レポートは、[!DNL Target]のパーソナライゼーションモデルで定義された自動セグメントが、アクティビティ内のオファーとエクスペリエンスにどのように反応したかを示します。 **[!UICONTROL 重要な属性]** レポートには、モデルに影響を与えた上位の属性とその相対的な重要度が表示されます。 詳しくは、[Personalization インサイトレポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-auto-target-summary-report.md}}

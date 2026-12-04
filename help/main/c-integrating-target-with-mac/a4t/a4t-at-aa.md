@@ -1,7 +1,7 @@
 ---
 keywords: a4t;A4T;TargetのレポートソースとしてのAnalytics;TargetのAnalytics
-description: '[!DNL Analytics]をレポートソース （A4T）として使用する[!DNL Target]で[!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット ] アクティビティを作成する方法について説明します。'
-title: '[!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット ] アクティビティに対するA4T サポート'
+description: '[!DNL Analytics]をレポートソース （A4T）として使用する[!DNL Target]で[!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット &#x200B;] アクティビティを作成する方法について説明します。'
+title: '[!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット &#x200B;] アクティビティに対するA4T サポート'
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate, Experienced
@@ -42,7 +42,7 @@ workflow-type: tm+mt
 source-wordcount: '1372'
 ht-degree: 4%
 ---
-# [!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット ] アクティビティに対するA4T サポート {#a4t-auto-allocate-auto-target}
+# [!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット &#x200B;] アクティビティに対するA4T サポート {#a4t-auto-allocate-auto-target}
 
 >[!BEGINSHADEBOX]
 
@@ -53,17 +53,17 @@ ht-degree: 4%
 [!DNL Adobe Target]から[!DNL Adobe Analytics]への統合は、[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）と呼ばれ、**[!UICONTROL 自動配分]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティをサポートしています。 A4T統合により、次のことが可能になります。
 
 * [自動割り当て](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) マルチアームドバンディット機能により、トラフィックを勝者エクスペリエンスに誘導します。
-* [自動ターゲット ](/help/main/c-activities/auto-target/auto-target-to-optimize.md) アンサンブルマシンラーニングアルゴリズムは、各訪問者に最適なエクスペリエンスを選択します。 **[!UICONTROL 自動ターゲット]**&#x200B;は、各ユーザーのプロファイル、行動、コンテキストに基づいて最適なエクスペリエンスを選択し、一方[!DNL Adobe Analytics]目標メトリックと[!DNL Adobe Analytics]のレポートおよび分析機能を使用します。
+* [自動ターゲット &#x200B;](/help/main/c-activities/auto-target/auto-target-to-optimize.md) アンサンブルマシンラーニングアルゴリズムは、各訪問者に最適なエクスペリエンスを選択します。 **[!UICONTROL 自動ターゲット]**&#x200B;は、各ユーザーのプロファイル、行動、コンテキストに基づいて最適なエクスペリエンスを選択し、一方[!DNL Adobe Analytics]目標メトリックと[!DNL Adobe Analytics]のレポートおよび分析機能を使用します。
 
 ## 始める前に {#before-you-begin}
 
-A/B テストおよびエクスペリエンスのターゲット設定アクティビティ ](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)で使用するには、A4Tを[実装する必要があります。 `analyticsLogging = client_side`を使用する場合、`sessionId`値も[!DNL Analytics]に渡す必要があります。 詳しくは、[Analytics for Target （A4T） レポート ](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}を参照してください。
+A/B テストおよびエクスペリエンスのターゲット設定アクティビティ [&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)で使用するには、A4Tを実装する必要があります。 `analyticsLogging = client_side`を使用する場合、`sessionId`値も[!DNL Analytics]に渡す必要があります。 詳しくは、[Analytics for Target （A4T） レポート &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}を参照してください。
 
 ## アクティビティの設定 {#set-up-activity}
 
 次の手順では、[!DNL Analytics]をレポートソースとして使用する&#x200B;**[!UICONTROL 自動配分]**&#x200B;または&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティを作成します。
 
-1. [A/B テスト ]**アクティビティ ](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)を作成しているときに、**[!UICONTROL  ターゲティング ]**ページの**[!UICONTROL  トラフィック配分&#x200B;]**コントロールをクリックし、右側のペインで**[!UICONTROL &#x200B;最適なエクスペリエンスに自動配分&#x200B;]**または**[!UICONTROL &#x200B;自動ターゲットを選択してパーソナライズされたエクスペリエンスに割り当てます&#x200B;]**。**[!UICONTROL 
+1. [A/B テスト ]&#x200B;**アクティビティ (/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)を作成しているときに、**&#x200B;[!UICONTROL &#x200B; ターゲティング &#x200B;]&#x200B;**ページの**&#x200B;[!UICONTROL &#x200B; トラフィック配分&#x200B;]&#x200B;**コントロールをクリックし、右側のペインで**&#x200B;[!UICONTROL &#x200B;最適なエクスペリエンスに自動配分&#x200B;]&#x200B;**または**&#x200B;[!UICONTROL &#x200B;自動ターゲットを選択してパーソナライズされたエクスペリエンスに割り当てます&#x200B;]&#x200B;**。**
 
    ![トラフィック配分方法の設定](/help/main/c-activities/assets/auto-target.png)
 
@@ -75,7 +75,7 @@ A/B テストおよびエクスペリエンスのターゲット設定アクテ�
 
 1. トラッキングサーバーとサンドボックスを指定します。
 
-1. **[!UICONTROL プライマリ目標]**&#x200B;指標を選択してください。 指標の種類については、[ サポートされている目標指標](#supported)を参照してください。
+1. **[!UICONTROL プライマリ目標]**&#x200B;指標を選択してください。 指標の種類については、[&#x200B; サポートされている目標指標](#supported)を参照してください。
 
    * [!DNL Adobe Target]を使用して最適化目標を指定するには、**[!UICONTROL コンバージョン]**&#x200B;を選択します。
    * 最適化目標として[!DNL Analytics]指標を使用するには、**[!UICONTROL Analytics指標を使用]**&#x200B;を選択してから、[!DNL Analytics]から指標を選択します。 すぐに使用できる[!DNL Analytics] コンバージョン指標または[!DNL Analytics] カスタムイベントを使用できます。
@@ -128,7 +128,7 @@ A/B テストおよびエクスペリエンスのターゲット設定アクテ�
 
 +++
 
-+++ [!UICONTROL 自動ターゲット ]活動への影響
++++ [!UICONTROL 自動ターゲット &#x200B;]活動への影響
 
 | 指標名 | でサポートされなくなりました： |
 | --- | --- |
@@ -171,7 +171,7 @@ A/B テストおよびエクスペリエンスのターゲット設定アクテ�
 
 +++ 勝者ステータス
 
-現在、[!DNL Analysis Workspace]の&#x200B;**[!UICONTROL A4T]** パネルでは、[ 「まだ勝者なし」および「勝者」バッジ ](/help/main/c-activities/automated-traffic-allocation/determine-winner.md)を利用できません。 これらのバッジは、[!DNL Target]で同じレポートが表示されている場合にも使用できません。 A4Tを使用する&#x200B;**[!UICONTROL 自動配分]** アクティビティの[!DNL Target] レポートに表示される勝者「星」バッジは無視する必要があります。 このバッジは、**[!UICONTROL 自動配分]**&#x200B;が使用する計算ではなく、通常の信頼計算を反映しています。
+現在、[!DNL Analysis Workspace]の&#x200B;**[!UICONTROL A4T]** パネルでは、[&#x200B; 「まだ勝者なし」および「勝者」バッジ &#x200B;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md)を利用できません。 これらのバッジは、[!DNL Target]で同じレポートが表示されている場合にも使用できません。 A4Tを使用する&#x200B;**[!UICONTROL 自動配分]** アクティビティの[!DNL Target] レポートに表示される勝者「星」バッジは無視する必要があります。 このバッジは、**[!UICONTROL 自動配分]**&#x200B;が使用する計算ではなく、通常の信頼計算を反映しています。
 
 +++
 
@@ -189,7 +189,7 @@ A/B テストおよびエクスペリエンスのターゲット設定アクテ�
 
 [!DNL Analytics]が&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティのデータソースである場合、セッションは6時間が経過した後に終了します。 6時間後に発生したコンバージョンはカウントされません。
 
-詳しくは、[ アトリビューションモデルとルックバックウィンドウ ](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html)を参照してください。
+詳しくは、[&#x200B; アトリビューションモデルとルックバックウィンドウ &#x200B;](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html)を参照してください。
 
 +++
 

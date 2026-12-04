@@ -71,8 +71,8 @@ ht-degree: 9%
 
 | Target SDK | 推奨アクション |
 |---|---|
-| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank} | [!DNL Platform Web SDK] バージョン 2.6.0以降を使用してください。 最新バージョンのダウンロードについて詳しくは、[SDKのインストール ](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html){target=_blank}を参照してください。 各バージョンの新機能について詳しくは、[ リリースノート ](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=ja)を参照してください。 |
-| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank} | at.js バージョン 1.1以降を使用します。 最新バージョンのダウンロードについて詳しくは、[at.jsのダウンロード ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}を参照してください。 各バージョンの新機能について詳しくは、[at.js バージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。<br>at.jsを使用しているお客様は、応答トークンを使用してプラグインから移動することをお勧めします。 mbox.js （現在は非推奨）に存在していたものの、at.jsには存在しない内部メソッドに依存する一部のプラグインは、配信されますが、失敗します。 |
+| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank} | [!DNL Platform Web SDK] バージョン 2.6.0以降を使用してください。 最新バージョンのダウンロードについて詳しくは、[SDKのインストール &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html){target=_blank}を参照してください。 各バージョンの新機能について詳しくは、[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=ja)を参照してください。 |
+| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank} | at.js バージョン 1.1以降を使用します。 最新バージョンのダウンロードについて詳しくは、[at.jsのダウンロード &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}を参照してください。 各バージョンの新機能について詳しくは、[at.js バージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。<br>at.jsを使用しているお客様は、応答トークンを使用してプラグインから移動することをお勧めします。 mbox.js （現在は非推奨）に存在していたものの、at.jsには存在しない内部メソッドに依存する一部のプラグインは、配信されますが、失敗します。 |
 
 ## 応答トークンの使用 {#using-response-tokens}
 
@@ -82,7 +82,7 @@ ht-degree: 9%
 
 1. [!DNL Target]で、**[!UICONTROL 管理]** > **[!UICONTROL 応答トークン]**&#x200B;をクリックします。
 
-   s![一般設定セクション ](assets/response_token_create.png)
+   s![一般設定セクション &#x200B;](assets/response_token_create.png)
 
 1. `activity.id`や`offer.id`など、必要な応答トークンをアクティブ化します。
 
@@ -120,7 +120,7 @@ ht-degree: 9%
 
 [!DNL Target]応答をリッスンし、応答トークンを読み取るプロセスは、実装で[!DNL Platform Web SDK]またはat.jsを使用するかどうかに応じて異なります。
 
-### Handle オブジェクトクラスを使用する![Adobe Experience Platform Web SDK バッジ ](/help/main/assets/platform.png) [!DNL Platform Web SDK] {#platform-web-sdk}
+### Handle オブジェクトクラスを使用する![Adobe Experience Platform Web SDK バッジ &#x200B;](/help/main/assets/platform.png) [!DNL Platform Web SDK] {#platform-web-sdk}
 
 [!DNL Target]件の応答をリッスンして応答トークンを読み取るには、メタデータオブジェクトとデータオブジェクトを持つHandle オブジェクトクラスを使用します。
 
@@ -187,9 +187,9 @@ ht-degree: 9%
 </html>
 ```
 
-### カスタムイベントを使用した![at.js バッジ ](/help/main/assets/atjs.png) at.js {#atjs-custom-events}
+### カスタムイベントを使用した![at.js バッジ &#x200B;](/help/main/assets/atjs.png) at.js {#atjs-custom-events}
 
-[at.js カスタムイベント ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank}を使用して[!DNL Target]応答をリッスンし、応答トークンを読み取ります。
+[at.js カスタムイベント &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank}を使用して[!DNL Target]応答をリッスンし、応答トークンを読み取ります。
 
 以下のコードサンプルは、[!DNL at.js] カスタムイベントハンドラーを HTML ページに直接追加します。
 
@@ -280,7 +280,7 @@ ht-degree: 9%
 
 以下の節では、[!DNL Target] データをGoogle Analytics 4に送信する方法について説明します。 応答トークンによって送信されたデータは、他のサードパーティ統合にも送信できます。
 
-### ![AEP バッジ ](/help/main/assets/platform.png) Platform Web SDKを介してGoogle Analyticsにデータを送信する {#ga-platform-web-sdk}
+### ![AEP バッジ &#x200B;](/help/main/assets/platform.png) Platform Web SDKを介してGoogle Analyticsにデータを送信する {#ga-platform-web-sdk}
 
 データは、次のコードをHTML ページに追加することで、[!DNL Platform Web SDK] バージョン 2.6.0以降を介してGoogle Analyticsに送信できます。
 
@@ -318,7 +318,7 @@ ht-degree: 9%
 </script>
 ```
 
-### ![at.js バッジ ](/help/main/assets/atjs.png) at.js経由でGoogle Analyticsにデータを送信する {#ga-atjs}
+### ![at.js バッジ &#x200B;](/help/main/assets/atjs.png) at.js経由でGoogle Analyticsにデータを送信する {#ga-atjs}
 
 データは、次のコードをHTML ページに追加することで、at.jsを介してGoogle Analyticsに送信できます。
 

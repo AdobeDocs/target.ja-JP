@@ -1,7 +1,7 @@
 ---
 keywords: レポート；統計的手法；統計計算；統計；平均；コンバージョン率；訪問者あたりの売上高；rpv；信頼区間；上昇率；ウェルチ t テスト；オフライン計算
-description: '[!DNL Adobe Target]の手動[!UICONTROL A/B テスト ] アクティビティで使用される統計計算について説明します。'
-title: '[!UICONTROL A/B テスト ] アクティビティで使用される統計計算について学習するにはどうすればよいですか？'
+description: '[!DNL Adobe Target]の手動[!UICONTROL A/B テスト &#x200B;] アクティビティで使用される統計計算について説明します。'
+title: '[!UICONTROL A/B テスト &#x200B;] アクティビティで使用される統計計算について学習するにはどうすればよいですか？'
 feature: Reports
 role: User
 level: Experienced
@@ -39,14 +39,14 @@ ht-degree: 0%
 
 | 手法 | 詳細 | 対象 |
 |--- |--- |--- |
-| [ ウェルチのt テスト ](#welchs-t-test) | 固定サンプルサイズの仮説テストに基づいて、**[!UICONTROL 信頼性]**&#x200B;のパーセンテージと信頼区間をレポートするフリークエンティスト手法。 | **[!UICONTROL 収益]**&#x200B;または&#x200B;**[!UICONTROL エンゲージメント]**&#x200B;の主な目標を持つアクティビティに使用されます。 |
-| [ ベイジアン ](#bayesian-statistics) | 各エクスペリエンスの目標指標の事後分布から計算された、**[!UICONTROL ビートコントロールの可能性]**&#x200B;や信頼性の高い間隔などの結果を確率として報告する手法。 | 主要目標指標が&#x200B;**[!UICONTROL コンバージョン]**&#x200B;のアクティビティでのみ使用できます。 |
+| [&#x200B; ウェルチのt テスト &#x200B;](#welchs-t-test) | 固定サンプルサイズの仮説テストに基づいて、**[!UICONTROL 信頼性]**&#x200B;のパーセンテージと信頼区間をレポートするフリークエンティスト手法。 | **[!UICONTROL 収益]**&#x200B;または&#x200B;**[!UICONTROL エンゲージメント]**&#x200B;の主な目標を持つアクティビティに使用されます。 |
+| [&#x200B; ベイジアン &#x200B;](#bayesian-statistics) | 各エクスペリエンスの目標指標の事後分布から計算された、**[!UICONTROL ビートコントロールの可能性]**&#x200B;や信頼性の高い間隔などの結果を確率として報告する手法。 | 主要目標指標が&#x200B;**[!UICONTROL コンバージョン]**&#x200B;のアクティビティでのみ使用できます。 |
 
 ## ウェルチのt検定 {#welchs-t-test}
 
 次の節では、次の図に示すレポートの列の背後にある計算について説明します。
 
-A/B テスト アクティビティの[!UICONTROL  コンバージョン率]、[!UICONTROL 平均上昇率と信頼区間]、および[!UICONTROL 信頼性]を示す![Target レポート。](/help/main/c-reports/statistical-methodology/img/target_report.png)
+A/B テスト アクティビティの[!UICONTROL &#x200B; コンバージョン率]、[!UICONTROL 平均上昇率と信頼区間]、および[!UICONTROL 信頼性]を示す![Target レポート。](/help/main/c-reports/statistical-methodology/img/target_report.png)
 
 ### 訪問者あたりのコンバージョン率と収益（RPV）
 
@@ -110,7 +110,7 @@ Lift(Experience N) = (Performance_Experience_N - Performance_Control)/ Performan
 
 ### [!DNL Confidence Interval of Lift]
 
-**[!UICONTROL 平均リフトおよび信頼区間]**&#x200B;列のボックスプロットグラフは、平均値とリフト ]**の95%**[!UICONTROL &#x200B;信頼区間を表します。 非制御エクスペリエンスの信頼区間が制御エクスペリエンスの信頼区間と重なると、ボクスパートはグレーになります。 エクスペリエンスの信頼区間がコントロールエクスペリエンスの信頼区間の上下にある場合、ボクスプロットは緑または赤になります。
+**[!UICONTROL 平均リフトおよび信頼区間]**&#x200B;列のボックスプロットグラフは、平均値とリフト **の95%**&#x200B;信頼区間を表します。 非制御エクスペリエンスの信頼区間が制御エクスペリエンスの信頼区間と重なると、ボクスパートはグレーになります。 エクスペリエンスの信頼区間がコントロールエクスペリエンスの信頼区間の上下にある場合、ボクスプロットは緑または赤になります。
 
 エクスペリエンス *ν*&#x200B;と制御エクスペリエンス *ν<sub>0</sub>*&#x200B;の間のリフトの標準エラーは、次のように定義されます。
 
@@ -174,7 +174,7 @@ Lift(Experience N) = (Performance_Experience_N - Performance_Control)/ Performan
 
 平均上昇率と信頼性の高い間隔を合わせると、**[!UICONTROL ベイズ]** アクティビティのパフォーマンスの向上と不確実性が測定されます。 「平均上昇率」は、処理とコントロール間の平均変化率です。一方、「信頼性の高い」区間は、指定された確率で真の上昇率が低下する範囲を定義します。
 
-### [!UICONTROL  コントロールを打ち負かすチャンス ]
+### [!UICONTROL &#x200B; コントロールを打ち負かすチャンス &#x200B;]
 
 <p style="text-align:center;"><img width="35%" src="img/bayesian_2.png"></p>
 
@@ -182,8 +182,8 @@ Lift(Experience N) = (Performance_Experience_N - Performance_Control)/ Performan
 
 ## オフラインでの計算の実行
 
-[ ダウンロードされたCSV レポート ](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)には、生データのみが含まれています。 訪問者あたりの売上高、上昇率、A/B テストに使用された信頼性などの計算指標は含まれていません。
+[&#x200B; ダウンロードされたCSV レポート &#x200B;](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)には、生データのみが含まれています。 訪問者あたりの売上高、上昇率、A/B テストに使用された信頼性などの計算指標は含まれていません。
 
-これらの統計量を計算するには、[!DNL Target] [信頼性計算ツール ](/help/main/assets/complete_confidence_calculator.xlsx) Excel ファイルをダウンロードし、アクティビティの値を入力します。
+これらの統計量を計算するには、[!DNL Target] [信頼性計算ツール &#x200B;](/help/main/assets/complete_confidence_calculator.xlsx) Excel ファイルをダウンロードし、アクティビティの値を入力します。
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-statistical-methodology-statistical-calculations.md}}

@@ -71,7 +71,7 @@ ht-degree: 23%
 
 通常、この行は、[!DNL Target]固有ではない共通の指標がレポートで選択された場合に表示されます（例：**[!UICONTROL ページビュー]**、**[!UICONTROL 訪問]**、**[!UICONTROL ユニーク訪問者]**）。 この場合、**[!UICONTROL 未指定]**&#x200B;行には、[!DNL Target] アクティビティに関連付けられていないすべてのページビュー、訪問、ユニーク訪問者が含まれます。
 
-その行には[!DNL Target]に関連する情報がありません（例えば、訪問者、訪問、インプレッションはありません）。 詳しくは、レポート ](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=ja)の「[&quot;未指定&quot;、「なし」、「その他」、「不明」を参照してください。
+その行には[!DNL Target]に関連する情報がありません（例えば、訪問者、訪問、インプレッションはありません）。 詳しくは、レポート [&#128279;](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=ja)の「&quot;未指定&quot;、「なし」、「その他」、「不明」を参照してください。
 
 レポートで[!DNL Target]固有の指標を選択すると、**[!UICONTROL 未指定]**&#x200B;行が表示されません。 レポート内の行を完全に回避する唯一の方法は、そのページから送信されるすべてのリクエストに[!DNL Target]呼び出しを設定することです。これは一般的でない、または必要ではありません。
 
@@ -129,7 +129,7 @@ A4T アクティビティを作成する前に、次の権限が設定されて�
 
 複数のレポートソースを使用する場合、レポートスイートは、[!DNL Target]に設定されたデフォルトのレポートソースにも存在する必要があります。 レポートスイートがデフォルトのレポートソースにない場合、レポートスイートは表示されません。
 
-レポートスイートがまだ表示されていない場合は、[ クライアントケア ](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)に連絡して、レポートスイートを有効にしてもらってください。
+レポートスイートがまだ表示されていない場合は、[&#x200B; クライアントケア &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)に連絡して、レポートスイートを有効にしてもらってください。
 
 +++
 
