@@ -432,7 +432,7 @@ ht-degree: 9%
 
 [!DNL Target] **[!UICONTROL 管理]** メニューUI （旧称&#x200B;**[!UICONTROL セットアップ]**）は、パフォーマンスの向上、新機能のリリース時に必要なメンテナンス時間の短縮、製品全体でのユーザーエクスペリエンスの向上を目的として再設計されました。 ビデオの情報は正しいですが、オプションは少し異なる場所にあります。 ビデオは`option.name`と`option.id`について言及しており、それぞれ`offer.name`と`offer.id`に置き換えられています。
 
->[!VIDEO](https://video.tv.adobe.com/v/23253/)
+>[!VIDEO](https://video.tv.adobe.com/v/34066?captions=jpn)
 
 +++
 

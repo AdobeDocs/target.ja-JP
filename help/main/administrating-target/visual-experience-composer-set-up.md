@@ -113,7 +113,7 @@ ht-degree: 9%
 
 このビデオでは、[!DNL Target Standard]で使用可能なアカウント設定について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/17379)
+>[!VIDEO](https://video.tv.adobe.com/v/3507626?captions=jpn)
 
 +++
 

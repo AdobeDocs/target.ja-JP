@@ -147,7 +147,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 詳しくは、[Real-Time CDPとAdobe Targetを使用した次のヒットのパーソナライゼーション &#x200B;](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=ja){target=_blank}を参照してください。
 
->[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/342979?captions=jpn&quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Real-Time CDP]から[!DNL Target]までのセグメントとプロファイル属性の送信を開始するように、[!DNL Real-Time Customer Data Platform]の[!DNL Adobe Target]宛先を設定する方法を示します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3449794/?captions=jpn&learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Adobe Real-Time Customer Data Platform]から[!DNL Adobe Target]までのセグメントとプロファイル属性をアクティブ化して、web サイト、モバイルアプリ、その他のデジタルプロパティでリアルタイムにパーソナライズされたコンテンツを表示する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3447356/?captions=jpn&learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Adobe Target]の[!DNL Real-Time Customer Data Platform] セグメントを使用して、web サイトとモバイルアプリでパーソナライズされたエクスペリエンスを配信する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3446828/?captions=jpn&learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Adobe Target]の[!DNL Adobe Real-Time Customer Data Platform]個のプロファイル属性を使用して、web サイトとモバイルアプリでパーソナライズされたエクスペリエンスを配信する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3451894/?captions=jpn&learn=on)
 
 +++
 

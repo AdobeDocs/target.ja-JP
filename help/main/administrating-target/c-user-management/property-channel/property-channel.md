@@ -306,7 +306,7 @@ ht-degree: 21%
 * プロパティとワークスペースの概念、およびこれらの境界とグループ化の仕組みにより、ユーザーのアクセスレベルを制御できます
 * 組織が考慮するさまざまなプロパティの例
 
->[!VIDEO](https://video.tv.adobe.com/v/19042/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421739?captions=jpn)
 
 +++
 

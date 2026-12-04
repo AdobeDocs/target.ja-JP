@@ -211,7 +211,7 @@ ht-degree: 22%
   * プロパティをワークスペースに追加します
 * デフォルトのワークスペースの概要を説明します
 
->[!VIDEO](https://video.tv.adobe.com/v/19463/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421733?captions=jpn)
 
 +++
 

@@ -198,6 +198,6 @@ Betaの機能について説明する[!DNL Target] ガイドの記事には、�
 * 目標を達成するために適切なアクティビティタイプを選択します。
 * すべてのアクティビティタイプに適用される3段階のガイド付きワークフローについて説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/17386)
+>[!VIDEO](https://video.tv.adobe.com/v/30014?captions=jpn)
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

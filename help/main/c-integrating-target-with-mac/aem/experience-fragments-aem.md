@@ -182,7 +182,7 @@ HTML ページ全体で&#x200B;**[!UICONTROL エクスペリエンスフラグ�
 
 次のビデオでは、**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を設定して使用する方法を示します。
 
->[!VIDEO](https://video.tv.adobe.com/v/22383)
+>[!VIDEO](https://video.tv.adobe.com/v/38085?captions=jpn)
 
 >[!NOTE]
 >
