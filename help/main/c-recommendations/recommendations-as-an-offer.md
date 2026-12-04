@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 17%
@@ -29,11 +29,11 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;では、[!UICONTROL A/B テスト &#x200B;]および[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティで、オファーとしてレコメンデーションを追加、編集、削除する方法について説明します。
+**このページ：**&#x200B;では、**[!UICONTROL A/B テスト]**&#x200B;および&#x200B;**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティで、オファーとしてレコメンデーションを追加、編集、削除する方法について説明します。
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL Recommendations] アクティビティに加えて、[!UICONTROL A/B テスト &#x200B;] （[!UICONTROL 自動割り当て]および[!UICONTROL 自動ターゲット &#x200B;]を含む）および[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティにレコメンデーションを含めることができます。 これにより、次のことが可能になります。
+**[!UICONTROL Recommendations]** アクティビティに加えて、**[!UICONTROL A/B テスト]** （**[!UICONTROL 自動割り当て]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]**&#x200B;を含む）および&#x200B;**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティにレコメンデーションを含めることができます。 これにより、次のことが可能になります。
 
 * 同じアクティビティ内のレコメンデーションと非レコメンデーションのコンテンツをテストおよびターゲット設定します。
 * 複数のレコメンデーションの順序を含め、ページ上のレコメンデーションの配置を試します。
@@ -42,7 +42,7 @@ ht-degree: 17%
 
 ## レコメンデーションをオファーとして追加 {#add-recs-offer}
 
-[!UICONTROL A/B テスト &#x200B;]またはXT アクティビティで[!UICONTROL Visual Experience Composer] （VEC）を使用してエクスペリエンスを作成する際に、レコメンデーションがオファーとして追加されます。
+**[!UICONTROL A/B テスト]**&#x200B;またはXT アクティビティで&#x200B;**[!UICONTROL Visual Experience Composer]** （VEC）を使用してエクスペリエンスを作成する際に、レコメンデーションがオファーとして追加されます。
 
 1. VECの3段階のガイド付きワークフローを開始して、[A/B テスト &#x200B;](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)または[&#x200B; エクスペリエンスのターゲット設定](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md) （XT） アクティビティを作成します。
 
@@ -71,7 +71,7 @@ ht-degree: 17%
 
 1. 「**[!UICONTROL Save]**」をクリックします。
 
-1. 3段階のガイド付きワークフローを使用して、[!UICONTROL A/B テスト &#x200B;]またはXT アクティビティの設定を完了します。
+1. 3段階のガイド付きワークフローを使用して、**[!UICONTROL A/B テスト]**&#x200B;またはXT アクティビティの設定を完了します。
 
 ## レコメンデーションオファーの編集 {#edit-recs-offer}
 
@@ -100,7 +100,7 @@ ht-degree: 17%
 
 ## レコメンデーションオファーのステータスの表示 {#status}
 
-レコメンデーションオファー（アルゴリズム）のステータスは、[!UICONTROL A/B テスト &#x200B;]およびレコメンデーションオファーを含むXT アクティビティの&#x200B;**[!UICONTROL 概要]** ページの下部に表示されます。 ステータスは次のいずれかです。
+レコメンデーションオファー（アルゴリズム）のステータスは、**[!UICONTROL A/B テスト]**&#x200B;およびレコメンデーションオファーを含むXT アクティビティの&#x200B;**[!UICONTROL 概要]** ページの下部に表示されます。 ステータスは次のいずれかです。
 
 * **[!UICONTROL 結果の準備完了]**
 * **[!UICONTROL 結果の準備ができていません]**

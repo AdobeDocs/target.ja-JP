@@ -28,30 +28,26 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: ba0ce3db805626226821c736087e32443243ea4e
 workflow-type: tm+mt
-source-wordcount: '186'
-ht-degree: 3%
+source-wordcount: '137'
+ht-degree: 5%
 ---
-# [!DNL Adobe Target] SDKとAPIの基本を学ぶ
 
-[!DNL Adobe Target]を使用する前に、サイトに実装する必要があります。
+# [!DNL Adobe Target] SDKとAPIの基本を学ぶ {#get-started-api}
 
-[Adobe Target開発者ガイド &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}には、[!DNL Target]を実装する前に知っておく必要がある情報が含まれています。
+>[!BEGINSHADEBOX]
 
-開発者ポータルには、次の実装タイプに関する情報が含まれています。
+**このページ：** [!DNL Adobe Target] SDKおよびAPI ドキュメントの場所と、使用可能なAPIの種類について説明します。
 
-* [!DNL Adobe Experience Platform Web SDK]または[!DNL Target Web SDK] （at.js）を使用した実装に関する情報を含む、クライアントサイド。
-* サーバーサイド（Node.JS、JAVA、.NET、Python SDKの使用に関する実装に関する情報を含む）
-* クライアントサイド実装とサーバーサイド実装を組み合わせて使用する場合に役立つ情報です。
-* [Target Premium](/help/main/c-intro/intro.md#premium)の製品である[!DNL Recommendations]の実装に役立つおすすめ情報です。
-* モバイルアプリ：
-* メール：
+>[!ENDSHADEBOX]
+
+[Adobe Target開発者ガイド &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}には、[!DNL Target]を実装し、SDKとAPIを使用するために必要な情報が含まれています。 実装の種類（クライアントサイド、サーバーサイド、ハイブリッド、レコメンデーション、モバイルアプリ、電子メール）については、[Targetの実装の基本を学ぶ](/help/main/c-implementing-target/implementing-target.md#get-started-implementing)を参照してください。
 
 [!DNL Adobe Target]個のAPIをタイプに応じてグループ化できます：
 
-* 管理者およびプロファイル API。
-* レポート用API:
-* Recommendation API。
+* 管理者およびプロファイル API
+* レポート API
+* Recommendation API
 
-詳しくは、[Adobe Target開発者ガイド &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}の[Target APIの概要](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=ja){target=_blank}を参照してください。
+詳しくは、[Target APIの概要](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=ja){target=_blank}を参照してください。

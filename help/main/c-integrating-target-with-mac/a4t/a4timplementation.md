@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 6%
+source-wordcount: '1025'
+ht-degree: 7%
 ---
 # [!DNL Target]実装用Analytics {#a4t-implementation}
 
@@ -71,11 +71,11 @@ ht-degree: 6%
 
 1. [!DNL Adobe Experience Cloud] ソリューション全体でユーザーを識別するExperience Cloud Visitor ID サービスを実装します。 Experience Cloud訪問者IDの必要なバージョンを実装または移行します。
 
-   セットアップ手順については、*Experience Cloud Visitor ID Service* ドキュメントの「[Target用Experience Cloud ID サービスの実装](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=ja)」を参照してください。
+   セットアップ手順については、[Target用Experience Cloud ID サービスの実装](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=ja)を参照してください。
 
 1. AppMeasurement for JavaScript または s_code を更新します。 必要なバージョンのappMeasurement.jsを実装または移行します。
 
-   新しい実装については、*Analytics実装ガイド*&#x200B;の[JavaScript実装の概要](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=ja)を参照してください。 移行については、同じガイドの「[JavaScript版AppMeasurementへの移行](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=ja)」を参照してください。
+   新しい実装については、[JavaScriptの実装の概要](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=ja)を参照してください。 移行の場合は、[AppMeasurement for JavaScript への移行](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=ja)を参照してください。
 
 1. at.jsのダウンロードと更新 実稼動アカウントを使用して、必要なバージョンのat.jsを実装または移行します。 コードに変更は必要ありません。
 
@@ -115,7 +115,7 @@ ht-degree: 6%
    }
    ```
 
-   その後、ペイロードは [&#x200B; Data Insertion API](https://helpx.adobe.com/jp/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。 自動配分アクティビティと自動ターゲットアクティビティの場合は、sessionIdも転送する必要があります。 詳しくは、*Adobe Target SDK* ガイドの[Analytics for Target （A4T） レポート &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=ja){target=_blank}を参照してください。
+   その後、ペイロードは [&#x200B; Data Insertion API](https://helpx.adobe.com/jp/analytics/kb/data-insertion-api-post-method-adobe-analytics.html) を介して [!DNL Analytics] に転送できます。 自動配分アクティビティと自動ターゲットアクティビティの場合は、sessionIdも転送する必要があります。 詳しくは、[Analytics for Target （A4T） レポート &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=ja){target=_blank}を参照してください。
 
    +++
 

@@ -1,7 +1,7 @@
 ---
 keywords: target ユーザーインターフェイス；ユーザーインターフェイス；ui；お知らせ；イベント；通知
 description: ユーザーインターフェイスを理解し、[!DNL Target]を最大限に活用するための詳細な情報へのリンクを見つけましょう。
-title: '[!DNL Target] UIの使用方法を教えてください。'
+title: '[!DNL Target] UI について'
 feature: Overview
 role: User
 level: Beginner
@@ -29,203 +29,156 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '1443'
-ht-degree: 24%
+source-wordcount: '1263'
+ht-degree: 8%
 ---
-# [!DNL Target] UI について
 
-ユーザーインターフェイスは、[!DNL Adobe Target] を最大限に活用できるよう、論理的かつユーザーにわかりやすい形式で配置されています。 次の概要は、[!DNL Target]について理解するのに役立ち、より詳細な情報と手順ごとの説明を示すリンクを提供します。
+# [!DNL Target] UI について {#understand-target-ui}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** [!DNL Adobe Target] ユーザーインターフェイスの構成方法（ヘッダー、ナビゲーションタブ、通知）を説明します。
+
+>[!ENDSHADEBOX]
+
+[!DNL Target] ユーザーインターフェイスでは、アクティビティ、オーディエンス、オファー、レコメンデーション、管理に1つのヘッダーからアクセスできます。 次の概要では、インターフェイスの各部分について説明し、より詳細な情報と手順ごとの説明へのリンクを示します。
 
 {{updated-ui}}
 
-## [!DNL Target] UI ヘッダー
+## [!DNL Target] UI ヘッダー {#target-ui-header}
 
-[!DNL Target] UIの上部にあるヘッダーには、ソリューションのさまざまな機能を操作するのに役立つタブとオプションが含まれています。 組織と[!DNL Adobe Experience Cloud]個のソリューションを切り替えたり、Beta プログラムに参加している場合はフィードバックを提供したり、AI アシスタントにアクセスしたり、ヘルプや通知を受け取ったり、[!DNL Adobe]個のプロファイルを管理したり、[!DNL Target]からログアウトしたりすることもできます。
+[!DNL Target] UIの上部にあるヘッダーには、ソリューションのさまざまな機能を操作するためのタブとオプションが含まれています。 このオプションを使用すると、組織と[!DNL Adobe Experience Cloud]個のソリューションの切り替え、Beta プログラムでのフィードバックの提供、AI アシスタントへのアクセス、ヘルプと通知の取得、[!DNL Adobe]個のプロファイルの管理、[!DNL Target]からのログアウトが可能になります。
 
 ![Target ヘッダー](/help/main/c-intro/assets/target-header.png)
 
-左側のタブでは、[!DNL Target]のさまざまな機能にアクセスできます。これについては後で説明します。 タブについて説明する前に、右側のオプションについて説明します。
+ヘッダーの左側にあるタブは、前の画像で番号が付けられており、[!DNL Target]の様々な機能にアクセスできます。
 
-### [!UICONTROL 組織]
+* **[!UICONTROL アクティビティ]** リストです。[!DNL Target]が開いたときのデフォルトのビューです。 詳しくは、[アクティビティ](/help/main/c-activities/activities.md)を参照してください。
 
-*組織*&#x200B;とは、管理者がグループおよびユーザーを設定し、[!DNL Adobe Experience Cloud] でのシングルサインオンを制御するために使用するエンティティです。 組織は、すべての [!DNL Experience Cloud] 製品およびソリューションをまたいだログイン会社のように機能します。 ほとんどの場合、組織は、会社名です。 ただし、会社は多数の組織を持つことができます。
+* **[!UICONTROL オーディエンス]**: オーディエンスを作成し、**[!UICONTROL オーディエンス]** リストで既存のオーディエンスを管理します。 詳しくは、[&#x200B; オーディエンスの作成](/help/main/c-target/c-audiences/create-audience.md)を参照してください。
 
-会社に複数の組織がある場合は、[!UICONTROL 組織] ドロップダウンリストから目的の組織を選択します。
+  +++ アクティビティについて詳しく見る
 
-![組織ドロップダウンリスト](/help/main/c-intro/assets/organizations.png)
+  オーディエンスとは、ターゲットを絞ったアクティビティを表示する、新規訪問者、再訪問者、中西部からの再訪問者など、同じ特徴を持つアクティビティ参加者のグループです。 **[!UICONTROL Audience]**&#x200B;機能は、特定のオーディエンスに対して異なるコンテンツやエクスペリエンスをターゲットとし、適切なメッセージを適切なオーディエンスにタイミングよく表示することで、デジタルマーケティングを最適化します。 訪問者がターゲットオーディエンスに当てはまる場合は、[!DNL Target] により、アクティビティ作成時に定義された条件に基づいて、そのユーザーに表示するエクスペリエンスが決定されます。
 
-### [!UICONTROL Beta フィードバック &#x200B;]
+  +++
 
-（条件付き）公式の[!DNL Target] Beta プログラムに参加している場合は、[!UICONTROL Beta フィードバック &#x200B;] アイコンが表示される場合があります。
+* **[!UICONTROL オファー]**: エクスペリエンスとオファーを作成し、**[!UICONTROL オファー]** リストで既存のエクスペリエンスとオファーを管理します。 詳しくは、[オファー](/help/main/c-experiences/c-manage-content/manage-content.md)を参照してください。
 
-![Betaのフィードバックアイコン &#x200B;](/help/main/c-intro/assets/beta-feedback.png)
+  +++ Adobe Experience Managerの詳細
 
-フィードバックの説明を入力し、該当するファイルまたはスクリーンショット、および必要に応じて追加の詳細を含め、**[!UICONTROL 送信]**&#x200B;をクリックします。
+  エクスペリエンスには、オファー、画像、テキスト、ボタン、動画、ページ上のこれらの要素の組み合わせ、web ページ全体、または購入のfunnelやその他の論理的なページ列を構成するページのセットがあります。 また、音声アシスタント応答、カスタマーサービスのスクリプト、自動販売機のパーソナライズされたフレーバーであることもあります。 エクスペリエンスは、[!DNL Target]のアクティビティでテストまたはパーソナライズされます。
 
-### [!DNL Coworker]
+  +++
 
-（条件付き）組織から[!DNL Coworker]を使用する権限が付与されている場合は、[!DNL Coworker] アイコンをクリックします。
+* **[!UICONTROL Recommendations]**: [!DNL Target Recommendations]にアクセスします。 詳しくは、[Recommendations](/help/main/c-recommendations/recommendations.md)を参照してください。
 
-詳しくは、「[Adobe Targetの共同作業スキル &#x200B;](/help/main/c-intro/coworker-skills.md)」を参照してください。
+  +++ レコメンデーションの詳細
 
-### ヘルプ
+  >[!NOTE]
+  >
+  >**[!UICONTROL Recommendations]**&#x200B;のアクティビティは、[!DNL Target Premium] ソリューションの一部として利用できます。 [!DNL Target Premium] ライセンスのない [!DNL Target Standard] では利用できません。 詳しくは、[Target Premium](/help/main/c-intro/intro.md#premium)を参照してください。
 
-[!UICONTROL &#x200B; ヘルプ &#x200B;] アイコン （![&#x200B; ヘルプアイコン &#x200B;](/help/main/assets/icons/HelpOutline.svg)）をクリックすると、[!DNL Target]をより効果的に使用するために、情報、ビデオ、ブログなどにアクセスできます。 サポートチケットの作成、サポート電話番号の検索、Twitterでの質問、または[!DNL Target]に関するフィードバックの提供を行って、[!DNL Target] チームがどのように作業しているかを知らせることができます。
+  **[!UICONTROL Recommendations]**&#x200B;のアクティビティでは、以前のユーザーのアクティビティやその他のアルゴリズムに基づいて、顧客が興味を持つ可能性のある製品やコンテンツが自動的に表示されます。 レコメンデーションを使うと、顧客が知らなかったであろう関連商品を紹介するのに役立ちます。
 
-![ヘルプ](/help/main/c-intro/assets/help.png)
+  +++
 
-### リクエスト、通知、通知 {#notifications-announcements}
+* **[!UICONTROL 管理]**: **[!UICONTROL 管理]** ページにアクセスして[!DNL Target]を管理します。 詳しくは、[&#x200B; ターゲットの管理の概要](/help/main/administrating-target/administrating-target.md)を参照してください。
 
-[!UICONTROL &#x200B; リクエスト &#x200B;]、[!UICONTROL 通知]および[!UICONTROL お知らせ] パネルを使用すると、すべての[!DNL Adobe Target]に関する最新情報を入手できます。 プロアクティブな通知により、[!DNL Adobe Experience Cloud]個のソリューションと[!DNL Target]個のイベントのステータスを常に把握できます。 プロアクティブ通知では、停止イベントおよびメンテナンスイベントを警告します。
+  +++ 管理設定について詳しく見る
 
-ヘッダーの[!UICONTROL 通知] アイコン （![通知アイコン &#x200B;](/help/main/assets/icons/Bell.svg)）をクリックして、通知を表示します。
+  **[!UICONTROL 管理]** ページは、[!DNL Target]の管理に使用されます。これには、**[!UICONTROL Visual Experience Composer]** （VEC）、レポート、[!DNL Scene7]設定、実装、ホスト、環境、応答トークン、ユーザー、推奨事項の設定設定が含まれます。
 
-パネルには、[!UICONTROL &#x200B; リクエスト &#x200B;]、[!UICONTROL 通知]、[!UICONTROL 通知]のタブが含まれています。
+  +++
+
+これらのページでは、[!DNL Target]のアクティビティタイプ、オーディエンスタイプ、オファータイプ、および各リストのユーザーインターフェイスに関する詳細な情報が提供されます。
+
+[!DNL Target] UIに加えて、VEC ユーザーインターフェイスに精通することも推奨されます。 詳しくは、[[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)を参照してください。
+
+## ヘッダーオプション {#header-options}
+
+ヘッダーの右側にあるオプションでは、組織、フィードバック、ヘルプ、通知、その他[!DNL Adobe Experience Cloud] ソリューション、ユーザープロファイルにアクセスできます。
+
+| オプション | 次の目的で使用します |
+|---|---|
+| **[!UICONTROL 組織]** | Select複数の組織がある場合は、別の組織を選択します。 |
+| **[!UICONTROL Beta フィードバック]** | （条件付き） **[!UICONTROL Beta フィードバック]** アイコンは、公式の[!DNL Target] Beta プログラムの参加者に表示できます。 フィードバックを提供するには、説明を入力し、該当するファイルまたはスクリーンショットと必要に応じて追加の詳細を含め、**[!UICONTROL 送信]**&#x200B;をクリックします。 |
+| **[!UICONTROL 組織]** | （条件付き） *組織*&#x200B;は、管理者がグループとユーザーを設定し、[!DNL Adobe Experience Cloud]でのシングルサインオンを制御できるようにするエンティティです。 [!DNL Experience Cloud]のすべての製品とソリューションにまたがり、最も多くの場合は企業ですが、企業には多くの組織があります。 会社に複数の組織がある場合は、**[!UICONTROL 組織]** ドロップダウンリストから目的の組織を選択します。 |
+| [!DNL Coworker] ![同僚アイコン &#x200B;](/help/main/c-intro/assets/coworker-icon.png) | （条件付き）組織が権限を付与している場合は、[!DNL Coworker]を使用します。 Adobe Target[&#128279;](/help/main/c-intro/coworker-skills.md)の同僚のスキルを参照してください。 |
+| **[!UICONTROL ヘルプ]** ![&#x200B; ヘルプアイコン &#x200B;](/help/main/assets/icons/HelpOutline.svg) | 情報、ビデオ、ブログなどにアクセスして、[!DNL Target]をより効果的に使用できるようにします。 そこから、サポートチケットの作成、サポート電話番号の検索、Twitterを通じた質問、フィードバックの提供を行って、[!DNL Target] チームに作業の状況を伝えることができます。<br>![&#x200B; ヘルプ &#x200B;](/help/main/c-intro/assets/help.png) |
+| **[!UICONTROL 通知]** ![通知アイコン &#x200B;](/help/main/assets/icons/Bell.svg) | リクエスト、通知、通知を表示できます。 [&#x200B; リクエスト、通知、通知](#notifications-announcements)を参照してください。 |
+| アプリスイッチャー | ユーザーが利用できる[!DNL Adobe Experience Cloud] ソリューションにアクセスします。<br>![アプリ切り替えツール](/help/main/c-intro/assets/apps.png) |
+| プロファイル | プロファイルアバターをクリックして[!DNL Adobe Experience Cloud]の環境設定を編集するか、[!DNL Target]からログアウトします。 [!DNL Adobe] プロファイルには、そこからアクセスまたは編集することもできます。<br>![プロファイルアバター](/help/main/c-intro/assets/change-language.png) |
+
+## リクエスト、通知、通知 {#notifications-announcements}
+
+**[!UICONTROL リクエスト]**、**[!UICONTROL 通知]**、**[!UICONTROL お知らせ]**&#x200B;のパネルを使用すると、ユーザーはすべての[!DNL Adobe Target]に関する最新の情報を入手できます。 通知は、[!DNL Adobe Experience Cloud]個のソリューションと[!DNL Target]個のイベントのステータスを報告し、通知はユーザーに対して障害イベントとメンテナンスイベントを警告します。
+
+ヘッダーの&#x200B;**[!UICONTROL 通知]** アイコン （![通知アイコン &#x200B;](/help/main/assets/icons/Bell.svg)）をクリックして、**[!UICONTROL リクエスト]**、**[!UICONTROL 通知]**、**[!UICONTROL 通知]**&#x200B;のタブを含むパネルを開きます。
 
 ![&#x200B; 通知 &#x200B;](assets/notifications.png)
 
-以下の節では、各タブに関する情報と、通知と通知の設定方法について説明します。
+### [!UICONTROL &#x200B; リクエスト &#x200B;]
 
-#### [!UICONTROL &#x200B; リクエスト &#x200B;]
+**[!UICONTROL リクエスト]** パネルには、[!DNL Adobe]の製品とソリューション、他のユーザーとの共同作業、その他の関連する更新に関する重要な情報が表示されます。
 
-[!UICONTROL &#x200B; リクエスト &#x200B;] パネルで、[!DNL Adobe]製品とソリューション、同僚のユーザーとの共同作業、その他の関連する更新情報に関する重要な情報を受け取ります。
+誰かがオブジェクトを承認またはオブジェクトへのアクセスを許可するリクエストを送信すると、そのリクエストは&#x200B;**[!UICONTROL リクエスト]** パネルに表示されます。
 
-誰かがオブジェクトを承認またはオブジェクトへのアクセスを許可するリクエストを送信すると、そのリクエストは[!UICONTROL &#x200B; リクエスト &#x200B;] パネルに表示されます。
-
-#### 通知 {#notifications}
+### 通知 {#notifications}
 
 [!DNL Target]件のイベント通知には、次のものが含まれます。
 
-* **アクティビティ**：手動で、または開始日または終了日に達したことにより、アクティビティが承認または無効化されたときの、すべてのアクティビティタイプに関する通知。 通知には、アクティビティの名前と、アクティビティの概要ページへのリンクが含まれます。
+| イベント | 通知の送信日時 | デフォルト受信者 | メッセージのサンプル |
+|---|---|---|---|
+| アクティビティ | アクティビティは、すべてのアクティビティタイプに対して、手動または開始日または終了日に達した時点で承認または非アクティブ化されます。 通知には、アクティビティの名前と、アクティビティの概要ページへのリンクが含まれます。 | [!DNL Target Premium] アカウント：アクティビティのワークスペース内の製品管理者、発行者、承認者。<br>[!DNL Target Standard] アカウント：すべての発行者と承認者。 | `Activity {target.activity.name} has been activated`<br>`Activity {target.activity.name} has been deactivated` |
+| プロファイルスクリプト | プロファイルスクリプトは、手動または[!DNL Target]によってアクティブ化または非アクティブ化されています。 | [!DNL Target Premium]と[!DNL Target Standard] アカウントの両方の製品管理者と承認者。 | `Profile Script {target.profileScript.name} has been activated`<br>`Profile Script {target.profileScript.name} has been deactivated` |
+| [!DNL Recommendations] フィード | [!DNL Recommendations] フィードは、手動または[!DNL Target]により、またはフィードが失敗した場合に、アクティブ化または非アクティブ化されます。 | [!DNL Target Premium] アカウントの製品管理者と承認者。 | `Feed {target.feed.name} has been activated`<br>`Feed {target.feed.name} has been deactivated`<br>`Feed {target.feed.name} has failed`<br>`Feed {target.feed.name} has failed to import from source` |
 
-  通知は設定可能で、デフォルトでは、[!DNL Target Premium] アカウントのアクティビティのワークスペースの製品管理者、発行者、承認者が受信します。 [!DNL Target Standard] アカウントの場合、すべてのパブリッシャーと承認者が通知を受信します。
+これらの通知はすべて設定可能です。 [!DNL Recommendations]は[!DNL Target Premium]機能であり、[!DNL Target Standard]では使用できません。
 
-  通知は、次のサンプルのようにフォーマットされています。
+個々の通知を読み取り済みとしてマークするには、通知にカーソルを合わせて、**[!UICONTROL 読み取り済みとしてマーク]** （![読み取り済みアイコン &#x200B;](/help/main/assets/icons/CheckmarkCircle.svg)）アイコンをクリックします。 すべての通知を既読としてマークしたり、すべての通知を表示したりするには、パネルの下部にある「**[!UICONTROL 既読としてマーク]**」または「**[!UICONTROL すべて表示]**」をクリックします。
 
-  * `Activity {target.activity.name} has been activated`
+もう一度通知するようにリマインダーを設定するには、通知にカーソルを合わせて、**[!UICONTROL 一時停止]** （![一時停止アイコン &#x200B;](/help/main/assets/icons/Clock.svg)）アイコンをクリックします。 次に、通知を受け取るタイミング（5分、15分、1時間、または明日）を選択します。
 
-  * `Activity {target.activity.name} has been deactivated`
+### 発表
 
-* **プロファイルスクリプト**: プロファイルスクリプトが手動または[!DNL Target]によってアクティブ化または非アクティブ化されたときの通知。
-
-  通知は設定可能で、デフォルトでは、[!DNL Target Premium] アカウントと[!DNL Target Standard] アカウントの両方の製品管理者と承認者が受信します。
-
-  通知は、次のサンプルのようにフォーマットされています。
-
-  * `Profile Script {target.profileScript.name} has been activated`
-  * `Profile Script {target.profileScript.name} has been deactivated`
-
-* **おすすめフィード**: [!DNL Recommendations] フィードが手動または[!DNL Target]によってアクティブ化または非アクティブ化されたときの通知。 [!DNL Recommendations] フィードが失敗した場合も、通知が送信されます。
-
-  通知は設定可能で、デフォルトでは、[!DNL Target Premium] アカウントの製品管理者と承認者が受信します。 [!DNL Recommendations]は[!DNL Target Premium]機能であり、[!DNL Target Standard]では使用できません。
-
-  通知は、次のサンプルのようにフォーマットされています。
-
-  * `Feed  {target.feed.name} has been activated`
-  * `Feed {target.feed.name} has been deactivated`
-  * `Feed {target.feed.name} has failed`
-  * `Feed {target.feed.name} has failed to import from source`
-
-個々の通知を読み取り済みとしてマークするには、目的の通知の上にカーソルを置き、[!UICONTROL 読み取り済みとしてマーク &#x200B;] （![読み取りアイコンとしてマーク &#x200B;](/help/main/assets/icons/CheckmarkCircle.svg)）アイコンをクリックします。 パネルの下部にある「[!UICONTROL 既読としてマーク &#x200B;]」または「[!UICONTROL すべてを表示]」をクリックすると、すべての通知を既読としてマークしたり、すべての通知を表示したりできます。
-
-[!UICONTROL 一時停止] （![一時停止アイコン &#x200B;](/help/main/assets/icons/Clock.svg)）アイコンをクリックして、通知にカーソルを合わせると、再度通知するようにリマインダーを設定することもできます。 その後、通知を受け取るタイミングを5分、15分、1時間、または明日から選択できます。
-
-#### 発表
-
-プロアクティブ通知では、停止イベントおよびメンテナンスイベントを警告します。
-
-詳しくは、[Adobe Status](https://status.adobe.com/ja) ページを参照してください。
+通知は、障害イベントやメンテナンスイベントをユーザーに警告します。 詳細については、[Adobe Status](https://status.adobe.com/ja) ページを参照してください。
 
 ### 通知と通知の設定
 
-通知設定を編集するには：
+通知設定は、[!DNL Target]件の通知を配信する方法とタイミングを制御します。
 
-1. [!UICONTROL 環境設定を編集] （![環境設定を編集アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）アイコンをクリックし、左側のパネルの&#x200B;**[!UICONTROL 通知]**&#x200B;をクリックします。
+1. **[!UICONTROL 環境設定を編集]** （![環境設定を編集アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）アイコンをクリックし、左側のパネルの&#x200B;**[!UICONTROL 通知]**&#x200B;をクリックします。
+
+   ![環境設定の編集アイコン &#x200B;](assets/edit_pref.png)
+
 1. **[!UICONTROL Target]**&#x200B;で、通知する方法を選択します。
 
-   * [!UICONTROL &#x200B; アプリ内]
-   * [!UICONTROL Email]
+   * **[!UICONTROL アプリ内]**
+   * **[!UICONTROL Email]**
    * [!DNL Slack]
 
-1. 優先度の高いカテゴリを選択します。
+1. Selectが優先度の高い項目です。
 
    >[!NOTE]
    >
-   >[!DNL Target]に適用される通知カテゴリは、「[!UICONTROL 新しいリリース &#x200B;]」と「[!UICONTROL &#x200B; コンテンツの更新]」のみです。 その他のカテゴリは、他の[!DNL Adobe] ソリューションに適用されます。
+   >**[!UICONTROL 新しいリリース]**&#x200B;と&#x200B;**[!UICONTROL コンテンツ]**&#x200B;の更新は、[!DNL Target]に適用される唯一の通知カテゴリです。 その他のカテゴリは、他の[!DNL Adobe] ソリューションに適用されます。
 
-1. ブラウザーにアラートを表示する通知を選択します。
+1. Select ブラウザーに表示されるアラートに関する通知。
 
-   これらのアラートは、ブラウザーの右上隅に数秒間表示されます。 優先度の高いカテゴリ、すべてのカテゴリを表示するか、すべての通知ポップアップを非表示にするかを選択できます。 また、通知を閉じるまで通知を表示したままにするか、通知期間を設定できるかを設定することもできます。
+   これらのアラートは、ブラウザーの右上隅に数秒間表示されます。 優先度の高いカテゴリ、すべてのカテゴリを表示するか、すべての通知ポップアップを非表示にするかを選択します。 通知が却下されるまで表示されたままにするか、通知期間を設定するかを設定することもできます。
 
-1. 通知メールの受信頻度を選択します。
+   ![環境設定の編集アイコン &#x200B;](assets/edit_pref_2.png)
 
-   * [!UICONTROL 電子メールを送信しない]
-   * [!UICONTROL &#x200B; インスタント通知]
-   * [!UICONTROL 毎日ダイジェスト &#x200B;]
-   * [!UICONTROL 毎週ダイジェスト &#x200B;]
+1. Select通知メールを受信する頻度：
+
+   * **[!UICONTROL 電子メールを送信しない]**
+   * **[!UICONTROL インスタント通知]**
+   * **[!UICONTROL 毎日ダイジェスト]**
+   * **[!UICONTROL 毎週ダイジェスト]**
 
 1. ワークスペースのSlack通知を設定します。
-
-### アプリスイッチャー
-
-アプリ切り替えボタンをクリックすると、自分がアクセス権を持っている [!DNL Adobe Experience Cloud] ソリューションにすばやくアクセスできます。
-
-![アプリ切り替えツール](/help/main/c-intro/assets/apps.png)
-
-### プロファイル
-
-[!DNL Adobe Experience Cloud] の環境設定を編集したり、[!DNL Target] からサインアウトしたりするには、プロファイルのアバターをクリックします。 また、[!DNL Adobe] プロファイルにアクセスや編集することもできます。
-
-![プロファイルアバター](/help/main/c-intro/assets/change-language.png)
-
-次に、[!DNL Target] ヘッダーの左側にあるタブについて説明します。
-
-## アクティビティ
-
-[!DNL Target]を開いたときの既定のビューは、**[!UICONTROL アクティビティ]** リストです。 このページからアクティビティを作成し、既存のアクティビティを管理できます。
-
-[!DNL Target]で使用可能なアクティビティタイプについて詳しくは、[&#x200B; アクティビティ &#x200B;](/help/main/c-activities/activities.md)を参照し、[!UICONTROL &#x200B; アクティビティ &#x200B;] リストのユーザーインターフェイスについて詳しく確認してください。
-
-## オーディエンス
-
-「**[!UICONTROL オーディエンス]**」タブをクリックして、[!UICONTROL &#x200B; オーディエンス &#x200B;] リストを表示し、オーディエンスを作成して既存のオーディエンスを管理できます。
-
-オーディエンスは、ターゲットを絞ったアクティビティを表示する、類似のアクティビティ参加者のグループです。 オーディエンスとは、新規訪問者、再訪問者、中西部からの再訪問者など、同じ特徴を持つ人々のグループのことです。 [!UICONTROL &#x200B; オーディエンス &#x200B;]機能を使用すると、特定のオーディエンスに対して異なるコンテンツやエクスペリエンスをターゲットにすることができ、適切なメッセージを適切なオーディエンスにタイミングよく表示して、デジタルマーケティングを最適化できます。 訪問者がターゲットオーディエンスに当てはまる場合は、[!DNL Target] により、アクティビティ作成時に定義された条件に基づいて、そのユーザーに表示するエクスペリエンスが決定されます。
-
-[!DNL Target]のオーディエンスタイプについて詳しくは、[&#x200B; オーディエンスの作成](/help/main/c-target/c-audiences/create-audience.md)を参照し、[!UICONTROL &#x200B; オーディエンス &#x200B;] リストのユーザーインターフェイスについて詳しく説明します。
-
-## オファー
-
-「**[!UICONTROL オファー]**」タブをクリックして、[!UICONTROL &#x200B; オファー] リストを表示し、エクスペリエンスやオファーを作成したり、既存のエクスペリエンスやオファーを管理したりできます。
-
-エクスペリエンスは、オファー、画像、テキスト、ボタン、ビデオ、ページ上のこれらの様々な要素の組み合わせ、Web ページ全体、購入ファネルやその他のページの論理的シーケンスを形成するページのセットである可能性があります。 また、音声アシスタント応答、カスタマーサービスのスクリプト、自動販売機のパーソナライズされたフレーバーであることもあります。 [!DNL Target] アクティビティのエクスペリエンスをテストまたはパーソナライズします。
-
-[!DNL Target]のオファータイプについて詳しくは、[&#x200B; オファー](/help/main/c-experiences/c-manage-content/manage-content.md)を参照し、[!UICONTROL &#x200B; オファー] リストのユーザーインターフェイスについて詳しく確認してください。
-
-## レコメンデーション
-
-「**[!UICONTROL Recommendations]**」タブをクリックして、[!DNL Target Recommendations]にアクセスします。
-
->[!NOTE]
->
->[!UICONTROL Recommendations]のアクティビティは、[!DNL Target Premium] ソリューションの一部として利用できます。 [!UICONTROL Recommendations]のアクティビティは、[!DNL Target Premium] ライセンスを持たない[!DNL Target Standard]では利用できません。 詳細情報は、*ターゲットの紹介*&#x200B;の [Target Premium](/help/main/c-intro/intro.md#premium) を参照してください。
-
-[!UICONTROL Recommendations] のアクティビティは、以前のユーザーアクティビティまたはその他のアルゴリズムを基にして、顧客が興味を持つ可能性のある製品またはコンテンツを自動的に表示します。 レコメンデーションを使うと、顧客が知らなかったであろう関連商品を紹介するのに役立ちます。
-
-[!DNL Target]の[!UICONTROL Recommendations]について詳しくは、[Recommendations](/help/main/c-recommendations/recommendations.md)を参照し、[!UICONTROL Recommendations] ユーザーインターフェイスについて詳しく説明します。
-
-## 管理
-
-「**[!UICONTROL 管理]**」タブをクリックして、[!UICONTROL 管理] ページにアクセスします。
-
-[!UICONTROL 管理] ページでは、[!UICONTROL Visual Experience Composer] （VEC）、レポート、[!DNL Scene7]設定、実装、ホスト、環境、応答トークン、ユーザー、推奨事項の設定設定など、[!DNL Target]を管理できます。
-
-詳細およびユーザーインターフェイスについては、[Target の管理の概要](/help/main/administrating-target/administrating-target.md)を参照してください。
-
-## Visual Experience Composer（VEC）
-
-[!DNL Target] UIに加えて、VEC UIについても理解しておく必要があります。 詳しくは、[[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

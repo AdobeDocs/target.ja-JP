@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -68,13 +68,13 @@ RTCDPについて詳しくは、[Real-Time Customer Data Platformの概要](http
 
 | 実装 | 解決策 | ユースケース有効 |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager]（AAM）と [!DNL Target] | 次のセッションのパーソナライズ機能 |
-| [!UICONTROL at.js] | [!DNL RTCDP]（Premium または Ultimate）と [!DNL Target] | 次のセッションのパーソナライズ機能 |
-| [!UICONTROL at.js] | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | 次のセッションのパーソナライズ機能 |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager]（AAM）と [!DNL Target] | 次のセッションのパーソナライズ機能 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP]（Premium または Ultimate）と [!DNL Target] | 次のセッションのパーソナライズ機能 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | 次のセッションのパーソナライズ機能 |
 | [!DNL Adobe Experience Platform Web SDK] または [!DNL Experience Platform Server-Side API] | [!DNL RTCDP]（任意の SKU）と [!DNL Target] | <ul><li>次のセッションのパーソナライズ機能</li><li>エッジを介した同じページのパーソナライズ機能</li><li>セグメントの共有時に適用されるガバナンス</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] または [!DNL Experience Platform Server-Side API] | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>[!DNL AAM] セグメント</li><li>[!DNL AAM] を介したサードパーティセグメント</li></ul></li><li>エッジを介した同じページのパーソナライズ機能<ul><li>[!DNL RTCDP] セグメント</li><li>セグメントの共有時に適用されるガバナンス</li></ul></li></ul> |
-| [!UICONTROL at.js]と[!DNL Platform Web SDK]の混在 | [!DNL RTCDP]（任意の SKU）と [!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>[!UICONTROL at.js]のすべてのページ</li></ul></li><li>同じページのパーソナライズ機能<ul><li>[!DNL Platform Web SDK] を使用するすべてのページの場合</li></ul></li></ul> |
-| [!UICONTROL at.js]と[!DNL Platform Web SDK]の混在 | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>[!UICONTROL at.js]のすべてのページ</li><li>[!DNL AAM] セグメント</li><li>[!DNL AAM] を介したサードパーティセグメント</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;と[!DNL Platform Web SDK]の混在 | [!DNL RTCDP]（任意の SKU）と [!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>**[!UICONTROL at.js]**&#x200B;のすべてのページ</li></ul></li><li>同じページのパーソナライズ機能<ul><li>[!DNL Platform Web SDK] を使用するすべてのページの場合</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;と[!DNL Platform Web SDK]の混在 | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>**[!UICONTROL at.js]**&#x200B;のすべてのページ</li><li>[!DNL AAM] セグメント</li><li>[!DNL AAM] を介したサードパーティセグメント</li></ul></li></ul> |
 
 ## セグメント評価時間 {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ RTCDPについて詳しくは、[Real-Time Customer Data Platformの概要](http
 | シナリオ | エッジセグメント（ミリ秒評価） | ストリーミングセグメント（分単位の評価） | バッチセグメント評価 |
 | --- | --- | --- | --- |
 | [!DNL Adobe Experience Platform] SDK からのイベント／データ | ○ | ○ | 該当なし |
-| [!UICONTROL at.js]からのイベント | × | ○ | 該当なし |
+| **[!UICONTROL at.js]**&#x200B;からのイベント | × | ○ | 該当なし |
 | [!DNL Target Mobile] SDK からのイベント | × | ○ | 該当なし |
 | バッチアップロードからのイベント | × | × | ○ |
 | オフラインデータ（ストリーム）からのイベント | × | ○ | ○ |

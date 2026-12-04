@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 5%
@@ -58,12 +58,12 @@ ht-degree: 5%
 * Web サイトで iframe が使用されています。
 * お客様のQAまたはステージングサイトは内部サイトであり、ネットワーク外では利用できません。
 
-拡張機能は、これらのサイト読み込み問題を解決します。この問題を解決するために、お客様は[Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec)またはサードパーティの拡張機能（Requestlyなど）に依存しています。
+拡張機能は、これらのサイト読み込み問題を解決します。この問題を解決するために、お客様は[Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings)またはサードパーティの拡張機能（Requestlyなど）に依存しています。
 
 ## 拡張機能の利点
 
 * **Iframe-busting ヘッダーが削除されました：**&#x200B;拡張機能は`X-Frame-Options`や`Content-Security-Policy`などのヘッダーをWeb サイトから暗黙的に削除するため、複雑なRequestly ルールは必要ありません。
-* **at.js インジェクション：** web ページに[!DNL Target] at.js ライブラリがまだ含まれていない場合、拡張機能はそれをインジェクションできます。 web サイト向けにエクスペリエンスを作成し、プレビューリンクを使用してアクティビティを作成および確認できます。 [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) （EEC）では、拡張機能はat.jsを挿入しませんが、SameSite Cookie機能は残ります。 Web ページにat.jsを挿入するには、EECをオフにします。
+* **at.js インジェクション：** web ページに[!DNL Target] at.js ライブラリがまだ含まれていない場合、拡張機能はそれをインジェクションできます。 web サイト向けにエクスペリエンスを作成し、プレビューリンクを使用してアクティビティを作成および確認できます。 [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) （EEC）では、拡張機能はat.jsを挿入しませんが、SameSite Cookie機能は残ります。 Web ページにat.jsを挿入するには、EECをオフにします。
 * **モバイルビューポート：** [&#x200B; モバイルビューポート &#x200B;](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md)は、**[!UICONTROL Enhanced Experience Composer]** （EEC）がなくてもサポートされます。
 * **新しい[!DNL Target]のお客様：**&#x200B;この拡張機能を使用すると、IT開発者がweb サイトに[!DNL Target]を実装していない場合でも、[!DNL Target]を試すことができます。
 * **パートナー：**&#x200B;複数の顧客のweb サイトと[!DNL Target] アカウントにサービスを提供するパートナーには、サードパーティツールの複数のルールの代わりに、VECの読み込みをサポートする1つのメカニズムが用意されています。

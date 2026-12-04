@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 47%
 ---
 # [!DNL Target]でオーディエンスを作成
 
-カスタマイズしたオーディエンスを作成し、アクティビティで使用するために[!DNL Adobe Target] [!UICONTROL &#x200B; オーディエンス &#x200B;] ライブラリに保存します。 既存のオーディエンスをコピーして編集し、類似のオーディエンスを作成したり、複数のオーディエンスを組み合わせたりすることもできます。
+カスタマイズしたオーディエンスを作成し、アクティビティで使用するために[!DNL Adobe Target] **[!UICONTROL オーディエンス]** ライブラリに保存します。 既存のオーディエンスをコピーして編集し、類似のオーディエンスを作成したり、複数のオーディエンスを組み合わせたりすることもできます。
 
 ## オーディエンスの概要
 
@@ -49,11 +49,11 @@ ht-degree: 47%
 
    ![audiences_list image](assets/audiences_list.png)
 
-1. [!UICONTROL &#x200B; オーディエンス &#x200B;]のリストから、「**[!UICONTROL オーディエンスを作成]**」をクリックします。
+1. **[!UICONTROL オーディエンス]**&#x200B;のリストから、「**[!UICONTROL オーディエンスを作成]**」をクリックします。
 
    または
 
-   既存のオーディエンスをコピーするには、[!UICONTROL &#x200B; オーディエンス &#x200B;] リストから、コピーするオーディエンスの&#x200B;**[!UICONTROL その他のアクション]** アイコン（![その他のアクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。 これにより、そのオーディエンスを編集して類似のオーディエンスを作成することができます。
+   既存のオーディエンスをコピーするには、**[!UICONTROL オーディエンス]** リストから、コピーするオーディエンスの&#x200B;**[!UICONTROL その他のアクション]** アイコン（![その他のアクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。 これにより、そのオーディエンスを編集して類似のオーディエンスを作成することができます。
 
 1. 一意でわかりやすいオーディエンス名と、オプションの説明を入力します。
 

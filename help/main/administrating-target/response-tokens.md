@@ -1,7 +1,7 @@
 ---
 keywords: 応答トークン；トークン；プラグイン；プラグイン；at.js；応答；platform web sdk;google analytics
-description: '[!DNL Adobe Target]の応答トークンを使用して、デバッグおよびサードパーティ製ツールとの統合に使用する出力固有の情報を取得する方法を説明します。'
-title: 応答トークンとは何か、どのように使用すればよいか？
+description: Adobe [!DNL Target]で応答トークンを使用して、デバッグおよびサードパーティ製ツールとの統合に使用する特定の情報を出力する方法について説明します。
+title: レスポンストークン
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -44,60 +44,68 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '1768'
-ht-degree: 23%
+source-wordcount: '1693'
+ht-degree: 9%
 ---
-# レスポンストークン
+# レスポンストークン {#response-tokens}
 
-応答トークンを使用すると、[!DNL Adobe Target]に固有の情報をブランドのweb ページに自動的に出力できます。 この情報には、アクティビティ、オファー、エクスペリエンス、ユーザープロファイル、位置情報などの詳細が含まれます。 これらの詳細は、内部またはサードパーティのツールと共有したり、デバッグに使用したりするための追加の応答データを提供します。
+>[!BEGINSHADEBOX]
 
-応答トークンを使用すると、（キー値のペアで）使用する変数を選択し、[!DNL Target]応答の一部として送信できるようにできます。 スイッチを使用して変数を有効にすると、変数は[!DNL Target]応答で送信され、ネットワーク呼び出しで検証できます。 応答トークンは[!UICONTROL &#x200B; プレビュー] モードでも機能します。
+**このページで：**&#x200B;応答トークンが[!DNL Target]の情報をページに出力する方法、それらをアクティブ化して値を読み取る方法、データをGoogle Analyticsに送信する方法、デバッグする方法について説明します。
 
-プラグインと応答トークンの重要な違いは、プラグインがJavaScriptを配信時に実行されるページに配信することです。 ただし、応答トークンは、イベントリスナーを使用して読み取りおよびアクションを実行できるオブジェクトを配信します。 応答トークンのアプローチはより安全で、サードパーティ統合の開発とメンテナンスが簡単になります。
+>[!ENDSHADEBOX]
+
+応答トークンは、ブランドのweb ページに[!DNL Adobe Target]に固有の情報を自動的に出力します。 この情報には、アクティビティ、オファー、エクスペリエンス、ユーザープロファイル、位置情報などの詳細が含まれます。 これらの詳細は、内部またはサードパーティのツールと共有したり、デバッグに使用したりするための追加の応答データを提供します。
+
+応答トークンを使用すると、[!DNL Target]応答の一部として送信する変数（キーと値のペア）を選択できます。 変数はスイッチで有効になり、次に[!DNL Target]応答で送信され、ネットワーク呼び出しで検証できます。 応答トークンは&#x200B;**[!UICONTROL プレビュー]** モードでも機能します。
+
+プラグインと応答トークンの重要な違いは、プラグインがJavaScriptを配信時に実行するページに配信するのに対し、応答トークンはイベントリスナーで読み取り、操作できるオブジェクトを配信することです。 応答トークンのアプローチはより安全であり、サードパーティ統合の開発とメンテナンスが簡単になります。
 
 {{permissions-update}}
 
->[!NOTE]
->
->応答トークンは、at.js バージョン 1.1以降で使用できます。
+## 要件 {#requirements}
+
+応答トークンは、[!DNL Platform Web SDK] バージョン 2.6.0以降およびat.js バージョン 1.1以降で使用できます。
 
 | Target SDK | 推奨アクション |
-|--- |--- |
-| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank} | Platform Web SDK バージョン 2.6.0以降を使用していることを確認します。 最新バージョンのPlatform Web SDKのダウンロードについて詳しくは、*Platform Web SDKの概要* ガイドの[SDKのインストール &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=ja){target=_blank}を参照してください。 Platform Web SDKの各バージョンの新機能について詳しくは、*Platform Web SDKの概要* ガイドの[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=ja)を参照してください。 |
-| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=ja){target=_blank} | 必ず at.js バージョン 1.1 以降を使用します。 at.js の最新バージョンのダウンロードについて詳しくは、[at.js のダウンロード](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank} を参照してください。 at.jsの各バージョンの新機能について詳しくは、[at.js バージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。<br>at.jsを使用しているお客様は、応答トークンを使用し、プラグインから移動することをお勧めします。 mbox.js （現在は非推奨）に存在していたものの、at.jsには存在しない内部メソッドに依存する一部のプラグインは、配信されますが、失敗します。 |
+|---|---|
+| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ja){target=_blank} | [!DNL Platform Web SDK] バージョン 2.6.0以降を使用してください。 最新バージョンのダウンロードについて詳しくは、[SDKのインストール &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=ja){target=_blank}を参照してください。 各バージョンの新機能について詳しくは、[&#x200B; リリースノート &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=ja)を参照してください。 |
+| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=ja){target=_blank} | at.js バージョン 1.1以降を使用します。 最新バージョンのダウンロードについて詳しくは、[at.jsのダウンロード &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}を参照してください。 各バージョンの新機能について詳しくは、[at.js バージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}を参照してください。<br>at.jsを使用しているお客様は、応答トークンを使用してプラグインから移動することをお勧めします。 mbox.js （現在は非推奨）に存在していたものの、at.jsには存在しない内部メソッドに依存する一部のプラグインは、配信されますが、失敗します。 |
 
-## 応答トークンの使用 {#section_A9E141DDCBA84308926E68D05FD2AC62}
+## 応答トークンの使用 {#using-response-tokens}
 
-1. Platform Web SDK バージョン 2.6.0 （またはそれ以降）またはat.js バージョン 1.1 （またはそれ以降）を使用していることを確認します。
+応答トークンは、アクティブ化された後にのみ[!DNL Target]応答とともに送信されるため、その値はネットワーク呼び出しで検証され、内部またはサードパーティのツールで使用できます。
 
-   詳細：
-
-   * **Platform Web SDK**: *Platform Web SDKの概要* ガイドの[SDKのインストール &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=ja)を参照してください。
-   * **at.js**: [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=ja){target=_blank}のダウンロードを参照してください。
+1. 要件が満たされていることを確認してください：[!DNL Platform Web SDK] バージョン 2.6.0 （以降）またはat.js バージョン 1.1 （以降）。
 
 1. [!DNL Target]で、**[!UICONTROL 管理]** > **[!UICONTROL 応答トークン]**&#x200B;をクリックします。
+
+   s![一般設定セクション &#x200B;](assets/response_token_create.png)
 
 1. `activity.id`や`offer.id`など、必要な応答トークンをアクティブ化します。
 
    デフォルトでは次のパラメーターを使用できます。
 
-   | タイプ | パラメーター | メモ |
-   |--- |--- |--- |
-   | ビルトインプロファイル | `profile.activeActivities` | 訪問者が該当する `activityIds` の配列を返します。 ユーザーが該当するたびに増分されます。 例えば、2つの異なるアクティビティを配信する2つの[!DNL Target] リクエストを含むページでは、2番目のリクエストには両方のアクティビティが含まれます。 |
-   |  | `profile.isFirstSession` | 「true」または「false」を返します。 |
-   |  | `profile.isNewSession` | 「true」または「false」を返します。 |
-   |  | `profile.daysSinceLastVisit` | 訪問者の最後の訪問からの経過日数を返します。 |
-   |  | `profile.tntId` | 訪問者の tntID を返します。 |
-   |  | `profile.marketingCloudVisitorId` | 訪問者の Experience Cloud 訪問者 ID を返します。 |
-   |  | `profile.thirdPartyId` | 訪問者のサードパーティ ID を返します。 |
-   |  | `profile.categoryAffinity` | 訪問者のお気に入りのカテゴリを返します。 |
-   |  | `profile.categoryAffinities` | 訪問者の上位 5 カテゴリの配列を文字列として返します。 |
-   | アクティビティ | `activity.name`<br>`activity.id`<br>`experience.name`<br>`experience.id`<br>`offer.name`<br>`offer.id` | 現在のアクティビティの詳細。<br> オファーパラメーターの値は、エクスペリエンスレベルで評価されます。 |
-   | 地域 | `geo.country`<br>`geo.countryCode`<br>`geo.state`<br>`geo.city`<br>`geo.zip`<br>`geo.dma`<br>`geo.domainName`<br>`geo.ispName`<br>`geo.connectionSpeed`<br>`geo.mobileCarrier` | アクティビティでの地域ターゲティングについて詳しくは、[地域](/help/main/c-target/c-audiences/c-target-rules/geo.md)を参照してください。 |
-   | Traffic Allocation Method<br> （[!UICONTROL 自動ターゲット &#x200B;]および[!UICONTROL Automated Personalization] アクティビティにのみ適用されます） | `experience.trafficAllocationId` | 訪問者が「対象」トラフィックからエクスペリエンスを受け取った場合は0を返し、訪問者が「対象」トラフィック分布からエクスペリエンスを受け取った場合は1を返します。 |
-   |  | `experience.trafficAllocationType` | 「control」または「targeted」を返します。 |
+   <table>
+   <thead><tr><th>タイプ</th><th>パラメーター</th><th>メモ</th></tr></thead>
+   <tbody>
+   <tr><td rowspan="9">ビルトインプロファイル</td><td><code>profile.activeActivities</code></td><td>訪問者が対象とする<code>activityIds</code>の配列を返します。 ユーザーが該当するたびに増分されます。 例えば、2つの異なるアクティビティを配信する2つの[!DNL Target] リクエストを含むページでは、2番目のリクエストには両方のアクティビティが含まれます。</td></tr>
+   <tr><td><code>profile.isFirstSession</code></td><td>「true」または「false」を返します。</td></tr>
+   <tr><td><code>profile.isNewSession</code></td><td>「true」または「false」を返します。</td></tr>
+   <tr><td><code>profile.daysSinceLastVisit</code></td><td>訪問者の最後の訪問からの日数を返します。</td></tr>
+   <tr><td><code>profile.tntId</code></td><td>訪問者のtntIDを返します。</td></tr>
+   <tr><td><code>profile.marketingCloudVisitorId</code></td><td>訪問者のExperience Cloud訪問者IDを返します。</td></tr>
+   <tr><td><code>profile.thirdPartyId</code></td><td>訪問者のサードパーティ IDを返します。</td></tr>
+   <tr><td><code>profile.categoryAffinity</code></td><td>訪問者のお気に入りのカテゴリを返します。</td></tr>
+   <tr><td><code>profile.categoryAffinities</code></td><td>訪問者の上位5つのカテゴリの配列を文字列として返します。</td></tr>
+   <tr><td>アクティビティ</td><td><code>activity.name</code><br><code>activity.id</code><br><code>experience.name</code><br><code>experience.id</code><br><code>offer.name</code><br><code>offer.id</code></td><td>現在のアクティビティの詳細です。<br> オファーパラメーターの値は、エクスペリエンスレベルで評価されることに注意してください。</td></tr>
+   <tr><td>地域</td><td><code>geo.country</code><br><code>geo.countryCode</code><br><code>geo.state</code><br><code>geo.city</code><br><code>geo.zip</code><br><code>geo.dma</code><br><code>geo.domainName</code><br><code>geo.ispName</code><br><code>geo.connectionSpeed</code><br><code>geo.mobileCarrier</code></td><td>アクティビティでの地域ターゲティングについて詳しくは、<a href="/help/main/c-target/c-audiences/c-target-rules/geo.md">地域</a>を参照してください。</td></tr>
+   <tr><td rowspan="2">Traffic Allocation Method<br> （適用対象：<b>[!UICONTROL Auto-Target]</b>および<b>[!UICONTROL Automated Personalization]</b> アクティビティのみ）</td><td><code>experience.trafficAllocationId</code></td><td>訪問者が「対象」トラフィックからエクスペリエンスを受け取った場合は0を返し、訪問者が「対象」トラフィック分布からエクスペリエンスを受け取った場合は1を返します。</td></tr>
+   <tr><td><code>experience.trafficAllocationType</code></td><td>「control」または「targeted」を返します。</td></tr>
+   </tbody>
+   </table>
 
    ユーザープロファイル属性と顧客属性もリストに表示されます。
 
@@ -105,24 +113,21 @@ ht-degree: 23%
    >
    >特殊文字を含むパラメーターはリストに表示されません。 英数字とアンダースコアのみサポートされます。
 
-1. （条件付き）プロファイルパラメーターを応答トークンとして使用しますが、パラメーターが[!DNL Target] リクエストを通じて渡されていないため、[!DNL Target] UIに読み込まれていません。[!UICONTROL 応答トークンを追加] ボタンを使用して、プロファイルをUIに追加できます。
-
-   「**[!UICONTROL 応答トークンを追加]**」をクリックし、トークン名を入力してから「**[!UICONTROL アクティブ化]**」をクリックします。
-
+1. 必要に応じて、[!DNL Target] リクエストを通じて渡されていないため、[!DNL Target] UIに読み込まれていないプロファイルパラメーターを追加して、応答トークンとして使用します。 「**[!UICONTROL 応答トークンを追加]**」をクリックし、トークン名を入力してから「**[!UICONTROL アクティブ化]**」をクリックします。
 1. アクティビティを作成します。
 
-## 応答をリッスンし、応答トークンを読み取る
+## 応答をリッスンし、応答トークンを読み取る {#listen}
 
-[!DNL Target]応答をリッスンし、応答トークンを読み取るために使用するプロセスは、[!DNL Platform Web SDK]実装とat.js実装のどちらを使用しているかによって異なります。
+[!DNL Target]応答をリッスンし、応答トークンを読み取るプロセスは、実装で[!DNL Platform Web SDK]またはat.jsを使用するかどうかに応じて異なります。
 
 ### Handle オブジェクトクラスを使用する![Adobe Experience Platform Web SDK バッジ &#x200B;](/help/main/assets/platform.png) [!DNL Platform Web SDK] {#platform-web-sdk}
 
 [!DNL Target]件の応答をリッスンして応答トークンを読み取るには、メタデータオブジェクトとデータオブジェクトを持つHandle オブジェクトクラスを使用します。
 
-次のレスポンスの例では、[!DNL Platform Web SDK] カスタムイベントハンドラーをHTML ページに直接追加しています（このテーブルでは、コードで使用されるオブジェクトについて説明しています）。
+次のレスポンスの例では、[!DNL Platform Web SDK] カスタムイベントハンドラーをHTML ページに直接追加しています。 この表は、コードで使用されるオブジェクトについて説明しています。
 
 | オブジェクト | 情報 |
-| --- | --- |
+|---|---|
 | 種類 – Personalization.decision | [!DNL Target]またはOffer Decisioning プロバイダーによって決定されたかどうか。 |
 | DecisionProvider - TGT | TGT-[!DNL Target]。 [!DNL Target]は、応答トークンのメタデータと値をページに提供します。 |
 | Meta | ページに渡されるメタデータ。 |
@@ -182,7 +187,7 @@ ht-degree: 23%
 </html>
 ```
 
-### カスタムイベントを使用した![at.js バッジ &#x200B;](/help/main/assets/atjs.png) at.js
+### カスタムイベントを使用した![at.js バッジ &#x200B;](/help/main/assets/atjs.png) at.js {#atjs-custom-events}
 
 [at.js カスタムイベント &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank}を使用して[!DNL Target]応答をリッスンし、応答トークンを読み取ります。
 
@@ -205,63 +210,83 @@ ht-degree: 23%
 </html>
 ```
 
-## 応答トークンに関するFAQ {#section_3DD5F32C668246289CDF9B4CDE1F536D}
+## 応答トークンに関するFAQ {#response-token-faqs}
 
-**レスポンストークンを有効または無効にするには、どの役割が必要ですか？**
++++ 応答トークンをアクティブ化または非アクティブ化するには、どの役割が必要ですか？
 
-応答トークンは、[!DNL Target] [!UICONTROL 管理者]の役割を持つユーザーのみがアクティブ化または非アクティブ化できます。
+応答トークンは、[!DNL Target] **[!UICONTROL 管理者]**&#x200B;の役割を持つユーザーのみがアクティブ化または非アクティブ化できます。
 
-**2.6.0 （またはそれ以前）を実行している場合はどうなりますか？**&#x200B;[!DNL Platform Web SDK]
++++
+
++++ [!DNL Platform Web SDK] 2.6.0 （またはそれ以前）を実行している場合はどうなりますか？
 
 応答トークンへのアクセス権がありません。
 
-**at.js 1.0 （またはそれ以前）を実行しているとどうなりますか？**
++++
 
-応答トークンが表示されますが、at.jsでは使用できません。
++++ at.js 1.0 （またはそれ以前）を実行している場合はどうなりますか？
 
-**[!DNL Target Classic]個のプラグインと応答トークンの両方を同時にアクティブにできますか？**
+応答トークンは表示されますが、at.jsはそれらを使用できません。
 
-プラグインと応答トークンは並行して利用できますが、プラグインは今後サポート終了となります。
++++
 
-**応答トークンは、すべての[!DNL Target]回の応答または[!DNL Target]回の応答を通じてのみ配信されますか？**
++++ [!DNL Target Classic] プラグインと応答トークンの両方を同時にアクティブにできますか？
+
+プラグインと応答トークンは並行して利用できます。 ただし、プラグインは今後サポート終了となります。
+
++++
+
++++ 応答トークンは、すべての[!DNL Target]回の応答を通じて配信されますか、または[!DNL Target]回の応答を通じてのみアクティビティを配信しますか？
 
 応答トークンは、アクティビティを配信する[!DNL Target]件の応答を通じてのみ配信されます。
 
-**私の[!DNL Target Classic] プラグインにはJavaScriptが含まれています。 レスポンストークンを使用してこの機能を複製するにはどうすればよいですか？**
++++
 
-応答トークンに移行する場合、この種類のJavaScriptはコードベースまたはタグ管理ソリューションに保持する必要があります。 このコードは、[!DNL Platform Web SDK]または[!DNL at.js]個のカスタムイベントを使用してトリガーし、応答トークンの値をJavaScript関数に渡すことができます。
++++ 私の[!DNL Target Classic] プラグインにはJavaScriptが含まれています。 応答トークンを使用してその機能をレプリケートするにはどうすればよいですか？
 
-**プロファイル／顧客属性パラメーターがレスポンストークンのリストに表示されないのはなぜですか？**
+応答トークンに移行する場合、このタイプのJavaScriptはコードベースまたはタグ管理ソリューションに保持する必要があります。 コードは[!DNL Platform Web SDK]または[!DNL at.js]個のカスタムイベントでトリガーでき、応答トークンの値をJavaScript関数に渡します。
 
-[!DNL Target]は通常、15分ごとにパラメーターを更新します。 この更新はユーザーのアクションに依存し、応答トークンページを表示した場合にのみデータが更新されます。 パラメーターが応答トークン リストに表示されない場合、[!DNL Target]はまだデータを更新していません。
++++
 
-また、パラメーターに英数字以外の文字やアンダースコア以外の記号が含まれている場合、パラメーターはリストに表示されません。 現時点では、サポートされるのは英数字とアンダースコアのみです。
++++ プロファイルまたは顧客属性パラメーターが応答トークンリストに表示されないのはなぜですか？
 
-**削除されたプロファイルスクリプトまたはプロファイルパラメーターを使用する場合、応答トークンは引き続きコンテンツを配信しますか？**
+[!DNL Target]は通常、15分ごとにパラメーターを更新します。 更新はユーザーのアクションによって異なり、応答トークンページが表示されたときにのみデータが更新されます。 パラメーターが応答トークン リストに表示されない場合、[!DNL Target]はまだデータを更新していません。
 
-レスポンストークンはユーザープロファイルから情報を抽出し、その情報を配信します。 プロファイルスクリプトまたはプロファイルパラメーターを削除しても、ユーザープロファイルから情報が削除されるわけではありません。 ユーザープロファイルには、プロファイルスクリプトに対応するデータが残っています。 応答トークンは引き続きコンテンツを配信します。 プロファイルにその情報が保存されていないユーザー、または新しい訪問者の場合、データがプロファイルに存在しないため、そのトークンは配信されません。
+英数字とアンダースコア以外の文字が含まれている場合、パラメーターもリストに表示されません。 現時点では、サポートされるのは英数字とアンダースコアのみです。
 
-[!DNL Target]は、トークンを自動的にオフにしません。 プロファイルスクリプトを削除し、このトークンの配信が不要になった場合は、手動でトークンを無効にする必要があります。
++++
 
-**プロファイルスクリプトの名前を変更しましたが、そのスクリプトを使用しているトークンが変更前の名前のままで引き続き有効なのはなぜですか？**
++++ 削除されたプロファイルスクリプトまたはプロファイルパラメーターを使用する場合、応答トークンは引き続きコンテンツを配信しますか？
 
-前述したように、レスポンストークンはユーザーの保存済みのプロファイル情報を基に機能します。 プロファイルスクリプトの名前を変更しても、web サイトを訪問したユーザーには、プロファイルに古いプロファイルスクリプトの値が保存されます。 トークンは、ユーザープロファイルにすでに保存されている古い値を引き続き取得します。 新しい名前でコンテンツを配信したい場合は、以前のトークンを無効にし、新しいトークンを有効にする必要があります。
+レスポンストークンはユーザープロファイルから情報を抽出し、その情報を配信します。 プロファイルスクリプトまたはパラメーターを削除しても、プロファイルスクリプトに対応するデータが残っているユーザープロファイルから情報が削除されません。 応答トークンは引き続きコンテンツを配信します。 プロファイルにその情報が保存されていないユーザー、または新しい訪問者の場合、データがプロファイルに存在しないため、トークンは配信されません。
 
-**属性が変更された場合、いつリストから削除されますか？**
+[!DNL Target]は、トークンを自動的にオフにしません。 プロファイルスクリプトが削除され、トークンを配信する必要がなくなったら、トークンをオフにします。
 
-[!DNL Target]は、属性の更新を定期的に実行します。 切り替えられていない属性は、次の更新時に削除されます。 ただし、オンに切り替えられ、削除された属性がある場合は、オフに切り替えるまで、そのスクリプトは属性リストから削除されません。 例えば、トークンとして使用されたプロファイルスクリプトを削除しました。 [!DNL Target]は、切り替えられた属性が削除または名前が変更された場合にのみ、リストから削除します。
++++
 
-## Google Analyticsへのデータ送信
++++ プロファイルスクリプトの名前を変更しました。 なぜ、そのスクリプトを使用するトークンは古い名前でもアクティブなのですか？
 
-以下の節では、[!DNL Target] データをGoogle Analytics 4に送信する方法について説明します。 応答トークンによって送信されたデータは、他の3rd パーティ統合にも送信できます。
+前の回答で説明したように、応答トークンは、ユーザー用に保存されたプロファイル情報に対して機能します。 プロファイルスクリプトの名前が変更されても、web サイトを訪問したユーザーには、プロファイルに古いプロファイルスクリプトの値が保存され、トークンはその古い値を引き続き取得します。 新しい名前でコンテンツを配信するには、前のトークンをオフにして、新しいトークンをオンにします。
 
-### ![AEP バッジ &#x200B;](/help/main/assets/platform.png) Platform Web SDKを介してGoogle Analyticsにデータを送信する
++++
 
-Google Analyticsは、HTML ページに次のコードを追加することで、Platform Web SDK バージョン 2.6.0以降を介してデータを送信できます。
++++ 変更された属性がリストから削除されるのはいつですか？
+
+[!DNL Target]は属性を定期的に更新し、次の更新時に切り替えられない属性はすべて削除されます。 ただし、オンに切り替えられ、その後削除された属性は、オフに切り替わるまで属性リストに残ります。 例えば、トークンとして使用され、削除されたプロファイルスクリプトは、トークンがオフに切り替わるまでリストに残ります。 [!DNL Target]は、切り替えられた属性が削除または名前が変更された場合にのみ、リストから削除します。
+
++++
+
+## Google Analyticsへのデータ送信 {#google-analytics}
+
+以下の節では、[!DNL Target] データをGoogle Analytics 4に送信する方法について説明します。 応答トークンによって送信されたデータは、他のサードパーティ統合にも送信できます。
+
+### ![AEP バッジ &#x200B;](/help/main/assets/platform.png) Platform Web SDKを介してGoogle Analyticsにデータを送信する {#ga-platform-web-sdk}
+
+データは、次のコードをHTML ページに追加することで、[!DNL Platform Web SDK] バージョン 2.6.0以降を介してGoogle Analyticsに送信できます。
 
 >[!NOTE]
 >
->応答トークン キー値のペアが`alloy("sendEvent"` オブジェクトの下にあることを確認してください。
+>応答トークンのキーと値のペアが`alloy("sendEvent"` オブジェクトの下にあることを確認してください。
 
 ```javascript
 <script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
@@ -293,9 +318,9 @@ Google Analyticsは、HTML ページに次のコードを追加することで�
 </script>
 ```
 
-### ![at.js バッジ &#x200B;](/help/main/assets/atjs.png) at.js経由でGoogle Analyticsにデータを送信する {#section_04AA830826D94D4EBEC741B7C4F86156}
+### ![at.js バッジ &#x200B;](/help/main/assets/atjs.png) at.js経由でGoogle Analyticsにデータを送信する {#ga-atjs}
 
-次のコードを HTML ページに追加することで、Google Analytics に at.js を介してデータを送信できます。
+データは、次のコードをHTML ページに追加することで、at.jsを介してGoogle Analyticsに送信できます。
 
 ```javascript
 <script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
@@ -345,65 +370,11 @@ Google Analyticsは、HTML ページに次のコードを追加することで�
 </script>
 ```
 
-## デバッグ
+## デバッグ {#debugging}
 
-以下の節では、応答トークンのデバッグに関する情報を提供します。
+応答トークンは、[のコードを使用してGoogle Analyticsでデバッグできます。at.js](#ga-atjs)を介してGoogle Analyticsにデータを送信します。
 
-### ![at.js バッジ &#x200B;](/help/main/assets/atjs.png) Google Analyticsとデバッグ
-
-次のコードを使用すると、Google Analyticsを使用してデバッグできます。
-
-```javascript
-<script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
-  
-<script type="text/javascript">
-    document.addEventListener(adobe.target.event.REQUEST_SUCCEEDED, function(e) {
-      var tokens = e.detail.responseTokens;
-  
-      if (isEmpty(tokens)) {
-        return;
-      }
-  
-      var activityNames = [];
-      var experienceNames = [];
-      var uniqueTokens = distinct(tokens);
-  
-      uniqueTokens.forEach(function(token) {
-        activityNames.push(token["activity.name"]);
-        experienceNames.push(token["experience.name"]);
-      });
-  
-      gtag('config', 'TAG_ID');
-      gtag('event', 'action_name', {'eventCategory': 'target',
-          'eventAction': experienceNames, 'eventLabel': activityNames
-      });
-    });
-  
-    function isEmpty(val) {
-      return (val === undefined || val == null || val.length <= 0) ? true : false;
-    }
-  
-    function key(obj) {
-       return Object.keys(obj)
-      .map(function(k) { return k + "" + obj[k]; })
-      .join("");
-    }
-  
-    function distinct(arr) {
-      var result = arr.reduce(function(acc, e) {
-        acc[key(e)] = e;
-        return acc;
-      }, {});
-  
-      return Object.keys(result)
-      .map(function(k) { return result[k]; });
-    }
-</script>
-```
-
-### ttMeta プラグインと同等のものを使用したデバッグ
-
-ttMeta プラグインと同様のデバッグ機能は、HTML ページに次のコードを追加することで作成できます。
+デバッグ目的のttMeta プラグインと同等のものを作成するには、次のコードをHTML ページに追加します。
 
 ```javascript
 <script type="text/javascript" > 
@@ -453,16 +424,16 @@ ttMeta プラグインと同様のデバッグ機能は、HTML ページに次�
 </script>
 ```
 
-## ![at.js](/help/main/assets/atjs.png) トレーニング ビデオ：応答トークンとat.js カスタムイベント {#section_3AA0A6C8DBD94A528337A2525E3E05D5}
+## トレーニングビデオ {#training-video}
+
++++ 応答トークンとat.js カスタムイベント
 
 次のビデオでは、応答トークンとat.js カスタムイベントを使用して、[!DNL Target]からサードパーティシステムにプロファイル情報を共有する方法を説明します。
 
->[!NOTE]
->
->[!DNL Target] [!UICONTROL 管理] メニューUI （旧称[!UICONTROL &#x200B; セットアップ &#x200B;]）は、パフォーマンスの向上、新機能のリリース時に必要なメンテナンス時間の短縮、製品全体でのユーザーエクスペリエンスの向上を目的として再設計されました。 次のビデオの情報は正しいですが、オプションは少し異なる場所にあります。
->
->ビデオは`option.name`と`option.id`について言及しており、それぞれ`offer.name`と`offer.id`に置き換えられています。
+[!DNL Target] **[!UICONTROL 管理]** メニューUI （旧称&#x200B;**[!UICONTROL セットアップ]**）は、パフォーマンスの向上、新機能のリリース時に必要なメンテナンス時間の短縮、製品全体でのユーザーエクスペリエンスの向上を目的として再設計されました。 ビデオの情報は正しいですが、オプションは少し異なる場所にあります。 ビデオは`option.name`と`option.id`について言及しており、それぞれ`offer.name`と`offer.id`に置き換えられています。
 
 >[!VIDEO](https://video.tv.adobe.com/v/34066?captions=jpn)
+
++++
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1076'
 ht-degree: 1%
@@ -44,13 +44,13 @@ ht-degree: 1%
 >
 >リダイレクトオファーを使用するテストを開始する前に、実装コンサルタントに相談してください。
 
-リダイレクトオファーでは、ページ内のコンテンツを変更するのではなく、訪問者を別のページに送信します。 これは、A/B テストでページ Aとページ Bを比較する、2つの完全に異なるページの比較に適しています。[!UICONTROL A/B テスト &#x200B;] アクティビティには2つのエクスペリエンスがあります。1つはデフォルトページ Aを指し、もう1つはリダイレクトオファーを使用して訪問者をページ Bに送信します。
+リダイレクトオファーでは、ページ内のコンテンツを変更するのではなく、訪問者を別のページに送信します。 これは、A/B テストでページ Aとページ Bを比較する、2つの完全に異なるページの比較に適しています。**[!UICONTROL A/B テスト]** アクティビティには2つのエクスペリエンスがあります。1つはデフォルトページ Aを指し、もう1つはリダイレクトオファーを使用して訪問者をページ Bに送信します。
 
 リダイレクトオファーでは、ブラウザーをリダイレクトするJavaScript コードが実行されます。 このコードは`window.location.replace();` メソッドを使用するため、訪問者がリダイレクトされるページはブラウザー履歴に保存されません。 したがって、訪問者は引き続きブラウザーの「戻る」ボタンを使用できます。 ランディングページのリファラー値を渡すには、リダイレクトオファーの代わりにHTML オファーを使用します。
 
 >[!NOTE]
 >
->* リダイレクトオファーは、**[!UICONTROL オファー]**/**[!UICONTROL コードオファー]** ページまたは[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)で作成できます。 [!UICONTROL Visual Experience Composer] （VEC）では作成または適用できません。これは、[!DNL Target]要求の場所にコンテンツが挿入されているためです。これは、グローバル [!DNL Target]要求には適していない可能性が高いためです。
+>* リダイレクトオファーは、**[!UICONTROL オファー]**/**[!UICONTROL コードオファー]** ページまたは[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)で作成できます。 **[!UICONTROL Visual Experience Composer]** （VEC）では作成または適用できません。これは、[!DNL Target]要求の場所にコンテンツが挿入されているためです。これは、グローバル [!DNL Target]要求には適していない可能性が高いためです。
 >
 >* AJAX mbox （`mboxUpdate`）ではリダイレクト オファーを使用できません。
 >
@@ -81,7 +81,7 @@ ht-degree: 1%
 
 ## [!UICONTROL &#x200B; コードオファー] ページからリダイレクトオファーを作成します {#create-from-code-offers}
 
-[!UICONTROL &#x200B; コードオファー] ページで作成されたリダイレクトオファーは、訪問者を別のページに送信します。例えば、A/B テストで2つの完全に異なるページを比較します。
+**[!UICONTROL コードオファー]** ページで作成されたリダイレクトオファーは、訪問者を別のページに送信します。例えば、A/B テストで2つの完全に異なるページを比較します。
 
 1. 「**[!UICONTROL オファー]**」をクリックしてから、「**[!UICONTROL コードオファー]**」タブを選択します。
 
@@ -91,9 +91,9 @@ ht-degree: 1%
 
 1. オファーのわかりやすい名前を入力します。
 
-   わかりやすい名前を付けると、[!UICONTROL Assets] ライブラリでオファーをすばやく見つけることができます。
+   わかりやすい名前を付けると、**[!UICONTROL Assets]** ライブラリでオファーをすばやく見つけることができます。
 
-1. （条件付き） [[!DNL Target Premium]  アカウント &#x200B;](/help/main/c-intro/intro.md#premium)の場合、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)を選択します。
+1. （条件付き） [[!DNL Target Premium]  アカウント &#x200B;](/help/main/c-intro/intro.md#premium)の場合、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)を選択します。
 
 1. リダイレクト先のコンテンツまたは宛先の絶対URLを入力します。
 
@@ -119,7 +119,7 @@ ht-degree: 1%
 
 1. オファーのわかりやすい名前を入力します。
 
-   わかりやすい名前を付けると、[!UICONTROL Assets] ライブラリでオファーをすばやく見つけることができます。
+   わかりやすい名前を付けると、**[!UICONTROL Assets]** ライブラリでオファーをすばやく見つけることができます。
 
 1. リダイレクト先のコンテンツまたは宛先の絶対URLを入力します。
 
@@ -131,9 +131,9 @@ ht-degree: 1%
 
 ## アクティビティでのリダイレクトオファーの使用 {#use-redirect-offers}
 
-リダイレクトオファーは、エクスペリエンスとオファーを作成するための非ビジュアルなインターフェイスである[[!UICONTROL &#x200B; フォームベースのExperience Composer]](/help/main/c-experiences/form-experience-composer.md)で適用されます。 このコンポーザーは、[!UICONTROL Visual Experience Composer]が利用できない場合や実用的でない場合（リダイレクトオファーを使用するエクスペリエンスを作成する場合など）、[!UICONTROL A/B テスト &#x200B;]、[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）、[!UICONTROL Automated Personalization] （AP）、[!UICONTROL Recommendations]の各アクティビティで便利です。 現在、[!UICONTROL Visual Experience Composer] （VEC）ではリダイレクト オファーを適用できません。
+リダイレクトオファーは、エクスペリエンスとオファーを作成するための非ビジュアルなインターフェイスである[[!UICONTROL &#x200B; フォームベースのExperience Composer]](/help/main/c-experiences/form-experience-composer.md)で適用されます。 このコンポーザーは、**[!UICONTROL Visual Experience Composer]**&#x200B;が利用できない場合や実用的でない場合（リダイレクトオファーを使用するエクスペリエンスを作成する場合など）、**[!UICONTROL A/B テスト]**、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）、**[!UICONTROL Automated Personalization]** （AP）、**[!UICONTROL Recommendations]**&#x200B;の各アクティビティで便利です。 現在、**[!UICONTROL Visual Experience Composer]** （VEC）ではリダイレクト オファーを適用できません。
 
-1. [!UICONTROL &#x200B; フォームベースのExperience Composer]でアクティビティを作成または編集します。
+1. **[!UICONTROL フォームベースのExperience Composer]**&#x200B;でアクティビティを作成または編集します。
 
    詳細な手順については、[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)を参照してください。
 

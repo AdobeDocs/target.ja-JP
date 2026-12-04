@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1167'
 ht-degree: 10%
 ---
 # [!UICONTROL 自動割り当て] アクティビティの作成 {#create-auto-allocate-activity}
@@ -44,7 +44,7 @@ ht-degree: 10%
 
 >[!NOTE]
 >
->**[!UICONTROL 自動割り当て]** **[!UICONTROL A/B テスト]** アクティビティ（この記事で説明）に加えて、[!DNL Target]には、**[!UICONTROL A/B テスト]** アクティビティの2つの追加タイプ（**[!UICONTROL 手動（デフォルト）]**&#x200B;と&#x200B;**[!UICONTROL 自動ターゲット]**）が用意されています。 *A/B テストの概要*&#x200B;の[A/B テスト アクティビティの種類](/help/main/c-activities/t-test-ab/test-ab.md#types)を参照してください。
+>**[!UICONTROL 自動割り当て]** **[!UICONTROL A/B テスト]** アクティビティ（この記事で説明）に加えて、[!DNL Target]には、**[!UICONTROL A/B テスト]** アクティビティの2つの追加タイプ（**[!UICONTROL 手動（デフォルト）]**&#x200B;と&#x200B;**[!UICONTROL 自動ターゲット]**）が用意されています。 「[A/B テスト アクティビティの種類](/help/main/c-activities/t-test-ab/test-ab.md#types)」を参照してください。
 
 このアクティビティは、VECの3段階のガイド付きワークフローに従います。
 

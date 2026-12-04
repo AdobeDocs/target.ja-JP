@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 11%
@@ -39,7 +39,7 @@ ht-degree: 11%
 
 +++ APIを通じて作成された[!DNL Recommendations] オブジェクトは、[!DNL Target] UIに表示されますか？
 
-はい。 APIを介して作成された[!UICONTROL Recommendations] オブジェクト （**[!UICONTROL 条件]**、**[!UICONTROL デザイン]**、**[!UICONTROL コレクション]**、および&#x200B;**[!UICONTROL 除外]**）は、UIで利用でき、APIまたは[!DNL Target] UIを介して編集できます。
+はい。 APIを介して作成された&#x200B;**[!UICONTROL Recommendations]** オブジェクト （**[!UICONTROL 条件]**、**[!UICONTROL デザイン]**、**[!UICONTROL コレクション]**、および&#x200B;**[!UICONTROL 除外]**）は、UIで利用でき、APIまたは[!DNL Target] UIを介して編集できます。
 
 +++
 
@@ -163,7 +163,7 @@ ht-degree: 11%
 ![互換性のない条件を絞り込むオプションがハイライト表示された推奨事項の設定ページ &#x200B;](assets/recs_settings_filter.png)
 
 * **[!UICONTROL 互換性のない条件をフィルター]**&#x200B;設定が有効になっていない場合、[!DNL Target]はアルゴリズム ピッカーのアルゴリズムをフィルタリングせず、すべてのアルゴリズムが表示されます。
-* 設定が有効になっている場合、[!UICONTROL Visual Experience Composer] （VEC） アクティビティで、[!DNL Target]は選択した場所からentityIdとカテゴリ IDを読み取ります。 次に、それぞれの値がその場所に存在する場合、`currentItem|currentCategory`に基づくアルゴリズムが表示されます。 これにより、デフォルトでは、選択した場所と互換性のあるアルゴリズムのみがアルゴリズムピッカーに表示されます。 互換性のないアルゴリズムは、条件を選択する際に「**[!UICONTROL 互換性がある]**」チェックボックスをオフにすることで、引き続き表示できます。
+* 設定が有効になっている場合、**[!UICONTROL Visual Experience Composer]** （VEC） アクティビティで、[!DNL Target]は選択した場所からentityIdとカテゴリ IDを読み取ります。 次に、それぞれの値がその場所に存在する場合、`currentItem|currentCategory`に基づくアルゴリズムが表示されます。 これにより、デフォルトでは、選択した場所と互換性のあるアルゴリズムのみがアルゴリズムピッカーに表示されます。 互換性のないアルゴリズムは、条件を選択する際に「**[!UICONTROL 互換性がある]**」チェックボックスをオフにすることで、引き続き表示できます。
 
   ![互換性チェックボックスが強調表示された条件を選択画面](assets/compatible_checkbox.png)
 
@@ -176,7 +176,7 @@ ht-degree: 11%
 
 >[!NOTE]
 >
->**[!UICONTROL 互換性のない条件をフィルター]**&#x200B;設定は、[!UICONTROL Visual Experience Composer] （VEC）で作成されたアクティビティにのみ適用されます。 この設定は、**[!UICONTROL フォームベースのExperience Composer]**&#x200B;で作成されたアクティビティには適用されません。[!DNL Target]には場所コンテキストがないからです。
+>**[!UICONTROL 互換性のない条件をフィルター]**&#x200B;設定は、**[!UICONTROL Visual Experience Composer]** （VEC）で作成されたアクティビティにのみ適用されます。 この設定は、**[!UICONTROL フォームベースのExperience Composer]**&#x200B;で作成されたアクティビティには適用されません。[!DNL Target]には場所コンテキストがないからです。
 
 +++
 
@@ -351,7 +351,7 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 
 ## 既知の問題 {#known-issues}
 
-[!UICONTROL Recommendations] アクティビティに関する既知の問題は次のとおりです。
+**[!UICONTROL Recommendations]** アクティビティに関する既知の問題は次のとおりです。
 
 * [!DNL Target]が`getOffer()`を含むJSON オファーを返すと、JSONの型が返されます。 ただし、JSON [!DNL Recommendations] デザインでは、HTMLの型が返されます。
 * 期限切れのエンティティは、フィードまたはAPIを通じて更新を受け取ってから60日後に正しく期限切れになります。 ただし、有効期限が切れたエンティティは、有効期限が切れた後に&#x200B;**[!UICONTROL カタログ検索]** インデックスから削除されません。 フィードまたはAPIを通じて削除されたエンティティは、現在、**[!UICONTROL カタログ検索]** インデックスからも削除されていません。 （IRI-857）

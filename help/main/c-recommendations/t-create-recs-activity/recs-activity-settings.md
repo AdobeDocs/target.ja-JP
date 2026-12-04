@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 17%
@@ -47,7 +47,7 @@ ht-degree: 17%
 
 アクティビティ名には、次の文字は使用できません：`/`、`?`、`#`、`:`、`=`、`+`、`-`、および`@`。
 
-[!UICONTROL Recommendations Classic]の別のアクティビティに[!DNL Recommendations] アクティビティの名前が既に存在する場合、新しいアクティビティは新しい名前で再同期されます。 新しい名前は、タイムスタンプが付加された元の名前で、一意にします。 [!DNL Target Standard/Premium]と[!UICONTROL Recommendations Classic]の両方に表示されます。
+**[!UICONTROL Recommendations Classic]**&#x200B;の別のアクティビティに[!DNL Recommendations] アクティビティの名前が既に存在する場合、新しいアクティビティは新しい名前で再同期されます。 新しい名前は、タイムスタンプが付加された元の名前で、一意にします。 [!DNL Target Standard/Premium]と&#x200B;**[!UICONTROL Recommendations Classic]**&#x200B;の両方に表示されます。
 
 ## 目的
 

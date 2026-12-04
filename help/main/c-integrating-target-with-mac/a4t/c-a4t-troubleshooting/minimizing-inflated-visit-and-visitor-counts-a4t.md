@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1366'
-ht-degree: 90%
+source-wordcount: '1361'
+ht-degree: 89%
 ---
 # A4T での訪問と訪問者のカウントの水増しを最小限に抑える
 
@@ -77,7 +77,7 @@ ht-degree: 90%
 
 **部分的なデータ ヒット：** ユーザーが[!DNL Analytics]呼び出しを送信するのに十分な長さでページに残っていないことがありますが、[!DNL Target]には適切なMCIDがあります。 このシナリオは、部分的なデータヒットとなります（[!DNL Analytics] ページビューのないヒット）。 ユーザーがサイトを再訪し、[!DNL Analytics] コードのあるページを表示すると、再訪問者として適切にカウントされます。 ページに [!DNL Analytics] コードしかない場合、これらのヒットは失われてしまいます。 一部のクライアントは、特定の指標（訪問）を高めたり、他の指標（訪問あたりのページビュー数、訪問あたりの時間など）を低くしたりするため、これらのヒットに関するデータを望んでいません。 また、ページビューのないヒットも含まれます。 ただし、このデータを保持する正当な理由もあります。
 
-部分的なデータヒットを最小限に抑えるには、ページの読み込みを高速化したり、ライブラリの最新バージョンに更新したり、それらのヒットを除外した[仮想レポートスイート](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=ja)を作成したりします。 この手順の詳細については、*Analytics コンポーネントガイド*&#x200B;の[仮想レポートスイートの作成](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=ja)を参照してください。
+部分的なデータヒットを最小限に抑えるには、ページの読み込みを高速化したり、ライブラリの最新バージョンに更新したり、それらのヒットを除外した[仮想レポートスイート](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=ja)を作成したりします。 詳細な手順については、[仮想レポートスイートの作成](https://experienceleague.adobe.com/docs/analytics/components/virtual-report-suites/vrs-workflow/vrs-create.html?lang=ja)を参照してください。
 
 次の図では、仮想レポートスイートのセグメント定義を示しています。
 

@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '668'
+source-wordcount: '658'
 ht-degree: 19%
 ---
 # A/B テストを始める {#test-ab}
@@ -65,7 +65,7 @@ MVT テストの後に 1 つ以上の A/B テストをおこなうことで、�
 | アクティビティタイプ | 説明 |
 | --- | --- |
 | **[!UICONTROL 手動A/B テスト]** | 複数のエクスペリエンスを比較して、事前に指定したテスト期間内で最もコンバージョンが向上したエクスペリエンスを確認します。<P>この節では、**[!UICONTROL A/B テスト]** アクティビティを手動で設定する方法について説明しますが、**[!UICONTROL A/B テスト]** アクティビティのその他の種類の手順は同様です。 |
-| **[!UICONTROL 自動配分]** | 2つ以上のエクスペリエンスの中から勝者を特定し、その勝者にトラフィックをリダイレクトして、テストの実行と学習に応じてコンバージョンを向上させます。<P>**[!UICONTROL 自動配分]** アクティビティを使用する利点について詳しくは、*の[自動配分](/help/main/c-activities/t-test-ab/sample-size-determination.md#auto-allocate)を参照してください。A/B テストを実行する時間*&#x200B;と[自動配分の概要](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)。 |
+| **[!UICONTROL 自動配分]** | 2つ以上のエクスペリエンスの中から勝者を特定し、その勝者にトラフィックをリダイレクトして、テストの実行と学習に応じてコンバージョンを向上させます。<P>**[!UICONTROL 自動配分]** アクティビティを使用する利点については、[自動配分](/help/main/c-activities/t-test-ab/sample-size-determination.md#auto-allocate)および[自動配分の概要](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)を参照してください。 |
 | ![&#x200B; プレミアムバッジ &#x200B;](/help/main/assets/premium.png) **[!UICONTROL 自動ターゲット]** | 高度なマシンラーニング（機械学習）を利用して、パフォーマンスに優れたマーケター定義のエクスペリエンスを複数特定し、コンテンツをパーソナライズしてコンバージョンを促進できます。 訪問者には、個々の顧客プロファイルや類似する訪問者の過去の行動にもとづいて、最もカスタマイズされた体験が提供されます。<P>詳しくは、[自動ターゲット &#x200B;](/help/main/c-activities/auto-target/auto-target-to-optimize.md)を参照してください。 |
 
 これらの&#x200B;**[!UICONTROL A/B テスト]** アクティビティのうち、お客様に適しているアクティビティについて詳しくは、インタラクティブな[Adobe Target アクティビティ ガイド PDF](/help/main/c-activities/target-activities-guide.md)を参照してください。

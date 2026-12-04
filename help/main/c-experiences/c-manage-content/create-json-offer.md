@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '540'
 ht-degree: 3%
@@ -42,13 +42,13 @@ ht-degree: 3%
 
 >[!ENDSHADEBOX]
 
-JSON オファーは、[!UICONTROL &#x200B; フォームベースのExperience Composer]で使用するために、[!DNL Adobe Target]の[!UICONTROL &#x200B; オファーライブラリ &#x200B;]で作成されます。 フォームベースのアクティビティでは、SPA フレームワークまたはサーバーサイド統合で使用するために、[!DNL Target]決定でJSON形式でオファーを送信する必要があるユースケースをサポートしています。
+JSON オファーは、**[!UICONTROL フォームベースのExperience Composer]**&#x200B;で使用するために、[!DNL Adobe Target]の&#x200B;**[!UICONTROL オファーライブラリ]**&#x200B;で作成されます。 フォームベースのアクティビティでは、SPA フレームワークまたはサーバーサイド統合で使用するために、[!DNL Target]決定でJSON形式でオファーを送信する必要があるユースケースをサポートしています。
 
 ## JSONの考慮事項
 
 JSON オファーには、次の情報が適用されます。
 
-* JSON オファーは現在、[!UICONTROL A/B テスト &#x200B;]、[!UICONTROL Automated Personalization] （AP）、[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）アクティビティでのみ使用できます。
+* JSON オファーは現在、**[!UICONTROL A/B テスト]**、**[!UICONTROL Automated Personalization]** （AP）、**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）アクティビティでのみ使用できます。
 * JSON オファーは、[&#x200B; フォームベースのアクティビティ &#x200B;](/help/main/c-experiences/form-experience-composer.md)でのみ使用できます。
 * JSON オファーは、[&#x200B; サーバーサイド APIとMobile Node.js、Java、.NET、およびPython SDK](https://experienceleague.adobe.com/ja/docs/target-dev/developer/server-side/server-side-overview){target=_blank}を使用して直接取得できます。
 * ブラウザーでは、`setJson` アクションでアクションをフィルタリングすることで、[getOffer （） &#x200B;](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}を通じてat.js 1.2.3以降でのみ、JSON オファーを取得できます。
@@ -67,7 +67,7 @@ JSON オファーは、[!DNL Target]決定がSPA フレームワークまたは�
 
 1. オファーの名前を入力します。
 
-1. （条件付き） [[!DNL Target Premium]  アカウント &#x200B;](/help/main/c-intro/intro.md#premium)の場合、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace)を選択します。
+1. （条件付き） [[!DNL Target Premium]  アカウント &#x200B;](/help/main/c-intro/intro.md#premium)の場合、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)を選択します。
 1. （条件付き）プロファイル属性を選択します。
 
    Real-Time CDP プロファイル属性は、[!DNL Target]と共有して、HTMLおよびJSON オファーで使用できます。 [Real-Time CDP プロファイル属性を [!DNL Target]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#rtcdp-profile-attributes)と共有するを参照してください。
@@ -78,7 +78,7 @@ JSON オファーは、[!DNL Target]決定がSPA フレームワークまたは�
 
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
-[!UICONTROL Offers] ライブラリにJSON オファーのみを表示するには、**[!UICONTROL フィルターを表示]** アイコン （![&#x200B; フィルターを表示アイコン &#x200B;](/help/main/assets/icons/Filter.svg)）をクリックし、**[!UICONTROL JSON オファー]** チェックボックスを選択します。
+**[!UICONTROL Offers]** ライブラリにJSON オファーのみを表示するには、**[!UICONTROL フィルターを表示]** アイコン （![&#x200B; フィルターを表示アイコン &#x200B;](/help/main/assets/icons/Filter.svg)）をクリックし、**[!UICONTROL JSON オファー]** チェックボックスを選択します。
 
 ## アクション配列の構造 {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
 

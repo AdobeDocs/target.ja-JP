@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 >[!ENDSHADEBOX]
 
-アクティビティを開始する前に推奨事項をプレビューすると、結果が使用可能であることを確認できます。 これは、[Recommendations オファー](/help/main/c-recommendations/recommendations-as-an-offer.md)を含む[!UICONTROL Recommendations]、[!UICONTROL A/B テスト &#x200B;]、および[!UICONTROL Experience Targeting] （XT）アクティビティに適用されます。 [!DNL Target Recommendations]は、レコメンデーションをプレビューする複数の方法を提供します。
+アクティビティを開始する前に推奨事項をプレビューすると、結果が使用可能であることを確認できます。 これは、[Recommendations オファー](/help/main/c-recommendations/recommendations-as-an-offer.md)を含む&#x200B;**[!UICONTROL Recommendations]**、**[!UICONTROL A/B テスト]**、および&#x200B;**[!UICONTROL Experience Targeting]** （XT）アクティビティに適用されます。 [!DNL Target Recommendations]は、レコメンデーションをプレビューする複数の方法を提供します。
 
 ## アルゴリズムのステータスの確認 {#check-status}
 

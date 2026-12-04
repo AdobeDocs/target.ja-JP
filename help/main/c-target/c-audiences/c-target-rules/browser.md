@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 35%
@@ -27,12 +27,12 @@ ht-degree: 35%
 
 次のブラウザーをターゲットに設定できます。
 
-* [!UICONTROL Chrome]
-* [!UICONTROL Firefox]
-* [!UICONTROL Safari]
-* [!UICONTROL Internet Explorer]
-* [!UICONTROL Microsoft Edge]
-* [!UICONTROL &#x200B; オペラ &#x200B;]
+* **[!UICONTROL Chrome]**
+* **[!UICONTROL Firefox]**
+* **[!UICONTROL Safari]**
+* **[!UICONTROL Internet Explorer]**
+* **[!UICONTROL Microsoft Edge]**
+* **[!UICONTROL オペラ]**
 * [!DNL iPad]
 * [!DNL iPhone]
 
@@ -85,8 +85,8 @@ ht-degree: 35%
 
 「**[!UICONTROL タイプ]**」を選択して、「次の値と等しい」または「次の値と等しくない」を選択します。
 
-* [!UICONTROL 次と等しい]：選択したブラウザーをターゲットにします。
-* [!UICONTROL 次と等しくない]：選択したブラウザーを除外します。
+* **[!UICONTROL 次と等しい]**：選択したブラウザーをターゲットにします。
+* **[!UICONTROL 次と等しくない]**：選択したブラウザーを除外します。
 
 1 つ以上のブラウザーを選択します。 複数のオプションは、OR を使用して接続できます。
 
@@ -100,8 +100,8 @@ ht-degree: 35%
 
 「**[!UICONTROL 言語]**」を選択して、「次の値と等しい」または「次の値と等しくない」を選択します。
 
-* [!UICONTROL 次と等しい]：選択したブラウザー言語をターゲットにします。
-* [!UICONTROL 次と等しくない]：選択したブラウザー言語を除外します。
+* **[!UICONTROL 次と等しい]**：選択したブラウザー言語をターゲットにします。
+* **[!UICONTROL 次と等しくない]**：選択したブラウザー言語を除外します。
 
 1 つ以上の言語を選択します。 複数のオプションは、OR を使用して接続できます。
 
@@ -125,12 +125,12 @@ ht-degree: 35%
 
 「**[!UICONTROL バージョン]**」を選択して、演算子を選択します。
 
-* [!UICONTROL 次に等しい]
-* [!UICONTROL 次と等しくない]
-* [!UICONTROL が]より大きい
+* **[!UICONTROL 次に等しい]**
+* **[!UICONTROL 次と等しくない]**
+* **[!UICONTROL が]**&#x200B;より大きい
 * 次よりも大きいか等しい
-* [!UICONTROL が]より小さい
-* [!UICONTROL が]以下
+* **[!UICONTROL が]**&#x200B;より小さい
+* **[!UICONTROL が]**&#x200B;以下
 
 バージョン番号を入力します。 テキストフィールドにはメジャーバージョンのみ入力できます。 指定したバージョンには、そのリリースの任意のマイナーバージョンが含まれます。 例えば、バージョン 10を指定した場合、バージョン 10.1の訪問者も含まれます。
 
@@ -161,29 +161,29 @@ JavaScript オーディエンスは、[!DNL Target Classic] UIで非推奨とな
 
 今後は次の設定を使用できます。
 
-* **ブラウザーが[!DNL Apple]**&#x200B;に一致：[!UICONTROL &#x200B; モバイル &#x200B;] > [!UICONTROL &#x200B; デバイスベンダー] [!UICONTROL 一致] [!DNL Apple]
+* **ブラウザーが[!DNL Apple]**&#x200B;に一致：**[!UICONTROL モバイル]** > **[!UICONTROL デバイスベンダー]** **[!UICONTROL 一致]** [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **ブラウザーがタブレット**&#x200B;と一致する場合：[!UICONTROL &#x200B; モバイル &#x200B;] > [!UICONTROL はタブレット &#x200B;] > [!UICONTROL true]です
+* **ブラウザーがタブレット**&#x200B;と一致する場合：**[!UICONTROL モバイル]** > **[!UICONTROL はタブレット]** > **[!UICONTROL true]**&#x200B;です
 
   ![モバイルはタブレットです](/help/main/r-release-notes/assets/is-tablet.png)
 
-* **For browser matches iPad**: [!UICONTROL Mobile] > [!UICONTROL Device Marketing Name] [!UICONTROL matches] [!DNL iPad] with an And container with [!UICONTROL Mobile] > [!UICONTROL Is Tablet] is [!DNL true]
+* **For browser matches iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Marketing Name]** **[!UICONTROL matches]** [!DNL iPad] with an And container with **[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]** is [!DNL true]
 
   ![iPad](/help/main/r-release-notes/assets/ipad.png)
 
-* **For browser matches iPhone**: [!UICONTROL Mobile] > [!UICONTROL Device Marketing Name] [!UICONTROL matches] [!DNL iPhone] with an And container with [!UICONTROL Mobile] > [!UICONTROL Is Mobile Phone] is [!DNL true]
+* **For browser matches iPhone**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Marketing Name]** **[!UICONTROL matches]** [!DNL iPhone] with an And container with **[!UICONTROL Mobile]** > **[!UICONTROL Is Mobile Phone]** is [!DNL true]
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
 条件が無効になっている場合など、他にも使用できる設定が多数あります。 否定された条件の例は次のようになります。
 
-* **For browser does not match iPhone**: [!UICONTROL Mobile] > [!UICONTROL Device Vendor] [!UICONTROL が] [!UICONTROL Apple]と[!UICONTROL Mobile] > [!UICONTROL Is Mobile Phone]のOr コンテナが[!UICONTROL false]に一致しません
+* **For browser does not match iPhone**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL が]** **[!UICONTROL Apple]**&#x200B;と&#x200B;**[!UICONTROL Mobile]** > **[!UICONTROL Is Mobile Phone]**&#x200B;のOr コンテナが&#x200B;**[!UICONTROL false]**&#x200B;に一致しません
 
   ![携帯電話ではありません](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **For browser does not match iPad**: [!UICONTROL Mobile] > [!UICONTROL Device Vendor] [!UICONTROL が] [!UICONTROL Apple]と[!UICONTROL Mobile] > [!UICONTROL Is Tablet]のOr コンテナが[!UICONTROL false]に一致しません。
+* **For browser does not match iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL が]** **[!UICONTROL Apple]**&#x200B;と&#x200B;**[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]**&#x200B;のOr コンテナが&#x200B;**[!UICONTROL false]**&#x200B;に一致しません。
 
   ![&#x200B; タブレットではありません](/help/main/r-release-notes/assets/tablet-false.png)
 

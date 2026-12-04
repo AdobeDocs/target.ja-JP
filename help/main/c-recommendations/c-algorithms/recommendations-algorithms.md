@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 9%
@@ -102,7 +102,7 @@ ht-degree: 9%
   * **アイテムの類似性計算**：コア計算ステップ。 [!DNL Target]は、すべての候補アイテムのペア間のログ尤度比類似性を計算し、このスコアでペアをランク付けします。
   * **オフラインフィルタリング**：さらに適用可能な動的フィルターが適用されます（動的カテゴリ除外など）。 事前に計算されたレコメンデーションはグローバルにキャッシュされ、サービスを提供する準備が整います。
 
-* **提供中のモデル**: レコメンデーションは、[!DNL Target]の[&#x200B; グローバル「Edge」ネットワーク &#x200B;](/help/main/c-intro/how-target-works.md#concept_0AE2ED8E9DE64288A8B30FCBF1040934)から配信されます。 [!DNL Target]に対してmbox リクエストが行われ、レコメンデーションコンテンツをページに配信する必要があると判断された場合、アルゴリズムが必要とする[項目キー](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)は、リクエストから解析されるか、訪問者プロファイルから検索されます。 [!DNL Target]はこのキーを使用して、前の手順で計算した推奨事項を取得し、さらに動的フィルターを適用して、適切な[&#x200B; デザイン &#x200B;](/help/main/c-recommendations/c-design-overview/create-design.md)をレンダリングします。
+* **提供中のモデル**: レコメンデーションは、[!DNL Target]の[&#x200B; グローバル「Edge」ネットワーク &#x200B;](/help/main/c-intro/how-target-works.md#edge-network)から配信されます。 [!DNL Target]に対してmbox リクエストが行われ、レコメンデーションコンテンツをページに配信する必要があると判断された場合、アルゴリズムが必要とする[項目キー](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)は、リクエストから解析されるか、訪問者プロファイルから検索されます。 [!DNL Target]はこのキーを使用して、前の手順で計算した推奨事項を取得し、さらに動的フィルターを適用して、適切な[&#x200B; デザイン &#x200B;](/help/main/c-recommendations/c-design-overview/create-design.md)をレンダリングします。
 
 ## コンテンツの類似性
 

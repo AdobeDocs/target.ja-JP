@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 65%
@@ -64,7 +64,7 @@ ISP、ドメイン名、接続速度などのネットワークの詳細に基�
 1. （オプション）オーディエンスの追加ルールを設定します。
 1. 「**[!UICONTROL Done]**」をクリックします。
 
-次の図は、接続速度[!UICONTROL Mobile]のAT&amp;Tを使用している訪問者をターゲットとするオーディエンスを示しています。
+次の図は、接続速度&#x200B;**[!UICONTROL Mobile]**&#x200B;のAT&amp;Tを使用している訪問者をターゲットとするオーディエンスを示しています。
 
 ![ネットワークターゲット](assets/target_network.png)
 

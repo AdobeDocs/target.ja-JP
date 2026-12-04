@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -29,23 +29,23 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**このページで：** [!UICONTROL Visual Experience Composer] （VEC）を開く方法、エクスペリエンスを編集する方法、ページの読み込みを管理する方法について説明します。
+**このページで：** **[!UICONTROL Visual Experience Composer]** （VEC）を開く方法、エクスペリエンスを編集する方法、ページの読み込みを管理する方法について説明します。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]の[!UICONTROL Visual Experience Composer] （VEC）は、コードを編集することなく、web サイトやモバイル web ページでパーソナライズされたエクスペリエンスを直接作成およびテストするためのWYSIWYG エディターです。
+[!DNL Adobe Target]の&#x200B;**[!UICONTROL Visual Experience Composer]** （VEC）は、コードを編集することなく、web サイトやモバイル web ページでパーソナライズされたエクスペリエンスを直接作成およびテストするためのWYSIWYG エディターです。
 
 [!DNL Target]件のアクティビティのエクスペリエンスとオファーは、要素のドラッグ&amp;ドロップ、コンテンツの入れ替え、ページレイアウトの変更によって作成されます。 このコンポーザーには、HTMLとJavaScriptを編集するためのオプションも用意されています。
 
 ## ブラウザーの要件 {#browser-requirements}
 
-[!DNL Safari]は[!DNL Adobe Target] インターフェイスでサポートされています。 フォームベースのアクティビティは、[!DNL Safari]で作成できます。VECと[!UICONTROL Enhanced Experience Composer] （EEC）を除くすべての機能を使用できます。 VECが[!DNL Safari]で開かれている場合、オーバーレイを使用すると、エクスペリエンスを編集するために[!DNL Google Chrome]に切り替えるようユーザーに求められます。
+[!DNL Safari]は[!DNL Adobe Target] インターフェイスでサポートされています。 フォームベースのアクティビティは、[!DNL Safari]で作成できます。VECと&#x200B;**[!UICONTROL Enhanced Experience Composer]** （EEC）を除くすべての機能を使用できます。 VECが[!DNL Safari]で開かれている場合、オーバーレイを使用すると、エクスペリエンスを編集するために[!DNL Google Chrome]に切り替えるようユーザーに求められます。
 
 [!DNL Firefox]などのブラウザーは、安全なサイト内の安全でないページなど、混在コンテンツを含むページがVECに表示されるのをブロックする場合があります。 ページが表示されない場合は、ブラウザーのアドレスバーのURLの横にあるアイコンをクリックし、**[!UICONTROL このページの保護を無効にする]**&#x200B;をクリックします。 この問題は、サイト訪問者に対するページの表示方法には影響しません。
 
 ## VECを開く {#open-the-vec}
 
-VECでデフォルトで開くページを設定するには、「[!DNL Target] **[!UICONTROL 管理]** > **[!UICONTROL Visual Experience Composer]**」タブにデフォルトの[!UICONTROL Visual Experience Composer] URLを入力します。 デフォルトのURLが設定されていない場合、VECは空白のページで開き、URLを指定できます。
+VECでデフォルトで開くページを設定するには、「[!DNL Target] **[!UICONTROL 管理]** > **[!UICONTROL Visual Experience Composer]**」タブにデフォルトの&#x200B;**[!UICONTROL Visual Experience Composer]** URLを入力します。 デフォルトのURLが設定されていない場合、VECは空白のページで開き、URLを指定できます。
 
 「ビジュアルエクスペリエンスコンポーザー」タブが強調表示され、デフォルト URL、拡張エクスペリエンスコンポーザー、混合コンテンツの読み込みの設定が表示された![管理ページ &#x200B;](/help/main/c-experiences/c-visual-experience-composer/assets/vec-highlight-refresh.png)
 
@@ -105,7 +105,7 @@ VECでのページ読み込みをキャンセルすると、ページの読み�
 * 誤って入力されたページ URLの修正
 * VECにページを読み込む前に、JavaScriptを有効または無効にします
 * **[!UICONTROL ページ配信]**&#x200B;条件にテンプレートテストルールを追加
-* EEC経由またはiframe専用モードでページを読み込む際に、グローバルな[!UICONTROL Enhanced Experience Composer] （EEC）トグルを上書きする
+* EEC経由またはiframe専用モードでページを読み込む際に、グローバルな&#x200B;**[!UICONTROL Enhanced Experience Composer]** （EEC）トグルを上書きする
 
 ページの読み込みがキャンセルされた後、ページの読み込みを待たずに、アクティビティ内のエクスペリエンスを切り替えることができます。 **[!UICONTROL 再読み込み]**&#x200B;をクリックして、ページをVECに再度表示します。
 

@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -198,7 +198,7 @@ at.js 1.*x*&#x200B;をお持ちの場合、Safariまたはサードパーティ 
 | `at_preview_evaluate_as_true_audience_ids` | 文字列 | 空 | 常に（ターゲティングレベルとレポートレベルで）評価されるセグメント IDのアンダースコア区切り（「_」）リストは、[!DNL Target] リクエストの範囲で「true」として評価されます。 |
 | `_AT_Debug` | 文字列 | ウィンドウまたはコンソール | コンソールログまたは新規ウィンドウです。 |
 | `adobe_mc_ref` |  |  | デフォルトのページの参照 URL を新しいページに渡します。 バージョン2.1以降で `AppMeasurement.js` 使用する場合、このパラメーター値 [!DNL Adobe Analytics] を新しいページの参照URLとして使用します。 |
-| `adobe_mc_sdid` |  |  | [!DNL Supplemental Data Id] （SDID）と[!DNL Experience Cloud Org Id]をデフォルトページから新しいページに渡します。 これらのIDを渡すと、[!UICONTROL Analytics for Target] （A4T）は、デフォルトページの[!DNL Target] リクエストと、新しいページの[!DNL Analytics] リクエストを「結合」することができます。 |
+| `adobe_mc_sdid` |  |  | [!DNL Supplemental Data Id] （SDID）と[!DNL Experience Cloud Org Id]をデフォルトページから新しいページに渡します。 これらのIDを渡すと、**[!UICONTROL Analytics for Target]** （A4T）は、デフォルトページの[!DNL Target] リクエストと、新しいページの[!DNL Analytics] リクエストを「結合」することができます。 |
 
 +++
 
@@ -214,12 +214,12 @@ at.js 1.*x*&#x200B;をお持ちの場合、Safariまたはサードパーティ 
 
 | アクティビティタイプ | at.js 1.x | at.js 2.x | Platform Web SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL A/B テスト] | ○ | ○ | ○ |
-| [!UICONTROL 自動配分] | ○ | ○ | ○ |
-| [!UICONTROL 自動ターゲット] | ○ | ○ | ○ |
-| [!UICONTROL Automated Personalization]（AP） | ○ | ○ | ○ |
-| [!UICONTROL エクスペリエンスのターゲット設定]（XT） | ○ | ○ | ○ |
-| [!UICONTROL 多変量分析テスト] （MVT） | ○ | ○ | ○ |
-| [!UICONTROL レコメンデーション] | ○ | ○ | ○ |
+| **[!UICONTROL A/B テスト]** | ○ | ○ | ○ |
+| **[!UICONTROL 自動配分]** | ○ | ○ | ○ |
+| **[!UICONTROL 自動ターゲット]** | ○ | ○ | ○ |
+| **[!UICONTROL Automated Personalization]**（AP） | ○ | ○ | ○ |
+| **[!UICONTROL エクスペリエンスのターゲット設定]**（XT） | ○ | ○ | ○ |
+| **[!UICONTROL 多変量分析テスト]** （MVT） | ○ | ○ | ○ |
+| **[!UICONTROL レコメンデーション]** | ○ | ○ | ○ |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

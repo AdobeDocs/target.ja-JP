@@ -31,9 +31,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1334'
+source-wordcount: '1335'
 ht-degree: 76%
 ---
 # リソースおよび連絡先情報
@@ -42,9 +42,9 @@ Target の機能の学習に役立つ追加のリソースと、Target につい
 
 ## [!UICONTROL Target コミュニティ] {#concept_9C203A8AED054DFFA9A504811DB6BA42}
 
-[!UICONTROL Adobe Target コミュニティ &#x200B;]をご覧ください。インサイトと共同作業のためのハブです。
+**[!UICONTROL Adobe Target コミュニティ]**&#x200B;をご覧ください。インサイトと共同作業のためのハブです。
 
-[!UICONTROL Adobe Target コミュニティ フォーラム &#x200B;]は、すべての[!DNL Adobe Targe]tに対するアクセス先です。 このコミュニティは、始めたばかりでも、熟練の実務担当者でも、次のような貴重な機会を提供します。
+**[!UICONTROL Adobe Target コミュニティ フォーラム &#x200B;]は**&#x200B;すべての[!DNL Adobe Targe]tに対するアクセス先です。 このコミュニティは、始めたばかりでも、熟練の実務担当者でも、次のような貴重な機会を提供します。
 
 * **[!DNL Target]の機能**&#x200B;について：ベストプラクティスを学び、[!DNL Target]の新しい使い方を見つけます。
 * **連携して共同作業**：仲間や[!DNL Adobe]人のエキスパートとエンゲージして、インサイトを共有し、課題を一緒に解決します。
@@ -57,7 +57,7 @@ Target の機能の学習に役立つ追加のリソースと、Target につい
 ## 「Target の基本」ウェビナーシリーズ {#concept_11902FAC95C64479AABE020557A7EEE4}
 
 +++詳細を見る
-[!UICONTROL Adobe Target コミュニティ &#x200B;]が提供したカスタマーサクセス イニシアチブ「[[Target Basics Webinar Series]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}」をご覧ください。 今後のセッションの登録の詳細にアクセスし、以前のウェビナーの録画を参照して、[!DNL Target]の機能、ベストプラクティス、実際のユースケースについての理解を深めます。
+**[!UICONTROL Adobe Target コミュニティ]**&#x200B;が提供したカスタマーサクセス イニシアチブ「[[Target Basics Webinar Series]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}」をご覧ください。 今後のセッションの登録の詳細にアクセスし、以前のウェビナーの録画を参照して、[!DNL Target]の機能、ベストプラクティス、実際のユースケースについての理解を深めます。
 
 +++
 
@@ -142,7 +142,7 @@ Adobe Experience Cloud カスタマーケアチームによるサポートを、
 
 ### フィードバック {#section_8154D6D712054220A90D85FA8E92933E}
 
-このソリューションに対するご提案やフィードバックをお待ちしております。 [Adobe Target Experience League コミュニティ](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ja)に、改良のアイデアや提案を投稿できます。 「[!UICONTROL &#x200B; アイデア &#x200B;]」タブをクリックします。
+このソリューションに対するご提案やフィードバックをお待ちしております。 [Adobe Target Experience League コミュニティ](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ja)に、改良のアイデアや提案を投稿できます。 「**[!UICONTROL アイデア]**」タブをクリックします。
 
 ### 法的事項 {#section_A6E1844D4AC2485CADBF6D05116E3D59}
 

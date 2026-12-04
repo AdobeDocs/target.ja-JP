@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -167,7 +167,7 @@ ht-degree: 7%
 [!DNL Target]でユーザーとして追加された後、アクティビティを作成するには&#x200B;**[!UICONTROL 承認者]**&#x200B;の役割が必要です。
 
 * アカウントの管理者に承認者を依頼します。
-* 管理者である場合は、[!DNL Target]の&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL ユーザー]**&#x200B;の&#x200B;**[!UICONTROL 承認者]**&#x200B;の役割を自分に与えます。 [承認者の役割を自分に割り当てる](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7)を参照してください。
+* 管理者である場合は、[!DNL Target]の&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL ユーザー]**&#x200B;の&#x200B;**[!UICONTROL 承認者]**&#x200B;の役割を自分に与えます。 [承認者の役割を自分に割り当てる](/help/main/administrating-target/start-target.md#assign-approver)を参照してください。
 
 +++
 

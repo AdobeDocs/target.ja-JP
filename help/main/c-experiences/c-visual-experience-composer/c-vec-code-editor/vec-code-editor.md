@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -27,11 +27,11 @@ ht-degree: 22%
 
 >[!BEGINSHADEBOX]
 
-**このページ：** [!UICONTROL Visual Experience Composer] （VEC）の&#x200B;**[!UICONTROL 変更]** パネルで変更を表示、編集、削除、追加する方法と、カスタムコードの使用方法について説明します。
+**このページ：** **[!UICONTROL Visual Experience Composer]** （VEC）の&#x200B;**[!UICONTROL 変更]** パネルで変更を表示、編集、削除、追加する方法と、カスタムコードの使用方法について説明します。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]の&#x200B;**[!UICONTROL 変更]** パネルには、[!UICONTROL Visual Experience Composer] （VEC）でページに加えられたすべての変更が表示され、ページ上の各要素をクリックして[&#x200B; アクションを選択すると](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)追加の変更が可能になります。 各変更は、**[!UICONTROL 変更]** リストに個別のアクションまたは要素として表示されます。 CSS セレクター、Mbox、およびカスタムコードのタイプの変更を直接追加することもできます。
+[!DNL Adobe Target]の&#x200B;**[!UICONTROL 変更]** パネルには、**[!UICONTROL Visual Experience Composer]** （VEC）でページに加えられたすべての変更が表示され、ページ上の各要素をクリックして[&#x200B; アクションを選択すると](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)追加の変更が可能になります。 各変更は、**[!UICONTROL 変更]** リストに個別のアクションまたは要素として表示されます。 CSS セレクター、Mbox、およびカスタムコードのタイプの変更を直接追加することもできます。
 
 ## 変更の概要 {#modifications-overview}
 

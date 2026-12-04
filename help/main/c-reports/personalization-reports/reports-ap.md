@@ -23,72 +23,87 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '702'
-ht-degree: 24%
+source-wordcount: '758'
+ht-degree: 9%
 ---
-# Automated Personalization 概要レポート
+# Automated Personalization 概要レポート {#ap-summary-reports}
 
-専用サマリーレポートは、[!DNL Adobe Target]の[!UICONTROL Automated Personalization] アクティビティのユーザーが利用できます。
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、**[!UICONTROL Automated Personalization]** アクティビティの&#x200B;**[!UICONTROL アクティビティレベル]**&#x200B;および&#x200B;**[!UICONTROL オファーレベル]**&#x200B;概要レポートを表示および解釈する方法について説明します。
+
+>[!ENDSHADEBOX]
+
+専用サマリーレポートは、[!DNL Adobe Target]の&#x200B;**[!UICONTROL Automated Personalization]** アクティビティのユーザーが利用できます。 パーソナライゼーションアルゴリズムのパフォーマンスと、アクティビティのレベルと各オファーのレベルで、ランダムに提供されたコンテンツを比較します。
 
 >[!NOTE]
 >
->[!UICONTROL Automated Personalization]は、[!DNL Target Premium] ソリューションの一部として利用できます。 [Target Premium ライセンス &#x200B;](/help/main/c-intro/intro.md#premium)を持たない[!DNL Target Standard]には含まれていません。
+>**[!UICONTROL Automated Personalization]**&#x200B;は、[!DNL Target Premium] ソリューションの一部として利用できます。 [Target Premium ライセンス &#x200B;](/help/main/c-intro/intro.md#premium)を持たない[!DNL Target Standard]には含まれていません。
 
-1. 「**[!UICONTROL アクティビティ]**」をクリックし、リストで目的の [!UICONTROL Automated Personalization] アクティビティをクリックし、「**[!UICONTROL レポート]**」タブをクリックします。
+## レポートの表示
 
-   アクティビティが多い場合は、フィルター（![&#x200B; フィルターアイコン &#x200B;](/help/main/assets/icons/Filter.svg)）アイコンをクリックして、[!UICONTROL Type]、[!UICONTROL Status]、[!UICONTROL Reporting Source]、[!UICONTROL Experience Composer]、[!UICONTROL 指標タイプ &#x200B;]、[!UICONTROL Activity Source] ドロップダウンリストからオプションを選択して、リストをフィルタリングします。
+レポートは、アクティビティの「**[!UICONTROL レポート]**」タブから使用できます。
 
-1. （オプション） **[!UICONTROL ダウンロード]** （![&#x200B; ダウンロードアイコン &#x200B;](/help/main/assets/icons/Download.svg)）アイコンをクリックして、利用可能なすべての成功指標で分類されたサマリービュー（コントロールとターゲットトラフィックの比較など）をダウンロードします。
+1. **[!UICONTROL アクティビティ]** メニューにアクセスし、リストから目的の&#x200B;**[!UICONTROL Automated Personalization]** アクティビティを選択します。
 
-[!UICONTROL Automated Personalization] では次のレポートを利用できます。
+1. **[!UICONTROL レポート]** メニューにアクセスします。
 
-* アクティビティレベル
-* オファーレベル
-* 自動セグメント
-* 重要な属性
+1. （オプション）「**[!UICONTROL ダウンロード]**」（![&#x200B; ダウンロードアイコン &#x200B;](/help/main/assets/icons/Download.svg)）アイコンをクリックして、サマリービュー（コントロールとターゲットトラフィックの比較など）をダウンロードし、利用可能なすべての成功指標で分類します。
+
+**[!UICONTROL Automated Personalization]** では次のレポートを利用できます。
+
+| レポート | 詳細 |
+|--- |--- |
+| **[!UICONTROL アクティビティレベル]** | [&#x200B; アクティビティレベルのレポート &#x200B;](#section_6F72FC5C790B4492B3DCECBFFA971337)を参照してください。 |
+| **[!UICONTROL オファーレベル]** | [&#x200B; オファーレベルレポート &#x200B;](#section_CAA6409879E349C6906E2BE8156D87A1)を参照してください。 |
+| **[!UICONTROL 自動セグメント]** | [Personalization インサイトレポート &#x200B;](#personalization-insights-reports)を参照してください。 |
+| **[!UICONTROL 重要な属性]** | [Personalization インサイトレポート &#x200B;](#personalization-insights-reports)を参照してください。 |
+
+レポートを開くアイコンは、次の図で強調表示されています。
+
+ビューアイコンがハイライト表示されたAutomated Personalization アクティビティの![&#x200B; レポートツールバー](/help/main/c-reports/assets/summary-report-ap.png)
 
 ## アクティビティレベルレポート {#section_6F72FC5C790B4492B3DCECBFFA971337}
 
-[!UICONTROL アクティビティレベル]レポートは、[!UICONTROL Automated Personalization] アルゴリズムを使用した場合と、コンテンツがランダムに提供された場合（コントロール）の集計パフォーマンスを比較します。
+**[!UICONTROL アクティビティレベル]** レポートは、**[!UICONTROL Automated Personalization]** アルゴリズムの集計パフォーマンスと、ランダムに提供されたコンテンツ（コントロール）の集計パフォーマンスを比較します。
 
 上昇率、信頼性、トレンド、期間などを含む、A/B テストの結果を解釈する標準ルールは、依然として適用されます。 結果の解釈について詳しくは、[A/Bn テストでの統計計算](/help/main/c-reports/statistical-methodology/statistical-calculations.md)を参照してください。
 
 ## オファーレベルレポート {#section_CAA6409879E349C6906E2BE8156D87A1}
 
-ランダムフォレストエクスペリエンスの[!UICONTROL オファーレベル]レポートは、各アルゴリズムが適用されたオファーのパフォーマンスをランダムに提供された同じオファー（コントロール）と比較します。 そのため、このビューでオファーを相互に比較しないでください。
+ランダム フォレスト エクスペリエンスの&#x200B;**[!UICONTROL オファーのレベル]** レポートは、アルゴリズムによって適用された各オファーのパフォーマンスと、同じランダムに提供されたオファー（コントロール）を比較します。 このため、このビューでは、オファーを比較しないでください。
 
-エクスペリエンスアルゴリズム（ランダムフォレストまたはコントロール）をクリックして、[!UICONTROL &#x200B; オファーレベル &#x200B;] レポートを表示します。
+エクスペリエンスアルゴリズム（ランダムフォレストまたはコントロール）をクリックして、**[!UICONTROL オファーレベル]** レポートを表示します。 次のアイコンは、アルゴリズムモデルの状態を示しています。
+
+| アイコン | 意味 |
+|--- |--- |
+| 時計 | アルゴリズムモデルはまだ構築中です。 |
+| チェックマーク | 基本アルゴリズムが確立されました。 |
+
+オファーは[&#x200B; レポートグループ &#x200B;](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)内に表示でき、これらのレポートグループは折りたたんで展開できます。 テーブルの&#x200B;**[!UICONTROL コントロール]**&#x200B;または&#x200B;**[!UICONTROL ターゲット]**&#x200B;をクリックして、オファーではなくレポートグループによってロールアップされた情報を表示します。
+
+## パーソナライゼーションインサイトレポート {#personalization-insights-reports}
+
+**[!UICONTROL 自動セグメント]**&#x200B;と&#x200B;**[!UICONTROL 重要な属性]** アイコンは、2つの&#x200B;**[!UICONTROL Personalization インサイト]** レポートを開きます。 **[!UICONTROL 自動セグメント]** レポートは、[!DNL Target]のパーソナライゼーションモデルで定義された自動セグメントが、アクティビティ内のオファーとエクスペリエンスにどのように反応したかを示します。 **[!UICONTROL 重要な属性]** レポートには、モデルに影響を与えた上位の属性とその相対的な重要度が表示されます。 詳細については、[自動セグメント レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)および[重要な属性レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)を参照してください。
+
+## アクティビティレベルとオファーレベルのデータの違い
+
+各レポートでは異なる要素がカウントされるため、2つのレポートのデータは異なります。
+
+### アクティビティレベルレポート
+
+**[!UICONTROL アクティビティレベル]** レポートに記録される訪問回数は、コントロールエクスペリエンス（またはエクスペリエンス）への訪問回数と「ターゲット設定された」トラフィックの訪問回数の比較です。 ターゲットトラフィックには、探索トラフィックとパーソナライズされたトラフィックの組み合わせが含まれます。
+
+### オファーレベルレポート
+
+**[!UICONTROL オファーレベル]** レポートに記録されたインプレッション数は、各オファーのインプレッション数です。 したがって、複数の場所を持つアクティビティでは、すべてのレポートグループの&#x200B;**[!UICONTROL オファーレベル]** レポートに記録された合計訪問数は、**[!UICONTROL アクティビティレベル]** レポートの制御またはターゲットトラフィックに記録された訪問数に、アクティビティの合計訪問数を掛けた数になります。
+
+デフォルトコンテンツが使用可能なオプションであった場所で発生したデフォルトコンテンツのインプレッションは、「デフォルトコンテンツ」オファーグループに記録されます。 レポートグループに割り当てられていないオファーのインプレッションは、「グループ化されていない」オファーグループに記録されます。
 
 >[!NOTE]
 >
->時計のアイコンは、アルゴリズムモデルがまだ構築中であることを示しています。 チェックマークアイコンは、基本アルゴリズムが確立されたことを示します。
-
-オファーは[&#x200B; レポートグループ &#x200B;](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)内に表示でき、これらのレポートグループは折りたたんで展開できます。 テーブルの&#x200B;**[!UICONTROL コントロール]**&#x200B;または&#x200B;**[!UICONTROL ターゲット]**&#x200B;をクリックすると、オファーではなくレポートグループによってロールアップされた情報を表示できます。
-
-## 自動セグメント
-
-[!UICONTROL 自動セグメント &#x200B;] アイコンをクリックします。 このレポートは、AP/AT アクティビティのオファー/エクスペリエンスに対して、異なる訪問者がどのように反応するかを示します。 このレポートは、Target のパーソナライゼーションモデルで定義された様々な自動セグメントがアクティビティのオファー／エクスペリエンスにどう反応しているかを示します。
-
-詳しくは、[自動セグメントレポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)を参照してください。
-
-## 重要な属性
-
-「[!UICONTROL 重要な属性]」アイコンをクリックします。 このレポートでは、異なるアクティビティにおいて、モデルがパーソナライズする方法において、異なる属性がどのように重要か（または重要でないか）を示しています。 このレポートは、モデルに影響を及ぼした上位の属性とそれら属性の相対的重要性を示します。
-
-詳しくは、[重要な属性レポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)を参照してください。
-
-## よくある質問
-
-### アクティビティレベルとオファーレベルのレポートでデータに違いがあるのはなぜですか？
-
-**[!UICONTROL アクティビティレベル &#x200B;] レポート**: [!UICONTROL &#x200B; アクティビティレベル &#x200B;] レポートに記録された訪問回数は、コントロールエクスペリエンスへの訪問回数と「ターゲット設定」トラフィックの訪問回数をキャプチャします。 ターゲットトラフィックには、探索トラフィックとパーソナライズされたトラフィックの組み合わせが含まれます。
-
-**オファーレベルレポート**: [!UICONTROL &#x200B; オファーレベル &#x200B;] レポートに記録されたインプレッション数は、各オファーのインプレッション数を取得します。 したがって、複数の場所を持つアクティビティでは、すべてのレポートグループの[!UICONTROL &#x200B; オファーレベル &#x200B;] レポートに記録された合計訪問数は、[!UICONTROL &#x200B; アクティビティレベル &#x200B;] レポートのコントロールまたはターゲットトラフィックに記録された訪問数にアクティビティの合計訪問数を掛けた数に等しくなります。 デフォルトコンテンツが使用可能なオプションであった場所で発生したデフォルトコンテンツのインプレッションは、「デフォルトコンテンツ」オファーグループに記録されます。 レポートグループに割り当て解除されたオファーのインプレッションは、「グループ化されていない」オファーグループに記録されます。
-
->[!NOTE]
->
->[!UICONTROL &#x200B; オファーレベル &#x200B;] レポートに記録されたインプレッション数は、[!UICONTROL &#x200B; アクティビティレベル &#x200B;] レポートに記録された訪問数の正確な整数倍ではない可能性があります。 これは、インターネット経由のレポートデータトラフィックのキャプチャで発生する軽微な不一致が原因です（一般的な不一致の割合は5%未満）。 したがって、アクティビティがアクティブ化された後にアクティビティで利用可能な場所の数が変更された場合、インプレッションの数は正確な倍数にはなりません。
+>**[!UICONTROL オファーレベル]** レポートに記録されたインプレッション数は、**[!UICONTROL アクティビティレベル]** レポートに記録された訪問数の正確な整数倍ではない可能性があります。 これは、インターネット経由のレポートデータトラフィックのキャプチャで発生する軽微な不一致が原因です（一般的な不一致の割合は5%未満です）。 また、アクティビティがアクティブ化された後にアクティビティで使用可能な場所の数が変更された場合、インプレッションの数も正確な倍数ではありません。
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-reports-ap.md}}

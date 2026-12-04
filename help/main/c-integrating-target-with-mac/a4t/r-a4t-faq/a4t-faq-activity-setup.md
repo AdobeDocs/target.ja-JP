@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '641'
 ht-degree: 10%
@@ -47,7 +47,7 @@ ht-degree: 10%
 
 A4T レポートを使用している別々の[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)の2つのアクティビティに対して、同じアクティビティ名を使用しないでください。
 
-これは、[!DNL Target]がレポートソースである場合はサポートされますが、2つのアクティビティに同じアクティビティ名を使用することは、[!UICONTROL Analytics for Target]がレポートソースである場合はサポートされません。
+これは、[!DNL Target]がレポートソースである場合はサポートされますが、2つのアクティビティに同じアクティビティ名を使用することは、**[!UICONTROL Analytics for Target]**&#x200B;がレポートソースである場合はサポートされません。
 
 +++
 
@@ -102,7 +102,7 @@ A4T レポートを使用している別々の[&#x200B; ワークスペース &#
 
 +++ 自動配分アクティビティの最適化目標としてセグメントを含む二項式分析指標
 
-セグメントが適用された[!DNL Analytics]指標は、[!UICONTROL 自動配分] アクティビティの最適化目標として使用できません。 回避策として、同じ目的を達成するカスタムイベントを定義し、最適化目標指標として使用します。
+セグメントが適用された[!DNL Analytics]指標は、**[!UICONTROL 自動配分]** アクティビティの最適化目標として使用できません。 回避策として、同じ目的を達成するカスタムイベントを定義し、最適化目標指標として使用します。
 
 +++
 

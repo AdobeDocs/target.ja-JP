@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '735'
 ht-degree: 8%
 ---
 # [!UICONTROL 条件]を使用する {#get-started-criteria}
@@ -61,7 +61,7 @@ ht-degree: 8%
 
 | アルゴリズムタイプ | 使用するタイミング | 使用可能なアルゴリズム |
 | --- | --- | --- |
-| **[!UICONTROL カートベース]** | ユーザーのカートの内容に基づいてレコメンデーションを行います。 | <ul><li>**[!UICONTROL これらを閲覧したユーザーは、]**&#x200B;も閲覧しました</li><li>**[!UICONTROL これらを閲覧したユーザーも購入しました]**</li><li>**[!UICONTROL これらを購入した人、また購入した人]**</li></ul>詳しくは、*の「[&#x200B; カートベース &#x200B;](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based)」を参照してください。レコメンデーションキー*&#x200B;に基づいてレコメンデーションを行います。 |
+| **[!UICONTROL カートベース]** | ユーザーのカートの内容に基づいてレコメンデーションを行います。 | <ul><li>**[!UICONTROL これらを閲覧したユーザーは、]**&#x200B;も閲覧しました</li><li>**[!UICONTROL これらを閲覧したユーザーも購入しました]**</li><li>**[!UICONTROL これらを購入した人、また購入した人]**</li></ul>詳しくは、[&#x200B; カートベース &#x200B;](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based)を参照してください。 |
 | **[!UICONTROL 人気度ベース]** | サイト全体でのアイテムの全体的な人気度、またはユーザーのお気に入りまたは最も閲覧されたカテゴリ、ブランド、ジャンルなどの中のアイテムの人気度に基づいてレコメンデーションを行います。 | <ul><li>**[!UICONTROL サイト全体で最も閲覧された]**</li><li>**[!UICONTROL カテゴリー別に最も閲覧された]**</li><li>**[!UICONTROL 項目属性]**&#x200B;で最も閲覧された項目</li><li>**[!UICONTROL プロファイル属性別で最も多く閲覧された]**</li><li>サイト全体で&#x200B;**[!UICONTROL トップ セラー]**</li><li>**[!UICONTROL カテゴリー別のトップセラー]**</li><li>**[!UICONTROL 項目属性]**&#x200B;別の上位セラー</li><li>プロファイル属性&#x200B;**による** トップセラー</li><li>分析指標&#x200B;**[!UICONTROL 上位]**</li></ul> |
 | **[!UICONTROL アイテムベース]** | 利用者が現在閲覧中または最近閲覧した項目と類似する項目にもとづいて、レコメンデーションを作成できます。 | <ul><li>**[!UICONTROL これを閲覧したユーザー、これを閲覧したユーザー]**</li><li>**[!UICONTROL これを閲覧したユーザーが購入しました]**</li><li>**[!UICONTROL これを購入した人、購入した人]**</li><li>**[!UICONTROL 類似の属性を持つアイテム]**</li></ul> |
 | **[!UICONTROL ユーザーベース]** | 利用者の行動にもとづいてレコメンデーションする： | <ul><li>**[!UICONTROL 最近表示された項目]**</li><li>**[!UICONTROL あなたにおすすめ]**</li></ul> |

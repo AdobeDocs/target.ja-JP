@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
+source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
 workflow-type: tm+mt
 source-wordcount: '1028'
 ht-degree: 2%
@@ -31,11 +31,11 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;の[!UICONTROL &#x200B; オファー] ライブラリの[!DNL Adobe Target]で、コード オファー、画像オファー、フォルダーで使用できるタスクについて説明します。
+**このページ：**&#x200B;の&#x200B;**[!UICONTROL オファー]** ライブラリの[!DNL Adobe Target]で、コード オファー、画像オファー、フォルダーで使用できるタスクについて説明します。
 
 >[!ENDSHADEBOX]
 
-コードのオファー、画像のオファーとそのフォルダーは、[!DNL Adobe Target]の[!UICONTROL &#x200B; オファー] ライブラリで管理されます。 使用可能なタスクには、注釈、コピー、削除、ダウンロード、編集、共有、プロパティの表示などがあります。
+コードのオファー、画像のオファーとそのフォルダーは、[!DNL Adobe Target]の&#x200B;**[!UICONTROL オファー]** ライブラリで管理されます。 使用可能なタスクには、注釈、コピー、削除、ダウンロード、編集、共有、プロパティの表示などがあります。
 
 ## オファーライブラリへのアクセス
 
@@ -43,9 +43,9 @@ ht-degree: 2%
 
 1. **[!UICONTROL オファー]**/**[!UICONTROL コードオファー]**&#x200B;または&#x200B;**[!UICONTROL 画像オファー]**&#x200B;をクリックします。
 
-   [!UICONTROL Offers] ライブラリの検索について詳しくは、[&#x200B; コンテンツの検索とフィルター](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)を参照してください。
+   **[!UICONTROL Offers]** ライブラリの検索について詳しくは、[&#x200B; コンテンツの検索とフィルター](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)を参照してください。
 
-1. （条件付き）画像オファーの場合、[!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替えるには、ライブラリの右上隅にある[!UICONTROL &#x200B; カード表示] アイコン（![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL &#x200B; リスト表示] アイコン（![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）をクリックします。
+1. （条件付き）画像オファーの場合、**[!UICONTROL カード表示]**&#x200B;と&#x200B;**[!UICONTROL リスト表示]**&#x200B;を切り替えるには、ライブラリの右上隅にある&#x200B;**[!UICONTROL カード表示]** アイコン（![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または&#x200B;**[!UICONTROL リスト表示]** アイコン（![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）をクリックします。
 
 使用可能なアクションについては、[&#x200B; コードオファーオプション &#x200B;](#code-offers-options)および[画像オファーオプション &#x200B;](#image-offers-options)を参照してください。
 
@@ -104,6 +104,6 @@ ht-degree: 2%
 
 * フォルダー全体を削除し、任意の数のアセットとサブフォルダーを中に入れることができます。 この機能は、[!DNL Target] UIと[!DNL Adobe Experience Cloud Assets] UIで利用できます。
 * 多数の画像を含むフォルダーが削除されると、背景プロセスは、UIが更新され、最終状態が表示されるまでに数分かかる場合があります。 時間は画像の数によって異なりますが、サイズによって異なります。2,000枚の画像の場合、適切な推定値は10分です。 その間は他の作業を続けることができ、最終的な状態は後で確認して削除を検証することができます。
-* [!UICONTROL 画像オファー] ライブラリ内の空でないフォルダーは削除できます。 フォルダー内の画像がアクティビティで参照されていない場合、フォルダー全体とその内容が削除されます。 フォルダー内の一部の画像がアクティビティで参照されると、参照されていない画像はすべて削除され、参照画像とそれらを含むフォルダーは保持されます。
+* **[!UICONTROL 画像オファー]** ライブラリ内の空でないフォルダーは削除できます。 フォルダー内の画像がアクティビティで参照されていない場合、フォルダー全体とその内容が削除されます。 フォルダー内の一部の画像がアクティビティで参照されると、参照されていない画像はすべて削除され、参照画像とそれらを含むフォルダーは保持されます。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

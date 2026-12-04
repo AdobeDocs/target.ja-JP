@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -63,7 +63,7 @@ ht-degree: 5%
 * このWeb サイトでは、[Service Workers](https://developer.mozilla.org/ja-JP/docs/Web/API/Service_Worker_API){target=_blank} （SW）が使用されていますが、VECは現在サポートしています。これには制限があります。 次の節を参照してください。
 * Web サイトは[!DNL Chrome] 80以降で開かれており、SameSite クッキーポリシーが適用されます。 詳しくは、[Google Chrome SameSite cookie policies](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md#samesite)を参照してください。
 
-[!DNL Chrome]のVEC Helper ブラウザー拡張機能は、顧客が[!DNL Target] [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#eec)またはRequestlyなどのサードパーティ拡張機能に依存しているサイト読み込みの問題を解決します。
+[!DNL Chrome]のVEC Helper ブラウザー拡張機能は、顧客が[!DNL Target] [Enhanced Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings)またはRequestlyなどのサードパーティ拡張機能に依存しているサイト読み込みの問題を解決します。
 
 ### サービスワーカー
 

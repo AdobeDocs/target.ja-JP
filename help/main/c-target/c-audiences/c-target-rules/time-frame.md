@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 26%
@@ -33,7 +33,7 @@ ht-degree: 26%
 
    ![target_timeframe_dialog image](assets/target_timeframe_dialog.png)
 
-1. オーディエンスの[!UICONTROL 開始]と[!UICONTROL 終了]の日時を指定します。
+1. オーディエンスの&#x200B;**[!UICONTROL 開始]**&#x200B;と&#x200B;**[!UICONTROL 終了]**&#x200B;の日時を指定します。
 
    アクティビティのスケジュールによってターゲティングを開始するには、開始日を空欄にしておきます。 アクティビティの停止日時までターゲティングを続けるには停止日を空欄にしておきます。
 
@@ -51,13 +51,13 @@ ht-degree: 26%
 
    ![週と日付の分割](assets/week_and_day_parting.png)
 
-   例えば、[!UICONTROL 頻度] オプションを使用して、コールセンターにスタッフが配置されている日と時間帯にのみ訪問者に「今すぐチャット」オプションを表示できます。
+   例えば、**[!UICONTROL 頻度]** オプションを使用して、コールセンターにスタッフが配置されている日と時間帯にのみ訪問者に「今すぐチャット」オプションを表示できます。
 
    1 つ以上の曜日を選択して、開始および終了時間を設定します。 必要に応じて、追加のパターンを指定するには、**[!UICONTROL 頻度を追加]**&#x200B;をクリックします。
 
    >[!NOTE]
    >
-   >[!UICONTROL 週と日分割]のタイムゾーンはGMT +/- NN:NNとして表示されます。ここで、NN:NNはGMTからのオフセットであり、訪問者のタイムゾーンではなくアカウントレベルのタイムゾーンを反映します。 例えば、カリフォルニア州の太平洋夏時間のタイムゾーンは、GMT -07:00と表示されます。
+   >**[!UICONTROL 週と日分割]**&#x200B;のタイムゾーンはGMT +/- NN:NNとして表示されます。ここで、NN:NNはGMTからのオフセットであり、訪問者のタイムゾーンではなくアカウントレベルのタイムゾーンを反映します。 例えば、カリフォルニア州の太平洋夏時間のタイムゾーンは、GMT -07:00と表示されます。
 
 1. （オプション）オーディエンスの追加ルールを設定します。
 

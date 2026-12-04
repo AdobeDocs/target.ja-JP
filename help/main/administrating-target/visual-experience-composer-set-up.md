@@ -1,7 +1,7 @@
 ---
 keywords: visual experience composer;vec；デフォルト url；強化されたexperience composer;eec；混在コンテンツ；experience スナップショット；モバイルビューポート；css;css セレクター
 description: Adobe [!DNL Target] Visual Experience Composer （VEC）の一般的な設定、モバイル ビューポート設定、CSS セレクターを指定して設定する方法について説明します。
-title: Visual Experience Composer （VEC）を設定する方法を教えてください。
+title: Visual Experience Composer （VEC）の設定
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -36,20 +36,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '777'
-ht-degree: 32%
+source-wordcount: '751'
+ht-degree: 9%
 ---
-# Visual Experience Composer （VEC）の設定
+# Visual Experience Composer （VEC）の設定 {#vec-set-up}
 
-[!DNL Adobe Target] [!UICONTROL Visual Experience Composer] （VEC）のアカウント全体のデフォルトを設定するには、**[!UICONTROL 管理]**&#x200B;の下にある&#x200B;**[!UICONTROL Visual Experience Composer]** タブを使用します。 これらの設定は、作成者がVECでエクスペリエンスを作成またはプレビューするたびに適用されます。
+>[!BEGINSHADEBOX]
 
-**設定の概要**
+**このページでは、**&#x200B;一般設定、モバイルビューポート、CSS セレクターの&#x200B;**[!UICONTROL Visual Experience Composer]**&#x200B;のアカウント全体のデフォルトを設定する方法について説明します。
 
-1. [一般設定](#general-settings)：デフォルト URL、拡張Experience Composer、混在コンテンツ、エクスペリエンススナップショット。
-1. [&#x200B; モバイルビューポート設定](#mobile-viewport-configuration)：レスポンシブエクスペリエンス用デバイスのプレビュー（[Target Premium](/help/main/c-intro/intro.md#premium)のみ）。
-1. [CSS セレクター](#css): Targetがコンテンツ配信用のセレクターを生成する方法。
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target] **[!UICONTROL Visual Experience Composer]** （VEC）のアカウント全体のデフォルトを設定するには、**[!UICONTROL 管理]**&#x200B;の下にある&#x200B;**[!UICONTROL Visual Experience Composer]** タブを使用します。 これらの設定は、作成者がVECでエクスペリエンスを作成またはプレビューするたびに適用されます。
 
 設定ページを開くには、**[!UICONTROL 管理]** > **[!UICONTROL Visual Experience Composer]**&#x200B;をクリックします。
 
@@ -59,38 +59,18 @@ ht-degree: 32%
 
 ## 一般設定 {#general-settings}
 
-**[!UICONTROL 一般設定]** セクションで、VECを開いたときに使用されるデフォルトを設定します。
+**[!UICONTROL 一般設定]** セクションで、VECを開くときに使用されるデフォルトを設定します。
 
 ![一般設定セクション &#x200B;](/help/main/administrating-target/assets/general-settings.png)
 
 以下の設定を使用できます。
 
-* **既定のURL**
-
-  [!UICONTROL Visual Experience Composer] で使用されるデフォルトの URL を設定します。 これは、新しいアクティビティのそれぞれに対してエクスペリエンスをセットアップするときに必ず使用される、ホームページのようなデフォルトのページです。 デフォルトの URL を設定しない場合は、各アクティビティを作成するたびに URL を入力する必要があります。
-
-* **拡張Experience Composerを有効にする**
-
-  iframe バスティングのサイトおよび混合コンテンツを使用したサイトでの編集を許可します。 一部のサイトは、拡張バージョンと互換性がない場合があります。 元の[!UICONTROL Visual Experience Composer]に戻すには、このオプションの選択を解除します。 サイトでのアクティビティの配信はこの選択の影響を受けません。
-
-  [!UICONTROL Enhanced Experience Composer]は、[!DNL Safari]ではサポートされていません。
-
-  詳しくは、[Visual Experience Composer のトラブルシューティング](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md)を参照してください。
-
-  [!UICONTROL Enhanced Experience Composer]をアクティビティレベルで有効にすることもできます。 [&#x200B; アクティビティレベルで拡張Experience Composerを有効にする方法について説明します](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md)。
-
-* **混在コンテンツの読み込み**
-
-  [!UICONTROL Enhanced Experience Composer] （EEC）を使用してweb サイトを開く際に、混在コンテンツを有効にします。 このオプションを有効にすると、[!DNL Target] プロキシサーバーを介して静的リソースを読み込む際のオーバーヘッドを回避できます。
-
-  このオプションは、次のような場合に役立ちます。
-
-  * コンテンツセキュリティポリシー（CSP）ヘッダーでは、EECが有効になっているプロキシサーバーを使用せずに、混在コンテンツを読み込むことができます。
-  * HTTP web サイトでは、EECでの読み込み時間が増加します。JavaScriptや画像などのプロキシ経由で読み込みに時間がかかります。
-
-* **アクティビティフロー図でエクスペリエンススナップショットを生成**
-
-  エクスペリエンススナップショットを有効にすると、アクティビティワークフローダイアグラムでエクスペリエンスのサムネールが生成されます。 スナップショットを無効にすると、一部のユーザーでパフォーマンスが向上する場合があります。
+* **既定のURL:**&#x200B;新しいアクティビティ用にエクスペリエンスが設定されるたびに&#x200B;**[!UICONTROL Visual Experience Composer]**&#x200B;が開く、ホームページなどの既定のページ。 デフォルトのURLが設定されていない場合、作成時に各アクティビティにURLを入力する必要があります。
+* **Enhanced Experience Composerを有効にする：** iFrameを使いこなしているサイトや、コンテンツが混在しているサイトでの編集が可能です。 一部のサイトは、拡張バージョンと互換性がない場合があります。 元の&#x200B;**[!UICONTROL Visual Experience Composer]**&#x200B;に戻すには、このオプションの選択を解除します。 サイトでのアクティビティの配信はこの選択の影響を受けません。 **[!UICONTROL Enhanced Experience Composer]**&#x200B;は、[!DNL Safari]ではサポートされていません。 詳しくは、[Visual Experience Composer のトラブルシューティング](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md)を参照してください。 **[!UICONTROL Enhanced Experience Composer]**&#x200B;は、アクティビティレベルでも有効にできます。 [&#x200B; アクティビティレベルで拡張Experience Composerを有効にする方法について説明します](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md)。
+* **混在コンテンツの読み込み：** **[!UICONTROL 拡張Experience Composer]** （EEC）でweb サイトを開く際に混在コンテンツを有効にします。 このオプションを有効にすると、[!DNL Target] プロキシサーバーを介して静的リソースを読み込むオーバーヘッドを回避できます。 このオプションは、例えば次のような場合に役立ちます。
+  * サイトのコンテンツセキュリティポリシー（CSP）ヘッダーを使用すると、EECが有効になっている場合に、プロキシサーバーなしで混在コンテンツを読み込むことができます。
+  * JavaScriptや画像などのプロキシ経由での読み込みに時間がかかるため、HTTP web サイトではEECでの読み込み時間が増加します。
+* **アクティビティ フロー図でエクスペリエンス スナップショットを生成：** アクティビティ ワークフロー図でエクスペリエンスのサムネールを生成します。 スナップショットを無効にすると、一部のユーザーでパフォーマンスが向上する場合があります。
 
 ## モバイルビューポート設定 {#mobile-viewport-configuration}
 
@@ -116,32 +96,25 @@ ht-degree: 32%
 
 ![CSS セレクターセクション &#x200B;](/help/main/administrating-target/assets/css-selectors.png)
 
-これらのオプションを使用すると、[!DNL Target]に対してサイトの構造を指定して、コンテンツ配信により適した CSS セレクターを生成できます。 デフォルトで、[!DNL Target]はページ上の要素 ID に基づいてセレクターを生成します。 サイトで使用されている ID が少ない場合、または同じページ上に重複する ID が存在する場合は、クラスを使用することをお勧めします。
+これらのオプションは、[!DNL Target]がサイトの構造を理解し、コンテンツ配信に適したCSS セレクターを生成するのに役立ちます。 デフォルトで、[!DNL Target]はページ上の要素 ID に基づいてセレクターを生成します。 サイトで使用するIDが少ない場合、または同じページでIDが重複する場合は、クラスを使用することをお勧めします。
 
-次のオプションのいずれかまたは両方を選択できます。
+次のいずれかのオプションまたは両方を選択できます。
 
-* **要素IDを使用**
+* **エレメント IDを使用：**&#x200B;複数のエレメントに同じIDを使用する場合、またはページ読み込み時にエレメント IDが変更される可能性がある場合は、このオプションの選択を解除します。
+* **要素クラスを使用：** デフォルトでは、[!DNL Target]は要素IDのみを使用します。 ただし、ページが[!DNL Adobe Experience Manager]で構築されたページなど、要素を識別するためにクラスを使用するように設計されている場合は、**[!UICONTROL 要素クラスを使用]**&#x200B;も選択します。 セレクターの精度は、通常、IDを使用する場合は最も高く、クラスを使用する場合は低く、どちらのオプションも選択しない場合は最も低くなります。 VECのページをテストして、セレクターが正しいことを確認します。
 
-  複数の要素で同じ ID を使用する場合、またはページの読み込みで要素 ID が変更される場合は、このオプションの選択を解除します。
+  設定は、アクティビティごとに&#x200B;**[!UICONTROL 設定]**&#x200B;歯車アイコンをクリックし、**[!UICONTROL CSS セレクター]**&#x200B;を選択することで上書きできます。これは、同じアカウントのサイトが異なる設定になっている場合に便利です。 アクティビティごとのオーバーライドは、**[!UICONTROL Automated Personalization]**&#x200B;または&#x200B;**[!UICONTROL Multivariate Testing]** アクティビティでは使用できません。 セレクターの動作とトラブルシューティングについては、[Visual Experience Composerで使用される要素セレクター](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md)を参照してください。
 
-* **要素クラスを使用**
+## トレーニングビデオ {#training-video}
 
-  デフォルトで、[!DNL Target]は要素 ID のみを使用します。 ただし、ページが[!DNL Adobe Experience Manager]で構築されたページなど、要素を識別するためにクラスを使用するように設計されている場合は、**[!UICONTROL 要素クラスを使用]**&#x200B;も選択する必要があります。 セレクターの精度は、通常、IDを使用する場合は最も高く、クラスを使用する場合は低く、どちらのオプションも選択しない場合は最も低くなります。 VECでページをテストして、セレクターが正しいことを確認します。
++++ アカウントの環境設定（7:33）
 
-  アクティビティごとに、この設定を上書きするには、**[!UICONTROL 設定]**&#x200B;歯車アイコンをクリックし、同じアカウントのサイトが異なる設定になっている場合に便利な&#x200B;**[!UICONTROL CSS セレクター]**&#x200B;を選択します。 アクティビティごとのオーバーライドは、**[!UICONTROL Automated Personalization]**&#x200B;または&#x200B;**[!UICONTROL Multivariate Testing]** アクティビティでは使用できません。 セレクターの動作とトラブルシューティングについては、[Visual Experience Composerで使用される要素セレクター](/help/main/c-experiences/c-visual-experience-composer/vec-selectors.md)を参照してください。
+[!DNL Target] **[!UICONTROL 管理]** メニューUI （旧称&#x200B;**[!UICONTROL セットアップ]**）は、パフォーマンスの向上、新機能のリリース時に必要なメンテナンス時間の短縮、製品全体でのユーザーエクスペリエンスの向上を目的として再設計されました。 次のビデオの情報は一般的に正しいですが、オプションは少し異なる場所にある場合があります。 更新されたビデオは間もなく投稿される予定です。
 
-## トレーニングビデオ：アカウント環境設定（7:33） ![概要バッジ &#x200B;](/help/main/assets/overview.png)
-
->[!BEGINSHADEBOX]
-
-[!DNL Target] **[!UICONTROL 管理]** メニューUI （旧称&#x200B;**[!UICONTROL セットアップ]**）は、パフォーマンスの向上、新機能のリリース時に必要なメンテナンス時間の短縮、製品全体でのユーザーエクスペリエンスの向上を目的として再設計されました。 次のビデオの情報は、一般的には正確ですが、オプションの場所が若干異なる場合があります。 更新されたビデオは間もなく投稿される予定です。
-
->[!ENDSHADEBOX]
-
-このビデオでは、アカウント設定に関する情報を説明します。
-
-* [!DNL Target Standard]でのアカウント設定に関する説明
+このビデオでは、[!DNL Target Standard]で使用可能なアカウント設定について説明します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507626?captions=jpn)
+
++++
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-visual-experience-composer-set-up.md}}

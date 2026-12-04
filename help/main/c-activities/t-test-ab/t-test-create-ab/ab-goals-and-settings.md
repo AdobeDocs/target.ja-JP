@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -44,7 +44,7 @@ ht-degree: 18%
 
 使用可能な設定は、レポートソースとしてTargetまたは[Analyticsを使用するかどうかに応じて異なります](/help/main/c-integrating-target-with-mac/a4t/a4t.md)。
 
-[!UICONTROL &#x200B; エクスペリエンスのターゲット設定] （XT）および[!UICONTROL 多変量テスト &#x200B;] （MVT）アクティビティにも同じ設定が適用されます。ただし、[統計的手法](#section_statistical-methodology)はA/B アクティビティでのみ使用できます。
+**[!UICONTROL エクスペリエンスのターゲット設定]** （XT）および&#x200B;**[!UICONTROL 多変量テスト]** （MVT）アクティビティにも同じ設定が適用されます。ただし、[統計的手法](#section_statistical-methodology)はA/B アクティビティでのみ使用できます。
 
 * [&#x200B; アクティビティ設定](#section_DCBDC354261F420EBD4B43EA34947BAC)：目的、優先度、期間
 * [&#x200B; レポート設定](#section_13119392051044FBA6387D9B3B1C43CF)：レポートソース、目標指標、追加指標、オーディエンス

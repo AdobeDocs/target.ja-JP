@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2038'
+source-wordcount: '2034'
 ht-degree: 50%
 ---
 # [!DNL Target]個の機械学習アルゴリズムで使用されるデータ {#ap-data}
@@ -81,7 +81,7 @@ ht-degree: 50%
 
 [!DNL Target]個のマシンラーニングアルゴリズムから機能をブロックして、**[!UICONTROL Automated Personalization]**&#x200B;または&#x200B;**[!UICONTROL 自動ターゲット]**&#x200B;のモデルまたはアクティビティで使用できないようにすることができます。
 
-詳しくは、*[!DNL Adobe Target]開発者ガイド*&#x200B;の「[&#x200B; モデル API （ブロックリストへの登録）の概要](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=ja){target=_blank}」を参照してください。
+詳しくは、[&#x200B; モデル API （モデルのブロックリストに加える）の概要](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=ja){target=_blank}を参照してください。
 
 ## デバイスとモバイルデータ {#device-mobile}
 

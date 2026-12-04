@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
@@ -32,7 +32,7 @@ ht-degree: 31%
 
 モバイルデバイス、デバイスの種類、デバイスベンダー、画面サイズなどのパラメーターにもとづいて、ターゲットモバイルデバイスに[!DNL Adobe Target]でオーディエンスを作成します。
 
-例えば、PCを使用して自社ページにアクセスしたオーディエンスとは異なるコンテンツを表示したい場合があります。 その場合、[!UICONTROL Mobile] オーディエンスを選択してから、**[!UICONTROL Is Mobile Phone]** オプションを選択できます。 次に、電話の種類、画面のサイズ（ピクセル単位）など、重要な特定の詳細を追加できます。
+例えば、PCを使用して自社ページにアクセスしたオーディエンスとは異なるコンテンツを表示したい場合があります。 その場合、**[!UICONTROL Mobile]** オーディエンスを選択してから、**[!UICONTROL Is Mobile Phone]** オプションを選択できます。 次に、電話の種類、画面のサイズ（ピクセル単位）など、重要な特定の詳細を追加できます。
 
 モバイルターゲットは、DotMobi 社のサービスである [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester) から提供されます。 DeviceAtlas は、メーカーやネットワーク通信業者を含む非常に多くのソースから収集したデータに基づいて構築された、モバイルデバイスの包括的なデータベースです。 このデータには、大規模で正確なモバイルデバイスデータベースを構築するための検証、相互参照、妥当性確認が実施されます。
 
@@ -88,7 +88,7 @@ ht-degree: 31%
 
 ### IOS 12.2以降を実行しているデバイスをターゲットにする
 
-IOS 12.2で導入された新しい変更により、[!UICONTROL Device Marketing Name]および[!UICONTROL Device Model]によって定義されたルールを使用して、iPhone モデルを指定するオーディエンスを作成することが影響を受けます。 [!DNL Target]は、iOS 12.2以降がインストールされたiPhoneを持つユーザーをターゲットにできなくなりました。 ただし、これらのユーザーがiOS 12.2 （またはそれ以降）を持っていない場合、iPhone モデルのターゲティングは引き続き正しく機能します。
+IOS 12.2で導入された新しい変更により、**[!UICONTROL Device Marketing Name]**&#x200B;および&#x200B;**[!UICONTROL Device Model]**&#x200B;によって定義されたルールを使用して、iPhone モデルを指定するオーディエンスを作成することが影響を受けます。 [!DNL Target]は、iOS 12.2以降がインストールされたiPhoneを持つユーザーをターゲットにできなくなりました。 ただし、これらのユーザーがiOS 12.2 （またはそれ以降）を持っていない場合、iPhone モデルのターゲティングは引き続き正しく機能します。
 
 IOS 12.2 （以降）のアップデートは、以下のモデルの識別には影響しません。これらのモデルは、iPhone、iPhone 3G、iPhone 3GS、iPhone 4、iPhone 4s、iPhone 5、iPhone 5c、iPad、iPad 2、iPad / Retina display、iPad Retina （第4世代）、iPod Touch 4、およびiPod Touch 5へのアップグレードをサポートしていないためです。
 

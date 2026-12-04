@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '193'
 ht-degree: 44%
@@ -37,7 +37,7 @@ ht-degree: 44%
 >
 >[!DNL Target] チームは現在、[!DNL Recommendations] フィードのダウンロード用にNAT ゲートウェイ アドレスを更新しています。 IP許可リストに加えるが実装されている場合は、次の新しいAWS ホストを許可リストに加えるします。 既存のホストは 2024年6月30日（PT）に廃止される予定です。 スムーズな移行を実現するには、9 つのアドレスをすべて許可リストに登録します。 既存のアドレスを緊急に削除する必要はありません。
 
-[!DNL Target] [!UICONTROL Recommendations]のアクティビティでは、お客様のFTP サーバーにアクセスする際に、次のAWS ホストを使用します。
+[!DNL Target] **[!UICONTROL Recommendations]**&#x200B;のアクティビティでは、お客様のFTP サーバーにアクセスする際に、次のAWS ホストを使用します。
 
 **新しいホスト**:
 
@@ -58,4 +58,4 @@ ht-degree: 44%
 | オレゴン | `44.232.167.82` |
 | オレゴン | `52.41.252.205` |
 
-[!DNL Target] [!UICONTROL Recommendations] APIでも、同じAWS ホストを使用しています。
+[!DNL Target] **[!UICONTROL Recommendations]** APIでも、同じAWS ホストを使用しています。

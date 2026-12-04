@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1357'
+source-wordcount: '1347'
 ht-degree: 19%
 ---
 # [!UICONTROL 自動割り当て] レポートを解釈 {#interpret-auto-allocate-reports}
@@ -106,7 +106,7 @@ A/B アクティビティの終了時に、**[!UICONTROL 自動配分]**&#x200B;
 
 「**[!UICONTROL アクティビティ]**」リストのアクティビティ情報ポップアップに、「まだ勝者なし」と「勝者」のバッジが表示されます。 これらは、[!DNL Analysis Workspace]の&#x200B;**[!UICONTROL A4T]** パネルや、[!DNL Target]の同じレポートを表示する際には表示されません。 A4T **[!UICONTROL 自動配分]** アクティビティの[!DNL Target] レポートに勝者「星」バッジが表示されている場合は、無視します。
 
-この制限と他の注意事項について詳しくは、[!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット &#x200B;] アクティビティ *の* A4T サポートの[自動配分](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)を参照してください。
+この制限とその他の制限事項とメモについて詳しくは、[自動配分](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)を参照してください。
 
 +++
 

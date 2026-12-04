@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2420'
-ht-degree: 7%
+source-wordcount: '2411'
+ht-degree: 8%
 ---
 # [!UICONTROL Visual Experience Composer]のベストプラクティスと制限事項 {#vec-best-practices}
 
@@ -65,7 +65,7 @@ VECを使用する場合は、次の方法が適用されます。
 
 +++ [!UICONTROL Enhanced Experience Composer]がサイトの安全なページで読み込まれない場合は、IP アドレスを許可リストに加えるします。
 
-**[!UICONTROL Enhanced Experience Composer]** プロキシに使用されている[!DNL Adobe] サーバーのIP アドレスを許可リストに加えるすると、読み込み中の問題が解決されます。 これらのIP アドレスは、アクティビティ編集にのみ必要です。 サイトへの訪問者は、許可リストに加えるする必要はありません。 IP アドレスは[に記載されています。EECは、*Enhanced Experience Composer*&#x200B;に関する問題のトラブルシューティングで、パブリック IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)でアクセスできない内部QA URLを読み込みません。
+**[!UICONTROL Enhanced Experience Composer]** プロキシに使用されている[!DNL Adobe] サーバーのIP アドレスを許可リストに加えるすると、読み込み中の問題が解決されます。 これらのIP アドレスは、アクティビティ編集にのみ必要です。 サイトへの訪問者は、許可リストに加えるする必要はありません。 IP アドレスは[にリストされています。EECは、パブリック IP](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)でアクセスできない内部QA URLを読み込みません。
 
 +++
 

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 27%
@@ -36,7 +36,7 @@ ht-degree: 27%
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]A/B、[!UICONTROL &#x200B; エクスペリエンスターゲティング &#x200B;] （XT）、[!UICONTROL 多変量テスト &#x200B;] （MVT）アクティビティの指標を使用して、訪問が成功したタイミングを判断します。 成功指標について詳しくは、[成功指標](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)を参照してください。
+[!DNL Adobe Target]A/B、**[!UICONTROL エクスペリエンスターゲティング]** （XT）、**[!UICONTROL 多変量テスト]** （MVT）アクティビティの指標を使用して、訪問が成功したタイミングを判断します。 成功指標について詳しくは、[成功指標](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)を参照してください。
 
 >[!NOTE]
 >

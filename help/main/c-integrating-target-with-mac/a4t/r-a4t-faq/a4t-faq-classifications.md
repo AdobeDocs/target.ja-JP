@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,7 +33,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-分類インポーター[!UICONTROL を使用して分類をダウンロードすると、`post_tnt_action`値をアクティビティ名と照合できます。 &#x200B;]このページでは、TNT文字列の形式について説明します。
+分類インポーター&#x200B;**[!UICONTROL を使用して分類をダウンロードすると、`post_tnt_action`値をアクティビティ名と照合できます。]**&#x200B;このページでは、TNT文字列の形式について説明します。
 
 ## 分類をダウンロード
 
@@ -50,7 +50,7 @@ TNT文字列の形式は、アクティビティタイプによって異なり�
 | 標準&#x200B;**[!UICONTROL A/B テスト]**&#x200B;および&#x200B;**[!UICONTROL エクスペリエンスのターゲット設定]** （XT） | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL 自動配分]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-`targettype`と`algorithmId`の値は、[!UICONTROL 自動配分]および[!UICONTROL 自動ターゲット &#x200B;] アクティビティで使用される内部識別子です。
+`targettype`と`algorithmId`の値は、**[!UICONTROL 自動配分]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティで使用される内部識別子です。
 
 `event`の値は次のいずれかです。
 

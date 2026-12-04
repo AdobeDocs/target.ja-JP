@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 5%
@@ -25,15 +25,15 @@ ht-degree: 5%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;では、[!DNL Adobe Target Standard/Premium] 25.2.1 リリースで導入された更新された[!UICONTROL Visual Experience Composer] （VEC）が以前のバージョンとどのように異なるかを説明します。
+**このページ：**&#x200B;では、[!DNL Adobe Target Standard/Premium] 25.2.1 リリースで導入された更新された&#x200B;**[!UICONTROL Visual Experience Composer]** （VEC）が以前のバージョンとどのように異なるかを説明します。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target Standard/Premium] 25.2.1 リリース（2025年2月17日（PT））では、更新された[!UICONTROL Visual Experience Composer] （VEC）が導入されています。 この記事では、VECの以前のバージョンと更新されたバージョンの違いについて説明します。
+[!DNL Adobe Target Standard/Premium] 25.2.1 リリース（2025年2月17日（PT））では、更新された&#x200B;**[!UICONTROL Visual Experience Composer]** （VEC）が導入されています。 この記事では、VECの以前のバージョンと更新されたバージョンの違いについて説明します。
 
 >[!IMPORTANT]
 >
->更新された[!UICONTROL Visual Experience Composer]には、[!DNL Chrome Web Store]で利用できる[!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;拡張機能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)が必要です。
+>更新された&#x200B;**[!UICONTROL Visual Experience Composer]**&#x200B;には、[!DNL Chrome Web Store]で利用できる[!DNL Adobe Experience Cloud] [**[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;拡張機能](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)が必要です。
 
 VECは、アクティビティの作成時または既存のアクティビティの編集時に表示されます。
 
@@ -133,7 +133,7 @@ VEC![&#128279;](/help/main/c-experiences/c-visual-experience-composer/assets/und
 
 ## 更新された UI に関する詳細情報
 
-* [[!DNL Target Standard/Premium]  25.2.1（2025年2月17日（PT））リリースノート](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2)：[!DNL Target] の&#x200B;**[!UICONTROL アクティビティ]**、**[!UICONTROL レコメンデーション]**、[!UICONTROL Visual Experience Composer]（VEC）に関する主な UI の変更の概要について説明します。
+* [[!DNL Target Standard/Premium]  25.2.1（2025年2月17日（PT））リリースノート](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2)：[!DNL Target] の&#x200B;**[!UICONTROL アクティビティ]**、**[!UICONTROL レコメンデーション]**、**[!UICONTROL Visual Experience Composer]**（VEC）に関する主な UI の変更の概要について説明します。
 
 * [[!DNL Target Standard/Premium]  25.1.1（2025年1月9日（PT））リリースノート](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1)：[!DNL Target] の&#x200B;**[!UICONTROL オファーライブラリ]** に関する主な UI の変更の概要について説明します。
 
@@ -141,6 +141,6 @@ VEC![&#128279;](/help/main/c-experiences/c-visual-experience-composer/assets/und
 
 * [[!UICONTROL Visual Experience Composer] オプション &#x200B;](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)：更新されたVEC UIとそのオプションについて説明します。
 
-* [[!DNL Target] UIの更新に関するFAQ](/help/main/c-intro/updated-ui-faq.md): ナビゲーションの変更、機能の場所、一時的なUI バージョンの廃止トグルなど、新しい[!DNL Target] UIと[!UICONTROL Visual Experience Composer] （VEC）に関するよくある質問に対応します。
+* [[!DNL Target] UIの更新に関するFAQ](/help/main/c-intro/updated-ui-faq.md): ナビゲーションの変更、機能の場所、一時的なUI バージョンの廃止トグルなど、新しい[!DNL Target] UIと&#x200B;**[!UICONTROL Visual Experience Composer]** （VEC）に関するよくある質問に対応します。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -28,17 +28,17 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;では、[!DNL Adobe Target]の[!UICONTROL Offers] ライブラリでフォルダーを作成して、コード オファー、画像オファーおよびその他のフォルダーを整理する方法を説明します。
+**このページ：**&#x200B;では、[!DNL Adobe Target]の&#x200B;**[!UICONTROL Offers]** ライブラリでフォルダーを作成して、コード オファー、画像オファーおよびその他のフォルダーを整理する方法を説明します。
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL Offers] ライブラリ内のフォルダーには、コードオファーと画像オファーが格納されます。 フォルダーには、サブフォルダー構造を構築する他のフォルダーを格納することもできます。
+**[!UICONTROL Offers]** ライブラリ内のフォルダーには、コードオファーと画像オファーが格納されます。 フォルダーには、サブフォルダー構造を構築する他のフォルダーを格納することもできます。
 
 コードオファーと画像オファーでは、少し異なる手順を使用します。次の節で説明します。
 
 ## [!UICONTROL Code Offer] フォルダー
 
-コードオファーフォルダーは、「[!UICONTROL &#x200B; コードオファー]」タブのコードオファーを整理します。 1つ作成するには：
+コードオファーフォルダーは、「**[!UICONTROL コードオファー]**」タブのコードオファーを整理します。 1つ作成するには：
 
 1. 「**[!UICONTROL オファー]**」 > 「**[!UICONTROL コードオファー]**」をクリックします。
 1. 「**[!UICONTROL フォルダーを作成]**」をクリックします。
@@ -46,14 +46,14 @@ ht-degree: 4%
    ![オファーページ](assets/offers-1.png)
 
 1. フォルダーを説明する名前を入力します。
-1. （条件付き）アカウントが[Target Premium](/help/main/c-intro/intro.md#premium)で、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)を使用している場合は、フォルダーのワークスペースを選択します。
+1. （条件付き）アカウントが[Target Premium](/help/main/c-intro/intro.md#premium)で、[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)を使用している場合は、フォルダーのワークスペースを選択します。
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
 オファーとフォルダーで使用できるタスクについては、[&#x200B; ライブラリ内のコンテンツの操作](/help/main/c-experiences/c-manage-content/assets-working.md)を参照してください。
 
 ## [!UICONTROL 画像オファー] フォルダー
 
-画像オファーフォルダーは、[!UICONTROL 画像オファー] タブの画像オファーを整理します。 1つ作成するには：
+画像オファーフォルダーは、**[!UICONTROL 画像オファー]** タブの画像オファーを整理します。 1つ作成するには：
 
 1. 「**[!UICONTROL オファー]**」 > 「**[!UICONTROL 画像オファー]**」をクリックします。
 1. **[!UICONTROL 作成]** / **[!UICONTROL フォルダー]**&#x200B;をクリックします。
@@ -62,8 +62,8 @@ ht-degree: 4%
    タイトルには、パーセント記号`%`、前方スラッシュ `/`、バックスラッシュ `\`、コロン `:`、アスタリスク `*`、疑問符`?`、二重引用符`"`、角括弧`[`、`]`、プラス記号`+`、パイプ `|`、ピリオド `.`、番号記号`#`、中括弧`{`、`}`、キャレット `^`、セミコロン `;`のいずれかを含めることはできません。 ハイフン （`-`）は、これらの文字のいずれかを置き換えることができます。
 
 1. （オプション）フォルダーに&#x200B;**[!UICONTROL Name]**&#x200B;を入力します。
-1. （オプション）「**[!UICONTROL プライベート]**」を選択して、フォルダーとそのコンテンツを作成者のみに表示します。
-1. （オプション）「**[!UICONTROL リスト表示]**&#x200B;で並べ替え可能」を選択して、作成者や他のユーザーが[!UICONTROL &#x200B; リスト表示]でフォルダーの位置を変更できるようにします。
+1. （オプション）フォルダーとその内容を作成者のみに表示する場合は、Select **[!UICONTROL Private]**。
+1. （オプション） Select **[!UICONTROL リスト表示]**&#x200B;で並べ替え可能で、作成者や他のユーザーが&#x200B;**[!UICONTROL リスト表示]**&#x200B;でフォルダーの位置を変更できるようにします。
 1. 「**[!UICONTROL 作成]**」をクリックします。
 
 >[!NOTE]

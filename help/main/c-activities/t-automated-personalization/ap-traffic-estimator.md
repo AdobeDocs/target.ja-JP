@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 11%
@@ -51,7 +51,7 @@ ht-degree: 11%
 
 **[!UICONTROL Automated Personalization]** アクティビティを構築する際、**[!UICONTROL Traffic Estimator]**&#x200B;を使用すると、パーソナライズされたモデルを準備するのに十分なトラフィックがあるかどうかを確認できます。 アクティビティを開始する前にこのチェックを実行すると、パーソナライズされたコンテンツを配信するのに十分な訪問者にリーチできないテストを回避できます。また、トラフィックが十分でない場合に、オファーの組み合わせ数やアクティビティの期間を調整する方法を表示します。
 
-1. **[!UICONTROL Automated Personalization]** アクティビティから、**[!UICONTROL Visual Experience Composer]の&#x200B;**&#x200B;[!UICONTROL Experiences]** ページにアクセスします。
+1. **[!UICONTROL Automated Personalization]** アクティビティから、**[!UICONTROL Visual Experience Composer]**&#x200B;の&#x200B;**[!UICONTROL Experiences]** ページにアクセスします。
 
 1. 「**[!UICONTROL トラフィック]**」アイコン（![&#x200B; トラフィック見積もりアイコン &#x200B;](/help/main/assets/icons/Gauge2.svg)）をクリックします。
 

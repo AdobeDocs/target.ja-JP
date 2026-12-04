@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -146,7 +146,7 @@ A4Tとリダイレクトのオファーを使用すると、[!DNL Target]は`ado
 
 +++ A4T アクティビティのリダイレクトオファーによるトラフィック分布の相違を最小限に抑える
 
-[!UICONTROL Analytics for Target] （A4T）で構成されたアクティビティでリダイレクトオファーを使用する場合、トラフィック分布の変動の程度が大きいと報告された顧客数は限られています。
+**[!UICONTROL Analytics for Target]** （A4T）で構成されたアクティビティでリダイレクトオファーを使用する場合、トラフィック分布の変動の程度が大きいと報告された顧客数は限られています。
 
 次の点に留意してください。
 

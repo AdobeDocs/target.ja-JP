@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3cce74b6ae449bda324bab63fe06889b44df3417
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -69,7 +69,7 @@ ht-degree: 12%
 | 要件 | 詳細 |
 |---|---|
 | Access | ユーザーと会社の両方が[!DNL Customer Journey Analytics]および[!DNL Target]へのアクセス権を持っている必要があります。 いずれかのソリューションへのアクセス権を取得するには、組織の管理者またはアカウント担当者にお問い合わせください。 |
-| [!DNL Target] の役割 | [!DNL Customer Journey Analytics]件のレポートで[!DNL Target]件のアクティビティを作成するには、[!DNL Target]の&#x200B;**[!UICONTROL 承認者]**&#x200B;または&#x200B;**[!UICONTROL 編集者]**&#x200B;の役割が必要です。 [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905) アカウントについては、[役割と権限の指定](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)を参照してください。 [Target Premium](/help/main/c-intro/intro.md#premium) アカウントの場合は、[役割と権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions)を参照してください。 |
+| [!DNL Target] の役割 | [!DNL Customer Journey Analytics]件のレポートで[!DNL Target]件のアクティビティを作成するには、[!DNL Target]の&#x200B;**[!UICONTROL 承認者]**&#x200B;または&#x200B;**[!UICONTROL 編集者]**&#x200B;の役割が必要です。 [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905) アカウントについては、[役割と権限の指定](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)を参照してください。 [Target Premium](/help/main/c-intro/intro.md#premium) アカウントの場合は、[役割と権限](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)を参照してください。 |
 | [!DNL Adobe Experience Platform] の役割 | [!DNL Customer Journey Analytics]をレポートソースとして使用して[!DNL Target] アクティビティを設定するには、ユーザーが[!DNL Adobe Experience Platform]の役割の一部である必要があります。 詳細については、[で役割を追加 [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/ja/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank}を参照してください |
 | 実装 | 推奨される実装方法は、[[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/ja/docs/experience-platform){target=_blank}および[!DNL Target]を[[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/ja/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}を通じて実装することです。 |
 

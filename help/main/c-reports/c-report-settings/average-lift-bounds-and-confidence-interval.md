@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,11 +23,11 @@ ht-degree: 59%
 
 >[!NOTE]
 >
->この機能は、[!UICONTROL &#x200B; テーブル &#x200B;] ビューでレポートを表示する場合にのみ使用できます。 この機能は、Analytics をレポートソースに使用する（A4T）[アクティビティでは利用できません。](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)。
+>この機能は、**[!UICONTROL テーブル]** ビューでレポートを表示する場合にのみ使用できます。 この機能は、Analytics をレポートソースに使用する（A4T）[アクティビティでは利用できません。](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)。
 
 ## データの解釈 {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-次の図は、[!UICONTROL 上昇率の境界と信頼性レベル &#x200B;]情報を示しています。
+次の図は、**[!UICONTROL 上昇率の境界と信頼性レベル]**&#x200B;情報を示しています。
 
 ![平均上昇率および信頼性レベルレポート](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -122,6 +122,6 @@ ht-degree: 59%
 場合によっては、[!DNL Target]は上昇率の境界を表示しません：
 
 * アクティビティの訪問数または訪問者数が 30 に達していない。
-* [!UICONTROL 自動割り当て] アクティビティの場合、1つのエクスペリエンスが60%の信頼性に達するまで、上昇率の境界は表示されません。
+* **[!UICONTROL 自動割り当て]** アクティビティの場合、1つのエクスペリエンスが60%の信頼性に達するまで、上昇率の境界は表示されません。
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

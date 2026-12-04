@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 22%
@@ -64,7 +64,7 @@ ht-degree: 22%
 
 ## [!UICONTROL &#x200B; フォームベースのExperience Composer]およびVEC {#section_4620253E1CE942DD830724C7822B175F}
 
-お客様の会社が[!UICONTROL Form-Based Experience Composer] *および* VECを使用している場合は、複数の[!UICONTROL Form-Based Experience Composer]およびVEC アクティビティのコンテンツを配信できます。 以前は、フォームベースのワークフローから配信できるアクティビティは 1 つのみでした。 配信できるフォームベースのアクティビティ数に制限がなくなりました。
+お客様の会社が&#x200B;**[!UICONTROL Form-Based Experience Composer]** *および* VECを使用している場合は、複数の&#x200B;**[!UICONTROL Form-Based Experience Composer]**&#x200B;およびVEC アクティビティのコンテンツを配信できます。 以前は、フォームベースのワークフローから配信できるアクティビティは 1 つのみでした。 配信できるフォームベースのアクティビティ数に制限がなくなりました。
 
 アクティビティの配信は、次の決定フローを使用して決定されます。
 
@@ -74,7 +74,7 @@ ht-degree: 22%
 
    {{visitor-matching}}
 
-1. [!DNL Target]は、一致するアクティビティのうち、最も優先度が高いものを確認し、そのアクティビティが[!UICONTROL &#x200B; フォームベースのExperience Composer]またはVECで作成されたかどうかを確認します。
+1. [!DNL Target]は、一致するアクティビティのうち、最も優先度が高いものを確認し、そのアクティビティが&#x200B;**[!UICONTROL フォームベースのExperience Composer]**&#x200B;またはVECで作成されたかどうかを確認します。
 1. フォームベースのアクティビティの優先順位が最も高い場合、そのコンテンツは、一致するすべてのVEC アクティビティのコンテンツとともに返されます。
 1. VEC アクティビティの優先度が最も高い場合、一致するすべてのVEC アクティビティのコンテンツが返されますが、フォームベースのアクティビティコンテンツは返されません。
 1. ページ上で実行されるすべてのアクティビティの結果がカウントされ、レポートに反映されます。

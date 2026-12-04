@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1188'
 ht-degree: 15%
@@ -33,17 +33,17 @@ ht-degree: 15%
 
 >[!BEGINSHADEBOX]
 
-**このページで：** [!DNL Adobe Experience Manager] （AEM） [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を設定する方法と、[!DNL Target]のアクティビティでそれらを使用する方法について説明します。
+**このページで：** [!DNL Adobe Experience Manager] （AEM） **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を設定する方法と、[!DNL Target]のアクティビティでそれらを使用する方法について説明します。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Experience Manager] （AEM）で作成された[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;] （XF）は、[!DNL Target]のアクティビティで使用して、最適化とパーソナライゼーションを支援できます。
+[!DNL Adobe Experience Manager] （AEM）で作成された&#x200B;**[!UICONTROL エクスペリエンスフラグメント]** （XF）は、[!DNL Target]のアクティビティで使用して、最適化とパーソナライゼーションを支援できます。
 
-[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]と[!UICONTROL &#x200B; コンテンツフラグメント &#x200B;]をサポートするアクティビティタイプとコンポーザーについて、および2つのフラグメントタイプについて詳しくは、[AEM エクスペリエンスフラグメントとコンテンツフラグメントの概要](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md#availability)を参照してください。
+**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;と&#x200B;**[!UICONTROL コンテンツフラグメント]**&#x200B;をサポートするアクティビティタイプとコンポーザーについて、および2つのフラグメントタイプについて詳しくは、[AEM エクスペリエンスフラグメントとコンテンツフラグメントの概要](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md#availability)を参照してください。
 
 ## 要件 {#requirements}
 
-この機能を利用するには、[!DNL Adobe Experience Manager] （AEM）のお客様のアカウントが必要です。 [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]機能は[!DNL Target]内でプロビジョニングする必要があり、[!DNL AEM] as a Cloud Serviceまたは[!DNL AEM] 6.5 （以降）を使用する必要があります。 アカウント担当者は、この機能を使用するために次の要件を満たしていることを確認するのに役立ちます。
+この機能を利用するには、[!DNL Adobe Experience Manager] （AEM）のお客様のアカウントが必要です。 **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;機能は[!DNL Target]内でプロビジョニングする必要があり、[!DNL AEM] as a Cloud Serviceまたは[!DNL AEM] 6.5 （以降）を使用する必要があります。 アカウント担当者は、この機能を使用するために次の要件を満たしていることを確認するのに役立ちます。
 
 | 製品 | 要件 |
 |---|---|
@@ -54,7 +54,7 @@ ht-degree: 15%
 
 ## [!DNL AEM]で[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を設定 {#section_745C8EFE29F547A2958FDBF61A5ADF7B}
 
-[!DNL Target]で[!DNL AEM] [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を使用するには、次の手順を実行する必要があります。
+[!DNL Target]で[!DNL AEM] **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を使用するには、次の手順を実行する必要があります。
 
 ### 手順 1：[!DNL AEM] と [!DNL Target] を統合する
 
@@ -68,7 +68,7 @@ ht-degree: 15%
 
 ### 手順 2：エクスペリエンスフラグメントを作成する
 
-[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]は[!DNL AEM]に作成されました。 詳しくは、次のドキュメントを参照してください。
+**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;は[!DNL AEM]に作成されました。 詳しくは、次のドキュメントを参照してください。
 
 | バージョン | ドキュメント |
 |---|---|
@@ -79,7 +79,7 @@ ht-degree: 15%
 
 次の手順では、組織内の誰かが[!DNL Adobe Target]設定を作成したことを前提としています。
 
-1. [!DNL AEM]内から、目的の[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]またはその含まれるフォルダーを選択し、**[!UICONTROL プロパティ]**&#x200B;をクリックします。
+1. [!DNL AEM]内から、目的の&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;またはその含まれるフォルダーを選択し、**[!UICONTROL プロパティ]**&#x200B;をクリックします。
 
 1. 「**[!UICONTROL Cloud Services]**」タブをクリックし、「**[!UICONTROL Cloud Service Configuration]**」ドロップダウンリストから「**[!UICONTROL Adobe Target]**」を選択します。
 
@@ -96,38 +96,38 @@ ht-degree: 15%
 
 ## [!DNL Target]件のアクティビティで[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を使用 {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
 
-上記のタスクを実行すると、[!DNL Target]の&#x200B;**[!UICONTROL オファー]** ページに[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]が表示されます。
+上記のタスクを実行すると、[!DNL Target]の&#x200B;**[!UICONTROL オファー]** ページに&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;が表示されます。
 
 ### 読み込み動作 {#import-behavior}
 
-次の点は、[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を[!DNL Target]に読み込む方法を示しています。
+次の点は、**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を[!DNL Target]に読み込む方法を示しています。
 
-* [!DNL Target]は現在、10分ごとに[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を読み込みます。 インポートされた[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]は[!DNL Target]内に10分以内に利用できるようになりますが、この時間枠は今後短くなります。
-* [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]は、[!DNL Target]にHTMLまたはJSON オファーとして読み込まれます。 [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]の「プライマリ」バージョンは[!DNL AEM]に残ります。 [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]は、[!DNL Target]では編集できません。
-* [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]は、[!DNL Adobe Developer]を使用して作成できません。 上記のように、AEMを使用して[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を作成します。
-* [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]がAEMで更新された場合は、[!DNL Target]が最新の変更を使用できるように、再度公開して[!DNL Target]に書き出す必要があります。
+* [!DNL Target]は現在、10分ごとに&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を読み込みます。 インポートされた&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;は[!DNL Target]内に10分以内に利用できるようになりますが、この時間枠は今後短くなります。
+* **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;は、[!DNL Target]にHTMLまたはJSON オファーとして読み込まれます。 **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;の「プライマリ」バージョンは[!DNL AEM]に残ります。 **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;は、[!DNL Target]では編集できません。
+* **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;は、[!DNL Adobe Developer]を使用して作成できません。 上記のように、AEMを使用して&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を作成します。
+* **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;がAEMで更新された場合は、[!DNL Target]が最新の変更を使用できるように、再度公開して[!DNL Target]に書き出す必要があります。
 
 ### Targetでのエクスペリエンスフラグメントの表示 {#view-fragments}
 
-オファーのリストは、**[!UICONTROL HTML XF]**&#x200B;および&#x200B;**[!UICONTROL JSON XF]**&#x200B;によってフィルタリングおよび検索され、[!DNL Target]に書き出される[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]の種類を区別できます。
+オファーのリストは、**[!UICONTROL HTML XF]**&#x200B;および&#x200B;**[!UICONTROL JSON XF]**&#x200B;によってフィルタリングおよび検索され、[!DNL Target]に書き出される&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;の種類を区別できます。
 
 ![エクスペリエンスフラグメントタイプでのフィルタリング：Target UI の HTML または JSON](/help/main/c-integrating-target-with-mac/aem/assets/fragment-types.png)
 
-[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]に関する追加情報を表示するには、リスト内のエクスペリエンスフラグメントにカーソルを合わせ、**[!UICONTROL 表示]** アイコン ![情報アイコン &#x200B;](/help/main/assets/icons/InfoOutline.svg)をクリックします。 情報には、**[!UICONTROL 名前]**、**[!UICONTROL 種類]**、**[!UICONTROL オファーID]**、**[!UICONTROL オファーパス]**&#x200B;および最後の変更が含まれます。 「**[!UICONTROL 詳細を表示]**」をクリックして、このオファーを参照するアクティビティを表示します。
+**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;に関する追加情報を表示するには、リスト内のエクスペリエンスフラグメントにカーソルを合わせ、**[!UICONTROL 表示]** アイコン ![情報アイコン &#x200B;](/help/main/assets/icons/InfoOutline.svg)をクリックします。 情報には、**[!UICONTROL 名前]**、**[!UICONTROL 種類]**、**[!UICONTROL オファーID]**、**[!UICONTROL オファーパス]**&#x200B;および最後の変更が含まれます。 「**[!UICONTROL 詳細を表示]**」をクリックして、このオファーを参照するアクティビティを表示します。
 
 ![エクスペリエンスフラグメント情報ポップアップ](/help/main/c-integrating-target-with-mac/aem/assets/xf-info-popup.png)
 
 ### アクティビティでのエクスペリエンスフラグメントの使用 {#consume-fragments}
 
-[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]は、[Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) （VEC）と[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)を使用して、[!DNL Target]のアクティビティで使用できます。
+**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;は、[Visual Experience Composer](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) （VEC）と[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)を使用して、[!DNL Target]のアクティビティで使用できます。
 
 >[!TIP]
 >
->[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]で人工知能、機械学習、レコメンデーションを使用：
+>**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;で人工知能、機械学習、レコメンデーションを使用：
 >
 >* [!DNL Target]のAIおよびML機能を完全に使用するには、アクティビティの作成中に[自動配分](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview)または[自動ターゲット &#x200B;](/help/main/c-activities/auto-target/auto-target-to-optimize.md)を選択します。
 >
->* [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]は、[!DNL Recommendations] アクティビティではサポートされていません。 ただし、レコメンデーションに[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を使用するには、**[!UICONTROL A/B テスト]** アクティビティ（**[!UICONTROL 自動配分]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]**&#x200B;を含む）または&#x200B;**[!UICONTROL エクスペリエンスターゲティング]** （XT）アクティビティを作成し、[&#x200B; オファーとしてレコメンデーションを含める](/help/main/c-recommendations/recommendations-as-an-offer.md)。
+>* **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;は、[!DNL Recommendations] アクティビティではサポートされていません。 ただし、レコメンデーションに&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を使用するには、**[!UICONTROL A/B テスト]** アクティビティ（**[!UICONTROL 自動配分]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]**&#x200B;を含む）または&#x200B;**[!UICONTROL エクスペリエンスターゲティング]** （XT）アクティビティを作成し、[&#x200B; オファーとしてレコメンデーションを含める](/help/main/c-recommendations/recommendations-as-an-offer.md)。
 
 #### VECを使用したエクスペリエンスフラグメントの使用 {#consume-vec}
 
@@ -141,7 +141,7 @@ ht-degree: 15%
 
    ![experience_fragment_list image](/help/main/c-integrating-target-with-mac/aem/assets/experience_fragment_list.png)
 
-1. 必要な[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を選択し、**[!UICONTROL 追加]**&#x200B;をクリックします。
+1. 必要な&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を選択し、**[!UICONTROL 追加]**&#x200B;をクリックします。
 
 1. アクティビティの設定を終了します。 設定は、アクティビティタイプによって異なります。
 
@@ -156,7 +156,7 @@ ht-degree: 15%
 
 >[!NOTE]
 >
->[!DNL Target]でJSONとして書き出された[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]は、VECを使用して作成されたアクティビティでは使用できません。 VEC ベースのアクティビティでは、HTML [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]のみがサポートされます。 JSON [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を使用するには、[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)を使用して作成されたアクティビティでそれらを使用します。
+>[!DNL Target]でJSONとして書き出された&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;は、VECを使用して作成されたアクティビティでは使用できません。 VEC ベースのアクティビティでは、HTML **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;のみがサポートされます。 JSON **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を使用するには、[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)を使用して作成されたアクティビティでそれらを使用します。
 
 #### フォームベースのExperience Composerを使用したエクスペリエンスフラグメントの使用 {#consume-fbec}
 
@@ -166,21 +166,21 @@ ht-degree: 15%
 
    **[!UICONTROL エクスペリエンスフラグメント]** ダイアログボックスには、[!DNL AEM]で作成されたコンテンツが表示され、[!DNL Target]内からネイティブに利用できるようになりました。
 
-1. 必要な[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を選択し、**[!UICONTROL 追加]**&#x200B;をクリックします。
+1. 必要な&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を選択し、**[!UICONTROL 追加]**&#x200B;をクリックします。
 
 1. アクティビティの設定を終了します。
 
 ## [!DNL Target]に書き出された[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]からclientlibsと無関係なHTMLを削除する {#remove-clientlibs}
 
-[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]のオファーを[!DNL Target]と共にAEMによって配信されたページで使用する場合、ターゲットページには必要なクライアントライブラリが既に含まれています。 オファーに含まれる不要なHTML要素も必要ありません。
+**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;のオファーを[!DNL Target]と共にAEMによって配信されたページで使用する場合、ターゲットページには必要なクライアントライブラリが既に含まれています。 オファーに含まれる不要なHTML要素も必要ありません。
 
-HTML ページ全体で[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]がラップされ、問題が発生することがあります。 [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]がHTMLの小さな部分であり、HTML、HEAD、BODYなどを含むHTMLの完全なページでないことを確認します。
+HTML ページ全体で&#x200B;**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;がラップされ、問題が発生することがあります。 **[!UICONTROL エクスペリエンスフラグメント]**&#x200B;がHTMLの小さな部分であり、HTML、HEAD、BODYなどを含むHTMLの完全なページでないことを確認します。
 
 詳しくは、[AEM 6.5: [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]からTarget](https://www.linkedin.com/pulse/aem-65-removing-clientlibs-from-experience-fragments-exported-haser/){target=_blank}に書き出されたクライアントライブラリの削除を参照してください。
 
 ## トレーニングビデオ：[!DNL Adobe Target]でのAEM [!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]の使用 {#training-video}
 
-次のビデオでは、[!UICONTROL &#x200B; エクスペリエンスフラグメント &#x200B;]を設定して使用する方法を示します。
+次のビデオでは、**[!UICONTROL エクスペリエンスフラグメント]**&#x200B;を設定して使用する方法を示します。
 
 >[!VIDEO](https://video.tv.adobe.com/v/38085?captions=jpn)
 

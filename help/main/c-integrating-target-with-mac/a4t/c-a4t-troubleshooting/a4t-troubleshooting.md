@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1016'
-ht-degree: 24%
+source-wordcount: '1011'
+ht-degree: 23%
 ---
 # Analytics と [!DNL Target] の統合（A4T）のトラブルシューティング {#troubleshoot-a4t}
 
@@ -67,13 +67,13 @@ ht-degree: 24%
 
 **これは、[!DNL Target]固有でない指標で期待されています。**
 
-データの表示に使用される指標に応じて、「[!UICONTROL 未指定]」イベント行をレポートに表示できます。
+データの表示に使用される指標に応じて、**[!UICONTROL 未指定]** イベント行をレポートに表示できます。
 
-通常、この行は、[!DNL Target]固有ではない共通の指標がレポートで選択された場合に表示されます（例：**[!UICONTROL ページビュー]**、**[!UICONTROL 訪問]**、**[!UICONTROL ユニーク訪問者]**）。 この場合、「[!UICONTROL 未指定]」行には、[!DNL Target]のアクティビティに関連付けられていないすべてのページビュー、訪問、ユニーク訪問者が含まれます。
+通常、この行は、[!DNL Target]固有ではない共通の指標がレポートで選択された場合に表示されます（例：**[!UICONTROL ページビュー]**、**[!UICONTROL 訪問]**、**[!UICONTROL ユニーク訪問者]**）。 この場合、**[!UICONTROL 未指定]**&#x200B;行には、[!DNL Target] アクティビティに関連付けられていないすべてのページビュー、訪問、ユニーク訪問者が含まれます。
 
-その行には[!DNL Target]に関連する情報がありません（例えば、訪問者、訪問、インプレッションはありません）。 詳しくは、*Analytics テクニカルノート*&#x200B;にある レポートにある[「未指定」、「なし」、「その他」、「不明」をご覧ください](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=ja)。
+その行には[!DNL Target]に関連する情報がありません（例えば、訪問者、訪問、インプレッションはありません）。 詳しくは、レポート [&#128279;](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=ja)の「&quot;未指定&quot;、「なし」、「その他」、「不明」を参照してください。
 
-レポートで[!DNL Target]固有の指標を選択すると、「[!UICONTROL 未指定]」行が表示されません。 レポート内の行を完全に回避する唯一の方法は、そのページから送信されるすべてのリクエストに[!DNL Target]呼び出しを設定することです。これは一般的でない、または必要ではありません。
+レポートで[!DNL Target]固有の指標を選択すると、**[!UICONTROL 未指定]**&#x200B;行が表示されません。 レポート内の行を完全に回避する唯一の方法は、そのページから送信されるすべてのリクエストに[!DNL Target]呼び出しを設定することです。これは一般的でない、または必要ではありません。
 
 +++
 

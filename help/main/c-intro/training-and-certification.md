@@ -1,7 +1,7 @@
 ---
 keywords: トレーニング;認定;Target;オンラインコース;コース;クラス;クラス
 description: Adobe Training Servicesが提供するAdobe [!DNL Target]のクラスと認定資格を検索します。
-title: トレーニングクラスと認定制度はどこで見つけることができますか。
+title: トレーニングと資格認定
 feature: Overview
 role: User
 level: Beginner
@@ -19,20 +19,25 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 89%
+source-wordcount: '109'
+ht-degree: 33%
 ---
-# トレーニングと資格認定
+# トレーニングと資格認定 {#training-and-certification}
 
-Adobeトレーニングサービスは、Adobe Target を含む Adobe 製品とソリューションに関するクラスと認定制度を提供します。
+>[!BEGINSHADEBOX]
 
-ご利用いただける講師によるコースやオンラインコースのリストについては、[アドビカスタマートレーニング Web サイト](https://training.adobe.com/training/courses.html#solution=adobeTarget)を参照してください。
+**このページ：** Adobe Training Servicesが[!DNL Adobe Target]に提供するクラスと認定資格、および各地域の連絡先を検索します。
 
-詳細については、お客様の地域のアドビトレーニングサービスセンターにお問い合わせください。
+>[!ENDSHADEBOX]
 
-| 米国 | [ats@adobe.com](mailto:ats@adobe.com) |
+Adobe Training Servicesでは、Adobe製品およびソリューションに関するクラスと認定資格（例：[!DNL Adobe Target]）を提供しています。 利用可能なインストラクター主導のコースとオンラインコースの一覧については、[Adobe カスタマートレーニング web サイト &#x200B;](https://training.adobe.com/training/courses.html#solution=adobeTarget)を参照してください。
+
+詳しくは、地理的地域向けのAdobeトレーニングサービスセンターにお問い合わせください。
+
+| 地域 | 連絡先 |
 |---|---|
+| 米国 | [ats@adobe.com](mailto:ats@adobe.com) |
 | ヨーロッパ、中東、アフリカ | [ats_emea@adobe.com](mailto:ats_emea@adobe.com) |
 | アジア太平洋 | [ats_apac@adobe.com](mailto:ats_apac@adobe.com) |

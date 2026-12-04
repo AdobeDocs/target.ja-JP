@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 40%
@@ -148,7 +148,7 @@ A/B アクティビティフロー内のこのオプションでは、マシン�
 
 エクスペリエンス全体を定義する場合、**[!UICONTROL Visual Experience Composer]** （VEC）機能の完全なセットを使用する場合、またはページに構造的な変更を加える場合は、**[!UICONTROL Automated Personalization]**&#x200B;ではなく&#x200B;**[!UICONTROL 自動ターゲット]**&#x200B;を検討してください。
 
-| | [!UICONTROL 自動ターゲット] | [!UICONTROL Automated Personalization] |
+| | **[!UICONTROL 自動ターゲット]** | **[!UICONTROL Automated Personalization]** |
 |---|---|---|
 | **エクスペリエンス定義** | 複数の変更を含めることができるエクスペリエンス全体を定義します。 | 個々のオファーが自動的に組み合わされて、エクスペリエンスが形成されます。 |
 | **[!UICONTROL Visual Experience Composer]の機能** | **[!UICONTROL 自動ターゲット]**&#x200B;はA/B アクティビティワークフローに組み込まれているため、より成熟した本格的なVECからメリットが得られます。 [QA リンク &#x200B;](/help/main/c-activities/c-activity-qa/activity-qa.md)を使用することもできます。 | カスタムコードエディター、複数のエクスペリエンスオーディエンスなどの機能はサポートされていません。 |

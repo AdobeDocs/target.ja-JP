@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1113'
 ht-degree: 17%
@@ -91,7 +91,7 @@ at.jsと[!DNL Adobe Experience Platform Web SDK]を使用したA4Tの実装に�
 | [自動配分を使用した A/B アクティビティ](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | ○ | [自動配分と自動ターゲットアクティビティに対する A4T のサポート](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)を参照してください。 |
 | [自動ターゲットを使用した A/B アクティビティ](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | ○ | 自動ターゲットアクティビティのA4T サポートは、[!DNL Platform Web SDK]とat.jsの両方で利用できます。 |
 | [エクスペリエンスのターゲット設定（XT）](/help/main/c-activities/t-experience-target/experience-target.md) | ○ |  |
-| [多変量分析テスト（MVT）](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | ○ | [!UICONTROL 要素貢献度] レポートには、mbox ベースの目標指標が必要です。 [!UICONTROL 要素貢献度] レポートは、現在[!DNL Analytics]指標をサポートしていません。 |
+| [多変量分析テスト（MVT）](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | ○ | **[!UICONTROL 要素貢献度]** レポートには、mbox ベースの目標指標が必要です。 **[!UICONTROL 要素貢献度]** レポートは、現在[!DNL Analytics]指標をサポートしていません。 |
 | [Automated Personalization（AP）アクティビティ](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | × |  |
 | [レコメンデーションアクティビティ](/help/main/c-recommendations/recommendations.md) | ○ |  |
 | [リダイレクトオファーを使用するすべてのアクティビティ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md) | ○ |  |
@@ -110,11 +110,11 @@ A4T レポートは[!DNL Target]で利用でき、[!DNL Analytics]でも開く�
 
 レポートの&#x200B;**[!UICONTROL テーブル ビュー]**&#x200B;と&#x200B;**[!UICONTROL グラフ ビュー]**&#x200B;を切り替えるには、レポートの右上にある対応するアイコンをクリックします。
 
-次の図は、A4T レポートの[!UICONTROL &#x200B; グラフ表示]を示しており、[!UICONTROL &#x200B; レポート指標] ドロップダウンリストには、使用可能な[!DNL Analytics]目標の指標が表示されています。
+次の図は、A4T レポートの&#x200B;**[!UICONTROL グラフ表示]**&#x200B;を示しており、**[!UICONTROL レポート指標]** ドロップダウンリストには、使用可能な[!DNL Analytics]目標の指標が表示されています。
 
 Analytics目標指標のリストで「レポート指標」ドロップダウンリストを開いたA4T レポートの![&#x200B; グラフ表示](assets/a4t_report_graph2.png)
 
-以下の図に、A4T レポートの[!UICONTROL テーブル表示]を示します。
+以下の図に、A4T レポートの&#x200B;**[!UICONTROL テーブル表示]**&#x200B;を示します。
 
 ![各エクスペリエンスの「ユニーク訪問者」、「コンバージョン率」、「上昇率」および「信頼性」の列を含むA4T レポートのテーブルビュー](assets/a4t_report_graph1.png)
 

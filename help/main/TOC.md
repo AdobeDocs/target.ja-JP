@@ -3,10 +3,10 @@ user-guide-title: Adobe Target ビジネス実践者ガイド
 breadcrumb-title: Target ガイド
 user-guide-description: Web サイト、アプリ、ソーシャルチャネルをまたいで顧客体験をパーソナライズし、収益を増やす方法について説明します。
 feature-set: Target
-source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 71%
+source-wordcount: '1324'
+ht-degree: 70%
 ---
 
 # Adobe Target ビジネス実践者ガイド {#using}
@@ -25,27 +25,29 @@ ht-degree: 71%
     + [2024](r-release-notes/release-notes-for-previous-releases-2024.md)
 + はじめに {#introduction}
   + [Target の概要](c-intro/intro.md)
-  + [Adobe Experience Cloud からの Target へのアクセス](c-intro/target-access-from-mac.md)
-  + [Target の主要概念](c-intro/target-key-concepts.md)
-  + [Target の UI について](/help/main/c-intro/understand-the-target-ui.md)
-  + [Target UIの更新に関するFAQ](/help/main/c-intro/updated-ui-faq.md)
-  + [Adobe Adobe Targetの共同作業スキル](c-intro/coworker-skills.md)
-  + Adobe Target ウェルカムキット {#welcome}
-    + [Target ウェルカムキットの基本を学ぶ](/help/main/c-intro/target-welcome-kit.md)
-    + [第 1 章：はじめに](/help/main/c-intro/target-welcome-kit-1.md)
-    + [第 2 章： Target の概要](/help/main/c-intro/target-welcome-kit-2.md)
-    + [第 3 章：テストとパーソナライゼーションのアイデアを開発する](/help/main/c-intro/target-welcome-kit-3.md)
-    + [第 4 章：Target の使用に関するヒント](/help/main/c-intro/target-welcome-kit-4.md)
-    + [第 5 章：テストとパーソナライゼーションのアクティビティに対するインスピレーション](/help/main/c-intro/target-welcome-kit-5.md)
-    + [第 6 章：簡単に回避できる落とし穴](/help/main/c-intro/target-welcome-kit-6.md)
-    + [第 7 章：最初の Target アクティビティを作成して実行する](/help/main/c-intro/target-welcome-kit-7.md)
-    + [第 8 章：アクティビティ結果の伝達](/help/main/c-intro/target-welcome-kit-8.md)
-    + [第 9 章：次の手順とリソース](/help/main/c-intro/target-welcome-kit-9.md)
-  + [用語集](c-intro/glossary.md)
-  + [Target の仕組み](c-intro/how-target-works.md)
-  + [トレーニングと資格認定](c-intro/training-and-certification.md)
-  + [Target Standard および Premium のトレーニングビデオ](c-intro/target-standard-premium-training-videos.md)
-  + [Target の最適化とパーソナライゼーションに関する FAQ](c-intro/cmp-target-standard-cheatsheet.md)
+  + Adobe Targetについて {#understand}
+    + [Target の主要概念](c-intro/target-key-concepts.md)
+    + [Target の仕組み](c-intro/how-target-works.md)
+    + [Target の UI について](/help/main/c-intro/understand-the-target-ui.md)
+    + {hide-from-toc}[Target UIの更新に関するFAQ](/help/main/c-intro/updated-ui-faq.md)
+    + [用語集](c-intro/glossary.md)
+  + 基本を学ぶ {#get-started}
+    + [Adobe Experience Cloud からの Target へのアクセス](c-intro/target-access-from-mac.md)
+    + [Adobe Adobe Targetの共同作業スキル](c-intro/coworker-skills.md)
+    + Adobe Target ウェルカムキット {#welcome}
+      + [Target ウェルカムキットの基本を学ぶ](/help/main/c-intro/target-welcome-kit.md)
+      + [第 1 章：はじめに](/help/main/c-intro/target-welcome-kit-1.md)
+      + [第 2 章： Target の概要](/help/main/c-intro/target-welcome-kit-2.md)
+      + [第 3 章：テストとパーソナライゼーションのアイデアを開発する](/help/main/c-intro/target-welcome-kit-3.md)
+      + [第 4 章：Target の使用に関するヒント](/help/main/c-intro/target-welcome-kit-4.md)
+      + [第 5 章：テストとパーソナライゼーションのアクティビティに対するインスピレーション](/help/main/c-intro/target-welcome-kit-5.md)
+      + [第6章避けられない落とし穴](/help/main/c-intro/target-welcome-kit-6.md)
+      + [第 7 章：最初の Target アクティビティを作成して実行する](/help/main/c-intro/target-welcome-kit-7.md)
+      + [第 8 章：アクティビティ結果の伝達](/help/main/c-intro/target-welcome-kit-8.md)
+      + [第 9 章：次の手順とリソース](/help/main/c-intro/target-welcome-kit-9.md)
+  + 学習してヘルプを得る {#learn}
+    + [トレーニングと資格認定](c-intro/training-and-certification.md)
+    + [Target の最適化とパーソナライゼーションに関する FAQ](c-intro/cmp-target-standard-cheatsheet.md)
 + Target の管理 {#administer}
   + [Targetの管理を開始する](administrating-target/administrating-target.md)
   + [管理者の最初の手順](administrating-target/start-target.md)
@@ -56,19 +58,15 @@ ht-degree: 71%
   + [Scene7 の設定](administrating-target/scene7-settings.md)
   + [実装](/help/main/administrating-target/implementation.md)
   + [コンテンツの事前非表示](administrating-target/content-pre-hiding.md)
+  + Enterprise ユーザーの権限 {#enterprise}
+    + [Enterprise ユーザーの権限](administrating-target/c-user-management/property-channel/property-channel.md)
+    + [Enterprise 権限の設定](administrating-target/c-user-management/property-channel/properties-overview.md)
+    + [ワークスペースに対する Adobe I/O 統合のアクセス権の付与と役割の割り当て](administrating-target/c-user-management/property-channel/configure-adobe-io-integration.md)
   + [ホスト](administrating-target/hosts.md)
   + [環境](/help/main/administrating-target/environments.md)
   + [許可リストに加えるURL](administrating-target/allowlisted-urls.md)
   + [レスポンストークン](administrating-target/response-tokens.md)
-  + ユーザーの管理 {#manage-users}
-    + [ユーザー管理](administrating-target/c-user-management/user-management.md)
-    + ユーザー {#users}
-      + [ユーザーの基本を学ぶ](administrating-target/c-user-management/c-user-management/user-management.md)
-      + [ユーザー管理のトラブルシューティング](administrating-target/c-user-management/c-user-management/troubleshooting-user-management.md)
-    + Enterprise ユーザーの権限 {#enterprise}
-      + [Enterprise ユーザーの権限](administrating-target/c-user-management/property-channel/property-channel.md)
-      + [Enterprise 権限の設定](administrating-target/c-user-management/property-channel/properties-overview.md)
-      + [ワークスペースに対する Adobe I/O 統合のアクセス権の付与と役割の割り当て](administrating-target/c-user-management/property-channel/configure-adobe-io-integration.md)
+  + [ユーザーの管理](administrating-target/c-user-management/c-user-management/user-management.md)
   + [レコメンデーション](/help/main/administrating-target/recommendations-settings.md)
 + Target の実装 {#implement-target}
   + [Targetの実装を開始する](c-implementing-target/implementing-target.md)

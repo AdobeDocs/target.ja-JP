@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '736'
-ht-degree: 19%
+source-wordcount: '730'
+ht-degree: 17%
 ---
 # [!DNL Adobe Analytics] での[!DNL Recommendations] の使用 {#use-analytics-with-recommendations}
 
@@ -66,7 +66,7 @@ ht-degree: 19%
 >
 >コンテンツサイトの場合は、それぞれのコンテンツ部分を「製品」として扱い、そのコンテンツの関連する属性を属性として渡す必要があります。 このような属性には、作成者名、公開日、コンテンツタイトル、リリース月などが含まれます。 企業は、ユースケースの要件にもとづいて、カテゴリーレベルまたはカテゴリータイプの詳細を決定する必要があります。
 
-product 変数の設定方法について詳しくは、『 [Adobe Analyticsの実装 *ガイドの* products](https://experienceleague.adobe.com/ja/docs/analytics/implementation/vars/page-vars/products) を参照してください。 このドキュメントの一部のメモ（例えば、カテゴリに関するメモ）は、それをデプロイするチームの判断を必要とします。 このアクティビティを推奨する前に、[!DNL Adobe]に相談してください。
+製品変数の設定方法について詳しくは、[製品](https://experienceleague.adobe.com/ja/docs/analytics/implementation/vars/page-vars/products)を参照してください。 このドキュメントの一部のメモ（例えば、カテゴリに関するメモ）は、それをデプロイするチームの判断を必要とします。 このアクティビティを推奨する前に、[!DNL Adobe]に相談してください。
 
 ### 注意点 {#considerations}
 
