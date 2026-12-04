@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '502'
+source-wordcount: '498'
 ht-degree: 2%
 ---
 # 複数値の属性の扱い {#multi-value-attributes}
@@ -44,7 +44,7 @@ ht-degree: 2%
 
 [!DNL Recommendations]が多値データを識別できるようにするには、JSON配列として送信する必要があります。
 
-JavaScript （`targetPageParams`）の複数値パラメーターについては、*カスタムエンティティ属性*&#x200B;の[複数値の属性の実装](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14)を参照してください。
+JavaScript （`targetPageParams`）の複数値パラメーターについては、[複数値の属性の実装](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14)を参照してください。
 
 CSV ファイルでは、次のサンプルのように、複数値のエンティティ属性が、属性のセル内のJSON配列として送信されます。
 

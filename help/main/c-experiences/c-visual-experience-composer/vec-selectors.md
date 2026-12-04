@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -29,11 +29,11 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;では、[!UICONTROL Visual Experience Composer] （VEC）での要素セレクターの動作、使用するセレクターの選択方法、[!DNL Target]が要素のセレクターを生成する方法について説明します。
+**このページ：**&#x200B;では、**[!UICONTROL Visual Experience Composer]** （VEC）での要素セレクターの動作、使用するセレクターの選択方法、[!DNL Target]が要素のセレクターを生成する方法について説明します。
 
 >[!ENDSHADEBOX]
 
-要素セレクターは、1つ以上の要素を識別できるCSS式です。 CSS セレクターに関する基本的な情報は、*[!DNL Mozilla Developer Network]* （MDN）の[&#x200B; セレクター](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started/Selectors) ドキュメントで入手できます。
+要素セレクターは、1つ以上の要素を識別できるCSS式です。 CSS セレクターに関する基本的な情報は、*[!DNL Mozilla Developer Network]* （MDN）の[ セレクター](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started/Selectors) ドキュメントで入手できます。
 
 エレメントのクラスまたはエレメント IDを使用するかどうかが、アカウントの環境設定で設定されます。 「**[!UICONTROL 管理]**」 > 「**[!UICONTROL Visual Experience Composer]**」をクリックし、次に優先するCSS セレクターを選択します。
 

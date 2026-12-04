@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 0%
@@ -28,11 +28,11 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;では、[!DNL Adobe Target]の[!UICONTROL 画像オファー] ライブラリに画像をアップロードして、アクティビティで画像オファーとして使用する方法と、不要になった画像オファーまたはフォルダーを削除する方法について説明します。
+**このページ：**&#x200B;では、[!DNL Adobe Target]の&#x200B;**[!UICONTROL 画像オファー]** ライブラリに画像をアップロードして、アクティビティで画像オファーとして使用する方法と、不要になった画像オファーまたはフォルダーを削除する方法について説明します。
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL 画像オファー] ライブラリにアップロードされた画像は、アクティビティで使用できる画像オファーになります。 アクティビティが不要になった画像オファーは削除できます。
+**[!UICONTROL 画像オファー]** ライブラリにアップロードされた画像は、アクティビティで使用できる画像オファーになります。 アクティビティが不要になった画像オファーは削除できます。
 
 ## リストへの画像オファーの追加
 
@@ -47,14 +47,14 @@ ht-degree: 0%
 
 削除すると、画像オファーまたはフォルダーがライブラリから削除されます。 イメージオファーまたはフォルダーを削除するには：
 
-1. （条件付き） [!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替えるには、コンテンツライブラリの右上隅にある[!UICONTROL &#x200B; カード表示] アイコン （![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL &#x200B; リスト表示] アイコン （![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）をクリックします。
+1. （条件付き） **[!UICONTROL カード表示]**&#x200B;と&#x200B;**[!UICONTROL リスト表示]**&#x200B;を切り替えるには、コンテンツライブラリの右上隅にある&#x200B;**[!UICONTROL カード表示]** アイコン （![ カード表示アイコン ](/help/main/assets/icons/ViewCard.svg)）または&#x200B;**[!UICONTROL リスト表示]** アイコン （![ リスト表示アイコン ](/help/main/assets/icons/ViewList.svg)）をクリックします。
 1. 画像のオファーまたはフォルダーを選択します。
 
-   * [!UICONTROL &#x200B; カード表示]で、画像のオファーまたはフォルダーにカーソルを合わせ、**[!UICONTROL 選択]** アイコン （![選択アイコン &#x200B;](/help/main/assets/icons/CheckmarkCircleOutline.svg)）をクリックします。
-   * [!UICONTROL &#x200B; リスト表示]で、リストの左側にあるサムネールをクリックします。
+   * **[!UICONTROL カード表示]**&#x200B;で、画像のオファーまたはフォルダーにカーソルを合わせ、**[!UICONTROL 選択]** アイコン （![選択アイコン ](/help/main/assets/icons/CheckmarkCircleOutline.svg)）をクリックします。
+   * **[!UICONTROL リスト表示]**&#x200B;で、リストの左側にあるサムネールをクリックします。
 
-1. **[!UICONTROL 削除]** アイコン （![削除アイコン &#x200B;](/help/main/assets/icons/DeleteOutline.svg)）をクリックします。
+1. **[!UICONTROL 削除]** アイコン （![削除アイコン ](/help/main/assets/icons/DeleteOutline.svg)）をクリックします。
 
-フォルダーを削除する前に、[&#x200B; アイテムを削除する際の考慮事項](/help/main/c-experiences/c-manage-content/assets-working.md#delete)を参照してください。
+フォルダーを削除する前に、[ アイテムを削除する際の考慮事項](/help/main/c-experiences/c-manage-content/assets-working.md#delete)を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

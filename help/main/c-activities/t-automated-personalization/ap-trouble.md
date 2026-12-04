@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 12%
@@ -39,7 +39,7 @@ ht-degree: 12%
 
 >[!ENDSHADEBOX]
 
-活動は必ずしも期待通りに進むとは限らない。 次のリストを使用して、[!UICONTROL Automated Personalization] （AP）アクティビティの一般的な問題の原因を特定し、提案された解決策を適用します。
+活動は必ずしも期待通りに進むとは限らない。 次のリストを使用して、**[!UICONTROL Automated Personalization]** （AP）アクティビティの一般的な問題の原因を特定し、提案された解決策を適用します。
 
 ## モデルとリフト {#models-and-lift}
 

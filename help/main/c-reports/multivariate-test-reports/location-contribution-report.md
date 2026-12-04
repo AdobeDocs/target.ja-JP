@@ -1,7 +1,7 @@
 ---
 keywords: mvt、多変量分析テスト、場所の貢献度レポート
 description: 各要素と各オファーのパフォーマンスを示すAdobe [!DNL Target] [!UICONTROL Experience Targeting] アクティビティの場所の貢献度レポートの使用方法について説明します。
-title: '[!UICONTROL 多変量テスト &#x200B;]のアクティビティに[!UICONTROL 場所の貢献度] レポートを使用するにはどうすればよいですか？'
+title: '[!UICONTROL 多変量テスト ]のアクティビティに[!UICONTROL 場所の貢献度] レポートを使用するにはどうすればよいですか？'
 feature: Reports
 role: User
 level: Intermediate
@@ -18,37 +18,51 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 35%
+source-wordcount: '370'
+ht-degree: 10%
 ---
-# [!UICONTROL 場所の貢献度] レポート （MVT）
+# [!UICONTROL 場所の貢献度] レポート （MVT） {#location-contribution-report}
 
-[!UICONTROL 場所の貢献度] レポートには、各要素と各オファーのパフォーマンスが表示されます。
+>[!BEGINSHADEBOX]
 
-レポートの上部には、レポートで使用されている指標、開始日、終了日、オーディエンスが表示されます。 これらの要素は変更できます。
+**このページで：**&#x200B;多変量テストの&#x200B;**[!UICONTROL 場所の貢献度]** レポート（要素テーブルとオファーテーブルを含む）の読み方を説明します。
 
->[!NOTE]
->
->[!UICONTROL 場所の貢献度] レポートを使用する際は、次の情報に注意してください。
->
->* オーディエンスと指標のピッカーは、[!DNL Analytics]がレポートソース（A4T）として使用されている場合にのみ使用できます。
->
->* アクティビティが[!UICONTROL Analyticsをレポートソース &#x200B;] （A4T）として使用するように設定されている場合でも、[!UICONTROL 場所の貢献度] レポートのデータが[!DNL Target] バックエンドから取得されます。
->
->* [!DNL Target] アカウントレベルで別のデフォルト環境が定義されている場合でも、[!UICONTROL 場所の貢献度] レポートのデータが「実稼動」環境に取得されます。
+>[!ENDSHADEBOX]
 
-[!UICONTROL 場所の貢献度] レポートには、2つのテーブルが含まれています。
+**[!UICONTROL 場所の貢献度]** レポートは、多変量分析テスト （MVT） アクティビティの各要素と各オファーのパフォーマンスを示します。 レポートの上部には、指標、開始日と終了日、レポートで使用されるオーディエンスが表示されます。 これらの要素は変更できます。
 
-最初のテーブルには、各要素の相対的な影響度が表示されます。 この表は、オファーを追加した要素のうち、最もコンバージョン率が高い要素を示しています。
+レポートを表示するには、アクティビティの「**[!UICONTROL レポート]**」タブにある「**[!UICONTROL 場所の貢献度]** （![場所の貢献度アイコン ](/help/main/assets/icons/LocationContribution.svg)）」アイコンをクリックします。 その他のビューとレポートについては、[ レポートの表示](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B)を参照してください。
 
-2 つ目のテーブルには、オファーレベルのレポートが表示されます。 このテーブルには、各要素の各オファーのコンバージョン率、上昇率および信頼性が表示されます。 この表は、どのオファーが最も効果的かを判断するのに役立ちます。 2 番目の列には、オファーで選択した指標（コンバージョン率、RPV、AOV、購入回数またはエンゲージメント指標）および基準となる指標が表示されます。
+## 注意点
+
+**[!UICONTROL 場所の貢献度]** レポートを使用する際は、次の情報に注意してください。
+
+* オーディエンスと指標のピッカーは、[!DNL Analytics]がレポートソース（A4T）として使用されている場合にのみ使用できます。
+* アクティビティが&#x200B;**[!UICONTROL Analyticsをレポートソース]** （A4T）として使用するように設定されている場合でも、レポートのデータは[!DNL Target] バックエンドから取得されます。
+* [!DNL Target] アカウントレベルで異なるデフォルト環境が定義されている場合でも、「実稼動環境」環境に対してレポートのデータが取得されます。
+
+## レポートテーブル
+
+**[!UICONTROL 場所の貢献度]** レポートには、2つのテーブルが含まれています。
+
+### エレメントテーブル
+
+最初のテーブルには、各要素の相対的な影響度が表示されます。 オファーを追加した要素のうち、最もコンバージョン率が高い要素を示します。
+
+![影響度グラフと要素表を含む場所の貢献度レポート ](/help/main/c-reports/assets/locationcontributiontop.png)
+
+### オファーテーブル
+
+2 つ目のテーブルには、オファーレベルのレポートが表示されます。 各要素における各オファーのコンバージョン率、上昇率、信頼性を示しています。 この表は、どのオファーが最も効果的かを判断するのに役立ちます。 2番目の列には、オファーと1つの標準化に対して選択した指標（コンバージョン率、RPV、AOV、注文、エンゲージメント指標）の値が表示されます。
+
+![ オファーのテーブルを含む場所の貢献度レポート ](/help/main/c-reports/assets/locationcontributionbottom.png)
 
 ## トレーニングビデオ: MVTテストの作成
 
-このビデオでは、[!DNL Target] 3段階のガイド付きワークフローを使用して多変量テストを作成する方法を示します。 場所の貢献度レポートについては、8:45 から説明しています。
+このビデオでは、[!DNL Target] 3段階のガイド付きワークフローを使用して多変量テストを作成する方法を示します。 **[!UICONTROL 場所の貢献度]** レポートは、8:45から説明されます。
 
->[!VIDEO](https://video.tv.adobe.com/v/29957?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

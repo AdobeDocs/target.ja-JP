@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1347'
-ht-degree: 57%
+source-wordcount: '1341'
+ht-degree: 56%
 ---
 # カスタムエンティティの属性 {#custom-entity-attributes}
 
@@ -71,7 +71,7 @@ ht-degree: 57%
 
 >[!NOTE]
 >
->属性を複数値から単一値に変更するには、カタログを削除して、修正後の製品データをアップロードする必要があります。 カタログを削除しても、製品 ID に関連付けられた履歴データは削除されません。 詳細については、『*Adobe Recommendations Classic*』ドキュメントの「[システムからすべての項目を削除](/help/main/assets/adobe-recommendations-classic.pdf)」を参照してください。
+>属性を複数値から単一値に変更するには、カタログを削除して、修正後の製品データをアップロードする必要があります。 カタログを削除しても、製品 ID に関連付けられた履歴データは削除されません。 詳しくは、[ システムからのすべての項目の削除](/help/main/assets/adobe-recommendations-classic.pdf)を参照してください。
 
 **制限事項**：
 
@@ -144,7 +144,7 @@ mbox パラメーターの配信APIを使用して、エスケープされたJSO
   }
 ```
 
-配信および保存エンティティ APIの使用について詳しくは、[Adobe Recommendations API ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=ja){target=_blank}を参照してください。
+配信および保存エンティティ APIの使用について詳しくは、[Adobe Recommendations API ドキュメント ](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=ja){target=_blank}を参照してください。
 
 ## 複数値の属性を持つ演算子の使用 {#section_83C2288A805242D9A02EBC4F07DEE945}
 

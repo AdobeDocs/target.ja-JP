@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '206'
 ht-degree: 33%
@@ -27,7 +27,7 @@ ht-degree: 33%
 
 事前定義済みのターゲティングルールに基づいて、[!DNL Adobe Target]を使用してユーザーをターゲティングします。
 
-[!UICONTROL &#x200B; ターゲットライブラリ &#x200B;] カテゴリの事前定義済みオーディエンスは、レガシーオーディエンスであり、他のカテゴリに存在します。 詳細とベストプラクティスについては、[&#x200B; ターゲットとオーディエンスのよくある質問](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D)を参照してください。
+**[!UICONTROL ターゲットライブラリ]** カテゴリの事前定義済みオーディエンスは、レガシーオーディエンスであり、他のカテゴリに存在します。 詳細とベストプラクティスについては、[ ターゲットとオーディエンスのよくある質問](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#concept_C4EE4B8F4840430CBD798D579A8F208D)を参照してください。
 
 1. [!DNL Target] インターフェイスで、「**[!UICONTROL オーディエンス]**」 > 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
 1. オーディエンスに名前を付け、オプションの説明を追加します。
@@ -37,9 +37,9 @@ ht-degree: 33%
 
 1. **[!UICONTROL 選択]**&#x200B;をクリックして、事前設計されたターゲットルールを選択します。
 
-   事前定義済みのターゲティングルールには、[!UICONTROL Windows オペレーティングシステム &#x200B;]、[!UICONTROL &#x200B; タブレットデバイス &#x200B;]、[!UICONTROL Safari Browser]、[!UICONTROL 再訪問者数]、[!UICONTROL Google]から参照したものなどがあります。
+   事前定義済みのターゲティングルールには、**[!UICONTROL Windows オペレーティングシステム]**、**[!UICONTROL タブレットデバイス]**、**[!UICONTROL Safari Browser]**、**[!UICONTROL 再訪問者数]**、**[!UICONTROL Google]**&#x200B;から参照したものなどがあります。
 
-   ユーザーエージェントに次の文字列（一部はデバイスのモデル番号）が含まれている場合、定義済みのオーディエンス「[!UICONTROL &#x200B; タブレットデバイス &#x200B;]」は既に修飾されています。 このため、ここに挙げたデバイスについてはカスタムターゲットルールを作成する必要はありません。
+   ユーザーエージェントに次の文字列（一部はデバイスのモデル番号）が含まれている場合、定義済みのオーディエンス **[!UICONTROL タブレットデバイス]**&#x200B;は既に修飾されています。 このため、ここに挙げたデバイスについてはカスタムターゲットルールを作成する必要はありません。
 
    Kindle、Silk、iPad、Sony Tablet、TF101、GT-P1000、GT-P1000R、GT-P1000M、SGH-T849、SHW-M180S、GT-I9000T、BNTV250 および Tablet PC。
 
@@ -53,6 +53,6 @@ ht-degree: 33%
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-library.md}}

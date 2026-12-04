@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -32,7 +32,7 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**このページ：** [!UICONTROL Visual Experience Composer] （VEC）でページ配信ルールを使用して、同じ構造のページに同じエクスペリエンスを含める方法を説明します。
+**このページ：** **[!UICONTROL Visual Experience Composer]** （VEC）でページ配信ルールを使用して、同じ構造のページに同じエクスペリエンスを含める方法を説明します。
 
 >[!ENDSHADEBOX]
 
@@ -55,9 +55,9 @@ ht-degree: 17%
 
 エクスペリエンスが表示されるページは、ページ配信ルールで指定します。 ルールには、特定のページを含めたり、サイトやドメイン全体に変更を適用したりすることができます。
 
-1. 「[&#x200B; アクティビティ &#x200B;](/help/main/c-activities/activities.md)」の説明に従って、アクティビティを作成または編集します。
+1. 「[ アクティビティ ](/help/main/c-activities/activities.md)」の説明に従って、アクティビティを作成または編集します。
 
-1. [!UICONTROL Visual Experience Composer] （VEC）で、**[!UICONTROL 設定]** アイコン（![設定アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）をクリックし、**[!UICONTROL ページ配信]**&#x200B;を選択します。
+1. **[!UICONTROL Visual Experience Composer]** （VEC）で、**[!UICONTROL 設定]** アイコン（![設定アイコン ](/help/main/assets/icons/Setting.svg)）をクリックし、**[!UICONTROL ページ配信]**&#x200B;を選択します。
 
    ![アクティビティ](assets/vec_edit_1.png)
 
@@ -65,7 +65,7 @@ ht-degree: 17%
 
 1. ページ範囲を指定します：**[!UICONTROL URL]**、**[!UICONTROL ドメイン]**、**[!UICONTROL パス]**、**[!UICONTROL ハッシュ （#） フラグメント]** （#記号に続くURLの一部）、**[!UICONTROL クエリ]**、または&#x200B;**[!UICONTROL カスタム]**。
 
-   [!DNL Target]がURLを評価する方法について詳しくは、[&#x200B; ターゲットとオーディエンスに関するFAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)を参照してください。
+   [!DNL Target]がURLを評価する方法について詳しくは、[ ターゲットとオーディエンスに関するFAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)を参照してください。
 
    ![アクティビティ](assets/vec_edit_2.png)
 
@@ -97,9 +97,9 @@ ht-degree: 17%
 * グローバルバナー（COVID-19の発表など）を含めるには
 * グローバルな送料無料プロモーションを含めるには
 
-1. 「[&#x200B; アクティビティ &#x200B;](/help/main/c-activities/activities.md)」の説明に従って、アクティビティを作成または編集します。
+1. 「[ アクティビティ ](/help/main/c-activities/activities.md)」の説明に従って、アクティビティを作成または編集します。
 
-1. エクスペリエンスが表示されるドメインを指定するには、[!UICONTROL Visual Experience Composer]で「**[!UICONTROL 設定]**」アイコン（![設定アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）をクリックし、**[!UICONTROL ページ配信]**」を選択します。
+1. エクスペリエンスが表示されるドメインを指定するには、**[!UICONTROL Visual Experience Composer]**&#x200B;で「**[!UICONTROL 設定]**」アイコン（![設定アイコン ](/help/main/assets/icons/Setting.svg)）をクリックし、**[!UICONTROL ページ配信]**」を選択します。
 
 1. **[!UICONTROL ルールを追加]** > **[!UICONTROL ドメイン]**&#x200B;をクリックします。
 

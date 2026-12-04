@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 39%
@@ -25,7 +25,7 @@ ht-degree: 39%
 
 カスタムパラメーターは、[!DNL Adobe Target]のmbox パラメーターです。 mbox パラメーターをmboxに渡すか、`targetPageParams`関数を使用すると、これらのパラメーターがオーディエンスで使用するためにここに表示されます。
 
-詳しくは、[&#x200B; パラメーターをグローバル mboxに渡す](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ja){target=_blank}を参照してください。
+詳しくは、[ パラメーターをグローバル mboxに渡す](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ja){target=_blank}を参照してください。
 
 mbox パラメーターに基づいてカスタムオーディエンスを作成しているときに、`mboxParameter` で `mboxName` の入力が求められなくなりました。 mbox 名はオプションになりました。 この変更により、複数の mbox のパラメーターを使用することや、まだエッジで記録されていないパラメーターを参照することができます。
 
@@ -36,13 +36,13 @@ mbox パラメーターに基づいてカスタムオーディエンスを作成
    目的のパラメーターを選択するには：
 
    * オーディエンスの作成時に、リストからパラメーター名を選択するか、目的のパラメーター名の最初の文字を入力するか、目的のパラメーター名のフルネームを入力します。
-   * mbox名を覚えていても、パラメーター名を覚えていない場合は、[!UICONTROL Filter by] ドロップダウンリストを使用して、目的のパラメーターを渡す既知のmboxでフィルタリングします。
+   * mbox名を覚えていても、パラメーター名を覚えていない場合は、**[!UICONTROL Filter by]** ドロップダウンリストを使用して、目的のパラメーターを渡す既知のmboxでフィルタリングします。
 
    いずれの方法でも、mbox とパラメーターの間にリンクはありません。 オーディエンスは、そのパラメーターを渡すすべてのmboxのパラメーターに基づいて機能します。
 
    >[!NOTE]
    >
-   >[!UICONTROL &#x200B; フィルター条件] ドロップダウンリストから選択したmboxは、アクティビティの作成時に保存されません。 このオプションを使用すると、選択した mbox に基づいてパラメーターをフィルター処理できます。
+   >**[!UICONTROL フィルター条件]** ドロップダウンリストから選択したmboxは、アクティビティの作成時に保存されません。 このオプションを使用すると、選択した mbox に基づいてパラメーターをフィルター処理できます。
 
    既存のオーディエンスを編集すると、作成時に指定された mbox 名と共にフィルタリング条件が表示されます。
 
@@ -70,7 +70,7 @@ mbox パラメーターに基づいてカスタムオーディエンスを作成
 1. （オプション）オーディエンスの追加ルールを設定します。
 1. 「**[!UICONTROL Done]**」をクリックします。
 
-オーディエンスの[定義の詳細ポップアップカード &#x200B;](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780)には、**[!UICONTROL ルール]** セクションにパラメーター名が表示されます。 フィルタリングに使用する mbox への参照はありません。
+オーディエンスの[定義の詳細ポップアップカード ](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780)には、**[!UICONTROL ルール]** セクションにパラメーター名が表示されます。 フィルタリングに使用する mbox への参照はありません。
 
 >[!NOTE]
 >
@@ -81,13 +81,13 @@ mbox パラメーターに基づいてカスタムオーディエンスを作成
 * オーディエンスおよびアクティビティは、特定の mbox 用に評価されます。 例えば、グローバル mboxが特定のパラメーターを渡したが、リージョン mboxが渡さない場合、そのパラメーターのアクティビティ/オーディエンスのターゲットはリージョン mboxで適格ではありません。
 * ターゲティングは、mboxPC、mboxSession、mbox3rdPartyId、mboxMCSDID、mboxMCAVID、mboxMCGVID、mboxCount、mboxId、mboxVersionなどの内部mbox パラメーターでは評価されません。
 
-## トレーニングビデオ：オーディエンスの作成![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
+## トレーニングビデオ：オーディエンスの作成![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

@@ -16,13 +16,21 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '86'
-ht-degree: 65%
+source-wordcount: '102'
+ht-degree: 14%
 ---
-# Analytics for Adobe Target（A4T）のレポート機能
+# Analytics for Adobe Target（A4T）のレポート機能 {#analytics-for-target-reporting}
 
-Analytics を Target のレポートソースとして使用すると（A4T）、Target アクティビティに関する Analytics レポートを利用できるようになります。
+>[!BEGINSHADEBOX]
 
-A4T レポートについて詳しくは、[Adobe Target のレポートソースとしての Adobe Analytics（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)セクションの [A4T レポート](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting)を参照してください。
+**このページ：**&#x200B;では、Analyticsがレポートソースである場合に、Analytics レポートで[!DNL Target] アクティビティのデータにアクセスする方法について説明します。
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Analytics]が[!DNL Target] （A4T）のレポートソースである場合、[!DNL Target]のアクティビティの[!DNL Analytics]件のレポートにアクセスできます。
+
+➡️ [A4T レポートの詳細](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting)
+
+➡️ [Adobe AnalyticsをAdobe Target （A4T） ](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)のレポートソースとして使用する方法について詳しく見る

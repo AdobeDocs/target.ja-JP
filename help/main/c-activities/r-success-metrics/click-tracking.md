@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1004'
-ht-degree: 73%
+source-wordcount: '999'
+ht-degree: 72%
 ---
 # クリックの追跡 {#click-tracking}
 
@@ -86,7 +86,7 @@ ht-degree: 73%
 
 セレクターへの DOM パスが既にわかっている場合は、パネルの上部にある「**[!UICONTROL コンポーネントを追加]**」アイコンをクリックして、手動で追加できます。
 
-![&#x200B; コンポーネントアイコンを追加](../assets/click-tracking-4.png)
+![ コンポーネントアイコンを追加](../assets/click-tracking-4.png)
 
 ## 注意点 {#considerations}
 
@@ -98,7 +98,7 @@ ht-degree: 73%
 
   ![DOM パス セレクター](../assets/click-tracking-5.png)
 
-  詳しくは、*Visual Experience Composer のオプション*&#x200B;の [DOM パスを使用した要素のナビゲート](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path)を参照してください。
+  詳しくは、[DOM パスを使用した要素の移動](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path)を参照してください。
 
 * 異なるページを参照して、コンテンツを変更しないページのクリックを追跡できます。 この異なるページは、[マルチページ機能](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md)を使用するアクティビティに含める必要があり、[!DNL at.js] を実装する必要があります。
 * 追跡する要素のレベルを選択していることを確認してください。 例えば、ボタンを指定する場合、ボタンテキストでなくリンクを選択していることを確認します。
@@ -152,6 +152,6 @@ ht-degree: 73%
 * **[!UICONTROL コンバージョン]**、**[!UICONTROL 売上高]**、**[!UICONTROL エンゲージメント]**&#x200B;の各指標の理解と作成
 * クリック追跡指標の構築
 
->[!VIDEO](https://video.tv.adobe.com/v/3507816?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17380)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

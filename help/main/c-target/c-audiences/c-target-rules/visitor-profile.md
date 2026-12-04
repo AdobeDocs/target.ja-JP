@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '251'
 ht-degree: 36%
@@ -35,13 +35,13 @@ ht-degree: 36%
 
    訪問者プロファイルのパラメーターは mbox（プロファイル）を介して渡されます。 新しい訪問者と再訪問者のいずれもターゲットに設定することができます。さらに、すべてのユーザーを含めることも可能です。
 
-   * [!UICONTROL 新しい訪問者]
-   * [!UICONTROL 再訪問者]
-   * [!UICONTROL その他のテスト中]
-   * [!UICONTROL 他のテストにはありません]
-   * [!UICONTROL &#x200B; セッションの最初のページ &#x200B;]
-   * [!UICONTROL &#x200B; セッションの最初のページではありません]
-   * [!UICONTROL &#x200B; カテゴリーの親和性]
+   * **[!UICONTROL 新しい訪問者]**
+   * **[!UICONTROL 再訪問者]**
+   * **[!UICONTROL その他のテスト中]**
+   * **[!UICONTROL 他のテストにはありません]**
+   * **[!UICONTROL セッションの最初のページ]**
+   * **[!UICONTROL セッションの最初のページではありません]**
+   * **[!UICONTROL カテゴリーの親和性]**
 
    訪問者プロファイルは、新しい `mboxPC` によって mbox 呼び出しごとにローカルエッジのメモリ内に作成されます。 非アクティブ状態が30分間続くと、プロファイルは[!DNL Target] データベースに保存され、他のエッジからアクセスできるようになります。
 
@@ -52,13 +52,13 @@ ht-degree: 36%
 1. （オプション）オーディエンスの追加ルールを設定します。
 1. 「**[!UICONTROL Done]**」をクリックします。
 
-## トレーニングビデオ：オーディエンスの作成![概要バッジ &#x200B;](/help/main/assets/overview.png)
+## トレーニングビデオ：オーディエンスの作成![概要バッジ ](/help/main/assets/overview.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

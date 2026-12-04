@@ -14,7 +14,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
 source-wordcount: '95'
 ht-degree: 47%
@@ -23,7 +23,7 @@ ht-degree: 47%
 
 Visual Experience Composer （VEC）、レポート、Scene7設定、実装、ホスト、環境、応答トークン、ユーザーの設定設定など、[!DNL Adobe Target]の管理に役立つ情報です。
 
-[!UICONTROL 管理] メニュー項目にアクセスするには、上部メニューバーの&#x200B;**[!UICONTROL 管理]**&#x200B;をクリックし、左側の目的のタブをクリックします。
+**[!UICONTROL 管理]** メニュー項目にアクセスするには、上部メニューバーの&#x200B;**[!UICONTROL 管理]**&#x200B;をクリックし、左側の目的のタブをクリックします。
 
 * [Visual Experience Composer](/help/main/administrating-target/visual-experience-composer-set-up.md)
 * [レポート](/help/main/administrating-target/reporting.md)
@@ -33,6 +33,6 @@ Visual Experience Composer （VEC）、レポート、Scene7設定、実装、�
 * [ホスト](/help/main/administrating-target/hosts.md)
 * [環境](/help/main/administrating-target/environments.md)
 * [レスポンストークン](/help/main/administrating-target/response-tokens.md)
-* [ユーザー](/help/main/administrating-target/c-user-management/user-management.md)
+* [ユーザー](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)
 
 ![Adobe Target管理メニュー](/help/main/administrating-target/assets/administration.png)

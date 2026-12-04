@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '929'
+source-wordcount: '924'
 ht-degree: 13%
 ---
 # at.js を使用して Analytics for Target（A4T）を実装する前に {#before-implement-a4t}
@@ -56,7 +56,7 @@ ht-degree: 13%
 
 >[!NOTE]
 >
->このページは、at.js実装にのみ適用されます。 [!DNL Adobe Experience Platform Web SDK]を使用したTarget向け[!UICONTROL Analytics for Target] （A4T）の実装について詳しくは、[Target向けAdobe Analytics （A4T）のExperience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=ja){target=_blank}へのログインを参照してください。
+>このページは、at.js実装にのみ適用されます。 [!DNL Adobe Experience Platform Web SDK]を使用したTarget向け&#x200B;**[!UICONTROL Analytics for Target]** （A4T）の実装について詳しくは、[Target向けAdobe Analytics （A4T）のExperience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}へのログインを参照してください。
 
 ## 実装の必要システム構成 {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -84,19 +84,19 @@ at.js 1.8.0+ および at.js 2.x+ は、Adobe Audience Manager（AAM）パラメ
 
 >[!IMPORTANT]
 >
->A4Tを使用する前に、統合のアカウントをプロビジョニングする必要があります。 プロビジョニングをリクエストするには、[Marketing Cloud統合プロビジョニングフォーム &#x200B;](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}を使用します。 プロビジョニングのプロセスには、最大で 5 営業日かかる場合があります。
+>A4Tを使用する前に、統合のアカウントをプロビジョニングする必要があります。 プロビジョニングをリクエストするには、[Marketing Cloud統合プロビジョニングフォーム ](https://survey.adobe.com/jfe/form/SV_ekBHTLSoP5Zki2y){target=_blank}を使用します。 プロビジョニングのプロセスには、最大で 5 営業日かかる場合があります。
 
 ### 共有オーディエンス {#shared-audiences}
 
-プロビジョニングフォームには、「[!UICONTROL &#x200B; プロビジョニングを要求している機能]?」の下の「**[!UICONTROL 共有オーディエンス]**」オプションが含まれています。 フォームに入力する前に、次の情報に注意してください。
+プロビジョニングフォームには、「**[!UICONTROL プロビジョニングを要求している機能]**?」の下の「**[!UICONTROL 共有オーディエンス]**」オプションが含まれています。 フォームに入力する前に、次の情報に注意してください。
 
 ![リクエストフォーム](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
 
-**[!UICONTROL 共有オーディエンス]**&#x200B;をリクエストすると、[!UICONTROL Target]と[!UICONTROL Adobe Audience Manager] （AAM）が情報を共有できるようになります（この場合はオーディエンス）。
+**[!UICONTROL 共有オーディエンス]**&#x200B;をリクエストすると、**[!UICONTROL Target]**&#x200B;と&#x200B;**[!UICONTROL Adobe Audience Manager]** （AAM）が情報を共有できるようになります（この場合はオーディエンス）。
 
 >[!IMPORTANT]
 >
->[!UICONTROL Target]とAAMの連携には追加費用が発生します。 AAMでの各[!UICONTROL Target]呼び出しには課金されます。
+>**[!UICONTROL Target]**&#x200B;とAAMの連携には追加費用が発生します。 AAMでの各&#x200B;**[!UICONTROL Target]**&#x200B;呼び出しには課金されます。
 
 ## データ収集の変更 {#data-collection-changes}
 
@@ -127,12 +127,12 @@ A4Tが正しく機能するためには、A4T アクティビティがコンテ�
 
 * 訪問者ID サービスが実装されます。
 
-[&#x200B; トラブルシューティング &#x200B;](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)の場合、[!DNL Analytics]回のヒット時に補足IDが存在することを確認します。
+[ トラブルシューティング ](/help/main/c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)の場合、[!DNL Analytics]回のヒット時に補足IDが存在することを確認します。
 
 ## クライアントサイド分析ログ {#client-side}
 
 at.jsで[!DNL Experience Cloud Visitor ID Service]とappMeasurement.jsがページ上にある場合、適切な補足IDがページから含まれている限り、[!DNL Analytics]と[!DNL Target]はレポートと分析のためにバックエンドでイベントを正しくステッチします。 A4Tが正しく機能するために追加の操作は必要ありません。
 
-場合によっては、[!DNL Target]に関連する分析データを[!DNL Analytics]に送信するタイミングと方法をより詳細に制御する必要があります。 例えば、社内分析ツールは内部目的で使用できますが、組織の他のメンバーが引き続き[!DNL Analytics]をビジュアルレポートソースとして使用できるように、そのツールを通じてデータを[!DNL Analytics]に送信する必要があります。 詳細については、*Analytics for Target Implementation*&#x200B;の[at.js](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277)の実装手順すべてのサイトページでat.jsを参照する手順を参照してください。
+場合によっては、[!DNL Target]に関連する分析データを[!DNL Analytics]に送信するタイミングと方法をより詳細に制御する必要があります。 例えば、社内分析ツールは内部目的で使用できますが、組織の他のメンバーが引き続き[!DNL Analytics]をビジュアルレポートソースとして使用できるように、そのツールを通じてデータを[!DNL Analytics]に送信する必要があります。 詳細については、[at.js](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277)の実装手順で、すべてのサイトページでat.jsを参照する手順を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

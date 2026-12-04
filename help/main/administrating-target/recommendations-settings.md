@@ -1,7 +1,7 @@
 ---
 keywords: レコメンデーションの実装；クライアントコード；認証トークン；業界垂直型；フィルターの互換性のないモード；デフォルトのホストグループ；サムネールベース；認証トークンの生成；認証トークン；
-description: '[!DNL Adobe Target Recommendations]の設定の設定方法について説明します。'
-title: Recommendationsの設定を行うには、どうすればよいですか？
+description: Adobe Target Recommendationsの設定を行う方法について説明します。
+title: Recommendationsの設定
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Administration & Configuration
 role: Admin
@@ -26,27 +26,35 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 14%
+source-wordcount: '155'
+ht-degree: 16%
 ---
-# [!DNL Recommendations]の設定
+# [!DNL Recommendations]の設定 {#recommendations-settings}
 
-[!DNL Adobe Target Recommendations]の設定の設定方法を説明します。
+>[!BEGINSHADEBOX]
+
+**このページで：** [!DNL Recommendations]設定を開く方法と、[!DNL Adobe Target Recommendations]に設定できる設定について説明します。
+
+>[!ENDSHADEBOX]
+
+[!DNL Recommendations]設定は、[!DNL Adobe Target Recommendations]が使用するデフォルト（クライアントコード、APIの認証トークン、ホストグループなど）を定義します。
 
 {{permissions-update}}
 
-[!DNL Recommendations]設定オプションにアクセスするには、[!DNL Adobe Experience Cloud]で[!DNL Target]を開き、[!UICONTROL 管理] > [!UICONTROL 推奨事項]をクリックします。
+[!DNL Recommendations]設定にアクセスするには、[!DNL Adobe Experience Cloud]で[!DNL Target]を開き、**[!UICONTROL 管理]** > **[!UICONTROL 推奨事項]**&#x200B;をクリックします。
+
+![製品プロファイルを選択](assets/recommendation.png)
 
 次の設定を行うことができます。
 
-* クライアントコードの指定
-* [!DNL Target] APIの認証トークンを生成
-* 業界または業種の指定
-* 互換性のない条件をフィルター
-* デフォルトのホストグループを指定
-* サムネールのベース URLを指定
-* カスタム属性キーの設定
+* クライアントコード
+* [!DNL Target] APIの認証トークン
+* 業界/業種
+* 互換性のない条件のフィルター
+* デフォルトのホストグループ
+* サムネールのベース URL
+* カスタム属性キー
 
-詳しくは、**[!DNL Adobe Target]開発者ガイド**&#x200B;の「[推奨事項の計画と実装](https://experienceleague.adobe.com/ja/docs/target-dev/developer/recommendations){target=_blank}」を参照してください。
+詳細については、[推奨事項の計画と実装](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}を参照してください。

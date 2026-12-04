@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '881'
 ht-degree: 94%
@@ -152,6 +152,6 @@ ht-degree: 94%
 
 ### アクティビティにおけるカテゴリ親和性オーディエンスの使用 {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
-カテゴリの親和性オーディエンスはどのアクティビティでも使用できます。 3段階のガイド付きワークフローで、[!UICONTROL Target] ステップで、目的のオーディエンスを選択します。
+カテゴリの親和性オーディエンスはどのアクティビティでも使用できます。 3段階のガイド付きワークフローで、**[!UICONTROL Target]** ステップで、目的のオーディエンスを選択します。
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

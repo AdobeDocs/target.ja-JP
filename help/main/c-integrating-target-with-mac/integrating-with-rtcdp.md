@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -54,7 +54,7 @@ RTCDPについて詳しくは、[Real-Time Customer Data Platformの概要](http
 
 >[!NOTE]
 >
->このページでは、[!DNL Target]/RTCDPの統合に焦点を当てています。 2026年8月現在、Experience Platform宛先カタログの基になる&#x200B;**[!UICONTROL Adobe Target]**&#x200B;の宛先は、Real-Time CDPを持たない[!DNL Adobe Journey Optimizer]の組織でも利用できます。 各エンタイトルメント タイプで使用できる機能について詳しくは、[&#x200B; エンタイトルメント &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=ja#entitlement){target=_blank}を参照してください。
+>このページでは、[!DNL Target]/RTCDPの統合に焦点を当てています。 2026年8月現在、Experience Platform宛先カタログの基になる&#x200B;**[!UICONTROL Adobe Target]**&#x200B;の宛先は、Real-Time CDPを持たない[!DNL Adobe Journey Optimizer]の組織でも利用できます。 各エンタイトルメント タイプで使用できる機能について詳しくは、[ エンタイトルメント ](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}を参照してください。
 
 主な機能は以下のとおりです。
 
@@ -68,13 +68,13 @@ RTCDPについて詳しくは、[Real-Time Customer Data Platformの概要](http
 
 | 実装 | 解決策 | ユースケース有効 |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager]（AAM）と [!DNL Target] | 次のセッションのパーソナライズ機能 |
-| [!UICONTROL at.js] | [!DNL RTCDP]（Premium または Ultimate）と [!DNL Target] | 次のセッションのパーソナライズ機能 |
-| [!UICONTROL at.js] | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | 次のセッションのパーソナライズ機能 |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager]（AAM）と [!DNL Target] | 次のセッションのパーソナライズ機能 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP]（Premium または Ultimate）と [!DNL Target] | 次のセッションのパーソナライズ機能 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | 次のセッションのパーソナライズ機能 |
 | [!DNL Adobe Experience Platform Web SDK] または [!DNL Experience Platform Server-Side API] | [!DNL RTCDP]（任意の SKU）と [!DNL Target] | <ul><li>次のセッションのパーソナライズ機能</li><li>エッジを介した同じページのパーソナライズ機能</li><li>セグメントの共有時に適用されるガバナンス</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] または [!DNL Experience Platform Server-Side API] | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>[!DNL AAM] セグメント</li><li>[!DNL AAM] を介したサードパーティセグメント</li></ul></li><li>エッジを介した同じページのパーソナライズ機能<ul><li>[!DNL RTCDP] セグメント</li><li>セグメントの共有時に適用されるガバナンス</li></ul></li></ul> |
-| [!UICONTROL at.js]と[!DNL Platform Web SDK]の混在 | [!DNL RTCDP]（任意の SKU）と [!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>[!UICONTROL at.js]のすべてのページ</li></ul></li><li>同じページのパーソナライズ機能<ul><li>[!DNL Platform Web SDK] を使用するすべてのページの場合</li></ul></li></ul> |
-| [!UICONTROL at.js]と[!DNL Platform Web SDK]の混在 | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>[!UICONTROL at.js]のすべてのページ</li><li>[!DNL AAM] セグメント</li><li>[!DNL AAM] を介したサードパーティセグメント</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;と[!DNL Platform Web SDK]の混在 | [!DNL RTCDP]（任意の SKU）と [!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>**[!UICONTROL at.js]**&#x200B;のすべてのページ</li></ul></li><li>同じページのパーソナライズ機能<ul><li>[!DNL Platform Web SDK] を使用するすべてのページの場合</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;と[!DNL Platform Web SDK]の混在 | [!DNL RTCDP]（任意の SKU）、[!DNL AAM]、[!DNL Target] | <ul><li>次のセッションのパーソナライズ機能<ul><li>**[!UICONTROL at.js]**&#x200B;のすべてのページ</li><li>[!DNL AAM] セグメント</li><li>[!DNL AAM] を介したサードパーティセグメント</li></ul></li></ul> |
 
 ## セグメント評価時間 {#segment-evaluation-time}
 
@@ -83,14 +83,14 @@ RTCDPについて詳しくは、[Real-Time Customer Data Platformの概要](http
 | シナリオ | エッジセグメント（ミリ秒評価） | ストリーミングセグメント（分単位の評価） | バッチセグメント評価 |
 | --- | --- | --- | --- |
 | [!DNL Adobe Experience Platform] SDK からのイベント／データ | ○ | ○ | 該当なし |
-| [!UICONTROL at.js]からのイベント | × | ○ | 該当なし |
+| **[!UICONTROL at.js]**&#x200B;からのイベント | × | ○ | 該当なし |
 | [!DNL Target Mobile] SDK からのイベント | × | ○ | 該当なし |
 | バッチアップロードからのイベント | × | × | ○ |
 | オフラインデータ（ストリーム）からのイベント | × | ○ | ○ |
 
 ## [!DNL Adobe Experience Platform] のオーディエンスの使用 {#aep}
 
-[!DNL Adobe Experience Platform]で作成された[&#x200B; オーディエンス &#x200B;](/help/main/c-target/c-audiences/audiences.md)を使用すると、よりインパクトのあるパーソナライゼーションにつながる、より豊富な顧客データが得られます。
+[!DNL Adobe Experience Platform]で作成された[ オーディエンス ](/help/main/c-target/c-audiences/audiences.md)を使用すると、よりインパクトのあるパーソナライゼーションにつながる、より豊富な顧客データが得られます。
 
 [!DNL Target] を [!DNL Real-Time Customer Data Platform] に接続することで、顧客は web パーソナライゼーションを強化できます。 この統合により、以前は[!DNL Target]がアクセスできなかった可能性のある新しいセグメントが開かれ、顧客のweb訪問の最初のページでリアルタイムのミリ秒単位のパーソナライゼーションが可能になります。 [!DNL Adobe Experience Platform]で作成されたオーディエンスとプロファイル属性を使用すると、利用可能なデータポイントが拡張され、より詳細なパーソナライゼーションが可能になります。
 
@@ -135,7 +135,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 * [Adobe Target 接続](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=ja){target=_blank}
 * [属性のマップ](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=ja#map-attributes){target=_blank}
 * [エッジのパーソナライゼーション宛先に対するオーディエンスのアクティブ化](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=ja){target=_blank}
-* [&#x200B; [!DNL Adobe Target] およびカスタム Personalizationの宛先を通じた同一ページおよび次ページのパーソナライゼーション](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=ja#same-next-page-personalization){target=_blank}
+* [ [!DNL Adobe Target] およびカスタム Personalizationの宛先を通じた同一ページおよび次ページのパーソナライゼーション](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=ja#same-next-page-personalization){target=_blank}
 
 ## ビデオおよびブログ投稿 {#videos-blogs}
 
@@ -145,9 +145,9 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Real-Time Customer Data Platform]と[!DNL Adobe Target]の次のヒットをパーソナライズする方法を説明します。 [!DNL Real-Time CDP]の[!DNL Adobe Target]宛先では、[!DNL Adobe Target]の[!DNL Experience Platform] セグメントを、ガバナンスとプライバシーをサポートした同ページのパーソナライゼーションと次ページのパーソナライゼーションに使用できます。
 
-詳しくは、[Real-Time CDPとAdobe Targetを使用した次のヒットのパーソナライゼーション &#x200B;](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=ja){target=_blank}を参照してください。
+詳しくは、[Real-Time CDPとAdobe Targetを使用した次のヒットのパーソナライゼーション ](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=ja){target=_blank}を参照してください。
 
->[!VIDEO](https://video.tv.adobe.com/v/342979?captions=jpn&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Real-Time CDP]から[!DNL Target]までのセグメントとプロファイル属性の送信を開始するように、[!DNL Real-Time Customer Data Platform]の[!DNL Adobe Target]宛先を設定する方法を示します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3449794/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Adobe Real-Time Customer Data Platform]から[!DNL Adobe Target]までのセグメントとプロファイル属性をアクティブ化して、web サイト、モバイルアプリ、その他のデジタルプロパティでリアルタイムにパーソナライズされたコンテンツを表示する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3447356/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Adobe Target]の[!DNL Real-Time Customer Data Platform] セグメントを使用して、web サイトとモバイルアプリでパーソナライズされたエクスペリエンスを配信する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3446828/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ AEP/統合プロファイル属性を[!DNL Target]と共有するJSON オファ�
 
 このビデオでは、[!DNL Adobe Target]の[!DNL Adobe Real-Time Customer Data Platform]個のプロファイル属性を使用して、web サイトとモバイルアプリでパーソナライズされたエクスペリエンスを配信する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3451894/?captions=jpn&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
 
 +++
 

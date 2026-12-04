@@ -1,7 +1,7 @@
 ---
 keywords: ウェルカムキット;Target ウェルカムキット;概要;概要;はじめに
-description: Adobe Targetで最初のアクティビティを作成しました。 次の手順 この記事では、その他のリソース、トレーニングチュートリアル、ハウツービデオへのリンクを参照できます。
-title: Target をより効果的に使用するための追加リソースはどこで見つけられますか？
+description: 最初のAdobe [!DNL Target] アクティビティに基づいて構築する追加リソース、トレーニングチュートリアル、およびハウツー動画へのリンクを検索します。
+title: 第 9 章：次の手順とリソース
 feature: Overview
 role: User
 level: Beginner
@@ -31,44 +31,47 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '708'
-ht-degree: 77%
+source-wordcount: '573'
+ht-degree: 15%
 ---
-# 第 9 章：次の手順とリソース
+# 第 9 章：次の手順とリソース {#welcome-kit-9}
 
-最初のアクティビティの実行の基本について説明しました。 アクティビティにより、[!DNL Adobe Target] を使って最適化やパーソナライズをおこなうことで、ビジネスの収益に影響を与える素晴らしい可能性がおわかりいただけたことでしょう。 これはスタートに過ぎません。 2回目の活動で何を重視するかを考える時が来ました。 実行するアクティビティの優先順位付けされたリストを作成することを検討します。 アクティビティ別のアクティビティがどれだけ早く顧客体験を向上させ、ビジネスの成功を促進するか、驚くことでしょう。
+>[!BEGINSHADEBOX]
 
-テストや、パーソナライゼーション、および [!DNL Target] の使い方を学ぶには、いろいろな方法があります。 以下のリソースのリストを確認し、その知識の構築を開始します。 ウェビナーを視聴、Adobe Target のブログを読み、Adobe Summit に出席、Adobe Target のオンラインコミュニティに積極的に参加しましょう。 私たちは常にあなたのプログラムを立ち上げ、成功への道に置くお手伝いをするためにここにいることを忘れないでください。 いつでもご連絡ください。
+**このページで：**&#x200B;最初の[!DNL Target] アクティビティの構築に役立つドキュメント、トレーニング、コミュニティ、およびサポート リソースを見つけます。
 
-[!DNL Target]を使用して最適化とパーソナライゼーションに関する詳細な知識を得るのに役立つ貴重な情報のリストをまとめました。
+>[!ENDSHADEBOX]
+
+最初のアクティビティは、ビジネスの収益に影響を与えるために[!DNL Adobe Target]を使用して最適化およびパーソナライズする可能性を組織に示しますが、それは始まりに過ぎません。 次の良いステップは、次に実行するアクティビティの優先順位付けリストを作成することです。 アクティビティごとに、顧客体験を向上させ、ビジネスの成功を追います。
+
+テスト、パーソナライゼーションおよび[!DNL Target]の詳細については、多くのリソースを利用できます。 次のリストでは、目的ごとにグループ化しています。
 
 ## リソースリンク
 
-* **Adobe Targetの設定**: [!UICONTROL Visual Experience Composer] （VEC）、レポート、[!DNL Scene7]設定、実装、ホスト、環境、応答トークン、ユーザーの設定など、[!DNL Adobe Target]の管理に役立つ情報です。 [Target の管理の概要](/help/main/administrating-target/administrating-target.md)を参照してください。
-* **Adobe Target 製品ドキュメント**：Adobe Target について知る必要のあるすべて。 [Adobe Target 製品ドキュメント](https://experienceleague.adobe.com/docs/target/using/target-home.html?lang=ja)を参照してください。
-* **Adobe Target API および SDK ドキュメント**：クライアントサイドアプリケーション、サーバーサイドアプリケーション、モバイルアプリケーション、IoT などに [!DNL Target] を実装する方法を説明します。 また、[!DNL Target] データをサードパーティのソリューションと交換する方法についても説明します。 [Adobe Target API の概要](/help/main/api/api-overview.md)を参照してください。
-* **Adobe Target アクティビティガイド**： [!DNL Target] で使用できる様々なアクティビティを紹介します。 [Target アクティビティタイプ](/help/main/c-activities/target-activities-guide.md)を参照してください。
-* **Adobe Target のサポート**：問題に行き詰った場合でも、 Adobe Target ユーザーは、いつでもメールや電話でサポートを受けることができます。 [Target エンタープライズサポートページ](https://helpx.adobe.com/jp/contact/enterprise-support.ec.html#target)を参照してください。
+* **Adobe Targetの設定：** **[!UICONTROL Visual Experience Composer]** （VEC）、レポート、[!DNL Scene7]の設定、実装、ホスト、環境、応答トークン、ユーザーの設定など、[!DNL Adobe Target]の管理に役立つ情報。 詳しくは、[Target の管理の概要](/help/main/administrating-target/administrating-target.md)を参照してください。
+* **Adobe Target製品ドキュメント：** [!DNL Adobe Target]について知っておく必要があるすべてのこと。 詳しくは、[Adobe Target製品ドキュメント ](https://experienceleague.adobe.com/docs/target/using/target-home.html?lang=ja)を参照してください。
+* **Adobe Target APIとSDKのドキュメント：** クライアントサイドアプリケーション、サーバーサイドアプリケーション、モバイルアプリ、IoTなどに[!DNL Target]を実装する方法と、[!DNL Target] データをサードパーティソリューションと交換する方法。 詳しくは、[Adobe Target APIの概要](/help/main/api/api-overview.md)を参照してください。
+* **Adobe Target アクティビティ ガイド：** [!DNL Target]で利用できるさまざまなアクティビティの概要です。 詳しくは、[Target のアクティビティタイプ](/help/main/c-activities/target-activities-guide.md)を参照してください。
+* **Adobe Target リリースノート：**&#x200B;各[!DNL Target Standard]および[!DNL Target Premium] リリースの機能、機能強化、および修正に関する情報。 このメモには、Target API、SDK、JavaScript ライブラリ（at.js）などのプラットフォームの変更も含まれています。 詳しくは、[Target リリースノート （最新） ](/help/main/r-release-notes/release-notes.md)を参照してください。
 
 ## トレーニングと有効化
 
-* **Adobe Target チュートリアル**：基本を学んだり、スキルを磨きます。 [Adobe Target チュートリアルのページ](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=ja)を参照してください。
-* **Adobe Target オンデマンドトレーニング**：ご利用いただける様々な Target コースをご覧ください。 [Adobe のトレーニングとチュートリアル](https://helpx.adobe.com/jp/learning.html?promoid=KAUDK)のページを参照してください。
-* **Adobe Target ビデオ：**&#x200B;[!DNL Target] のビデオを視聴して、 成功事例やソリューションの機能をご覧ください。 [Adobe Target Standard および Premium のトレーニングビデオ](/help/main/c-intro/target-standard-premium-training-videos.md)を参照してください
-* **ウェビナーシリーズ**：Adobe Target の基本。 Adobe Target ユーザーに対する最適化の基本を検討する、カスタマーサクセスウェビナーシリーズにご参加ください。 [「Target の基本」ウェビナーシリーズ](/help/main/cmp-resources-and-contact-information.md#concept_11902FAC95C64479AABE020557A7EEE4)を参照してください。
-* **Adobe のサポートの Offie Hour**：「Office Hours」は、Adobe のヘルプチームが率いるイニシアチブです。 これらのセッションは、[!DNL Adobe Experience Cloud] を含む [!DNL Target] ソリューションに関して、参加者が成功を収めるためのヒントとテクニックを紹介することを目的としています。 [Adobe のサポートの営業時間](/help/main/cmp-resources-and-contact-information.md#concept_58EA30379D3B48C4848BA2A8C464A5B7)を参照してください。
-* **Adobe Summit**：デジタルマーケター向けの、年間最大のプロフェッショナルなイベントに参加しましょう。
+* **Adobe Target チュートリアル：**&#x200B;基本を学ぶか、既存のスキルを磨いてください。 詳しくは、[Adobe Target チュートリアルのページ ](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=ja)を参照してください。
+* **Adobe Target オンデマンド トレーニング：** Adobeが提供する様々な[!DNL Target] コース。 詳しくは、[Adobeのトレーニングとチュートリアル ](https://helpx.adobe.com/jp/learning.html?promoid=KAUDK)のページを参照してください。
+* **Adobe Target認定：** Adobe Target試験でAdobe認定エキスパートのステータスを取得し、試験またはトレーニングコースを予約します。 詳しくは、[ トレーニングと認定制度](/help/main/c-intro/training-and-certification.md)を参照してください。
+* **ウェビナーシリーズ：** カスタマーサクセスのAdobe Target基本ウェビナーシリーズでは、[!DNL Adobe Target]人のユーザーを対象に、最適化の基本について説明します。 詳しくは、[Target基本ウェビナーシリーズ ](/help/main/cmp-resources-and-contact-information.md#concept_11902FAC95C64479AABE020557A7EEE4)を参照してください。
+* **Adobe カスタマーケア オフィス時間：** オフィス時間は、Adobe カスタマーケア チームが主導するイニシアチブです。 セッションでは、参加者に情報を提供し、問題のトラブルシューティングを支援し、[!DNL Target]を含む[!DNL Adobe Experience Cloud] ソリューションで成功するためのヒントとコツを共有します。 詳しくは、[Adobe カスタマーケア オフィスの営業時間](/help/main/cmp-resources-and-contact-information.md#concept_58EA30379D3B48C4848BA2A8C464A5B7)を参照してください。
+* **Adobe Target カスタマーケア：**&#x200B;電子メールまたは電話で、いつでも問題をサポートします。 詳しくは、[Target エンタープライズ サポート ページ ](https://helpx.adobe.com/jp/contact/enterprise-support.ec.html#target)を参照してください。
+* **Adobe Summit:** デジタルマーケターのための今年最大のプロイベントが、次の2つの地域で開催されました。
   * [Adobe Summit](https://summit.adobe.com/na/)（北米）
   * [Adobe Summit](https://summit-emea.adobe.com/emea/)（ヨーロッパ、中東、アフリカ）
 
 ## その他のリソース
 
-* **Adobe Target ホームページ**：[!DNL Adobe Target] のホームページ。当社の能力について学び、最新の成功事例をこちらでご覧ください。 [Adobe Target](https://www.adobe.com/jp/marketing/target.html) を参照してください。
-* **ブログ**：[Target のブログ](https://blog.adobe.com/en/topics/target)に従って、最新のニュース、ヒント、成功事例を常に参照してください。
-* **Experience League**：エクスペリエンスのビジネスを開始し、Target コミュニティとつながり、探している答えを見つけるために必要なガイド、イベント、トレーニングを見つけます。 [Adobe Experience League のホームページ](https://experienceleague.adobe.com/ja?lang=ja#home)を参照してください。
-* **Adobe Target 認定制度**：新しい Adobe Target 試験で Adobe Certified expert のステータスを獲得します。 ここで試験のスケジュールを設定、またはトレーニングコースを受けます。 [トレーニングと資格認定](/help/main/c-intro/training-and-certification.md)を参照してください。
-* **Adobe Target のリリースノート**：各 [!DNL Target Standard] および [!DNL Target Premium] リリースの機能、拡張機能および修正点に関する情報です。 また、該当する場合は、Target API、SDK、JavaScript ライブラリ（at.js）およびその他のプラットフォームの変更に関するリリースノートも含まれます。 [Target リリースノート（最新）](/help/main/r-release-notes/release-notes.md)を参照してください。
+* **Adobe Target ホームページ：** [!DNL Adobe Target]の機能と最新のサクセスストーリー。 詳しくは、[Adobe Target](https://www.adobe.com/jp/marketing/target.html)を参照してください。
+* **Adobe Targetのブログ：**&#x200B;最新のニュース、ヒント、成功事例。 詳しくは、[Target ブログ ](https://blog.adobe.com/en/topics/target)を参照してください。
+* **Experience League:** エクスペリエンスビジネスを開始するためのガイド、イベント、トレーニングに加えて、[!DNL Target] コミュニティへのアクセスで回答を見つけることができます。 詳しくは、[Adobe Experience Leagueのホームページ ](https://experienceleague.adobe.com/?lang=ja#home)を参照してください。
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

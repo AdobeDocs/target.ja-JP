@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '373'
 ht-degree: 0%
@@ -28,15 +28,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;では、[!DNL Adobe Target]の[!UICONTROL Offers] ライブラリで、キーワードでコード オファーと画像オファーを検索する方法と、フィルターで結果を絞り込む方法について説明します。
+**このページ：**&#x200B;では、[!DNL Adobe Target]の&#x200B;**[!UICONTROL Offers]** ライブラリで、キーワードでコード オファーと画像オファーを検索する方法と、フィルターで結果を絞り込む方法について説明します。
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]の[!UICONTROL &#x200B; オファー] ライブラリをキーワードで検索して、コード オファーと画像オファーを検索できます。 フィルターは結果を絞り込みます。
+[!DNL Adobe Target]の&#x200B;**[!UICONTROL オファー]** ライブラリをキーワードで検索して、コード オファーと画像オファーを検索できます。 フィルターは結果を絞り込みます。
 
 ## キーワードによるコードオファーの検索
 
-「[!UICONTROL &#x200B; コードオファー]」ページのキーワード検索では、名前またはAEMのパスとタグによってコードオファーが検索されます。
+「**[!UICONTROL コードオファー]**」ページのキーワード検索では、名前またはAEMのパスとタグによってコードオファーが検索されます。
 
 1. 「**[!UICONTROL オファー]**」 > 「**[!UICONTROL コードオファー]**」をクリックします。
 1. 「**[!UICONTROL 検索先]**」ボックスにキーワードを入力します。
@@ -45,15 +45,15 @@ ht-degree: 0%
 
    ![1つのリダイレクトオファーを選択し、「追加」ボタンをクリックしたリダイレクトオファーダイアログの変更](assets/offers_edit.png)
 
-1. （オプション）検索を絞り込むには、**[!UICONTROL フィルターを表示]** アイコン （![&#x200B; フィルターを表示アイコン &#x200B;](/help/main/assets/icons/Filter.svg)）をクリックし、**[!UICONTROL Type]**、**[!UICONTROL Source]**、または&#x200B;**[!UICONTROL AEM Type]**&#x200B;でフィルタリングします。
+1. （オプション）検索を絞り込むには、**[!UICONTROL フィルターを表示]** アイコン （![ フィルターを表示アイコン ](/help/main/assets/icons/Filter.svg)）をクリックし、**[!UICONTROL Type]**、**[!UICONTROL Source]**、または&#x200B;**[!UICONTROL AEM Type]**&#x200B;でフィルタリングします。
 
 ## キーワードによる画像オファーの検索 {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
-[!UICONTROL 画像オファー] ページでキーワード検索を行うと、画像オファーが見つかり、検索ペインのフィルターによってファイルのプロパティ、ステータス、スコアで結果が絞り込まれます。
+**[!UICONTROL 画像オファー]** ページでキーワード検索を行うと、画像オファーが見つかり、検索ペインのフィルターによってファイルのプロパティ、ステータス、スコアで結果が絞り込まれます。
 
 1. 「**[!UICONTROL オファー]**」 > 「**[!UICONTROL 画像オファー]**」をクリックします。
-1. （オプション） [!UICONTROL &#x200B; カード表示]と[!UICONTROL &#x200B; リスト表示]を切り替えるには、[!UICONTROL &#x200B; カード表示] アイコン （![&#x200B; カード表示アイコン &#x200B;](/help/main/assets/icons/ViewCard.svg)）または[!UICONTROL &#x200B; オファー] ライブラリの右上隅にある[!UICONTROL &#x200B; リスト表示] アイコン （![&#x200B; リスト表示アイコン &#x200B;](/help/main/assets/icons/ViewList.svg)）をクリックします。
-1. 左上隅の「**[!UICONTROL コンテンツのみ]**」アイコン（![&#x200B; コンテンツのみアイコン &#x200B;](/help/main/assets/icons/RailLeft.svg)）をクリックして、検索ボックスを表示します。
+1. （オプション） **[!UICONTROL カード表示]**&#x200B;と&#x200B;**[!UICONTROL リスト表示]**&#x200B;を切り替えるには、**[!UICONTROL カード表示]** アイコン （![ カード表示アイコン ](/help/main/assets/icons/ViewCard.svg)）または&#x200B;**[!UICONTROL オファー]** ライブラリの右上隅にある&#x200B;**[!UICONTROL リスト表示]** アイコン （![ リスト表示アイコン ](/help/main/assets/icons/ViewList.svg)）をクリックします。
+1. 左上隅の「**[!UICONTROL コンテンツのみ]**」アイコン（![ コンテンツのみアイコン ](/help/main/assets/icons/RailLeft.svg)）をクリックして、検索ボックスを表示します。
 1. 検索ボックスで、アセットを検索するためのキーワードを入力し、**[!UICONTROL Enter]**&#x200B;を押します。
 1. （条件付き）検索を絞り込むには、左側の&#x200B;**[!UICONTROL フィルターとオプション]** ペインを使用します。
 

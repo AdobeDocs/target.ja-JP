@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -39,9 +39,9 @@ Targetでは、アクティビティの作成時にオーディエンス URL タ
 
 ### オーディエンス URL ターゲティング
 
-アクティビティの作成中にオーディエンス URL ターゲティングを適用するには、**[!UICONTROL エクスペリエンス]** ページ（3段階のガイド付きワークフローの1つ）で、**[!UICONTROL 設定]** アイコン（![設定アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）をクリックし、**[!UICONTROL ページ配信]**&#x200B;をクリックしてから、目的のURLを指定します。
+アクティビティの作成中にオーディエンス URL ターゲティングを適用するには、**[!UICONTROL エクスペリエンス]** ページ（3段階のガイド付きワークフローの1つ）で、**[!UICONTROL 設定]** アイコン（![設定アイコン ](/help/main/assets/icons/Setting.svg)）をクリックし、**[!UICONTROL ページ配信]**&#x200B;をクリックしてから、目的のURLを指定します。
 
-![&#x200B; ページ配信URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/activity-url.png)
+![ ページ配信URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/activity-url.png)
 
 オーディエンス URL ターゲティングでは、URLが完全に一致する必要があります。 URLが一致する場合、Targetはそれ以上のロジックを考慮しません。 上記のURLでは、アクティビティが`www.example.com`に対して実行されるように設定されている場合、オーディエンス URL ターゲティングはクエリに依存しないため、URLは次のURLと一致します。
 
@@ -51,13 +51,13 @@ Targetでは、アクティビティの作成時にオーディエンス URL タ
 
 URLでのオーディエンスターゲティング以外に、クエリに含めることができる特定の値を指定することもできます。
 
-[!UICONTROL &#x200B; テンプレートルール &#x200B;]を介して追加されたオーディエンス URL ターゲティングとURL ターゲティングは、URL ターゲティングとして評価されます（以下のURL ターゲティングを参照）。
+**[!UICONTROL テンプレートルール]**&#x200B;を介して追加されたオーディエンス URL ターゲティングとURL ターゲティングは、URL ターゲティングとして評価されます（以下のURL ターゲティングを参照）。
 
 ### URL ターゲティング {#url-targeting}
 
-URL ターゲティングを適用するには、オーディエンスの作成中に「**[!UICONTROL サイトページ]**」をクリックし、[!UICONTROL &#x200B; オーディエンスの作成] ペインにドロップし、**[!UICONTROL サイトページ]**」をクリックし、最初のドロップダウンリスト（[!UICONTROL 現在ページ &#x200B;]、[!UICONTROL 前ページ &#x200B;]、または[!UICONTROL &#x200B; ランディングページ &#x200B;]）からオプションを選択し、2番目のドロップダウンリストから[!UICONTROL URL]を選択して、目的URLを指定を指定指定します。
+URL ターゲティングを適用するには、オーディエンスの作成中に「**[!UICONTROL サイトページ]**」をクリックし、**[!UICONTROL オーディエンスの作成]** ペインにドロップし、**[!UICONTROL サイトページ]**」をクリックし、最初のドロップダウンリスト（**[!UICONTROL 現在ページ]**、**[!UICONTROL 前ページ]**、または&#x200B;**[!UICONTROL ランディングページ]**）からオプションを選択し、2番目のドロップダウンリストから&#x200B;**[!UICONTROL URL]**&#x200B;を選択して、目的URLを指定を指定指定します。
 
-![&#x200B; サイトページ >現在のページ > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
+![ サイトページ >現在のページ > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
 URL ターゲティングは、URLを評価する一連のルールに変換します。
 
@@ -92,7 +92,7 @@ URL文字列で同じパラメーター名を複数使用する場合、HTTPは�
 
 ## ユーザーが、複数のオーディエンスを対象とする複数のエクスペリエンスを含んだアクティビティの資格を満たす場合、どのエクスペリエンスが表示されますか。 {#section_94A60B11212D48FD8AB0803C6C7E7253}
 
-そのユーザーは、アクティビティの[!UICONTROL ターゲット]ページに表示される最初のエクスペリエンス／オーディエンスの対象になります。
+そのユーザーは、アクティビティの&#x200B;**[!UICONTROL ターゲット]**&#x200B;ページに表示される最初のエクスペリエンス／オーディエンスの対象になります。
 
 例えば、エクスペリエンス/オーディエンスがWindowsをエクスペリエンス A、iOSをエクスペリエンス B、カリフォルニア州をエクスペリエンス Cとしてリストしているとします。 Windows デバイスを使用しているカリフォルニア州のユーザーは、Experience A （Windows オーディエンス）とExperience C （カリフォルニア州オーディエンス）の両方の対象となります。 ターゲットページではエクスペリエンス A の方がエクスペリエンス C より上に表示されるため、このユーザーにはエクスペリエンス A が表示されます。
 
@@ -108,7 +108,7 @@ URL文字列で同じパラメーター名を複数使用する場合、HTTPは�
 
 ## [!DNL Target] ユーザーインターフェイスにすべてのプロファイル パラメーターが表示されないのはなぜですか？ {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target] には、mbox 呼び出しごとに 50 個の独自のプロファイル属性という制限があります。 50を超えるプロファイル属性を[!DNL Target]に渡す必要がある場合は、[!UICONTROL Profile Update] API メソッドを使用して渡すことができます。 詳しくは、Adobe Target API ドキュメントの [Profile Update](https://developers.adobetarget.com/api/#authentication-tokens) を参照してください。
+[!DNL Target] には、mbox 呼び出しごとに 50 個の独自のプロファイル属性という制限があります。 50を超えるプロファイル属性を[!DNL Target]に渡す必要がある場合は、**[!UICONTROL Profile Update]** API メソッドを使用して渡すことができます。 詳しくは、Adobe Target API ドキュメントの [Profile Update](https://developers.adobetarget.com/api/#authentication-tokens) を参照してください。
 
 ## 訪問者が見るべきではないAP アクティビティのエクスペリエンスを見ているのはなぜですか？ {#section_41CECEAE0881446A8D9F3B016857914B}
 

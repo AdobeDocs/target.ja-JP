@@ -20,10 +20,10 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b31c0a47b82e0b96fa061075f1b8d388b6c0b567
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '134'
-ht-degree: 37%
+source-wordcount: '127'
+ht-degree: 39%
 ---
 # [!DNL Recommendations]の計画と実装 {#plan-implement}
 
@@ -33,6 +33,6 @@ ht-degree: 37%
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target Recommendations]の使用を開始する前に、サイト上のいくつかの手順を完了する必要があります。 [Adobe Target開発者ガイド &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}では、サイトに[!DNL Recommendations]を実装する方法と、[!DNL Target]を実装する方法について説明しています。
+[!DNL Adobe Target Recommendations]の使用を開始する前に、サイト上のいくつかの手順を完了する必要があります。 [Adobe Target開発者ガイド ](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}では、サイトに[!DNL Recommendations]を実装する方法と、[!DNL Target]を実装する方法について説明しています。
 
-詳細と手順の説明については、*Adobe Target開発者ガイド* ポータルの[推奨事項の計画と実装](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=ja){target=_blank}を参照してください。
+詳細と手順の説明については、[推奨事項の計画と実装](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=ja){target=_blank}を参照してください。

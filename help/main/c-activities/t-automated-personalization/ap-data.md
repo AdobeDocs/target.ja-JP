@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2038'
+source-wordcount: '2034'
 ht-degree: 50%
 ---
 # [!DNL Target]個の機械学習アルゴリズムで使用されるデータ {#ap-data}
@@ -49,11 +49,11 @@ ht-degree: 50%
 
 [!DNL Adobe Target]は、様々なデータを自動的に収集して使用し、**[!UICONTROL Automated Personalization]** （AP）および&#x200B;**[!UICONTROL 自動ターゲット]** （AT）アクティビティでパーソナライゼーションアルゴリズムを構築します。 訪問者が&#x200B;**[!UICONTROL Automated Personalization]**&#x200B;または&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティにエントリすると、情報のスナップショットが「トレーニングレコード」（パーソナライゼーションアルゴリズムが学習する訪問者データ）のセットに渡されます。
 
-[!DNL Target] パーソナライゼーション アルゴリズムについて詳しくは、[&#x200B; ランダム フォレスト アルゴリズム &#x200B;](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)を参照してください。
+[!DNL Target] パーソナライゼーション アルゴリズムについて詳しくは、[ ランダム フォレスト アルゴリズム ](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)を参照してください。
 
 ## 既定の[!DNL Target]属性カテゴリ
 
-次の表は、**[!UICONTROL Automated Personalization]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティによって収集されたデータをデフォルトで示しています。ただし、[!DNL Target]またはその他の[!DNL Adobe] ソリューションは含まれていません。 このテーブルには、[Personalization インサイトレポート &#x200B;](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)でこれらの属性を示すために使用される命名規則も含まれています。 入力データセットはいつでも増やすことができます。 追加のデータをアップロードする方法について詳しくは、 [!DNL Target]  パーソナライゼーションアルゴリズム [&#128279;](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)の データのアップロードを参照してください。
+次の表は、**[!UICONTROL Automated Personalization]**&#x200B;および&#x200B;**[!UICONTROL 自動ターゲット]** アクティビティによって収集されたデータをデフォルトで示しています。ただし、[!DNL Target]またはその他の[!DNL Adobe] ソリューションは含まれていません。 このテーブルには、[Personalization インサイトレポート ](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)でこれらの属性を示すために使用される命名規則も含まれています。 入力データセットはいつでも増やすことができます。 追加のデータをアップロードする方法について詳しくは、 [!DNL Target]  パーソナライゼーションアルゴリズム ](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)の[ データのアップロードを参照してください。
 
 | データカテゴリ | システム接頭辞 | 説明 | **[!UICONTROL インサイト]** レポートの表示名 |
 | --- | --- | --- | --- |
@@ -74,14 +74,14 @@ ht-degree: 50%
 | 顧客属性 | CRS | 顧客属性が[[!DNL Adobe Experience Cloud Customer Attributes Service]](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html?lang=ja){target=_blank}経由で[!DNL Target] プロファイルにアップロードされました。 | カスタム – 訪問者プロファイル - [属性名] |
 | URL パラメーター | URL | URLと、現在表示されているページのURL パラメーター。 | カスタム - URL パラメーター – [URL パラメーター] |
 | 参照 URL | REF | 参照URLと、参照URLのURL パラメーター。 | カスタム - [参照URL パラメーター] - [ パラメーター値] |
-| [!DNL Adobe Experience Cloud]個の共有オーディエンス | AAM | 他の[!DNL Adobe Experience Cloud] ソリューション （[!DNL Adobe Audience Manager]および[!DNL Adobe Analytics]など、[[!DNL Experience Cloud Audience Library]](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html?lang=ja){target=_blank}経由）から[!DNL Target]と共有されたすべてのオーディエンス。 | カスタム - Experience Cloud オーディエンス - [ オーディエンス名] |
+| [!DNL Adobe Experience Cloud]個の共有オーディエンス | AAM | 他の[!DNL Adobe Experience Cloud] ソリューション （[!DNL Adobe Audience Manager]および[!DNL Adobe Analytics]など、[[!DNL Experience Cloud Audience Library]](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html){target=_blank}経由）から[!DNL Target]と共有されたすべてのオーディエンス。 | カスタム - Experience Cloud オーディエンス - [ オーディエンス名] |
 | [!DNL Adobe Experience Platform Real-time CDP]人のオーディエンス | UPS | **[!UICONTROL 宛先]**&#x200B;を介して[!DNL Target]と共有されたPlatform Real-Time CDP オーディエンス。 |  |
 
 ## [!DNL Target]個の機械学習アルゴリズムの機能をブロック中
 
 [!DNL Target]個のマシンラーニングアルゴリズムから機能をブロックして、**[!UICONTROL Automated Personalization]**&#x200B;または&#x200B;**[!UICONTROL 自動ターゲット]**&#x200B;のモデルまたはアクティビティで使用できないようにすることができます。
 
-詳しくは、*[!DNL Adobe Target]開発者ガイド*&#x200B;の「[&#x200B; モデル API （ブロックリストへの登録）の概要](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=ja){target=_blank}」を参照してください。
+詳しくは、[ モデル API （モデルのブロックリストに加える）の概要](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=ja){target=_blank}を参照してください。
 
 ## デバイスとモバイルデータ {#device-mobile}
 

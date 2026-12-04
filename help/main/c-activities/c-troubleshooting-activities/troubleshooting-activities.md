@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -109,7 +109,7 @@ ht-degree: 7%
 
 * アクティビティを再構築します。
 
-ページの変更が[!DNL Target]のコンテンツ表示機能にどのような影響を与えるかについて詳しくは、[&#x200B; ページの変更シナリオ &#x200B;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-scenarios.md)を参照してください。
+ページの変更が[!DNL Target]のコンテンツ表示機能にどのような影響を与えるかについて詳しくは、[ ページの変更シナリオ ](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-scenarios.md)を参照してください。
 
 +++
 
@@ -126,7 +126,7 @@ ht-degree: 7%
 * IDを使用して、テストされる各要素を一意に識別するようにページコードを更新します。
 * 前述のように、クラスまたは兄弟を動的に変更するのをやめます。
 
-ページの変更が[!DNL Target]のコンテンツ表示機能にどのような影響を与えるかについて詳しくは、[&#x200B; ページの変更シナリオ &#x200B;](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-scenarios.md)を参照してください。
+ページの変更が[!DNL Target]のコンテンツ表示機能にどのような影響を与えるかについて詳しくは、[ ページの変更シナリオ ](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/vec-scenarios.md)を参照してください。
 
 +++
 
@@ -167,13 +167,13 @@ ht-degree: 7%
 [!DNL Target]でユーザーとして追加された後、アクティビティを作成するには&#x200B;**[!UICONTROL 承認者]**&#x200B;の役割が必要です。
 
 * アカウントの管理者に承認者を依頼します。
-* 管理者である場合は、[!DNL Target]の&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL ユーザー]**&#x200B;の&#x200B;**[!UICONTROL 承認者]**&#x200B;の役割を自分に与えます。 [承認者の役割を自分に割り当てる](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7)を参照してください。
+* 管理者である場合は、[!DNL Target]の&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL ユーザー]**&#x200B;の&#x200B;**[!UICONTROL 承認者]**&#x200B;の役割を自分に与えます。 [承認者の役割を自分に割り当てる](/help/main/administrating-target/start-target.md#assign-approver)を参照してください。
 
 +++
 
 </br>
 
-+++ [!DNL Target] APIを使用してアクティビティをアクティブ化しましたが、アクティビティは[!DNL Target] UIで[!UICONTROL 非アクティブ &#x200B;]のステータスを示します
++++ [!DNL Target] APIを使用してアクティビティをアクティブ化しましたが、アクティビティは[!DNL Target] UIで[!UICONTROL 非アクティブ ]のステータスを示します
 
 [!DNL Target] APIを使用してUI外でアクティビティをアクティブ化するなど、特定のアクションを実行する場合、更新がUIに反映されるまでに最大10分かかる場合があります。
 

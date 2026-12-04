@@ -21,7 +21,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1079'
 ht-degree: 40%
@@ -40,18 +40,18 @@ ht-degree: 40%
 
 1. 「**[!UICONTROL 選択]**」をクリックして、次のいずれかのオプションを選択します。
 
-   * [!UICONTROL 国/地域]
-   * [!UICONTROL 状態]
-   * [!UICONTROL 市区町村]
-   * [!UICONTROL 郵便番号]
-   * [!UICONTROL 経度]
-   * [!UICONTROL 緯度]
-   * [!UICONTROL DMA]
-   * [!UICONTROL 携帯電話会社]
+   * **[!UICONTROL 国/地域]**
+   * **[!UICONTROL 状態]**
+   * **[!UICONTROL 市区町村]**
+   * **[!UICONTROL 郵便番号]**
+   * **[!UICONTROL 経度]**
+   * **[!UICONTROL 緯度]**
+   * **[!UICONTROL DMA]**
+   * **[!UICONTROL 携帯電話会社]**
 
    訪問者の地域情報は、[!DNL Target] 場所リクエスト（mbox リクエスト）の発信元 IP アドレスから決定されます。 IP-to-geo 解決は、新しいセッションの最初の呼び出しに対して行われます。 つまり、訪問者の IP アドレスが訪問のセッション中に変更された場合でも、地域情報は最初の呼び出しの IP アドレスに基づきます。
 
-   [!UICONTROL Mobile Carrier]の場合、[!DNL Target]はIP アドレス登録データ（IP アドレスのブロックを所有するユーザー）を使用して、[Mobile Country Codes （MCC）とMobile Network Codes MNC） &#x200B;](https://www.mcc-mnc.com)を使用して適切なモバイル キャリアを決定します。
+   **[!UICONTROL Mobile Carrier]**&#x200B;の場合、[!DNL Target]はIP アドレス登録データ（IP アドレスのブロックを所有するユーザー）を使用して、[Mobile Country Codes （MCC）とMobile Network Codes MNC） ](https://www.mcc-mnc.com)を使用して適切なモバイル キャリアを決定します。
 
 1. 演算子と適切な値を指定します。
 1. （オプション）オーディエンスの追加ルールを設定します。
@@ -189,13 +189,13 @@ AOLがトラフィックをプロキシする方法により、[!DNL Target]は�
 
 +++
 
-## トレーニングビデオ：オーディエンスの作成![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
+## トレーニングビデオ：オーディエンスの作成![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
 
 このビデオでは、オーディエンスのカテゴリの使用について説明しています。
 
 * オーディエンスの作成
 * オーディエンスカテゴリの定義
 
->[!VIDEO](https://video.tv.adobe.com/v/3507771?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

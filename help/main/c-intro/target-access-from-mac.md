@@ -19,79 +19,79 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '370'
-ht-degree: 46%
+source-wordcount: '471'
+ht-degree: 21%
 ---
-# Adobe Experience Cloud から [!DNL Target] へのアクセス
+# Adobe Experience Cloud から [!DNL Target] へのアクセス {#access-target}
 
-[!DNL Adobe Experience Cloud] から [!DNL Adobe Target] へのアクセス、デフォルトのランディングページの設定および [!DNL Target] ユーザーインターフェイスの言語の変更に関する情報です。
+>[!BEGINSHADEBOX]
 
-## Adobe [!DNL Target]にログインして、既定の組織を設定します。
+**このページ：**&#x200B;では、[!DNL Adobe Experience Cloud]から[!DNL Adobe Target]にサインインし、既定の組織を設定し、[!DNL Target] ユーザーインターフェイスとドキュメントの言語を変更する方法を説明します。
 
-1. [Adobe Experience Cloud](https://experience.adobe.com/) に新規登録します。
+>[!ENDSHADEBOX]
 
+[!DNL Adobe Target]は[!DNL Adobe Experience Cloud]から利用できます。ログイン時にデフォルトで開く組織を設定することもできます。 [!DNL Target] ユーザーインターフェイスの言語を選択し、お好みの言語で製品ドキュメントを読むことができます。
+
+## Targetにログインし、デフォルトの組織を設定します
+
+[!DNL Experience Cloud]にログインして[!DNL Target]を開きます。 ログイン時に使用するデフォルトの組織を設定することもできます。
+
+1. [Adobe Experience Cloud](https://experience.adobe.com/)にログインします。
 1. ナビゲーションバーの&#x200B;**[!UICONTROL アプリアイコン]**&#x200B;をクリックし、**[!UICONTROL ターゲット]**&#x200B;をクリックします。
 
-   また、メインウィンドウの[!DNL Target]パネルをクリックして、[!DNL Target]（またはアクセス権のある他の [!DNL Adobe Experience Cloud] ソリューション）にアクセスすることもできます。
+   メインウィンドウの[!DNL Target] パネルをクリックして、[!DNL Target]またはその他の[!DNL Adobe Experience Cloud] ソリューションにアクセスすることもできます。
 
    ![アプリケーションアイコン](/help/main/c-intro/assets/appmenu-new.png)
 
-1. （オプション） [!DNL Experience Cloud]にログインするときにデフォルトの組織を設定するには、プロファイルアバターの下の&#x200B;**[!UICONTROL 環境設定]**&#x200B;をクリックし、デフォルトの組織を設定します。
+1. （オプション） [!DNL Experience Cloud]にログインするときにデフォルトの組織を設定するには、プロファイルアバターの下の「**[!UICONTROL 環境設定]**」をクリックし、デフォルトの組織を設定します。
 
    ![ランディングページ](/help/main/c-intro/assets/pagepref-new.png)
 
-## [!DNL Target] UIの既定の言語を変更する {#language}
+## Target UIのデフォルト言語の変更 {#language}
+
+[!DNL Target] UIの言語は、[!DNL Adobe] プロファイルの優先言語です。 変更するには：
 
 1. [!DNL Adobe Experience Cloud]または[!DNL Target]にログインしたら、プロファイルアバターをクリックし、**[!UICONTROL 環境設定]**&#x200B;をクリックします。
-
 1. **[!UICONTROL Adobe アカウント]**&#x200B;をクリックして、[!DNL Adobe] プロファイルにアクセスします。
 
    ![アドビアカウント](/help/main/c-intro/assets/adobe-account.png)
 
-1. [!UICONTROL &#x200B; アカウント &#x200B;] ページの&#x200B;**[!UICONTROL 優先言語]** セクションで、**[!UICONTROL 追加]**。
+1. **[!UICONTROL アカウント]** ページの&#x200B;**[!UICONTROL 優先言語]** セクションで、「**[!UICONTROL 追加]**」をクリックします。
 
-   このテキストは、Adobeから問い合わせがあった場合に[!DNL Adobe]が使用する言語であることを示しています。 これは、[!DNL Target]およびその他[!DNL Adobe Experience Cloud]の解決策のUIで使用される言語でもあります。 複数の言語を選択できます。
+   選択した言語は、[!DNL Adobe]がAdobeから問い合わせたときに使用する言語です。 また、[!DNL Target]およびその他の[!DNL Adobe Experience Cloud]の解決策のUIで使用される言語でもあります。 複数の言語を選択できます。
 
 1. 最初の言語（プライマリ）を選択し、必要に応じて二番目の言語を選択します。
 
-   [!DNL Target] UI は次の言語で入手できます。ただし、通知はより多くの言語で利用できます。
-
-   * 英語
-   * スペイン語
-   * フランス語
-   * ドイツ語
-   * 日本語
-   * イタリア語
-   * ポルトガル語（ブラジル）
-   * 簡体字中国語
-   * 繁体字中国語
-   * 韓国語
+   [!DNL Target] UIは、[ サポートされている言語](#supported-languages)に記載されている言語で使用できます。 通知は、より多くの言語で利用できます。
 
 1. 「**[!UICONTROL Save]**」をクリックします。
+1. [!DNL Adobe Experience Cloud]または[!DNL Target]からログアウトし、もう一度ログインして変更内容を有効にします。
 
-1. [!DNL Adobe Experience Cloud]または[!DNL Target]からログアウトして、再度ログインして変更内容を有効にします。
+## Target ドキュメントの言語を変更する {#doc-lang}
 
-## [!DNL Target]製品ドキュメントの言語を変更する {#doc-lang}
+お使いのオペレーティングシステムやブラウザーの設定で、優先言語を検出し、その言語のドキュメント（使用できる場合）を表示する必要があります。 [!DNL Target] ドキュメントは自動的に翻訳され、英語ドキュメントに加えられた変更から数時間以内に英語版と同期されます。
 
-お使いのオペレーティングシステムやブラウザーの設定で、優先言語を検出し、その言語のドキュメント（使用できる場合）を表示する必要があります。 [!DNL Target]件のドキュメントは自動的に翻訳され、英語ドキュメントに変更が加えられてから数時間以内に英語版と同期されます。
-
-ページヘッダーの右上にあるグローブアイコン（![言語切り替え](/help/main/assets/icons/GlobeGrid.svg)）をクリックすると、サポートされている任意の言語にすばやく変更できます。
+サポートされている任意の言語に言語を変更するには、ページヘッダーの右上にある&#x200B;**グローブ** （![言語切り替え](/help/main/assets/icons/GlobeGrid.svg)）アイコンをクリックします。
 
 ![言語を変更](/help/main/c-intro/assets/mt-original.png)
 
-[!DNL Target] ドキュメントは、以下の言語で利用できます。
+## サポートされている言語 {#supported-languages}
 
-* 英語
-* スペイン語
-* フランス語
-* ドイツ語
-* 日本語
-* イタリア語
-* ポルトガル語（ブラジル）
-* 簡体字中国語
-* 繁体字中国語
-* 韓国語
+[!DNL Target] UIと[!DNL Target] ドキュメントは、次の言語で利用できます。
+
+| 言語 | [!DNL Target] UI | [!DNL Target]件のドキュメント |
+|--- |--- |--- |
+| 英語 | ○ | ○ |
+| スペイン語 | ○ | ○ |
+| フランス語 | ○ | ○ |
+| ドイツ語 | ○ | ○ |
+| 日本語 | ○ | ○ |
+| イタリア語 | ○ | ○ |
+| ポルトガル語（ブラジル） | ○ | ○ |
+| 簡体字中国語 | ○ | ○ |
+| 繁体字中国語 | ○ | ○ |
+| 韓国語 | ○ | ○ |
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-access-from-mac.md}}

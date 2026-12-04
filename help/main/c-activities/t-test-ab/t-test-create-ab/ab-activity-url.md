@@ -1,6 +1,6 @@
 ---
 keywords: アクティビティ url;url；別のurl
-description: A/B、エクスペリエンスのターゲット設定、または多変量テスト アクティビティで[!UICONTROL &#x200B; アクティビティ URL]を設定して、テスト ページを定義し、正確なテスト デザインを確保する方法を説明します。
+description: A/B、エクスペリエンスのターゲット設定、または多変量テスト アクティビティで[!UICONTROL  アクティビティ URL]を設定して、テスト ページを定義し、正確なテスト デザインを確保する方法を説明します。
 title: A/B、エクスペリエンスのターゲット設定、または多変量テストアクティビティのアクティビティ URLは何ですか？
 feature: A/B Tests
 role: User
@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -33,7 +33,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL &#x200B; アクティビティ URL]によって、アクティビティで使用されるページが決まります。 これは、[!UICONTROL Visual Experience Composer] （VEC）または[!UICONTROL &#x200B; フォームベースのExperience Composer]で開くページで、[!DNL Adobe Target]でアクティビティが設計されている場合に表示されます。
+**[!UICONTROL アクティビティ URL]**&#x200B;によって、アクティビティで使用されるページが決まります。 これは、**[!UICONTROL Visual Experience Composer]** （VEC）または&#x200B;**[!UICONTROL フォームベースのExperience Composer]**&#x200B;で開くページで、[!DNL Adobe Target]でアクティビティが設計されている場合に表示されます。
 
 ## アクティビティ URLを指定 {#specify-url}
 
@@ -41,13 +41,13 @@ ht-degree: 25%
 
 >[!NOTE]
 >
->[!DNL Target]は、URL プロトコル （[!DNL https]と[!DNL http]）を区別しません。 結果、[!DNL `http://www.adobe.com/jp`]と[!DNL `https://www.adobe.com/jp`]は両方とも一致します。
+>[!DNL Target]は、URL プロトコル （[!DNL https]と[!DNL http]）を区別しません。 結果、[!DNL `http://www.adobe.com`]と[!DNL `https://www.adobe.com`]は両方とも一致します。
 
-[!DNL Target] [at.js JavaScript ライブラリまたは [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=ja){target=_blank}を含まないサイトのURLを指定した場合、ページ要素を選択することはできません。
+[!DNL Target] [at.js JavaScript ライブラリまたは [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}を含まないサイトのURLを指定した場合、ページ要素を選択することはできません。
 
 ## 別のページを表示 {#different-page}
 
-デフォルトでは、VECまたは[&#x200B; フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)は、[Visual Experience Composer設定](/help/main/administrating-target/visual-experience-composer-set-up.md)で指定されたページを開きます。 アクティビティ作成中に、異なるページを指定することもできます。
+デフォルトでは、VECまたは[ フォームベースのExperience Composer](/help/main/c-experiences/form-experience-composer.md)は、[Visual Experience Composer設定](/help/main/administrating-target/visual-experience-composer-set-up.md)で指定されたページを開きます。 アクティビティ作成中に、異なるページを指定することもできます。
 
 VECが開いた後に別のページを表示するには：
 
