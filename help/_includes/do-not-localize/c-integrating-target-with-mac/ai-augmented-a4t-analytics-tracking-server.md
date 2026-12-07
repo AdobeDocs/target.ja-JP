@@ -9,58 +9,56 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to find the Analytics tracking server, with the Adobe Experience Platform Debugger or the browser's Developer Tools, and how to specify it for activities that use Adobe Analytics for Adobe Target (A4T).
+* **TL;DR:** Explains when an Analytics tracking server must be specified for A4T activities, how to identify it with the Adobe Experience Platform Debugger or the Developer Tools of the browser, and where to enter it in the activity.
 
 **Intents:**
 
-* Determine whether a tracking server must be specified for an A4T activity.
-* Get the Analytics tracking server with the Adobe Experience Platform Debugger.
-* Get the Analytics tracking server with the browser's Developer Tools.
-* Identify whether a tracking server is first-party or third-party, including CNAME first-party implementations.
-* Paste the tracking server in the Tracking Server field of an activity.
+* Determine when an Analytics tracking server must be specified for an activity that uses Adobe Analytics for Adobe Target (A4T).
+* Recognize a first-party tracking server, a third-party tracking server and a CNAME implementation from the hostname of a request.
+* Find the tracking server with the Adobe Experience Platform Debugger.
+* Find the tracking server with the Developer Tools of the browser.
+* Enter the tracking server in the Tracking Server field of the Goals & Settings page of the activity.
 
 **Glossary:**
 
-* **Analytics tracking server** *(product-specific)*: the hostname of the Analytics request, which A4T requires to be sent in all calls to Modstats from Target so that data from Target goes to the correct location in Analytics.
-* **First-party tracking server**: a tracking server for which the hostname of the request matches the domain you are on. For example, if you are on `adobe.com`, `adobe.com` is the first-party tracking server.
-* **Third-party tracking server**: typically `[company].sc.omtrdc.net`, where the company is the name of your company, but it always ends in `sc.omtrdc.net`.
-* **CNAME implementations**: `sstats.adobe.com` is an example of a CNAME first-party tracking server for an https (secure) request. `stats.adobe.com` is an example of a CNAME first-party request for an http (non-secure) page.
+* **Analytics tracking server** *(product-specific)*: The server identified by the hostname of a request. A4T requires it to be sent in all calls to Modstats from Target so that data from Target goes to the correct location in Analytics.
+* **First-party tracking server:** A tracking server whose request hostname matches the domain of the page. Example from the page: on `adobe.com`, `adobe.com` is the first-party tracking server.
+* **Third-party tracking server:** A tracking server whose hostname is typically `[company].sc.omtrdc.net`, where company is the name of the company, and always ends in `sc.omtrdc.net`.
+* **CNAME implementation:** A CNAME first-party tracking server. Examples from the page: `sstats.adobe.com` for an https (secure) request and `stats.adobe.com` for an http (non-secure) page.
 
 **Prerequisites and permissions:**
 
-* Select Analytics as the Reporting Source for the activity for the Tracking Server field to be available.
+* Select Analytics as the Reporting Source of the activity so that the Tracking Server field is available.
 
 **Applicability:**
 
-* Applies: the requirement to specify an Analytics tracking server applies to activities that use Adobe Analytics for Adobe Target (A4T) when you are using an older version of at.js.
-* Does not apply: the requirement to specify a tracking server when you are using at.js version 0.9.1 (or later), because the at.js library automatically sends tracking server values to Target and you can leave the Tracking Server field empty on the Goals & Settings page during activity creation.
+* Applies: activities that use A4T with an older version of at.js.
+* Does not need to be specified during activity creation: activities with at.js version 0.9.1 (or later). The at.js library automatically sends tracking server values to Target, so the Tracking Server field on the Goals & Settings page can be left empty during activity creation.
 
 **Terminology:**
 
-* Canonical name: Analytics tracking server — variants: tracking server.
-* Acronym: A4T (Adobe Analytics for Adobe Target).
-* Do not confuse: "First-party tracking server" ≠ "Third-party tracking server" (the hostname of the request matches the domain you are on versus a hostname that always ends in `sc.omtrdc.net`).
+* Canonical name: Adobe Analytics for Adobe Target — Acronym: A4T.
 
 **FAQ:**
 
-* **Do I need to specify a tracking server?** If you are using an older version of at.js, you must specify an Analytics tracking server for activities that use A4T. You do not need to if you are using at.js version 0.9.1 (or later).
-* **Why does A4T need a tracking server?** A4T requires an Analytics tracking server to be sent in all calls to Modstats from Target, to ensure that data from Target goes to the correct location in Analytics.
-* **What can I use when an implementation has multiple tracking servers?** Use the Adobe Experience Platform Debugger or your browser's Developer Tools to determine the correct tracking server for your activity.
-* **Where do I see the tracking server in the Developer Tools?** On the Network tab, filter for `/ss,` to display the Analytics requests. The tracking server is the hostname of the request.
-* **Where do I see the tracking server in the debugger?** Click Analytics in the left navigation menu. The tracking server is found in the Hostname section of the debugger.
-* **Can I specify a default tracking server?** You can specify a default tracking server for each account. Contact Customer Care to specify or modify the default.
+* **Why does an A4T activity need a tracking server?** A4T requires an Analytics tracking server to be sent in all calls to Modstats from Target, so that data from Target goes to the correct location in Analytics.
+* **Do I need to specify a tracking server with at.js version 0.9.1 or later?** No. The tracking server does not need to be specified during activity creation, and the Tracking Server field can be left empty.
+* **How do I find the correct tracking server when I use multiple tracking servers?** Use the Adobe Experience Platform Debugger or the Developer Tools of the browser. The hostname of the request identifies the tracking server.
+* **Where do I find the tracking server in the debugger?** In the Hostname section of the debugger, after you select Analytics in the left navigation menu.
+* **How do I find the tracking server in the Developer Tools of the browser?** Filter for `/ss,` on the Network tab to display the Analytics requests. The tracking server is the hostname of the request.
+* **Where do I enter the tracking server?** In the Tracking Server field, in the Reporting Settings section of the Goals & Settings page of the activity.
 
 **Personas:**
 
-* **marketer:** Can leave the Tracking Server field empty on the Goals & Settings page during activity creation when using at.js version 0.9.1 (or later). The page states that the at.js library then automatically sends tracking server values to Target. Where: "Applicability".
-* **developer:** Can find the Analytics tracking server with the Adobe Experience Platform Debugger or the browser's Developer Tools. On the Network tab, filter for `/ss,` to display the Analytics requests. The tracking server is the hostname of the request. Where: "FAQ".
+* **marketer:** Can enter the tracking server in the Tracking Server field, in the Reporting Settings section of the Goals & Settings page of the activity, after selecting Analytics as the Reporting Source. Can leave the field empty during activity creation with at.js version 0.9.1 (or later). Where: "Enter the tracking server".
+* **developer:** Can find the tracking server with the Adobe Experience Platform Debugger (Hostname section) or by filtering for `/ss,` on the Network tab of the browser Developer Tools. Can recognize a first-party, third-party (ends in `sc.omtrdc.net`) or CNAME tracking server from the request hostname. Where: "Tracking server types".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** From the page on which you are creating your activity, open the Adobe Experience Platform Debugger and select Analytics in the left navigation menu.
-* **Success check:** The Analytics tracking server is found in the Hostname section of the debugger, or as the hostname of the request on the Network tab.
+* **First minimal step:** Open the Adobe Experience Platform Debugger from the page on which the activity is created, then select Analytics in the left navigation menu.
+* **Success check:** The Analytics tracking server appears in the Hostname section of the debugger, or as the hostname of the request when you filter for `/ss,` on the Network tab.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 0b71cf0e -->
+<!-- ai-section-version: 1 | source-hash: cf36b8e2 -->

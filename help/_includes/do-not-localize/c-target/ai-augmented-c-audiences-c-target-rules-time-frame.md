@@ -9,61 +9,65 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** The Time Frame rule in Adobe Target audiences lets you use start and end dates and times, and optionally Week and Day Parting options, to target users who visit your site during a specific time frame.
+* **TL;DR:** The Time Frame category of the audience builder in Adobe Target adds start and end dates and times, and Week and Day Parting options add recurring patterns, so that content is shown only during a specific period, or on specific days of the week and times of the day.
 
 **Intents:**
 
-* Add start and end dates and times to an audience to target users who visit your site during a specific time frame.
-* Leave the start date or the end date empty so that targeting follows the activity's schedule.
-* Use the same audience in multiple activities without making a copy of the audience, while controlling the start and end dates at the activity level.
-* Set recurring patterns of days of the week and times with Set frequency.
-* Understand which time zone the Start/End dates and the Week and Day Parting options use.
+* Create an audience that targets visitors who access a site during a specific time frame.
+* Specify the Start and End dates and times of an audience.
+* Leave the start date, the end date, or both empty so that the activity controls the schedule.
+* Set recurring patterns with Set frequency, including days of the week and times.
+* Add several frequency patterns to the same audience.
+* Use the combined, ad hoc audiences feature to target low-spenders with specific content during a period and with other content after it.
 
 **Glossary:**
 
-* **Time Frame** *(product-specific)*: a rule that you drag and drop into the audience builder pane to specify the Start and End dates and times for the audience.
-* **Week and Day Parting** *(product-specific)*: options that create recurring patterns for audience targeting, set with Set frequency and the Frequency options.
-* **Frequency** *(product-specific)*: options used to select one or more days of the week and to set the start and end times.
+* **Time Frame** *(product-specific)*: a category of the audience builder that adds start and end dates and times to target users who visit a site during a specific time frame.
+* **Start / End** *(product-specific)*: the dates and times that bound the audience. An empty start date starts targeting according to the schedule of the activity. An empty end date continues targeting until the end date and time of the activity.
+* **Set frequency** *(product-specific)*: the option that sets recurring patterns, including days of the week and times.
+* **Add frequency** *(product-specific)*: the option that specifies additional patterns.
+* **Week and Day Parting** *(product-specific)*: the options that create recurring patterns for audience targeting.
 
 **Guardrails:**
 
-* Target time audiences do not take into account Daylight Saving Time (DST) changes. You must manually re-save audiences to account for DST changes.
-* The time zone for Start/End dates is displayed as GMT +/- NN:NN, where NN:NN is the offset from GMT, and reflects the account-level time zone rather than the visitor's time zone. For example, California's time zone would be displayed as GMT -08:00.
-* The time zone for Week and Day Parting is displayed as GMT +/- NN:NN, where NN:NN is the offset from GMT, and reflects the account-level time zone rather than the visitor's time zone. For example, California's time zone for Pacific Daylight Time would be displayed as GMT -07:00.
+* The time zone for the start and end dates is displayed as GMT +/- NN:NN, where NN:NN is the offset from GMT. It reflects the account-level time zone rather than the visitor's time zone. For example, the time zone of California is displayed as GMT -08:00.
+* The time zone for Week and Day Parting is displayed in the same format and also reflects the account-level time zone rather than the visitor's time zone. For example, the time zone of California for Pacific Daylight Time is displayed as GMT -07:00.
+* Target time audiences do not take into account Daylight Saving Time (DST) changes. Audiences must be re-saved manually to account for DST changes.
 
 **Terminology:**
 
-* Canonical name: Time Frame
-* Related option: Week and Day Parting
-* Acronym: DST (Daylight Saving Time)
+* Canonical name: Adobe Target — Acronym: AT — variants: Target.
+* Canonical name: Time Frame (category of the audience builder) — variants: "time frame".
+* Canonical name: Week and Day Parting.
+* Acronym: DST — Daylight Saving Time.
 
 **FAQ:**
 
-* **How do I target users who visit my site during a specific time frame?** Add start and end dates and times with the Time Frame rule in Adobe Target audiences.
-* **What happens when I leave the start date empty?** Targeting starts according to the activity's schedule.
-* **What happens when I leave the end date empty?** Targeting continues until the activity's end date and time.
-* **Can I use the same audience in multiple activities?** Yes. When you leave the start and end dates empty, you can use the same audience in multiple activities without making a copy of the audience, while controlling the start and end dates at the activity level.
-* **How do I create recurring patterns?** Click Set frequency, select one or more days of the week, then set the start and end times. Click Add frequency to specify additional patterns.
-* **Do Target time audiences take into account Daylight Saving Time changes?** No. You must manually re-save audiences to account for DST changes.
+* **Can I target visitors who visit my site at specific times?** Yes. Use the Time Frame category of the audience builder to specify the Start and End dates and times for the audience.
+* **Can I leave the start date or the end date empty?** Yes. Leave the start date empty to start targeting according to the schedule of the activity. Leave the end date empty to continue targeting until the end date and time of the activity.
+* **Can I leave both dates empty?** Yes. This makes it possible to use the same audience in multiple activities, without making a copy of the audience, while controlling the start and end dates at the activity level.
+* **How do I set recurring patterns?** Select Set frequency, select one or more days of the week, then set the start and end times. Select Add frequency to specify additional patterns.
+* **Whose time zone is used for the dates and the Week and Day Parting?** The account-level time zone, not the visitor's time zone.
+* **Do time audiences take Daylight Saving Time changes into account?** No. Audiences must be re-saved manually to account for DST changes.
 
 **Examples:**
 
-* Using the combined, ad hoc audiences feature, you can target low-spenders with specific content during the three days leading up to Black Friday and other content after Black Friday.
-* You could use Frequency options to display a "Chat Now" option to visitors only during the days and hours that your call center is staffed.
+* Display a "Chat Now" option to visitors only during the days and hours that a call center is staffed, using the Frequency options.
+* Using the combined, ad hoc audiences feature, target low-spenders with specific content during the three days leading up to Black Friday, and with other content after Black Friday.
 
 **Related pages:**
 
-* Combining Time Frame with other audience rules, for example to target low-spenders before and after Black Friday: combined, ad hoc audiences feature (c-target/combining-multiple-audiences.md)
+* Combining audiences, as in the Black Friday example: combined, ad hoc audiences feature (c-target/combining-multiple-audiences.md)
 
 **Personas:**
 
-* **marketer:** Can add start and end dates and times with the Time Frame rule in Adobe Target audiences. Can leave the start date empty so targeting starts according to the activity's schedule, or leave the end date empty so targeting continues until the activity's end date and time. Can select Set frequency, choose one or more days of the week, set the start and end times, and select Add frequency for additional patterns. The page states that Target time audiences do not take into account Daylight Saving Time changes, so you must manually re-save audiences. Where: "FAQ".
+* **marketer:** Can use the Time Frame category of the audience builder to specify the Start and End dates and times of an audience. Can leave the start date, the end date, or both empty so that the activity controls the schedule. Can select Set frequency to set recurring patterns with days of the week and times. Can select Add frequency to specify additional patterns. The page states that the time zone reflects the account-level time zone rather than the visitor's time zone. The page also states that time audiences do not take into account Daylight Saving Time changes, so audiences must be re-saved manually. Where: "Create an audience for a time frame".
 
 **Onboarding:**
 
 * **Level:** Beginner, Intermediate
-* **First minimal step:** In the Target interface, select Audiences > Create Audience, name the audience, then drag and drop Time Frame into the audience builder pane.
+* **First minimal step:** In the Target interface, select Audiences > Create Audience, name the audience, and drag and drop Time Frame into the audience builder pane.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 9f92c4a2 -->
+<!-- ai-section-version: 1 | source-hash: 6b0eaea0 -->

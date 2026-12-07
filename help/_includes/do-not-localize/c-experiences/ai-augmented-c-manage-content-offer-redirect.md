@@ -9,85 +9,78 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to create redirect offers that guide browsers to a different page, and how to use them in activities with the Form-Based Experience Composer.
+* **TL;DR:** A redirect offer sends visitors to a different page instead of changing pieces of content within a page, and this page explains how to create one and how to apply it in activities.
 
 **Intents:**
 
+* Understand when a redirect offer suits the comparison of two completely different pages in an A/B test.
+* Choose the redirect URL and the options of a redirect offer.
 * Create a redirect offer from the Code Offers page.
-* Create a redirect offer using the Form-Based Experience Composer.
-* Compare two completely different pages in an A/B test, with one experience pointing to the default page A and the other redirecting to page B.
-* Propagate the URL parameters of the previous page to the redirected page.
-* Use a redirect offer in an activity created in the Form-Based Experience Composer.
+* Create a redirect offer in the Form-Based Experience Composer.
+* Apply a redirect offer in an activity with the Change Redirect Offer option.
 
 **Glossary:**
 
-* **Redirect offer** *(product-specific)*: An offer configured to redirect the visitor to a different page. It executes JavaScript code to redirect the browser, using the `window.location.replace();` method, so the page the visitor is redirected from is not stored in the browser history.
-* **Include all URL parameters** *(product-specific)*: An option that propagates all the URL parameters present on the previous page to the redirected page.
-* **Pass mbox session ID** *(product-specific)*: An option that automatically includes the `sessionId` in the redirect. The `sessionId` matches the visitor's cookie so the visitor can continue to be tracked and the proper content is shown.
-* **Form-Based Experience Composer** *(product-specific)*: A non-visual experience and offer creation interface that is useful in creating experiences for A/B Tests, Experience Targeting (XT), Automated Personalization (AP), and Recommendations activities when the Visual Experience Composer is not available or practical for use.
+* **Redirect offer** *(product-specific)*: An offer that runs JavaScript code that redirects the browser to a different page. The code uses the `window.location.replace();` method, so the page that the visitor is redirected from is not stored in the browser history.
+* **Form-Based Experience Composer** *(product-specific)*: A non-visual interface for creating experiences and offers, used to apply redirect offers in activities.
+* **Include all URL parameters** *(product-specific)*: A redirect offer option that propagates all the URL parameters present on the previous page to the redirected page.
+* **Pass mbox session ID** *(product-specific)*: A redirect offer option that includes the `sessionId` automatically in the redirect. The `sessionId` matches the cookie of the visitor, so the visitor continues to be tracked and the proper content is shown.
 
 **Guardrails:**
 
+* Consult the implementation consultant before launching tests that use redirect offers.
 * The redirect URL must be an absolute URL.
-* Redirect offers result in an infinite loop if the redirect URL also qualifies the user for the same activity. To prevent this, add a query parameter to the redirect URL (for example, `?redirect=true`), then check in the activity audience or in the template rule that this query parameter is not present, so the user does not re-qualify for the activity after being redirected.
-* Pass mbox session ID is required to redirect to a different domain. This option is required only when you are testing clicks from an email or clicks from one domain to another. With the 1st- & 3rd-party cookie setup, you do not need to pass the mbox session ID when crossing domains, because it is persistent on the 3rd-party cookie, so it is not necessary in the URL.
-
-**Prerequisites and permissions:**
-
-* For redirect offers in activities using Analytics as the reporting source (A4T), the implementation must meet certain minimum requirements.
+* A redirect offer causes an infinite loop if the redirect URL also qualifies the visitor for the same activity. To prevent the loop, add a query parameter to the redirect URL (for example, `?redirect=true`), then check in the activity audience or in the template rule that this parameter is not present.
+* The Pass mbox session ID option is required to redirect to a different domain, but only when testing clicks from an email or clicks from one domain to another.
+* With the first-party and third-party cookie setup, the mbox session ID does not need to be passed when crossing domains.
+* Redirect offers in activities that use Analytics as the reporting source (A4T) require an implementation that meets minimum requirements, and further important information applies.
 
 **Applicability:**
 
-* Applies: redirect offers can be created on the Offers > Code Offers page or in the Form-Based Experience Composer, and are applied using the Form-Based Experience Composer.
-* Does not apply: you cannot create or apply redirect offers in the Visual Experience Composer (VEC), and you cannot use redirect offers in AJAX mboxes (`mboxUpdate`).
+* Redirect offers can be created on the Offers > Code Offers page or in the Form-Based Experience Composer.
+* Redirect offers cannot be created or applied in the Visual Experience Composer (VEC).
+* Redirect offers cannot be used in AJAX mboxes (`mboxUpdate`).
+* The Form-Based Experience Composer is useful in A/B Tests, Experience Targeting (XT), Automated Personalization (AP), and Recommendations activities when the Visual Experience Composer is not available or practical.
+* The Workspace selection applies to a Target Premium account.
 
 **Terminology:**
 
-* Canonical name: Redirect offer
-* Synonyms: "Form-Based Experience Composer" = "Forms-Based Experience Composer"
-* Acronym: A4T (Analytics as the reporting source)
-* Acronym: VEC (Visual Experience Composer)
-* Acronym: XT (Experience Targeting)
-* Acronym: AP (Automated Personalization)
+* Canonical name: Redirect offer — variants: Redirect Offer (menu label).
+* Acronyms: A4T, VEC, XT, AP (all used on the page).
+* Do not confuse: "redirect offer" ≠ "HTML offer". To pass the referrer value of the landing page, use an HTML offer instead of a redirect offer.
 
 **FAQ:**
 
-* Can I create or apply a redirect offer in the Visual Experience Composer (VEC)? No, you cannot create or apply redirect offers in the Visual Experience Composer (VEC).
-* Can I use a redirect offer in an AJAX mbox? No, you cannot use redirect offers in AJAX mboxes (`mboxUpdate`).
-* Must the redirect URL be an absolute URL? Yes, the URL you specify for the redirect offer must be an absolute URL.
-* Which offer type do I use to pass the referrer value of the landing page? Use an HTML offer rather than a redirect offer.
-* Do I need to pass the mbox session ID when crossing domains with the 1st- & 3rd-party cookie setup? No, you do not need to pass the mbox session ID, because it is persistent on the 3rd-party cookie.
+* **When does a redirect offer suit a test?** It suits the comparison of two completely different pages, where an A/B test compares page A with page B.
+* **How does the A/B Test activity use a redirect offer?** The A/B Test activity has two experiences: one points to the default page A, and the other uses a redirect offer to send the visitor to page B.
+* **Can visitors still use the back button of the browser?** Yes. The code uses the `window.location.replace();` method, so the page that the visitor is redirected from is not stored in the browser history.
+* **Can a redirect offer be created in the Visual Experience Composer?** No. Redirect offers cannot be created or applied in the Visual Experience Composer (VEC).
+* **What does Include all URL parameters do?** It propagates all the URL parameters present on the previous page to the redirected page.
+* **When is Pass mbox session ID required?** It is required to redirect to a different domain, but only when testing clicks from an email or clicks from one domain to another.
 
 **Examples:**
 
-* Include all URL parameters option: to redirect people directly from a men's page to a men's shirts category page while passing the dynamic parameters in the URL (used to track if people reached the site via email, banner ad, search ad, or organically), enable the option. The redirect offer on page `https://www.mycompany.com/mens.html?emailId=123` then automatically becomes `https://www.mycompany.com/mensShirts.html?emailId=123` when all you entered in the URL box was `https://www.mycompany.com/mensShirts.html`.
-* A/B test of two different pages: set up an A/B Test activity with two experiences, one pointing to the default page A, and the other redirecting to page B using a redirect offer.
-
-**Best practices:**
-
-* Provide a descriptive name for the offer, which helps you and others quickly find the offer in the Assets library.
-* Ask your implementation consultant before launching these tests.
-* If you want to pass the referrer value of the landing page, use an HTML offer rather than a redirect offer.
+* Include all URL parameters: a redirect from a men's page to a men's shirts category page can keep the dynamic parameters of the URL, which track whether visitors reached the site via email, banner ad, search ad, or organically. With this option enabled, the redirect offer on the page `https://www.mycompany.com/mens.html?emailId=123` automatically becomes `https://www.mycompany.com/mensShirts.html?emailId=123` when only `https://www.mycompany.com/mensShirts.html` was entered in the URL box.
 
 **Related pages:**
 
-* Creating a redirect offer or applying one in an activity, with detailed step-by-step instructions: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
-* Redirect offers in activities using Analytics as the reporting source (A4T), minimum requirements for the implementation: Analytics as the reporting source (c-integrating-target-with-mac/a4t/a4t.md)
-* Redirect offers in activities using Analytics as the reporting source (A4T), important information to know: Redirect Offers - A4T FAQ (c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
-* Setting up an experience that redirects: Redirect to a URL (c-experiences/c-visual-experience-composer/redirect-offer.md)
-* Selecting the workspace when you have a Target Premium account: workspace (administrating-target/c-user-management/property-channel/properties-overview.md)
-* Target Premium account when creating a redirect offer from the Code Offers page: Target Premium account (c-intro/intro.md)
+* To create or apply a redirect offer in an activity: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
+* For redirect offers in activities that use Analytics as the reporting source (A4T): Redirect Offers - A4T FAQ (c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
+* For the Analytics as the reporting source (A4T) option: Analytics as the reporting source (c-integrating-target-with-mac/a4t/a4t.md)
+* To set up an experience that redirects: Redirect to a URL (c-experiences/c-visual-experience-composer/redirect-offer.md)
+* For a Target Premium account: Target Premium account (c-intro/intro.md)
+* To select the workspace: workspace (administrating-target/c-user-management/property-channel/properties-overview.md)
 
 **Personas:**
 
-* **marketer:** Can specify an absolute URL for a redirect offer. Can add a query parameter such as `?redirect=true` to the redirect URL and check in the activity audience or in the template rule that it is not present. The page states that redirect offers result in an infinite loop if the redirect URL also qualifies the user for the same activity. Where: "Guardrails".
+* **marketer:** Can create a redirect offer from the Offers > Code Offers page or in the Form-Based Experience Composer. Can enter an absolute redirect URL and select the options Include all URL parameters and Pass mbox session ID. Can apply the offer in an activity with Content > More Actions > Change Redirect Offer, for example in an A/B Test that compares page A with page B. The page states that redirect offers cannot be created or applied in the Visual Experience Composer (VEC). The page states that they cannot be used in AJAX mboxes (`mboxUpdate`). Where: "Create redirect offers".
 
 **Onboarding:**
 
 * **Level:** Intermediate
 * **First minimal step:** Select Offers, then the Code Offers tab, then select Create Offer > Redirect Offer.
-* **Next:** Apply a redirect offer in an activity: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
+* **Next:** To set up an experience that redirects: Redirect to a URL (c-experiences/c-visual-experience-composer/redirect-offer.md); For redirect offers in activities that use Analytics as the reporting source (A4T): Redirect Offers - A4T FAQ (c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 4090b95b -->
+<!-- ai-section-version: 1 | source-hash: 58b0a522 -->

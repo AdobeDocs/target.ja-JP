@@ -9,55 +9,65 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page lists the first steps an administrator completes after receiving an invitation to join Adobe Target through the Adobe Experience Cloud: get invited, accept the invitation and link the account, and assign yourself the Approver role.
+* **TL;DR:** This page lists the first tasks a Target administrator completes after receiving the invitation to the Adobe Experience Cloud: get invited, accept the invitation and link the Target account, and assign the Approver role.
 
 **Intents:**
-* Understand the workflow an administrator follows after being invited to Adobe Target.
-* Accept the invitation to the Adobe Experience Cloud and link Target to the Experience Cloud account.
-* Assign yourself the Approver role for Target, using the guidance that matches your license (Target Standard or Target Premium).
-* Find which users can edit settings in the Administration sections of Target since April 22, 2025.
+
+* Understand the order of the first administrator tasks: get invited, accept the invitation and link the Target account, then assign the Approver role.
+* Know what the system administrator must do in the Adobe Admin Console before the invitation email is sent.
+* Accept the invitation to the Adobe Experience Cloud, accept the End User License Agreement (EULA) and link Target to the Experience Cloud account.
+* Find the guidance for assigning the Approver role according to the license of the organization (Target Standard or Target Premium).
+* Find the next step after these tasks: set up the users, or configure account defaults.
 
 **Glossary:**
-* **Product profiles** *(product-specific)*: groups of users.
-* **End User License Agreement (EULA)**: agreement to accept after receiving the invitation to join the Adobe Experience Cloud and signing in.
+
+* **Approver role** *(product-specific)*: The role that is assigned for Target after the administrator accepts the invitation and signs in.
+* **Product profiles** *(product-specific)*: Groups of users. The system administrator adds the administrator to one or more role-specific product profiles.
+* **End User License Agreement (EULA)**: The agreement that the administrator accepts after the invitation to the Adobe Experience Cloud arrives and the administrator signs in.
 
 **Guardrails:**
-* If you do not link your account, you cannot access Target.
+
+* If the account is not linked, Target cannot be accessed.
 
 **Prerequisites and permissions:**
-* A system administrator in the Adobe Admin Console must add you as a user in Target by inviting you to join.
-* The administrator should also add you to one or more role-specific product profiles (groups of users). Both tasks are done in the Adobe Admin Console.
-* Before April 22, 2025: users with Approvers rights in the Adobe Admin Console could edit or change all settings on the Administration pages in Target, regardless of their Target role.
-* Effective April 22, 2025: only Product and Solutions admins can update settings in the Administration sections, regardless of their roles in Target workspaces. Users without this permission have read-only access to the Administration sections.
+
+* A system administrator in the Adobe Admin Console must add the administrator as a user in Target by inviting them to join.
+* The system administrator should also add the administrator to one or more role-specific product profiles. Both tasks are done in the Adobe Admin Console.
 
 **Terminology:**
-* Canonical name: Adobe Target — variants: Target
-* Acronym: EULA (End User License Agreement)
+
+* Canonical name: Approver role — variants: "Approver".
+* Acronym: EULA — End User License Agreement.
+* Synonyms: "Adobe Experience Cloud" = "Experience Cloud".
 
 **FAQ:**
-* **Who adds me as a user in Target?** A system administrator in the Adobe Admin Console must add you as a user in Target by inviting you to join.
-* **What happens if I do not link my account?** If you do not link your account, you cannot access Target.
-* **Which role do I assign myself after I accept the invitation?** After you accept the invitation and sign in, confirm that Target appears in your Experience Cloud account, then assign yourself the Approver role for Target.
-* **Who can update settings in the Administration sections effective April 22, 2025?** Only Product and Solutions admins can update settings in the Administration sections, regardless of their roles in Target workspaces.
-* **What can users without this permission do in the Administration sections?** They have read-only access to the Administration sections.
+
+* **What are the first tasks of a Target administrator?** Get invited, accept the invitation and link the Target account, and assign the Approver role.
+* **Who invites the administrator to Target?** A system administrator in the Adobe Admin Console adds the administrator as a user in Target by inviting them to join.
+* **What happens if the account is not linked?** Target cannot be accessed.
+* **What if no product profiles with entitlements appear to link?** There might not yet be product profiles with entitlements to link. The system administrator can assign those in the Adobe Admin Console.
+* **How are the privileges refreshed so that the product opens?** Sign out of the Adobe Experience Cloud, and then sign back in.
+* **Where is the Approver role guidance?** It depends on the license of the organization: Target Standard or Target Premium. See Related pages.
 
 **Related pages:**
-* When you are ready to configure account defaults: How Do I Administer Target? (administrating-target/administrating-target.md)
+
+* To set up the users for Target Standard or Target Premium after the first tasks: Manage users (administrating-target/c-user-management/c-user-management/user-management.md)
+* When ready to configure account defaults: Get started with administering Target (administrating-target/administrating-target.md)
 * For help finding Administration in the UI: Understand the Target UI (c-intro/understand-the-target-ui.md)
-* To set up users for Target Standard or Target Premium, with an overview and links to the correct workflow for your license: User management (administrating-target/c-user-management/user-management.md)
-* If your organization has a Target Standard license, for guidance on assigning the Approver role: Learn how to specify roles and permissions (administrating-target/c-user-management/c-user-management/user-management.md)
-* If your organization has a Target Premium license, for guidance on assigning the Approver role: Step 6: Specify roles and permissions (administrating-target/c-user-management/property-channel/properties-overview.md)
+* For assigning the Approver role with a Target Standard license: Learn how to specify roles and permissions (administrating-target/c-user-management/c-user-management/user-management.md)
+* For assigning the Approver role with a Target Premium license: Step 6: Specify roles and permissions (administrating-target/c-user-management/property-channel/properties-overview.md)
 
 **Personas:**
 
-* **admin:** Can update settings in the Administration sections as a Product and Solutions admin. The page states that effective April 22, 2025, only Product and Solutions admins can update these settings, regardless of their roles in Target workspaces, and that users without this permission have read-only access. Where: "Prerequisites and permissions".
+* **admin:** Can complete the first Target administrator tasks: get invited, accept the invitation and link the Target account, and assign the Approver role. The administrator accepts the End User License Agreement (EULA), selects Link Account and Link Target, enters the Target username and password, and signs out and back in to refresh the privileges. The Approver role guidance depends on the license: Target Standard or Target Premium. The page states that if the account is not linked, Target cannot be accessed. Where: "Accept the invitation".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Accept the invitation to the Adobe Experience Cloud, sign in, and accept the End User License Agreement (EULA).
-* **Next:** When you are ready to configure account defaults: How Do I Administer Target? (administrating-target/administrating-target.md); To set up users for Target Standard or Target Premium: User management (administrating-target/c-user-management/user-management.md)
+* **First minimal step:** Accept the invitation to the Adobe Experience Cloud.
+* **Success check:** Target appears in the Experience Cloud account after you accept the invitation and sign in.
+* **Next:** After the first tasks, to set up the users for Target Standard or Target Premium: Manage users (administrating-target/c-user-management/c-user-management/user-management.md); When ready to configure account defaults: Get started with administering Target (administrating-target/administrating-target.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 3c388214 -->
+<!-- ai-section-version: 1 | source-hash: bfda7672 -->

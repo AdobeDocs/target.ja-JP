@@ -9,73 +9,75 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Explains that Experience Fragments (XFs) and Content Fragments (CFs) created in Adobe Experience Manager (AEM) can be used in Target activities to aid optimization and personalization, and which activity types and composers support each fragment type.
+* **TL;DR:** Adobe Experience Manager (AEM) Experience Fragments (XFs) and Content Fragments (CFs) can be used in Target activities to aid optimization and personalization, and the page states which composers and activity types can use each fragment type.
 
 **Intents:**
 
-* Find out which Target activity types support AEM Experience Fragments and Content Fragments.
-* Find out which Target activity types do not support them.
-* Identify which composer can consume Experience Fragments and which can consume Content Fragments in Target activities.
-* Find where to check the requirements for each fragment type.
+* Understand how AEM Experience Fragments and Content Fragments are used in Target activities.
+* Identify which composers can consume Experience Fragments and which can consume Content Fragments.
+* Check whether Experience Fragments and Content Fragments are available for a given activity type.
+* Find the requirements page for each fragment type.
+* Find where to read about the similarities and differences between the two fragment types.
 
-**Guardrails:**
+**Glossary:**
 
-* Content Fragments can be consumed in Target activities using the Form-Based Experience Composer only.
+* **Experience Fragments (XFs):** Fragments created in AEM that can be used in Target activities. *(product-specific)*
+* **Content Fragments (CFs):** Fragments created in AEM that can be used in Target activities. *(product-specific)*
+* **Automated Personalization (AP):** An activity type listed in the availability table. *(product-specific)*
+* **Experience Targeting (XT):** An activity type listed in the availability table. *(product-specific)*
+* **Multivariate Test (MVT):** An activity type listed in the availability table. *(product-specific)*
 
 **Prerequisites and permissions:**
 
-* You must be an Adobe Experience Manager (AEM) customer to use these features.
-* Ensure that you meet the requirements for each fragment type (Experience Fragment or Content Fragment).
+* An Adobe Experience Manager (AEM) customer account is required for these features.
+* The requirements differ for each fragment type: see the Experience Fragment requirements and the Content Fragment requirements.
 
 **Applicability:**
 
-* Applies: Experience Fragments and Content Fragments are available for the A/B Test, Auto-Allocate, Auto-Target, Automated Personalization (AP) and Experience Targeting (XT) activity types.
-* Does not apply: Experience Fragments and Content Fragments are not available for the Multivariate Test (MVT) and Recommendations activity types.
-* Applies: Experience Fragments can be consumed in Target activities using the Visual Experience Composer (VEC) and the Form-Based Experience Composer.
+* Experience Fragments: can be consumed by the Visual Experience Composer and the Form-Based Experience Composer.
+* Content Fragments: can be consumed by the Form-Based Experience Composer only.
+* Available (Yes) for Experience Fragments and Content Fragments in these activity types: A/B Test, Auto-Allocate, Auto-Target, Automated Personalization, Experience Targeting.
+* Not available (No) for Experience Fragments and Content Fragments in these activity types: Multivariate Test, Recommendations.
 
 **Terminology:**
 
-* Canonical name: Experience Fragments — Acronym: XFs (Experience Fragments)
-* Canonical name: Content Fragments — Acronym: CFs (Content Fragments)
-* Acronym: AEM (Adobe Experience Manager)
-* Acronym: AP (Automated Personalization)
-* Acronym: XT (Experience Targeting)
-* Acronym: MVT (Multivariate Test)
-* Acronym: VEC (Visual Experience Composer)
+* Canonical names: Experience Fragments (XFs) and Content Fragments (CFs), created in Adobe Experience Manager (AEM).
+* Acronyms: AEM = Adobe Experience Manager, XF = Experience Fragment, CF = Content Fragment, VEC = Visual Experience Composer, AP = Automated Personalization, XT = Experience Targeting, MVT = Multivariate Test, AI = Artificial Intelligence, ML = Machine Learning.
+* Do not confuse: "Experience Fragments" ≠ "Content Fragments". The page says they might seem similar on the surface, but each fragment type plays key roles in different use cases.
 
 **FAQ:**
 
-* Which Target activity types can use Experience Fragments and Content Fragments? They are available for the A/B Test, Auto-Allocate, Auto-Target, Automated Personalization (AP) and Experience Targeting (XT) activity types.
-* Are Experience Fragments and Content Fragments available for Multivariate Test (MVT) and Recommendations activities? No, they are not available for the Multivariate Test (MVT) and Recommendations activity types.
-* Which composers can I use to consume Experience Fragments in Target activities? You can use the Visual Experience Composer (VEC) and the Form-Based Experience Composer.
-* Which composer can I use to consume Content Fragments in Target activities? You can use the Form-Based Experience Composer only.
-* Do I need to be an AEM customer to use these features? Yes, these features require that you are an Adobe Experience Manager (AEM) customer.
+* **Which composers can consume Experience Fragments?** The Visual Experience Composer (VEC) and the Form-Based Experience Composer.
+* **Which composers can consume Content Fragments?** The Form-Based Experience Composer only.
+* **Do I need an AEM customer account?** Yes. The page states that these features require an Adobe Experience Manager (AEM) customer account.
+* **Can I use Experience Fragments or Content Fragments in a Multivariate Test activity?** No. The availability table lists Multivariate Test as not available.
+* **Can I use them in a Recommendations activity?** No. The availability table lists Recommendations as not available.
+* **Where can I read how the two fragment types are similar and different?** The page points to the external article "Understand Content Fragments and Experience Fragments".
 
 **Related pages:**
 
-* To check the requirements for Experience Fragments before using them: Experience Fragment (c-integrating-target-with-mac/aem/experience-fragments-aem.md)
-* To check the requirements for Content Fragments before using them: Content Fragment (c-integrating-target-with-mac/aem/content-fragments-aem.md)
-* For an activity type where these fragments are available: A/B Test (c-activities/t-test-ab/test-ab.md)
-* For an activity type where these fragments are available: Auto-Allocate (c-activities/automated-traffic-allocation/automated-traffic-allocation.md)
-* For an activity type where these fragments are available: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
-* For an activity type where these fragments are available: Automated Personalization (AP) (c-activities/t-automated-personalization/automated-personalization.md)
-* For an activity type where these fragments are available: Experience Targeting (XT) (c-activities/t-experience-target/experience-target.md)
-* For an activity type where these fragments are not available: Multivariate Test (MVT) (c-activities/c-multivariate-testing/multivariate-testing.md)
-* For an activity type where these fragments are not available: Recommendations (c-recommendations/recommendations.md)
-* For consuming Experience Fragments in Target activities: Visual Experience Composer (c-experiences/c-visual-experience-composer/visual-experience-composer.md)
-* For consuming Experience Fragments or Content Fragments in Target activities: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
+* For Experience Fragment requirements: Experience Fragment requirements (c-integrating-target-with-mac/aem/experience-fragments-aem.md)
+* For Content Fragment requirements: Content Fragment requirements (c-integrating-target-with-mac/aem/content-fragments-aem.md)
+* For a composer that can consume Experience Fragments: Visual Experience Composer (c-experiences/c-visual-experience-composer/visual-experience-composer.md)
+* For a composer that can consume Experience Fragments and Content Fragments: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
+* For the A/B Test activity type: A/B Test (c-activities/t-test-ab/test-ab.md)
+* For the Auto-Allocate activity type: Auto-Allocate (c-activities/automated-traffic-allocation/automated-traffic-allocation.md)
+* For the Auto-Target activity type: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
+* For the Automated Personalization activity type: Automated Personalization (AP) (c-activities/t-automated-personalization/automated-personalization.md)
+* For the Experience Targeting activity type: Experience Targeting (XT) (c-activities/t-experience-target/experience-target.md)
+* For the Multivariate Test activity type: Multivariate Test (MVT) (c-activities/c-multivariate-testing/multivariate-testing.md)
+* For the Recommendations activity type: Recommendations (c-recommendations/recommendations.md)
 
 **Personas:**
 
-* **marketer:** Can use Experience Fragments and Content Fragments created in AEM in A/B Test, Auto-Allocate, Auto-Target, Automated Personalization (AP) and Experience Targeting (XT) activities. Can consume Experience Fragments with the Visual Experience Composer (VEC) and the Form-Based Experience Composer. Can consume Content Fragments with the Form-Based Experience Composer only. The page states that these fragments are not available for Multivariate Test (MVT) and Recommendations activities, and that these features require that you are an AEM customer. Where: "Considerations".
+* **marketer:** Can use Experience Fragments and Content Fragments created in Adobe Experience Manager (AEM) in Target activities to aid optimization and personalization. Can consume Experience Fragments in the Visual Experience Composer (VEC) and the Form-Based Experience Composer, and Content Fragments in the Form-Based Experience Composer only. Can use both fragment types in A/B Test, Auto-Allocate, Auto-Target, Automated Personalization (AP) and Experience Targeting (XT) activities. The page states that both fragment types are not available in Multivariate Test (MVT) and Recommendations activities, and that an AEM customer account is required. Where: "Availability and requirements".
 
 **Onboarding:**
 
 * **Level:** Beginner, Intermediate
-* **First minimal step:** Ensure that you meet the requirements for each fragment type: Experience Fragment or Content Fragment.
-* **Previous:** Check the requirements for Experience Fragments: Experience Fragment (c-integrating-target-with-mac/aem/experience-fragments-aem.md); Check the requirements for Content Fragments: Content Fragment (c-integrating-target-with-mac/aem/content-fragments-aem.md)
-* **Next:** Consume Experience Fragments in Target activities: Visual Experience Composer (c-experiences/c-visual-experience-composer/visual-experience-composer.md); Consume Content Fragments or Experience Fragments in Target activities: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
+* **First minimal step:** Check the requirements for your fragment type, Experience Fragment requirements or Content Fragment requirements, and make sure you have an AEM customer account.
+* **Next:** Check the requirements for Experience Fragments: Experience Fragment requirements (c-integrating-target-with-mac/aem/experience-fragments-aem.md); Check the requirements for Content Fragments: Content Fragment requirements (c-integrating-target-with-mac/aem/content-fragments-aem.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 912636c1 -->
+<!-- ai-section-version: 1 | source-hash: 0f0510ea -->

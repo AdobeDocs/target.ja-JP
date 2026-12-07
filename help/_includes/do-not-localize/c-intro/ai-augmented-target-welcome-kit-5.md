@@ -9,58 +9,64 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This chapter (Chapter 5) offers nine testing and personalization ideas, inspired by real customer activities, to use as inspiration for your own Target activities, and it lists test duration best practices.
+* **TL;DR:** This page offers nine testing and personalization ideas, inspired by real customer activities, for Target activities, and lists best practices for test duration.
 
 **Intents:**
 
-* Find ideas for Target testing and personalization activities, inspired by real activities run by customers.
-* Test customer journey personalization against static experiences or randomly delivered experiences.
-* Target first-time visitors and repeat customers differently.
-* Test website design, for example the placement of Call to Actions (CTAs) and CTA button colors.
-* Improve conversion from search with targeted content.
-* Learn the test duration best practices: minimum activity duration, minimum Results Confidence Level, minimum Conversion Per Experience, and consistency in results.
+* Find ideas for personalization activities, such as testing customer journey personalization, targeting first-time visitors and repeat customers differently, and not leading visitors to a dead end.
+* Find ideas for testing website design and conversion, such as testing website design, improving conversion from search with targeted content, and incorporating behavioral economics tactics in tests.
+* Find ideas for mobile experiences and mobile apps, such as reducing the number of touches required to convert, promoting the mobile app on the website, and using mobile app innovations.
+* Look up the test duration best practices: minimum activity duration, minimum results confidence level, minimum conversions per experience, and consistency in results.
+
+**Glossary:**
+
+* **Target** *(product-specific)*: the product the ideas are intended for; the page writes it as "Target".
+* **Adobe Audience Manager** *(product-specific)*: used, according to the page, to discover and create the audiences to personalize to with second- and third-party data.
+* **Interstitial landing page**: a landing page that explicitly promotes the app when visitors arrive on the home page.
+* **Graph view**: the view in Target in which you confirm that results are consistent and stable.
 
 **Terminology:**
 
-* Canonical name: Target
-* Acronym: CTA (Call to Actions)
+* Canonical name: Adobe Target — Acronym: AT — variants: Target
+* Acronym: CTA — calls to action
 
 **FAQ:**
 
-* **Where do the ideas on this page come from?** They are inspired by real activities run by customers that have lifted conversion rates and revenue.
-* **What if an idea is not an exact fit for my organization?** Consider developing an activity based on the spirit of the test or personalization idea.
-* **How long should a test activity run?** Run a test activity for at least 14 days.
-* **What confidence level should results reach?** Run a test activity until results reach a minimum of 90% confidence.
-* **How many conversions per experience should a test activity have?** Run a test activity until there are at least 500 conversions per experience.
+* **Where do the ideas on this page come from?** They are inspired by real activities run by customers that lifted conversion rates and revenue.
+* **What if an idea is not an exact fit for my organization?** The page states that brainstorming can lead to an activity based on the spirit of the test or personalization idea.
+* **How long should I run a test activity?** The test duration best practices say to run a test activity for at least 14 days, until results reach a minimum of 90% confidence, and until there are at least 500 conversions per experience.
 * **How do I confirm that results are consistent and stable?** View them in the graph view in Target.
+* **How many touches should a mobile conversion take?** The page states that conversion should occur within three touches, with the aim of reducing that to two touches if at all possible.
 
 **Examples:**
 
-* Idea 1, test customer journey personalization: when a visitor who falls into a "serious gamer" audience for a telecommunications company visits the company's website, deliver an experience that includes copy and imagery that resonates with gamers and an offer for high-speed internet. Audiences can be discovered and created using second- and third-party data in Adobe Audience Manager.
-* Idea 3, test website design: test removing the traditional left or right hand product category list on your homepage (and other pages) and let customers rely on search to find products. If that change makes no measurable impact on conversions, remove the navigation and free up real estate for design elements that might prompt even higher engagement and conversions.
-* Idea 4, improve conversion from search with targeted content: provide additional contextual information directly on search thumbnails, using targeted sticker bursts such as discounts, inventory availability, sizes, or colors.
-* Idea 6, do not lead visitors to a dead end: include recommendations on a product detail page to show visitors who saw an out-of-stock product similar, personalized recommendations or recently viewed items based on their in-session visitor behavior and category affinity. This applies to visitors referred from Google who are sent to content that is expired or out of stock.
-* Idea 7, incorporate behavior economic tactics in your tests: run a few experiences with different numbers of options, for example reduce the number of subscription options and see if that increases overall subscriptions. Or list product price options from lower value rates to higher value or vice versa, and measure the effect of each option.
-* Idea 8, promote your mobile app on your website: set up a redirect test that filters half your mobile traffic to your current site page and the other half to an interstitial landing page that explicitly promotes your app.
-* Idea 9, use mobile app innovations: test an experience that uses the accelerometer to add a displayed item to a shopping cart by shaking the phone, and test it with users of different brands of devices, like iOS versus Android, to see if their response differs.
+* Personalization: when a visitor who falls into a "serious gamer" audience for a telecommunications company visits the website of the company, deliver an experience that includes copy and imagery that resonates with gamers and an offer for high-speed internet.
+* Personalization: include recommendations on a product detail page to show visitors who saw an out-of-stock product similar, personalized recommendations or recently viewed items, based on their in-session visitor behavior and category affinity.
+* Website design: test removing the traditional left or right hand product category list on the homepage and let customers rely on search to find products.
+* Behavioral economics tactics: reduce the number of subscription options and see if that increases overall subscriptions; list product price options from lower value rates to higher value or vice versa, and measure the effect of each option.
+* Mobile: test an experience that uses the accelerometer to add a displayed item to a shopping cart by shaking the phone, and target users of different brands of devices, like iOS versus Android, to see if their response differs.
 
 **Best practices:**
 
-* Test duration best practices: run a test activity for at least 14 days (minimum activity duration).
-* Test duration best practices: run a test activity until results reach a minimum of 90% confidence (minimum Results Confidence Level).
-* Test duration best practices: run a test activity until there are at least 500 conversions per experience (minimum Conversion Per Experience).
-* Test duration best practices: confirm results are consistent and stable by viewing them in the graph view in Target (consistency in results).
-* Mobile efforts (Idea 5): conversion should occur within three touches, but aim for reducing that to two touches if at all possible.
+* Test duration (recommended): run a test activity for at least 14 days.
+* Test duration (recommended): run a test activity until results reach a minimum of 90% confidence.
+* Test duration (recommended): run a test activity until there are at least 500 conversions per experience.
+* Test duration (recommended): confirm that results are consistent and stable by viewing them in the graph view in Target.
+
+**Related pages:**
+
+* Before moving on from this chapter: Chapter 6: Avoidable pitfalls (c-intro/target-welcome-kit-6.md)
 
 **Personas:**
 
-* **marketer:** Can apply the test duration best practices to a test activity: a minimum activity duration of 14 days, a minimum Results Confidence Level of 90% confidence, and a minimum Conversion Per Experience of 500 conversions per experience. Can also confirm that results are consistent and stable by viewing them in the graph view in Target. Where: "Test duration best practices".
+* **marketer:** Can use the nine testing and personalization ideas to build Target activities. Examples are testing customer journey personalization against static or randomly delivered experiences and setting up a redirect test that filters half of the mobile traffic to the current site page and the other half to the interstitial landing page. The page states that a test activity should run for at least 14 days, until results reach a minimum of 90% confidence, and until there are at least 500 conversions per experience. Where: "Test duration best practices".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** If your non-mobile site has a link to download your app, try testing the effectiveness of an interstitial landing page that explicitly promotes your app when visitors arrive on your home page, by setting up a redirect test that filters half your mobile traffic to your current site page and the other half to the interstitial landing page.
+* **First minimal step:** Run a test activity for at least 14 days, until results reach a minimum of 90% confidence, and until there are at least 500 conversions per experience.
+* **Next:** Before moving on from this chapter: Chapter 6: Avoidable pitfalls (c-intro/target-welcome-kit-6.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: d9bdb190 -->
+<!-- ai-section-version: 1 | source-hash: 8cf25804 -->

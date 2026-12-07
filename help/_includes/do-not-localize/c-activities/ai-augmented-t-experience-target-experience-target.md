@@ -9,48 +9,51 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Experience Targeting (XT) delivers content to a specific audience based on a set of marketer-defined rules and criteria, and the page shows through a scenario how it takes A/B testing results to long-term targeting.
+* **TL;DR:** Experience Targeting (XT) delivers content to a specific audience based on marketer-defined rules and criteria, and the page shows how an A/B testing discovery becomes long-term targeting.
 
 **Intents:**
+
 * Understand what Experience Targeting is.
-* Understand how Experience Targeting fits into personalization.
-* Understand how Experience Targeting evaluates visitors against the criteria that you set.
-* Understand how an Experience Targeting activity targets different audiences with different experiences, by using the scenario of a website that features outdoor equipment.
-* Know where to continue to create an Experience Targeting activity.
+* Understand how Experience Targeting evaluates visitors and shows the experience designed for the qualifying audience.
+* Understand how Experience Targeting is a first step into personalization and often begins with A/B testing.
+* See how a scenario targets different audiences with different hero images.
 
 **Glossary:**
+
 * **Experience Targeting (XT)** *(product-specific)*: delivers content to a specific audience based on a set of marketer-defined rules and criteria.
-* **Experience Targeting activity**: an activity in which several rules can be defined to deliver different content variations to different audiences.
+* **Three-step guided workflow:** the workflow shown in the video for configuring an Experience Targeting activity.
 
 **Terminology:**
-* Canonical name: Experience Targeting
-* Acronym: XT (Experience Targeting)
-* Variant: "Experience Targeting activity"
+
+* Canonical name: Experience Targeting — Acronym: XT
 
 **FAQ:**
-* **What does Experience Targeting deliver?** Experience Targeting delivers content to a specific audience based on a set of marketer-defined rules and criteria.
-* **Can one Experience Targeting activity deliver different content variations to different audiences?** Yes. Several rules can be defined in a single activity to deliver different content variations to different audiences.
-* **What happens when visitors view the site?** Experience Targeting evaluates those visitors to determine whether they meet the criteria that you set. If they meet the criteria, they enter the activity, and the experience designed for the qualifying audience displays.
-* **How does Experience Targeting relate to A/B testing?** Experience Targeting is a first step into the world of personalization and often begins with A/B testing. A marketer runs an A/B test and, by using reporting audiences, discovers that different experiences resonate with different audiences. Experience Targeting lets the marketer use that discovery and switch to long-term targeting of content to those different audience segments.
+
+* **What does Experience Targeting do?** It delivers content to a specific audience based on a set of marketer-defined rules and criteria.
+* **What happens when visitors view the site?** Experience Targeting evaluates the visitors to determine whether they meet the criteria that you set. If they meet the criteria, they enter the activity, and the experience designed for the qualifying audience displays.
+* **Can one activity deliver different content to different audiences?** Yes. Several rules can be defined in a single activity to deliver different content variations to different audiences.
+* **How does Experience Targeting relate to A/B testing?** Experience Targeting is a first step into the world of personalization and often begins with A/B testing: the marketer discovers by using reporting audiences that different experiences resonate with different audiences, then switches to long-term targeting of content to those audience segments.
 
 **Examples:**
-* Scenario on this page, to show how Experience Targeting applies the discovery of an A/B test: a website features outdoor equipment, and the reports for A/B testing indicate three experiences that resonate with different audiences. To appeal to each audience depending on the location or hobbies of the visitors, a different hero image is displayed on the homepage: a hiking image to visitors from New Jersey, a surfing image to visitors from Hawaii, and a third image to an audience that likes bicycling.
-* Video on this page, for taking A/B testing to the next level with Experience Targeting: it shows how to configure an Experience Targeting activity by using the three-step guided workflow, how to deliver location-specific content to audiences in different geographic areas (experiences targeted to both states and a third experience targeted to biking enthusiasts), and how to reorder the three experiences to ensure that the right content is delivered to the right audience.
+
+* Scenario on the page: a website features outdoor equipment and the reports for A/B testing indicate three experiences that resonate with different audiences. The goal is to display a different hero image on the homepage for each audience: a hiking image to visitors from New Jersey, a surfing image to visitors from Hawaii, and a third image to an audience that likes bicycling. An Experience Targeting activity lets you target these three audiences with a different hero image for each.
 
 **Related pages:**
+
 * Rules, including geo-targeting, that target a specific experience or content to a particular audience: geo-targeting (c-target/c-audiences/c-target-rules/geo.md)
 * After watching the video, to continue: Create an Experience Targeting activity (c-activities/t-experience-target/t-xt-create/xt-create.md)
 
 **Personas:**
 
-* **marketer:** Can define several rules in a single Experience Targeting activity to deliver different content variations to different audiences. Can use the discovery from an A/B test, made by using reporting audiences, to switch to long-term targeting of content to those audience segments. Visitors who meet the criteria enter the activity, and the experience designed for the qualifying audience displays. Where: "FAQ".
+* **marketer:** Can use Experience Targeting to deliver content to a specific audience based on marketer-defined rules and criteria. Can define several rules in a single activity to deliver different content variations to different audiences. Where: "FAQ".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Watch the video on the page, then continue with Create an Experience Targeting activity.
-* **Next:** After watching the video, to create an Experience Targeting activity: Create an Experience Targeting activity (c-activities/t-experience-target/t-xt-create/xt-create.md)
+* **First minimal step:** Create an Experience Targeting activity.
+* **Success check:** Visitors who meet the criteria that you set enter the activity, and the experience designed for the qualifying audience displays.
+* **Next:** After you watch the video, continue with creating an Experience Targeting activity: Create an Experience Targeting activity (c-activities/t-experience-target/t-xt-create/xt-create.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 25fdb2f4 -->
+<!-- ai-section-version: 1 | source-hash: f8bf5048 -->

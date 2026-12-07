@@ -9,31 +9,33 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Automated Personalization provides the Activity Level, Offer Level, Automated Segments and Important Attributes reports for Automated Personalization activities in Adobe Target.
+* **TL;DR:** The page explains how to display and interpret the Activity Level and Offer Level summary reports of an Automated Personalization activity in Adobe Target, and how the data of the two reports differs.
 
 **Intents:**
 
-* Open the reports of an Automated Personalization activity.
-* Download the summary view of an Automated Personalization activity, broken down by all available success metrics.
-* Compare the aggregate performance of an Automated Personalization algorithm to randomly served content (control) with the Activity Level report.
-* View the performance of each algorithm-applied offer compared to the same randomly served offer (Control) in the Offer Level report for the Random Forest experience.
-* Understand why the data differs between the Activity Level and Offer Level reports.
+* Display the reports of an Automated Personalization activity from its Reports tab.
+* Interpret the Activity Level report, which compares the aggregate performance of an Automated Personalization algorithm with randomly served content (control).
+* Interpret the Offer Level report and its algorithm model icons.
+* Open the Automated Segments and Important Attributes reports from the Automated Personalization reports.
+* Explain why the visits in the Activity Level report and the impressions in the Offer Level report differ.
 
 **Glossary:**
 
-* **Activity Level report:** compares the aggregate performance of using an Automated Personalization algorithm to randomly served content (control). *(product-specific)*
-* **Offer Level report:** for the Random Forest experience, compares the performance of each algorithm-applied offer to the same randomly served offer (Control). *(product-specific)*
-* **Automated Segments report:** shows how different automated segments defined by Target's personalization models responded to the offers/experiences in the activity. *(product-specific)*
-* **Important Attributes report:** shows the top attributes that influenced the model and their relative importance. *(product-specific)*
-* **Targeted traffic:** traffic that includes a mix of exploration traffic and personalized traffic. *(product-specific)*
-* **Default Content:** the offer group in which impressions of default content are recorded, in locations where default content was an available option. *(product-specific)*
-* **Ungrouped:** the offer group in which impressions of offers that were unassigned to a reporting group are recorded. *(product-specific)*
-* **Clock icon:** indicates that the algorithm model is still building. *(product-specific)*
-* **Check mark icon:** indicates that the base algorithm has been established. *(product-specific)*
+* **Automated Personalization** *(product-specific)*: Type of activity in Adobe Target for which specialized summary reports compare the performance of the personalization algorithm with randomly served content, at the level of the activity and at the level of each offer.
+* **Activity Level report** *(product-specific)*: Report that compares the aggregate performance of an Automated Personalization algorithm with that of randomly served content (control). It records visits to the control experience (or experiences) versus the "targeted" traffic.
+* **Offer Level report** *(product-specific)*: Report that compares the performance of each algorithm-applied offer with the same randomly served offer (Control). It records the number of impressions of each offer.
+* **Personalization Insights reports** *(product-specific)*: The two reports opened by the Automated Segments and Important Attributes icons.
+* **Automated Segments report** *(product-specific)*: Shows how automated segments defined by the Target personalization models responded to the offers and experiences in the activity.
+* **Important Attributes report** *(product-specific)*: Shows the top attributes that influenced the model and their relative importance.
+* **Targeted traffic:** Includes a mix of exploration traffic and personalized traffic.
+* **Reporting groups** *(product-specific)*: Groups in which offers can be shown. They can be collapsed and expanded. Select Control or Targeted in the table to view the information rolled up by reporting group, rather than by offer.
+* **Default Content offer group:** Records the impressions of default content that occur in locations where default content was an available option.
+* **Ungrouped offer group:** Records the impressions of offers that were not assigned to a reporting group.
+* **Algorithm model icons:** A clock means the algorithm model is still building. A check mark means the base algorithm has been established.
 
 **Guardrails:**
 
-* In the Offer Level report for the Random Forest experience, offers should not be compared against each other in this view.
+* In the Offer Level report, each algorithm-applied offer is compared with the same randomly served offer (Control). For this reason, do not compare offers against each other in this view.
 
 **Prerequisites and permissions:**
 
@@ -41,34 +43,40 @@ For complete understanding, this information should be combined with the documen
 
 **Terminology:**
 
-* Canonical name: Automated Personalization
+* Canonical names: Automated Personalization Summary reports, Activity Level, Offer Level, Automated Segments, Important Attributes, Personalization Insights.
+* Traffic labels: Control, Targeted.
 
 **FAQ:**
 
-* **Why are there differences in data between the Activity Level and Offer Level reports?** The Activity Level report captures the number of visits to the control experience(s) versus "targeted" traffic, which includes a mix of exploration traffic and personalized traffic. The Offer Level report captures the number of impressions for each offer.
-* **Why is the number of impressions in the Offer Level report sometimes not an exact integer multiple of the number of visits in the Activity Level report?** Minor discrepancies occur in the capture of reporting data traffic over the internet (typical discrepancy rate is below 5%). The number of impressions will not be an exact multiple when the number of locations available in the activity changed after the activity was activated.
-* **Where are impressions of default content recorded in the Offer Level report?** In the "Default Content" offer group, for locations where default content was an available option.
-* **Where are impressions of offers unassigned to a reporting group recorded?** In the "Ungrouped" offer group.
+* **Where do I find the Automated Personalization summary reports?** They are available from the Reports tab of the activity. Select the Automated Personalization activity from the Activities menu, then access the Reports menu.
+* **What can I download from the reports?** Optionally, you can select the Download icon to download the summary view (for example, the comparison of Control and Targeted traffic), broken down by all available success metrics.
+* **Do the standard rules of results interpretation apply to the Activity Level report?** Yes. The standard rules of results interpretation for A/B testing still apply, including lift, confidence, trending, duration, and so on.
+* **Can I compare offers against each other in the Offer Level report?** No. Each algorithm-applied offer is compared with the same randomly served offer (Control), so do not compare offers against each other in this view.
+* **Why do the data of the Activity Level and Offer Level reports differ?** Each report counts a different element: the Activity Level report records visits, and the Offer Level report records impressions of each offer.
+
+**Troubleshooting:**
+
+* The number of impressions recorded in the Offer Level report might not be an exact integer multiple of the number of visits recorded in the Activity Level report. The page gives two causes: minor discrepancies that occur in the capture of reporting data traffic over the internet (the typical discrepancy rate is below 5%), and a change in the number of locations available in the activity after the activity was activated.
 
 **Related pages:**
 
-* Requirement for Automated Personalization (Target Premium license): Target Premium license (c-intro/intro.md)
-* Interpreting the results of the Activity Level report (lift, confidence, trending, duration): Statistical calculations in A/Bn tests (c-reports/statistical-methodology/statistical-calculations.md)
-* Viewing offers within reporting groups in the Offer Level report: reporting groups (c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)
-* More information about the Automated Segments report: Automated Segments report (c-reports/c-personalization-insights-reports/automated-segments-report.md)
-* More information about the Important Attributes report: Important Attributes report (c-reports/c-personalization-insights-reports/important-attributes-report.md)
+* For more information about interpreting results: Statistical calculations in A/Bn tests (c-reports/statistical-methodology/statistical-calculations.md)
+* For offers shown within reporting groups: reporting groups (c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)
+* For the Automated Segments report: Automated Segments report (c-reports/c-personalization-insights-reports/automated-segments-report.md)
+* For the Important Attributes report: Important Attributes report (c-reports/c-personalization-insights-reports/important-attributes-report.md)
+* For a Target Premium license: Target Premium license (c-intro/intro.md)
 
 **Personas:**
 
-* **marketer:** Can select the experience algorithm (Random Forest or control) to view the Offer Level report, which compares the performance of each algorithm-applied offer to the same randomly served offer (Control). Can select Control or Targeted in the table to view rolled-up information by reporting groups rather than by offers. The page states that offers should not be compared against each other in this view. Where: "Offer Level report".
+* **marketer:** Can display the Activity Level and Offer Level reports from the Reports tab of an Automated Personalization activity. Can compare the algorithm with randomly served content (control), and select Control or Targeted to view the Offer Level information rolled up by reporting group. Can download the summary view, broken down by all available success metrics. Can open the Automated Segments and Important Attributes reports. Where: "Display the reports".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Select Activities, select the Automated Personalization activity from the list, then select the Reports tab.
-* **Previous:** Automated Personalization is not included with Target Standard without a Target Premium license: Target Premium license (c-intro/intro.md)
-* **Next:** For more information about the Automated Segments report: Automated Segments report (c-reports/c-personalization-insights-reports/automated-segments-report.md); For more information about the Important Attributes report: Important Attributes report (c-reports/c-personalization-insights-reports/important-attributes-report.md)
+* **First minimal step:** Select the Automated Personalization activity from the Activities menu, then access the Reports menu.
+* **Success check:** After you select the experience algorithm (Random Forest or control) to view the Offer Level report, icons show the state of the algorithm model. A clock means the model is still building. A check mark means the base algorithm has been established.
+* **Next:** For the Automated Segments report: Automated Segments report (c-reports/c-personalization-insights-reports/automated-segments-report.md); For the Important Attributes report: Important Attributes report (c-reports/c-personalization-insights-reports/important-attributes-report.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: bafaba10 -->
+<!-- ai-section-version: 1 | source-hash: 4719781c -->

@@ -9,59 +9,53 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to define an audience in Adobe Target that dynamically compares the values of two different profile attributes, using operators such as greater than, less than, or equal to.
+* **TL;DR:** This page explains how to define an Adobe Target audience that dynamically compares the values of two profile attributes using operators such as greater than, less than or equal to.
 
 **Intents:**
-
-* Define an audience that compares two profile attributes for the Audience library or for an activity-only audience.
-* Compare the values of two different visitor profile attributes by using operators such as greater than, less than, or equal to.
-* Choose the Attribute comparison type instead of the static value comparison type.
-* Identify the visitor profile categories for which the dynamic comparison options are not available.
+* Define an audience that compares two visitor profile attributes, for the Audiences library or as an activity-only audience.
+* Decide when a rule based on a visitor profile attribute should compare that attribute to another attribute instead of to a specific value.
+* Create the audience by choosing Attribute as the comparison type.
+* Identify the profile attributes and categories for which the dynamic comparison options are not available.
 
 **Glossary:**
-
-* **Visitor Profile** *(product-specific)*: the audience rule category in which a rule can be based on a visitor profile attribute's specific value or on a comparison of that attribute to another visitor profile attribute.
-* **Attribute (comparison type)** *(product-specific)*: the option in the **Choose Comparison Type** drop-down list that compares a visitor profile attribute to another visitor profile attribute.
-* **Static value (comparison type)** *(product-specific)*: the comparison type that lets you compare your visitor profile attribute to specific values.
+* **Profile attribute comparison audience** *(product-specific)*: an audience in which an operator such as greater than, less than or equal to dynamically compares the values of two different visitor profile attributes.
+* **Visitor Profile** *(product-specific)*: the audience rule category used to build the comparison. A rule in this category can be based on a specific value of a visitor profile attribute or can compare that attribute to another visitor profile attribute.
+* **Choose Comparison Type** *(product-specific)*: the drop-down list in which you choose Attribute for a dynamic comparison. The "static value" comparison type compares the visitor profile attribute to specific values.
 
 **Guardrails:**
-
-* The profile attribute comparison functionality is available for the Visitor Profile category only.
-* For the default visitor profile categories (for example, New Visitor or Returning Visitor), you can choose only the static value option; the dynamic comparison options are not available.
+* The default visitor profile categories, for example New Visitor or Returning Visitor, support only the static value option. The dynamic comparison options are not available for default categories.
 * The dynamic comparison options are also not available for "First page of session," "Not in other tests," "Not first page of session," and "Category Affinity."
 
-**Terminology:**
+**Applicability:**
+* Applies to the Visitor Profile category only.
+* Applies to audiences created for the Audiences library and to activity-only audiences.
 
-* Canonical name: Adobe Target — variants: Target
-* Canonical name: profile attribute comparison audience
+**Terminology:**
+* Canonical name: profile attribute comparison audience (page title: "Can I Compare Two Profile Attributes for Use in Audiences?").
+* Acronym: AT = Adobe Target.
+* Do not confuse: "static value" comparison type ≠ "Attribute" comparison type. The static value type compares the visitor profile attribute to specific values, while Attribute compares it to another visitor profile attribute.
 
 **FAQ:**
-
-* **Which categories support comparing two profile attributes?** The functionality is available for the Visitor Profile category only.
-* **Can I use the dynamic comparison options with New Visitor or Returning Visitor?** No. For the default visitor profile categories, you can choose only the static value option.
-* **Where can I use an audience that compares two profile attributes?** You can define it for your Audience library or in an activity-only audience.
-* **What does the static value comparison type do?** It lets you compare your visitor profile attribute to specific values.
-* **Which comparison type do I choose to compare two profile attributes?** From the **Choose Comparison Type** drop-down list, choose **Attribute**.
+* Can I compare two profile attributes in an audience? Yes. Define an audience in Adobe Target that uses operators such as greater than, less than or equal to to dynamically compare the values of two different profile attributes.
+* How does Target determine whether a visitor qualifies? Target dynamically compares the values of the two attributes for a specific visitor to determine whether that visitor qualifies for the audience.
 
 **Examples:**
-
-* Furniture company with two uploaded customer propensity scores in Target (likelihood to buy dining room furniture in the next 90 days, and likelihood to buy living room furniture in the next 90 days): an audience can be defined as the propensity to buy dining room furniture is greater than the propensity to buy living room furniture. Target then dynamically compares the two propensity scores for a specific visitor to determine if that visitor qualifies for the audience.
+* A furniture company has uploaded two customer propensity scores into Target: likelihood to buy dining room furniture in the next 90 days and likelihood to buy living room furniture in the next 90 days. An audience can be defined as the propensity to buy dining room furniture being greater than the propensity to buy living room furniture.
 
 **Related pages:**
-
-* Defining the audience for your library: Audience library (c-target/c-audiences/audiences.md)
-* Defining the audience for a single activity: activity-only audience (c-target/creating-activity-only-audience.md)
-* Functionality limited to this category: Visitor Profile (c-target/c-audiences/c-target-rules/visitor-profile.md)
+* Create the audience for the Audiences library: Audiences library (c-target/c-audiences/audiences.md)
+* Create the audience as an activity-only audience: activity-only audience (c-target/creating-activity-only-audience.md)
+* Learn about the category this functionality supports: Visitor Profile (c-target/c-audiences/c-target-rules/visitor-profile.md)
 
 **Personas:**
 
-* **marketer:** Can create a profile attribute comparison audience by selecting Audiences > Create Audience, naming the audience and dragging Visitor Profile into the audience builder pane. Can then choose an attribute and an Evaluator, choose Attribute from the Choose Comparison Type drop-down list, choose the additional attribute and select Done. The page states that the dynamic comparison options are not available for the default visitor profile categories, which allow only the static value option. Where: "Create a profile attribute comparison audience".
+* **marketer:** Can define an audience in Adobe Target that compares two profile attributes, either for the Audiences library or as an activity-only audience, using operators such as greater than, less than or equal to. Can create it by selecting Audiences > Create Audience, dragging Visitor Profile into the audience builder pane, choosing an attribute and an evaluator, selecting Attribute in the Choose Comparison Type list, and choosing the additional attribute. The page states that the dynamic comparison options are not available for default categories such as New Visitor or Returning Visitor, nor for "First page of session," "Not in other tests," "Not first page of session," and "Category Affinity." Where: "Create a profile attribute comparison audience".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Select Audiences > Create Audience.
+* **First minimal step:** Select Audiences > Create Audience, name the audience, and drag Visitor Profile into the audience builder pane.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: a977860e -->
+<!-- ai-section-version: 1 | source-hash: 9da2b6eb -->

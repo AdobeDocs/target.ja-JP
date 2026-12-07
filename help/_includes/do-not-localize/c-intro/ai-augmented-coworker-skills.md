@@ -9,54 +9,63 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page lists the Coworker skills available under the Target plugin for Adobe Target, which let practitioners use natural language to explore, create and configure, analyze, and troubleshoot their testing and personalization programs.
+* **TL;DR:** This page lists the Coworker skills available under the Target plugin, which let Adobe Target practitioners use natural language to explore activities and audiences, create and configure activities, analyze results, compose audiences, and manage and diagnose Recommendations, and it compares Target MCP with Coworker.
 
 **Intents:**
 
-* Identify which Coworker skill to use for exploring activities, audiences, and offers.
-* Identify which skill creates and configures activities, offers, and audiences.
-* Identify which skill analyzes performance, plans A/B/n sample size, duration, and detectable lift, or recommends what to test next.
-* Identify which skill audits a Target program or diagnoses Recommendations delivery, configuration, catalog, and feed issues.
+* Find the Coworker skill that matches a task, such as browsing Target entities, creating a test, or diagnosing Recommendations delivery.
+* Understand what each skill of the Target plugin does and which example prompts to use.
 * Compare the capabilities of Target MCP and Coworker.
+* Decide whether to review the Target MCP tool reference or the Coworker documentation for a given need.
+* Plan a test with the Calculate Target Test Size skill, or decide whether to ship, wait, stop, or fix an activity with the Target Activity Verdict skill.
 
 **Glossary:**
 
-* **Coworker skills:** capabilities that let Adobe Target practitioners use natural language to explore their testing and personalization programs, create and configure activities, analyze results, and resolve delivery issues. *(product-specific)*
-* **Coworker Chat:** where you describe what you want to do. *(product-specific)*
-* **Target plugin:** the plugin under which the Coworker skills for Adobe Target are available. *(product-specific)*
-* **Target Browse:** provides read-only discovery, inspection, and counting of Target entities, including activities, audiences, offers, and related configuration. *(product-specific)*
-* **Target Activity Verdict:** determines whether an activity is ready to ship, should wait for more data, should stop, or needs a fix, using significance calculations and configuration checks. *(product-specific)*
-* **Target Design:** creates and configures activities and offers, generates QA URLs, and authors or optimizes offer content. *(product-specific)*
-* **Target VEC:** creates and edits Visual Experience Composer activities and their page-delivery audiences. *(product-specific)*
-* **Target Setup:** guides complete A/B, Experience Targeting, or Visual Experience Composer activity creation, including prerequisites, scheduling, QA, and activation. *(product-specific)*
-* **Target Intelligence:** audits Target programs for risks, collisions, misconfigurations, hygiene issues, and quick wins. *(product-specific)*
-* **Target Strategist:** analyzes historical Target data for winning patterns and recommends future tests. *(product-specific)*
-* **Target Test Calculator:** plans A/B/n sample size, duration, and detectable lift for conversion and revenue metrics, with Bonferroni correction for multiple comparisons. *(product-specific)*
-* **Target Portfolio Report:** provides read-only, program-wide performance rollups and activity trend and momentum analysis. *(product-specific)*
-* **Target Audience Composer:** creates or edits Target-native audiences from natural-language descriptions or explicit rules. *(product-specific)*
-* **Target Recommendations:** manages and works with Target Recommendations activities and configurations. *(product-specific)*
-* **Target Recommendations Diagnose:** diagnoses Recommendations delivery, configuration, catalog, and feed issues. *(product-specific)*
+* **Coworker skill** *(product-specific)*: A capability that lets Adobe Target practitioners use natural language to explore their testing and personalization programs, create and configure activities, analyze results, and resolve delivery issues.
+* **Coworker Chat** *(product-specific)*: The place where the user describes the task, then reviews the returned recommendations, configuration, or analysis before taking action.
+* **Target plugin** *(product-specific)*: The plugin under which the Target skills of the page are available.
+* **Target MCP** *(product-specific)*: The direct MCP server; its individual tools are documented separately, including their supported activity types, parameters, permissions, and read or write scope.
+* **Coworker** *(product-specific)*: A separate natural-language orchestration layer that can combine capabilities and apply additional workflows.
+* **Browse Target Entities**: Read-only discovery, inspection, and counting of Target entities, including activities, audiences, offers, and related configuration.
+* **Target Activity Verdict**: Determines whether an activity is ready to ship, should wait for more data, should stop, or needs a fix, using significance calculations and configuration checks.
+* **Manage Target Entities**: Creates and configures activities and offers, generates QA URLs, and authors or optimizes offer content.
+* **Target Visual Experience Composer**: Creates and edits Visual Experience Composer activities and their page-delivery audiences.
+* **Set Up Target Activity**: Guides complete A/B, Experience Targeting, or Visual Experience Composer activity creation, including prerequisites, scheduling, QA, and activation.
+* **Target Intelligence**: Audits Target programs for risks, collisions, misconfigurations, hygiene issues, and quick wins.
+* **Target Strategy**: Analyzes historical Target data for winning patterns and recommends future tests.
+* **Calculate Target Test Size**: Plans A/B/n sample size, duration, and detectable lift for conversion and revenue metrics, with Bonferroni correction for multiple comparisons.
+* **Target Portfolio Report**: Read-only, program-wide performance rollups and activity trend and momentum analysis.
+* **Compose Target Audience**: Creates or edits Target-native audiences from natural-language descriptions or explicit rules.
+* **Manage Target Recommendations**: Manages and works with Target Recommendations activities and configurations.
+* **Diagnose Target Recommendations**: Diagnoses Recommendations delivery, configuration, catalog, and feed issues.
 
 **Terminology:**
 
-* Canonical name: Coworker skills for Adobe Target
-* Do not confuse: "Target MCP" ≠ "Coworker". Target MCP documents the individual tools exposed by the direct MCP server, including their supported activity types, parameters, permissions, and read or write scope. Coworker provides a separate natural-language orchestration layer that can combine capabilities and apply additional workflows.
+* Canonical name: Adobe Target — variants: Target
+* Canonical name: Visual Experience Composer — Acronym: VEC
+* Canonical name: Adobe Experience Manager — Acronym: AEM
+* Canonical name: Target MCP — variants: direct MCP server
+* Do not confuse: "Target MCP" ≠ "Coworker" (the page documents them separately and states that they provide different capabilities)
+* Do not confuse: "Browse Target Entities" (read-only) ≠ "Manage Target Entities" (creates and configures)
 
 **FAQ:**
 
-* **Which Coworker skills are available under the Target plugin?** Target Browse, Target Activity Verdict, Target Design, Target VEC, Target Setup, Target Intelligence, Target Strategist, Target Test Calculator, Target Portfolio Report, Target Audience Composer, Target Recommendations, and Target Recommendations Diagnose.
-* **Which skills are described as read-only?** The page describes as read-only Target Browse, which provides read-only discovery, inspection, and counting of Target entities, and Target Portfolio Report, which provides program-wide performance rollups and activity trend and momentum analysis.
-* **Can Coworker use an AEM Content Fragment in a Target activity?** Yes, Coworker can, while Target MCP cannot.
-* **Can Coworker or Target MCP create an Automated Personalization activity?** No, neither can.
-* **Can Coworker recommend what is working and what to test next?** Yes. For Target MCP, the answer in the comparison table is "No or generic advice".
-* **What should I do after describing what I want to do in Coworker Chat?** Review the returned recommendations, configuration, or analysis before taking action.
+* **What are Coworker skills for Adobe Target?** They help Adobe Target practitioners use natural language to explore their testing and personalization programs, create and configure activities, analyze results, and resolve delivery issues.
+* **How do I use a skill?** In Coworker Chat, describe the task, then review the returned recommendations, configuration, or analysis before taking action.
+* **Which skill creates and edits Visual Experience Composer activities?** Target Visual Experience Composer creates and edits Visual Experience Composer activities and their page-delivery audiences.
+* **Which skill diagnoses Recommendations that do not appear?** Diagnose Target Recommendations diagnoses Recommendations delivery, configuration, catalog, and feed issues.
+* **Can Target MCP or Coworker create an Automated Personalization activity?** According to the comparison table, neither can: the Target MCP and Coworker columns both say No.
+* **Can Target MCP or Coworker use an AEM Content Fragment in a Target activity?** According to the comparison table, Target MCP says No and Coworker says Yes.
 
 **Examples:**
 
-* Target Browse example prompts: "List my active activities.", "How many activities are currently running?", "Show me the audiences and offers used by this activity."
-* Target Activity Verdict example prompts: "Should I ship this test?", "Is this activity ready to stop?"
-* Target Test Calculator example prompt: "How long should I run this A/B test to detect a 5% lift?"
-* Target Recommendations Diagnose example prompt: "Diagnose the feed and catalog configuration for this Recommendations activity."
+* Browse Target Entities: "List my active activities."
+* Target Activity Verdict: "Should I ship this test?"
+* Manage Target Entities: "Create an A/B test for the homepage."
+* Target Visual Experience Composer: "Create a VEC A/B test for the homepage."
+* Target Strategy: "What should I test next based on past results?"
+* Compose Target Audience: "Create an audience for returning mobile visitors."
+* Diagnose Target Recommendations: "Why are my recommendations not appearing?"
 
 **Related pages:**
 
@@ -64,14 +73,14 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can use the skills under the Target plugin to create and configure activities and offers, generate QA URLs, and create and edit Visual Experience Composer activities. Can also create or edit Target-native audiences from natural-language descriptions or explicit rules. Where: "Target plugin".
+* **marketer:** Can describe a task in Coworker Chat, then review the returned recommendations, configuration, or analysis before taking action. Can use Target Activity Verdict to determine whether an activity is ready to ship, should wait for more data, should stop, or needs a fix. Can use Compose Target Audience to create or edit Target-native audiences, and Calculate Target Test Size for A/B/n sample size, duration, and detectable lift. Can use Target Strategy for winning patterns and recommended future tests. The page states that neither Target MCP nor Coworker can create an Automated Personalization activity. Where: "Target plugin".
 
 **Onboarding:**
 
 * **Level:** Beginner, Intermediate
-* **First minimal step:** Describe what you want to do in Coworker Chat, then review the returned recommendations, configuration, or analysis before taking action.
-* **Next:** See the individual tools exposed by the direct MCP server: Target MCP (c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md)
+* **First minimal step:** In Coworker Chat, describe the task you want a Target skill to perform.
+* **Success check:** You can review the returned recommendations, configuration, or analysis before taking action.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 6770b9e9 -->
+<!-- ai-section-version: 1 | source-hash: 0f562bd7 -->

@@ -9,70 +9,67 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** The Traffic Estimator in Adobe Target checks whether your Automated Personalization (AP) activity has sufficient traffic to succeed, using the typical conversion rate, the estimated visits per day and the test duration.
+* **TL;DR:** The page explains how to use the Traffic Estimator in the Visual Experience Composer to check whether an Automated Personalization activity has sufficient traffic to succeed.
 
 **Intents:**
 
-* Check whether the traffic to a page is sufficient for an Automated Personalization activity to succeed.
-* Open the Traffic Estimator from the Experiences page of the Visual Experience Composer (VEC).
-* Estimate the traffic and the test duration needed to make an Automated Personalization activity successful.
-* Understand when the personalized models are ready, using the check mark icon beside each offer.
-* Decide what to do when the traffic is not sufficient.
+* Check whether the traffic to your page is sufficient for the personalized models of an Automated Personalization activity to be ready in time.
+* Specify the typical conversion rate, the estimated activity impressions per day and the test duration in the Traffic Estimator.
+* Review the Traffic Estimator results and see what adjustments are necessary to run a successful test.
+* Decide what to do when you do not have sufficient traffic.
+* Understand why a personalized model is not always deployed, even when traffic is sufficient.
 
 **Glossary:**
 
-* **Traffic Estimator** *(product-specific)*: Provides feedback that lets you know whether you have sufficient traffic for your Automated Personalization activity to succeed. It uses statistics about your page and the number of experiences being tested to estimate the amount of traffic and the test duration necessary to make the activity successful.
-* **Automated Personalization (AP) activity** *(product-specific)*: An activity that uses multiple offer combinations.
-* **Number of Offers** *(product-specific)*: A Traffic Estimator metric calculated automatically based on the number of experiences being created as a part of your activity, after any exclusions.
-* **Typical Conversion Rate** *(product-specific)*: A Traffic Estimator metric expressed as a percentage, based on your estimation or past data from your analytics system.
-* **Estimated Visits Per Day** *(product-specific)*: A Traffic Estimator metric that is the number of visits per day from visitors who are able to view the activity, based on the targeting criteria. It could be based on your analytics data.
-* **Test Duration** *(product-specific)*: A Traffic Estimator metric that is the number of days you want the activity to run.
-* **Traffic icon** *(product-specific)*: The icon you click in the Visual Experience Composer to open the Traffic Estimator. It shows a green check if the traffic is sufficient and a red warning label if it is insufficient.
-* **Check mark icon beside each offer** *(product-specific)*: Shows when the model for that offer is ready and Target is able to begin delivering personalized content.
+* **Traffic Estimator** *(product-specific)*: feature of Adobe Target that gives feedback on whether you have sufficient traffic for an Automated Personalization activity to succeed. It uses statistics about your page and the number of experiences being tested to estimate the amount of traffic and the test duration necessary.
+* **Automated Personalization (AP) activity** *(product-specific)*: an activity that uses multiple offer combinations.
+* **Number of Offers**: metric calculated automatically based on the number of experiences being created as a part of your activity, after any exclusions.
+* **Typical Conversion Rate**: metric expressed as a percentage, based on your estimation or past data from your analytics system.
+* **Estimated Visits Per Day**: metric that is the number of visits per day from visitors who are able to view the activity, based on the targeting criteria.
+* **Test Duration**: the number of days you want the activity to run.
+* **Check mark icon**: icon beside each offer that shows when the model for that offer is ready and Target is able to begin delivering personalized content.
+* **Traffic icon**: icon on the Experiences page of the Visual Experience Composer that you select to open the Traffic Estimator.
 
 **Guardrails:**
 
-* For Estimated Visits Per Day, the number must be visits, not unique visitors.
+* Ideally, the correct sample size ensures that personalized content is ready within 50% of the activity duration or 14 days, whichever is less (recommended).
+* The Estimated Visits Per Day number must be visits, not unique visitors.
+* Target randomly serves experiences until the personalization algorithms are built, and lift is expected only after the models are ready.
+* A personalized model is not always deployed, even when your traffic is sufficient: Target deploys the model only if it performs better than a random selection of experiences.
 
 **Terminology:**
 
-* Canonical name: Automated Personalization — variants: Automated Personalization activity, AP activity
-* Acronym: AP (Automated Personalization)
-* Acronym: VEC (Visual Experience Composer)
+* Canonical name: Automated Personalization — Acronym: AP
+* Canonical name: Visual Experience Composer — Acronym: VEC
 
 **FAQ:**
 
-* **How does the Traffic Estimator determine whether there is enough traffic to generate personalized models?** It compares the estimated page impressions and the typical conversion rate for the pages.
-* **What do I specify in the Traffic Estimator?** The typical conversion rate (or the conversion rate that you expect from this activity), the Estimated Visits Per Day, and the test duration.
-* **What do the Traffic icon states mean?** If the traffic is sufficient, the Traffic icon shows a green check. If it is insufficient, the icon shows a red warning label.
-* **What can I do if I do not have sufficient traffic?** Use an Auto-Target activity instead of Automated Personalization to create experiences with several offer changes in one experience variation, reduce the number of offer combinations within your Automated Personalization activity, or increase the duration of the activity.
-* **What does Target serve until the personalization algorithms are built?** Target randomly serves experiences until the personalization algorithms are built. Lift is expected only after the models are ready.
-* **Is a personalized model always deployed when the traffic is sufficient?** No. Target builds and tests the model, but it deploys the model only if it performs better than a random selection of experiences. If the model is not better than random, the offers are probably not different enough from each other, so make the offers more visually different if the messaging is similar, or change the messaging itself.
+* **What does the Traffic Estimator tell me?** It tells you whether you have sufficient traffic for your Automated Personalization activity to succeed, and it estimates the amount of traffic and the test duration necessary.
+* **Where do I open the Traffic Estimator?** From your Automated Personalization activity, on the Experiences page of the Visual Experience Composer, using the Traffic icon.
+* **How do I know whether the traffic is sufficient?** If the traffic is sufficient, the Traffic icon shows a green check. If it is insufficient, the icon shows a red warning label.
+* **What can I do if I do not have sufficient traffic?** Use an Auto-Target activity instead of Automated Personalization, reduce the number of offer combinations within your Automated Personalization activity, or increase the duration of the activity.
+* **Why is a personalized model not deployed when my traffic is sufficient?** Target builds and tests the model but deploys it only if it performs better than a random selection of experiences. If the model is not better than random, the offers are probably not different enough from each other.
 
 **Examples:**
 
 * If you are testing many combinations and your conversion rate and impressions are too low, the Traffic Estimator shows how long the test must run to be successful.
 * If your traffic is low, the Traffic Estimator could suggest a lower number of offer combinations so you can run the test the desired number of days.
 
-**Best practices:**
-
-* Ideally, for a successful activity, the correct sample size ensures that personalized content is ready within 50% of the activity duration or 14 days, whichever is less.
-
 **Related pages:**
 
-* When you do not have sufficient traffic and want to create experiences with several offer changes in one experience variation: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
+* When you do not have sufficient traffic: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
 
 **Personas:**
 
-* **marketer:** Can specify the typical conversion rate (or the conversion rate that you expect from this activity), the Estimated Visits Per Day and the test duration in the Traffic Estimator. Can read the Traffic icon, which shows a green check if the traffic is sufficient and a red warning label if it is insufficient. Can use an Auto-Target activity instead of Automated Personalization, reduce the number of offer combinations, or increase the duration of the activity when the traffic is not sufficient. Where: "FAQ".
+* **marketer:** Can use the Traffic Estimator in the Visual Experience Composer to check whether an Automated Personalization activity has sufficient traffic. Can enter the typical conversion rate, the estimated visits per day and the test duration, review the results, and adjust the numbers until the Traffic icon shows a green check. Can reduce the number of offer combinations, increase the duration of the activity, or use an Auto-Target activity instead if traffic is not sufficient. The page states that ideally personalized content is ready within 50% of the activity duration or 14 days, whichever is less. Where: "Use the Traffic Estimator".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** From your Automated Personalization activity, access the Experiences page of the Visual Experience Composer, then select the Traffic icon to open the Traffic Estimator.
+* **First minimal step:** From your Automated Personalization activity, access the Experiences page of the Visual Experience Composer and select the Traffic icon to open the Traffic Estimator.
 * **Success check:** If the traffic is sufficient, the Traffic icon shows a green check. If it is insufficient, the icon shows a red warning label.
-* **Next:** Traffic is not sufficient for an Automated Personalization activity: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
+* **Next:** When you do not have sufficient traffic: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 84a1cfa1 -->
+<!-- ai-section-version: 1 | source-hash: 01f033ae -->

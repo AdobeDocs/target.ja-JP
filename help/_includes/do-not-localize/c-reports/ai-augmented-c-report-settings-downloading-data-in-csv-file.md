@@ -9,83 +9,79 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to download data from an activity in a .csv format, as the Success Metrics report or the Order Details report, for quick import into Excel, Access, or other data analysis programs.
+* **TL;DR:** The page explains how to download Target activity report data in CSV format, what the Export Report to CSV and Export Order Details to CSV reports contain, and which caveats apply.
 
 **Intents:**
 
-* Download data from an activity in a CSV file for analysis in Excel and other tools.
-* Choose between the Success Metrics report and the Order Details report.
-* Find the metrics in the Success Metrics report that are not available in the Target UI.
-* Identify the information the Order Details report contains.
-* Identify which activities support the Download option.
+* Download a report in CSV format from the Reports tab of an activity, using the Download icon.
+* Choose between the Export Report to CSV and the Export Order Details to CSV reports.
+* Identify which activity types allow the download of each report.
+* Identify the information contained in the Order Details report.
+* Identify which calculated metrics the CSV report does not include.
 
 **Glossary:**
 
-* **Success Metrics report** *(product-specific)*: the downloaded report that shows information about your success metrics, and metrics that are not available in the Target UI.
-* **Mean time to conversion in hours** *(product-specific)*: a metric in the Success Metrics report that shows how long it takes the average visitor to reach the conversion point.
-* **Sum of revenues, squared** *(product-specific)*: a metric in the Success Metrics report for offline statistical confidence calculations.
-* **Order Details report** *(product-specific)*: the downloaded report that shows information about your orders, including order date and time, order amount (if you inserted a Place Order mbox), order flag (duplicate or extreme orders), product ID, and experience.
-* **Extreme order** *(product-specific)*: an order flagged as extreme because it is more than +/- 3 standard deviations from the average order value. The calculation uses the last month of data (up to the point in time in which the calculation was made). An activity will have its extreme orders excluded once the activity has run for an hour or until after 15 orders, whichever comes first.
+* **Download** *(product-specific)*: the icon on the Reports tab used to select the report type to download for analysis in Excel and other tools.
+* **Export Report to CSV** *(product-specific)*: the option that downloads the Success Metrics report. It provides information about your success metrics, plus mean time to conversion in hours and the sum of revenues, squared, which are not available in the Target UI.
+* **Mean time to conversion** *(product-specific)*: shows, in hours, how long it takes the average visitor to reach the conversion point.
+* **Sum of revenues, squared** *(product-specific)*: provided for offline statistical confidence calculations.
+* **Export Order Details to CSV** *(product-specific)*: the option that downloads the Order Details report. It provides information about your orders and works only if you have orders.
+* **Order Details report information** *(product-specific)*: Order date and time (the date and time at which the order was placed), Order amount (available if you inserted a Place Order mbox), Order flag (indicates duplicate or extreme orders), Product ID and Experience.
+* **Experience column** *(product-specific)*: in the Order Details report for A/B Test, Experience Targeting and Multivariate Test activities, it contains the experience `localId`, which is the value output from the `$campaign.recipe.id` in offer tokens. Automated Personalization activities do not have an Experience column, and the Algorithm Name column was replaced with the "Control" versus "Targeted" terminology. Recommendations activities were not affected.
+* **ProductPurchasedId** *(product-specific)*: an mbox parameter. Values passed through it are listed in the Order Details report.
 
 **Guardrails:**
 
-* Success Metrics report: data is saved until the end of the activity.
-* The CSV report includes only raw data and does not include calculated metrics such as revenue per visitor, lift, or confidence used for A/B tests.
-* The Order Details report works only if you have orders.
-* The total length of product IDs, concatenated with commas, should not exceed 255 characters or the IDs do not display properly in the report.
+* The total length of the product IDs, concatenated with commas, must not exceed 255 characters. Otherwise, the IDs do not display properly in the report. For example, if an order has products with the IDs "aa, bb", the total length is "aa,bb" = 5.
 * Order report data includes four weeks of data for the default environment (host group) and two weeks for all non-default environments.
-* For revenue metrics that are set to "Increment count and keep the user in the activity", order details are logged only for the first order made by the same visitor. All subsequent orders increase conversion count, but do not add revenue to RPV/AOV/Sales, and are not included in the Order Details report.
+* Revenue metrics that are set to Increment count and keep the user in the activity log order details only for the first order made by the same visitor. All subsequent orders increase the conversion count, but they do not add revenue to RPV, AOV, or Sales, and they are not included in the Order Details report.
 * Experiences with no associated data are not recorded in the downloaded report.
-* Audiences applied in the Target reporting UI do not carry over to the download report.
-* Reports generated for download as .csv files are inconsistent if the activity uses more than one metric. The downloadable report is generated based on the report settings only and considers the same value for any other metrics used. The source of truth is always the displayed report in the Target UI.
+* Audiences applied in the Target reporting UI do not carry over to the downloaded report.
+* Reports generated for download as .csv files are inconsistent if the activity uses more than one metric. The downloadable report is generated based on the report settings only and considers the same value for any other metrics used. The source of truth is always the report displayed in the Target UI.
+* The CSV report includes only raw data. It does not include calculated metrics such as revenue per visitor, lift, or the confidence used for A/B tests.
+* The data of the Export Report to CSV report is saved until the end of the activity.
 
 **Applicability:**
 
-* Download option: you can download both reports for A/B Test, Automated Personalization, Experience Targeting, and Multivariate activities.
-* Success Metrics report: you cannot download it for Recommendations activities.
-* Download option: not available for A/B Test and Experience Targeting activities created before Target version 15.7.1 (July 2015).
-* Order Details report, Experience column: for A/B Test, Experience Targeting (XT), and Multivariate Test (MVT) activities, it contains the experience `localId`, which is the value output from the `$campaign.recipe.id` in offer tokens. There is not an Experience column for Automated Personalization (AP) activities. There was no impact on Recommendations activities.
+* Applies: you can download both reports for A/B Test, Automated Personalization, Experience Targeting, and Multivariate activities.
+* Does not apply: you cannot download the Success Metrics report for Recommendations activities.
 
 **Terminology:**
 
-* Acronym: XT (Experience Targeting)
-* Acronym: MVT (Multivariate Test)
-* Acronym: AP (Automated Personalization)
-* Canonical name: default environment — variant: host group
+* Canonical names: Export Report to CSV (the Success Metrics report); Export Order Details to CSV (the Order Details report).
+* Acronyms: Experience Targeting (XT); Multivariate Test (MVT); Automated Personalization (AP).
 
 **FAQ:**
 
-* **Which reports can I download in a CSV file?** You can download the Success Metrics report and the Order Details report.
-* **Can I download the Success Metrics report for Recommendations activities?** No, you cannot download the Success Metrics report for Recommendations activities.
-* **Does the CSV report include calculated metrics such as revenue per visitor, lift, or confidence?** No, the CSV report includes only raw data and does not include calculated metrics such as revenue per visitor, lift, or confidence used for A/B tests.
-* **How much order data does the Order Details report include?** Order report data includes four weeks of data for the default environment (host group) and two weeks for all non-default environments.
-* **Which report is the source of truth when the activity uses more than one metric?** The source of truth is always the displayed report in the Target UI.
-
-**Examples:**
-
-* Product ID length in the Order Details report: if your order had products with IDs "aa, bb" then the total length is "aa,bb" = 5.
+* **Where do I download a report in CSV format?** Click Activities, click the desired activity from the list, click the Reports tab, then click the Download icon and select the report type: Export Report to CSV or Export Order Details to CSV.
+* **Which activities allow the download of both reports?** A/B Test, Automated Personalization, Experience Targeting, and Multivariate activities. You cannot download the Success Metrics report for Recommendations activities.
+* **Does the CSV report include revenue per visitor, lift, or confidence?** No. The CSV report includes only raw data and does not include calculated metrics such as revenue per visitor, lift, or the confidence used for A/B tests.
+* **Why does the downloaded report differ from the report in the Target UI when the activity uses more than one metric?** Reports generated for download as .csv files are inconsistent if the activity uses more than one metric. The source of truth is always the report displayed in the Target UI.
+* **How much data does the Order Details report include?** Order report data includes four weeks of data for the default environment (host group) and two weeks for all non-default environments.
+* **Do the audiences applied in the Target reporting UI carry over to the downloaded report?** No.
 
 **Best practices:**
 
-* To record an order record, the `orderTotal` parameter must be passed.
-* Values passed via the `ProductPurchasedId` mbox parameter are listed in the Order Details report.
-* Best practice is to include an `orderID` and an `orderTotal`. This allows duplicate orders to automatically be ignored.
+* Pass the `orderTotal` parameter to record an order.
+* Include an `orderID` and an `orderTotal`, so that duplicate orders are ignored automatically.
 
 **Related pages:**
 
-* To learn more about extreme orders: Excluding Extreme Orders (c-reports/c-report-settings/excluding-extreme-orders.md)
-* To calculate calculated metrics such as revenue per visitor, lift, or confidence for A/B tests: Statistical calculations in A/Bn tests (c-reports/statistical-methodology/statistical-calculations.md)
+* To filter a long list of activities: Display a report (c-reports/reports.md)
+* For the rules that determine when an order is flagged as extreme: Exclude extreme values (c-reports/c-report-settings/excluding-extreme-orders.md)
+* To calculate metrics such as revenue per visitor, lift, or confidence: Statistical calculations in A/Bn tests (c-reports/statistical-methodology/statistical-calculations.md)
 
 **Personas:**
 
-* **marketer:** Can download the Success Metrics report and the Order Details report in a CSV file. The page states that the CSV report includes only raw data and does not include calculated metrics such as revenue per visitor, lift, or confidence used for A/B tests. The page states that you cannot download the Success Metrics report for Recommendations activities. Where: "FAQ".
+* **marketer:** Can download report data in CSV format from the Reports tab of an activity, using the Download icon. Can choose between Export Report to CSV (the Success Metrics report) and Export Order Details to CSV (the Order Details report). Can download both reports for A/B Test, Automated Personalization, Experience Targeting, and Multivariate activities, but not the Success Metrics report for Recommendations activities. The Success Metrics export adds mean time to conversion in hours and the sum of revenues, squared, which are not available in the Target UI. The Order Details report contains order date and time, order amount, order flag, product ID, and experience. The page states that the CSV report includes only raw data, not revenue per visitor, lift, or confidence, and that the report displayed in the Target UI is always the source of truth. Where: "Download a report".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Select Activities, then select the desired activity from the list.
-* **Next:** To learn more about extreme orders: Excluding Extreme Orders (c-reports/c-report-settings/excluding-extreme-orders.md); To calculate revenue per visitor, lift, or confidence for A/B tests: Statistical calculations in A/Bn tests (c-reports/statistical-methodology/statistical-calculations.md)
+* **First minimal step:** Select Activities, select the desired activity from the list, then select the Reports tab.
+* **Success check:** The Download icon on the Reports tab lets you select Export Report to CSV or Export Order Details to CSV for analysis in Excel and other tools.
+* **Next:** To calculate metrics that the CSV report does not include: Statistical calculations in A/Bn tests (c-reports/statistical-methodology/statistical-calculations.md); For the rules that determine when an order is flagged as extreme in the Order Details report: Exclude extreme values (c-reports/c-report-settings/excluding-extreme-orders.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 2b9f07ae -->
+<!-- ai-section-version: 1 | source-hash: 028be45c -->
