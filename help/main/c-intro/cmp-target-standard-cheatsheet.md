@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -82,21 +82,21 @@ ht-degree: 23%
 
 次のリリースノートでは、[!DNL Target] リリースについて説明します。
 
-* **最新リリース：** [[!DNL Target]  リリースノート（最新） &#x200B;](/help/main/r-release-notes/release-notes.md)では、新機能、機能強化、バグ修正について説明しています。
-* **今後のリリース：** [[!DNL Target]  リリースノート（プレリリース） &#x200B;](/help/main/r-release-notes/target-release-notes.md)次のリリースをプレビューします。
-* **以前のバージョン：** [以前のリリースに関するリリースノート &#x200B;](/help/main/r-release-notes/release-notes-for-previous-releases.md)には、過去の更新と変更が記載されています。
+* **最新リリース：** [[!DNL Target]  リリースノート（最新） ](/help/main/r-release-notes/release-notes.md)では、新機能、機能強化、バグ修正について説明しています。
+* **今後のリリース：** [[!DNL Target]  リリースノート（プレリリース） ](/help/main/r-release-notes/target-release-notes.md)次のリリースをプレビューします。
+* **以前のバージョン：** [以前のリリースに関するリリースノート ](/help/main/r-release-notes/release-notes-for-previous-releases.md)には、過去の更新と変更が記載されています。
 
 +++
 
 +++ [!DNL Adobe]には、[!DNL Target]に関する回答や詳細情報を見つけることができるコミュニティ/フォーラムがありますか？
 
-[Target コミュニティフォーラム &#x200B;](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ja){target=_blank}は、[!DNL Target]人の実務担当者を結び付けます。 メンバーは専門知識を共有し、質問し、[!DNL Target]を使用してパーソナライゼーションと実験を推進する他のユーザーと共同作業を行います。 コミュニティの成功は、積極的な参加にかかっています。そのため、インサイトと体験を提供することは、他のメンバーの成功に役立ちます。
+[Target コミュニティフォーラム ](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}は、[!DNL Target]人の実務担当者を結び付けます。 メンバーは専門知識を共有し、質問し、[!DNL Target]を使用してパーソナライゼーションと実験を推進する他のユーザーと共同作業を行います。 コミュニティの成功は、積極的な参加にかかっています。そのため、インサイトと体験を提供することは、他のメンバーの成功に役立ちます。
 
 +++
 
 +++ [!DNL Target]はどのブラウザーをサポートしていますか？
 
-[&#x200B; サポートされているブラウザー](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=ja){target=_blank}のマトリックスに詳細が記載されています。 サポートには2つの側面があります。[!DNL Target Standard]と[!DNL Target Premium] インターフェイスと、デスクトップとデバイスでのエンドユーザーブラウザーのサポートです。
+[ サポートされているブラウザー](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=ja){target=_blank}のマトリックスに詳細が記載されています。 サポートには2つの側面があります。[!DNL Target Standard]と[!DNL Target Premium] インターフェイスと、デスクトップとデバイスでのエンドユーザーブラウザーのサポートです。
 
 [!DNL Safari]は[!DNL Target] インターフェイスでサポートされています。 [!DNL Safari]でフォームベースのアクティビティを作成できます。ただし、**[!UICONTROL Visual Experience Composer]** （VEC）と&#x200B;**[!UICONTROL Enhanced Experience Composer]** （EEC）を除くすべての機能を使用できます。これらは[!DNL Safari]ではサポートされていません。 VECまたはEECでエクスペリエンスを編集するには、[!DNL Google Chrome]を使用します。
 
@@ -118,31 +118,31 @@ ht-degree: 23%
 
 +++ タイムウィンドウが小さい場合にアクティビティを実行し、テスト中に目標に合わせて最適化するにはどうすればよいですか？
 
-[&#x200B; レポートを参照して、勝者エクスペリエンスを決定してください](/help/main/c-activities/automated-traffic-allocation/determine-winner.md#interpret-auto-allocate-reports)。
+[ レポートを参照して、勝者エクスペリエンスを決定してください](/help/main/c-activities/automated-traffic-allocation/determine-winner.md#interpret-auto-allocate-reports)。
 
 +++
 
 +++ 一定のレベルのパーソナライゼーションを中核に据えてアクティビティを実行することはできますか？
 
-[自動ターゲット &#x200B;](/help/main/c-activities/auto-target/auto-target-to-optimize.md) アクティビティ タイプは、このレベルのパーソナライゼーションを提供します。
+[自動ターゲット ](/help/main/c-activities/auto-target/auto-target-to-optimize.md) アクティビティ タイプは、このレベルのパーソナライゼーションを提供します。
 
 +++
 
 +++ ニーズに合ったアクティビティのタイプを見極めるには、どうすればよいですか？
 
-[&#x200B; ターゲットアクティビティガイド &#x200B;](/help/main/c-activities/target-activities-guide.md)では、[!DNL Target]が提供する各オプションが意味を持つシナリオについて説明しています。 [Recommendations アクティビティ &#x200B;](/help/main/c-recommendations/recommendations.md)も検討してください。
+[ ターゲットアクティビティガイド ](/help/main/c-activities/target-activities-guide.md)では、[!DNL Target]が提供する各オプションが意味を持つシナリオについて説明しています。 [Recommendations アクティビティ ](/help/main/c-recommendations/recommendations.md)も検討してください。
 
 +++
 
 +++ 効果が高いページ要素の組み合わせを把握したり、各要素がどの程度の効果を発揮しているのかを確認したりするためには、どうすればよいですか？
 
-要素の貢献度分析を使用した[完全要因多変量（MVT）アクティビティ &#x200B;](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt)では、どの要素の組み合わせが成功に貢献しているかを示します。 ただし、MVT アクティビティではトラフィック要件は厳しくなります。
+要素の貢献度分析を使用した[完全要因多変量（MVT）アクティビティ ](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt)では、どの要素の組み合わせが成功に貢献しているかを示します。 ただし、MVT アクティビティではトラフィック要件は厳しくなります。
 
 +++
 
 +++ 構成が異なる複数のページにまたがるアクティビティを実行できますか？ 複数の場所（チェックアウトプロセスの各ページなど）でオファーを適用できますか？
 
-[&#x200B; マルチページアクティビティ機能](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity)では、エクスペリエンス内で複数のページを使用できます。
+[ マルチページアクティビティ機能](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity)では、エクスペリエンス内で複数のページを使用できます。
 
 +++
 
@@ -172,7 +172,7 @@ ht-degree: 23%
 
 +++ スケジュールを設定し、特定の日時にアクティビティを開始して終了させることはできますか？
 
-開始日と終了日を指定して、3部構成のアクティビティワークフローの[!UICONTROL 目標と設定]&#x200B;[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)手順で スケジュール機能を使用します。
+開始日と終了日を指定して、3部構成のアクティビティワークフローの[!UICONTROL 目標と設定]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)手順で[ スケジュール機能を使用します。
 
 ライブアクティビティのみが指定されたスケジュールに従うため、アクティビティをアクティブにすることをお忘れなく。 終了日に達すると、アクティビティは&#x200B;**[!UICONTROL 終了]**&#x200B;状態になります。
 
@@ -180,7 +180,7 @@ ht-degree: 23%
 
 +++ 3 ステップのガイドによるワークフロー全体ではなく、ターゲット設定のステップのみに変更を加えることはできますか？
 
-[目的の手順を[!UICONTROL &#x200B; アクティビティの概要] ページ &#x200B;](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C)から直接入力し、**[!UICONTROL 保存して閉じる]** オプションで手順を終了します。
+[目的の手順を[!UICONTROL  アクティビティの概要] ページ ](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C)から直接入力し、**[!UICONTROL 保存して閉じる]** オプションで手順を終了します。
 
 +++
 
@@ -198,13 +198,13 @@ ht-degree: 23%
 
 +++ [!DNL Target]の決定機能を使用して、シングルページアプリケーション（SPA）またはサーバーサイド統合のエクスペリエンスまたはオファーを受け取るにはどうすればよいですか？
 
-[JSON オファー](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers)を含む[&#x200B; フォームベースのアクティビティ &#x200B;](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)を使用します。
+[JSON オファー](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers)を含む[ フォームベースのアクティビティ ](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)を使用します。
 
 +++
 
 +++ アクティビティに優先順位を設定することはできますか？
 
-[!DNL Target]の3部構成のガイド付きワークフロー（**[!UICONTROL 目標と設定]** ページ）のステップ 3の&#x200B;**[!UICONTROL 優先度]**&#x200B;設定を使用して、[&#x200B; アクティビティの優先度を定義します](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)。
+[!DNL Target]の3部構成のガイド付きワークフロー（**[!UICONTROL 目標と設定]** ページ）のステップ 3の&#x200B;**[!UICONTROL 優先度]**&#x200B;設定を使用して、[ アクティビティの優先度を定義します](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC)。
 
 2 つのオプションがあります。
 
@@ -217,31 +217,31 @@ ht-degree: 23%
 
 +++ 特定のアクティビティ専用のオーディエンスセグメントを作成できますか？ このようなオーディエンスは、再利用がないので、オーディエンスライブラリで作成しないでください。
 
-[&#x200B; アクティビティ専用オーディエンス機能](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)は、アクティビティにローカルなオーディエンスを定義します。
+[ アクティビティ専用オーディエンス機能](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)は、アクティビティにローカルなオーディエンスを定義します。
 
 +++
 
 +++ 場所を基準にユーザーをターゲットに設定するには、どうすればよいですか？
 
-場所に基づいて[地域オーディエンス &#x200B;](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670)がユーザーをターゲティングします。 このページでは、この機能の精度レベルについても説明します。
+場所に基づいて[地域オーディエンス ](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo)がユーザーをターゲティングします。 このページでは、この機能の精度レベルについても説明します。
 
 +++
 
 +++ セッション内で、ページ上の属性を基準にユーザーをターゲットに設定することはできますか？
 
-最適な方法は、mboxと[&#x200B; カスタムオーディエンス &#x200B;](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)を使用して、適切なエクスペリエンスを提供することです。
+最適な方法は、mboxと[ カスタムオーディエンス ](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters)を使用して、適切なエクスペリエンスを提供することです。
 
 +++
 
 +++ 複数の訪問にまたがり、訪問者属性を基にしてエクスペリエンスを提供することはできますか？ 2 つのグループにランダムでトラフィックを分割することはできますか？
 
-[&#x200B; プロファイルスクリプト機能](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)は、エクスペリエンスをパーソナライズするための強力な方法ですが、コードを記述する必要があります。
+[ プロファイルスクリプト機能](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts)は、エクスペリエンスをパーソナライズするための強力な方法ですが、コードを記述する必要があります。
 
 +++
 
 +++ より少ない人数の訪問者でアクティビティを開始できますか？
 
-ターゲット 3部構成のガイド付きワークフロー（ターゲティングページ） [&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience)の ステップ 2のパーセント割り当てコントロールを使用して、アクティビティの設定方法を決定します。
+ターゲット 3部構成のガイド付きワークフロー（ターゲティングページ） ](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience)の[ ステップ 2のパーセント割り当てコントロールを使用して、アクティビティの設定方法を決定します。
 
 +++
 
@@ -249,7 +249,7 @@ ht-degree: 23%
 
 +++ 構成が共通する複数のページにまたがるアクティビティを実行できますか？
 
-[&#x200B; テンプレートルール &#x200B;](/help/main/c-experiences/c-visual-experience-composer/temtest.md#similar-pages)には、提供された単一のURLにエクスペリエンスがまだ作成されている間、アクティビティに類似した多くのページが含まれています。
+[ テンプレートルール ](/help/main/c-experiences/c-visual-experience-composer/temtest.md#similar-pages)には、提供された単一のURLにエクスペリエンスがまだ作成されている間、アクティビティに類似した多くのページが含まれています。
 
 +++
 
@@ -257,7 +257,7 @@ ht-degree: 23%
 
 サイトにコンテンツが混在しているため、メッセージが表示されます。つまり、HTTPとHTTPSの両方のリソースを取得します。 IT部門にHTTPSへの完全な移行を依頼する。
 
-それまでは、[&#x200B; ブラウザーで混在コンテンツを有効にする](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#mixed-content)の手順に従って、ブラウザーで混在コンテンツを読み込めるようにします。 メッセージは、ほとんどの最新のブラウザのセキュリティ機能です。
+それまでは、[ ブラウザーで混在コンテンツを有効にする](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#mixed-content)の手順に従って、ブラウザーで混在コンテンツを読み込めるようにします。 メッセージは、ほとんどの最新のブラウザのセキュリティ機能です。
 
 +++
 
@@ -269,27 +269,27 @@ ht-degree: 23%
 
 +++ Visual Experience Composer（VEC）内でサイトが読み込まれないのはなぜですか？
 
-[&#x200B; トラブルシューティング情報](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer)をお試しください。 これらのアプローチのいずれも機能しない場合は、[Adobe サポート &#x200B;](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)にお問い合わせください。
+[ トラブルシューティング情報](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer)をお試しください。 これらのアプローチのいずれも機能しない場合は、[Adobe サポート ](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)にお問い合わせください。
 
-[&#x200B; フォームベースのアプローチ &#x200B;](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)で、作業のブロックを解除することもできます。 [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)も便利です。IT部門は[Adobe プロキシ サーバー](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices)を許可リストに加えるする必要がある場合があります。
+[ フォームベースのアプローチ ](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)で、作業のブロックを解除することもできます。 [Enhanced Experience Composer](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)も便利です。IT部門は[Adobe プロキシ サーバー](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices)を許可リストに加えるする必要がある場合があります。
 
 +++
 
 +++ レスポンシブサイトを運営しています。 アクティビティの作成中に重要なデバイスでの表示を確認するには、どうすればよいですか？
 
-[&#x200B; モバイルビューポート &#x200B;](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports)機能を使用します。 **[!UICONTROL Enhanced Experience Composer]**&#x200B;が有効になっている場合にのみ機能することに注意してください。
+[ モバイルビューポート ](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports)機能を使用します。 **[!UICONTROL Enhanced Experience Composer]**&#x200B;が有効になっている場合にのみ機能することに注意してください。
 
 +++
 
 +++ 複数のドメインがあります。 あるドメインでは拡張Experience Composerを有効にする必要があり、他のドメインでは無効にする必要があります。 これはどうすれば設定できますか？
 
-アクティビティレベル [&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)で拡張Experience Composer オプションを使用して、デフォルト設定（**[!UICONTROL 管理]** > **[!UICONTROL Visual Experience Composer]**）を上書きします。
+アクティビティレベル ](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)で[拡張Experience Composer オプションを使用して、デフォルト設定（**[!UICONTROL 管理]** > **[!UICONTROL Visual Experience Composer]**）を上書きします。
 
 +++
 
 +++ 画像を入れ替えるオプションが表示されないのはなぜですか？
 
-Adobeに連絡して[&#x200B; アカウントがScene7](/help/main/administrating-target/scene7-settings.md#configure-scene7)用に設定されていることを確認してください。 アカウントがプロビジョニングされると、画像を他の画像と入れ替えることができます。
+Adobeに連絡して[ アカウントがScene7](/help/main/administrating-target/scene7-settings.md#configure-scene7)用に設定されていることを確認してください。 アカウントがプロビジョニングされると、画像を他の画像と入れ替えることができます。
 
 +++
 
@@ -301,7 +301,7 @@ Adobeに連絡して[&#x200B; アカウントがScene7](/help/main/administratin
 
 +++ Visual Experience Composer （VEC）で行った変更を確認するにはどうすればよいですか？
 
-[&#x200B; コードエディター](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor)には、常に変更が表示されます。 「**[!UICONTROL 変更]**」タブには、オファーに適用されたCSS セレクターまたはmboxが表示されます。
+[ コードエディター](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor)には、常に変更が表示されます。 「**[!UICONTROL 変更]**」タブには、オファーに適用されたCSS セレクターまたはmboxが表示されます。
 
 CSS セレクターはサイズ セレクターです。 このセクションは、軽微な変更を加えたり、特定のオファーをすばやく削除したりするために使用できます。
 
@@ -309,7 +309,7 @@ CSS セレクターはサイズ セレクターです。 このセクション�
 
 +++ 「JavaScriptをテストやアクティビティの一部として提供したい。ダイナミック要素を即座に変更したり、サードパーティソリューションに問い合わせたりしたい。 これはどうすれば設定できますか？
 
-1つの方法は、[&#x200B; カスタムコードエディター](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor)を使用することです。 エディタに入力されたJavaScriptは、ニーズに応じて、頭の中または体の上部にある経験で提供されます。
+1つの方法は、[ カスタムコードエディター](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor)を使用することです。 エディタに入力されたJavaScriptは、ニーズに応じて、頭の中または体の上部にある経験で提供されます。
 
 +++
 
@@ -317,13 +317,13 @@ CSS セレクターはサイズ セレクターです。 このセクション�
 
 **[!UICONTROL 構成]**&#x200B;および&#x200B;**[!UICONTROL 参照]**&#x200B;機能を使用して、目的のページに移動し、エクスペリエンスの作成を開始します。
 
-![&#x200B; デザインと参照の切り替え](/help/main/c-experiences/c-visual-experience-composer/assets/design-browse-mode.png)
+![ デザインと参照の切り替え](/help/main/c-experiences/c-visual-experience-composer/assets/design-browse-mode.png)
 
 +++
 
 +++ 元[!DNL Target Classic] ユーザーです。 特定の用途で自分の mbox を利用することはできますか？
 
-[&#x200B; フォームベースのアプローチ &#x200B;](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)を使用してアクティビティを作成します。
+[ フォームベースのアプローチ ](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)を使用してアクティビティを作成します。
 
 +++
 
@@ -348,14 +348,14 @@ CSS セレクターはサイズ セレクターです。 このセクション�
 統合の次の側面は、主な機能を提供します。
 
 * [Analytics for Target（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ja)
+* [顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [オーディエンス](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
 
 +++ 複数のユーザーセグメントを対象に、レポートのデータを多角的に分析することはできますか？
 
-3部構成のガイド付きアクティビティワークフローのステップ 3の&#x200B;**[!UICONTROL 目標と設定]** ページの[&#x200B; レポート用オーディエンス &#x200B;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF)は、これを提供します。 このようなセグメントは、アプリケーション ポイント（**[!UICONTROL アクティビティ エントリ]**&#x200B;または特定の指標）と共に最大50個まで追加でき、強力なスライスとダイシングが可能です。
+3部構成のガイド付きアクティビティワークフローのステップ 3の&#x200B;**[!UICONTROL 目標と設定]** ページの[ レポート用オーディエンス ](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF)は、これを提供します。 このようなセグメントは、アプリケーション ポイント（**[!UICONTROL アクティビティ エントリ]**&#x200B;または特定の指標）と共に最大50個まで追加でき、強力なスライスとダイシングが可能です。
 
 [!DNL Target]は、これらのオーディエンスが追加された時点からのみデータを収集するので、テストを実行する前にセグメントを追加する必要があります。
 
@@ -363,25 +363,25 @@ CSS セレクターはサイズ セレクターです。 このセクション�
 
 +++ アクティビティの実行前にオーディエンスを定義することができません。 [!DNL Target] アクティビティのレポートオーディエンスの制限を減らすにはどうすればよいですか？
 
-[Analytics for Target （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)は、この制限を削除します。 [!DNL Adobe Analytics]で、[!DNL Analytics]をソースとして選択します。 任意の時点で、任意のオーディエンスに対して分析を実行できます。レポート作成オーディエンスを事前に定義する必要はありません。
+[Analytics for Target （A4T） ](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)は、この制限を削除します。 [!DNL Adobe Analytics]で、[!DNL Analytics]をソースとして選択します。 任意の時点で、任意のオーディエンスに対して分析を実行できます。レポート作成オーディエンスを事前に定義する必要はありません。
 
 +++
 
 +++ オフラインでレポートの計算を実行することはできますか？
 
-**[!UICONTROL レポート]** ページの[&#x200B; レポートをCSVにエクスポートおよび注文詳細をCSVにダウンロードのオプション &#x200B;](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)を使用して、目的のレポートデータをダウンロードします。
+**[!UICONTROL レポート]** ページの[ レポートをCSVにエクスポートおよび注文詳細をCSVにダウンロードのオプション ](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)を使用して、目的のレポートデータをダウンロードします。
 
 +++
 
 +++ レポートを評価するためにコントロールエクスペリエンスを変更したり、カウント手法を訪問者から訪問に変更したりできますか？
 
-これらの変更は、レポートページ [&#128279;](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)の設定ギアで行います。 設定の説明では、計算の違いについて説明します。
+これらの変更は、レポートページ ](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)の[設定ギアで行います。 設定の説明では、計算の違いについて説明します。
 
 +++
 
 +++ レポートのデータの見方を教えてください。
 
-[!DNL Target] レポートは、できる限り直感的な操作が可能なように設計されており、[信頼区間バー、上昇率、有意性と信頼性、複数の指標の選択、テーブルとグラフの表示、平均実行数、強力で簡単なレポート分析を可能にする](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)などの機能が用意されています。 [Analytics for Target （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)のアクティビティの場合、[!DNL Analytics]はオーディエンスに関する詳細な分析を可能にします。
+[!DNL Target] レポートは、できる限り直感的な操作が可能なように設計されており、[信頼区間バー、上昇率、有意性と信頼性、複数の指標の選択、テーブルとグラフの表示、平均実行数、強力で簡単なレポート分析を可能にする](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)などの機能が用意されています。 [Analytics for Target （A4T） ](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)のアクティビティの場合、[!DNL Analytics]はオーディエンスに関する詳細な分析を可能にします。
 
 +++
 
@@ -395,7 +395,7 @@ CSS セレクターはサイズ セレクターです。 このセクション�
 
 +++ [!DNL Target] APIの詳細はどこで確認できますか？
 
-[配信API、NodeJS SDK、Recommendations API ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=ja){target=_blank}には、APIに関する詳細なドキュメントが記載されています。
+[配信API、NodeJS SDK、Recommendations API ドキュメント ](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=ja){target=_blank}には、APIに関する詳細なドキュメントが記載されています。
 
 +++
 
@@ -403,19 +403,19 @@ CSS セレクターはサイズ セレクターです。 このセクション�
 
 +++ [!DNL Target]の利用可能状況を知るにはどうすればよいですか？
 
-[Adobe システムのステータス ページ &#x200B;](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)には、[!DNL Adobe]製品と[!DNL Target]を含む[!DNL Experience Cloud]製品のステータスが表示されます。 このページは、問題がシステムの更新によるものか、定期的なメンテナンスによるものかを判断するのに役立ちます。
+[Adobe システムのステータス ページ ](/help/main/r-release-notes/system-status-updates.md)には、[!DNL Adobe]製品と[!DNL Target]を含む[!DNL Experience Cloud]製品のステータスが表示されます。 このページは、問題がシステムの更新によるものか、定期的なメンテナンスによるものかを判断するのに役立ちます。
 
 +++
 
 +++ トラブルシューティング用のガイドはありますか？
 
-Target[&#128279;](/help/main/r-troubleshooting-target/troubleshooting-target.md#troubleshoot-target)のトラブルシューティングは、多くのトラブルシューティングトピックにリンクしています。
+Target](/help/main/r-troubleshooting-target/troubleshooting-target.md#troubleshoot-target)のトラブルシューティングは、多くのトラブルシューティングトピックにリンクしています。[
 
 +++
 
 +++ 目的のオファーまたはエクスペリエンスが表示されず、代わりに他のアクティビティが表示されるのはなぜですか？
 
-[&#x200B; デバッガー](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools)を使用して、[&#x200B; アクティビティの競合](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions)を確認します。
+[ デバッガー](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools)を使用して、[ アクティビティの競合](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions)を確認します。
 
 +++
 

@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 0c265c27dbce4051d3973fd5cfc9125523a523e5
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 8%
+source-wordcount: '254'
+ht-degree: 7%
 ---
 # 指標、オーディエンス、レポートの共有 - A4T FAQ {#a4t-faq-sharing-metrics-audiences-reports}
 
@@ -37,13 +37,13 @@ ht-degree: 8%
 
 >[!ENDSHADEBOX]
 
-このページでは、[!DNL Adobe Analytics]が[!DNL Adobe Target] （A4T）のレポートソースとして使用される場合の、指標、オーディエンス、レポートの共有に関するよくある質問に回答します。
+Analytics for [!DNL Target] （A4T）は、[!DNL Adobe Target]件のアクティビティに対する[!DNL Adobe Analytics]件のレポートを有効にします。 次の回答では、指標、オーディエンス（セグメント）、およびそのようなアクティビティのレポートを他のユーザーと共有する方法について説明します。
 
 +++ 異なるユーザーグループ向けのレポートのキュレーション
 
 多くの場合、テスト結果を簡単に確認できるように、異なるユーザーグループ向けにテストのビューが作成されます。 [!DNL Analytics]では、ブックマークを作成して、指標、日付範囲、セグメント、その他のデータを含むレポートの現在のビューを保存できます。
 
-詳しくは、[&#x200B; ブックマークマネージャー](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=ja)を参照してください。
+詳しくは、[ ブックマークマネージャー](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html)を参照してください。
 
 +++
 
@@ -51,6 +51,8 @@ ht-degree: 8%
 
 テストで特別な指標やセグメントを使用する場合は、最適化チーム用のユーザーグループを作成することを検討してください。 これらの指標とセグメントを個々のメンバーではなくグループと共有し、すべてのメンバーがセグメントと指標にアクセスできるようにします。 管理者だけがグループと共有できます。
 
-詳しくは、[&#x200B; セグメントの共有](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=ja)および[計算指標の共有](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=ja)を参照してください。
+詳しくは、[ セグメントの共有](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html)および[計算指標の共有](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html)を参照してください。
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-a4t-faq-sharing-metrics-audiences-reports.md}}
