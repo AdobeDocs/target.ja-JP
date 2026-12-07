@@ -47,9 +47,9 @@ ht-degree: 9%
 |---|---|
 | [訪問者プロファイルの有効期間](visitor-profile-lifetime.md) | 訪問者プロファイルの有効期限と、プロファイルの有効期間を延長する方法を説明します。 |
 | [プロファイル属性](profile-parameters.md) | 訪問者に固有で、訪問者プロファイルに保存され、コンテンツをパーソナライズするアクティビティで使用されるパラメーター。 |
-| [ カテゴリーの親和性](category-affinity.md) | [!DNL Target]が、訪問者が表示するカテゴリをキャプチャし、各カテゴリに対する訪問者の親和性を計算して、ターゲット設定およびセグメント化できるようにする方法。 |
+| [&#x200B; カテゴリーの親和性](category-affinity.md) | [!DNL Target]が、訪問者が表示するカテゴリをキャプチャし、各カテゴリに対する訪問者の親和性を計算して、ターゲット設定およびセグメント化できるようにする方法。 |
 | [顧客属性](working-with-customer-attributes.md) | 顧客関係管理（CRM）データベースの企業の顧客データを使用して、コンテンツのターゲティングを行う方法。 |
 | [mbox3rdPartyID](3rd-party-id.md)のリアルタイム プロファイル同期 | 組織の訪問者ID （ロイヤルティプログラムのメンバーシップ IDなど）である`mbox3rdPartyId`の使用方法。 |
-| [ プロファイルと変数用語集](variables-profiles-parameters-methods.md) | プロファイルスクリプトで役立つプロファイル、変数、パラメーターのリスト。 |
+| [&#x200B; プロファイルと変数用語集](variables-profiles-parameters-methods.md) | プロファイルスクリプトで役立つプロファイル、変数、パラメーターのリスト。 |
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-visitor-profile.md}}

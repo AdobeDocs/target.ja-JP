@@ -47,8 +47,8 @@ ht-degree: 53%
 
 | パラメータータイプ | 説明 |
 |--- |--- |
-| mbox | mbox を作成するときに、ページコードを介して直接渡されます。 「[ パラメーターをグローバル Mboxに渡す](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ja){target=_blank}」を参照してください。<P>**メモ**：[!DNL Target] には、mbox 呼び出しごとに 50 個の独自のプロファイル属性という制限があります。 50を超えるプロファイル属性を[!DNL Target]に渡す必要がある場合は、**[!UICONTROL Profile Update API]** メソッドを使用して渡します。 詳しくは、[ プロファイルの更新](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=ja){target=_blank}を参照してください。 |
-| プロファイル | JavaScript コードスニペットにより直接定義されます。 これらのスニペットは、現在の合計数（消費者の支出合計額など）を保存することができ、mbox リクエストごとに実行されます。 [ プロファイルスクリプト ](#profile-scripts)を参照してください。 |
+| mbox | mbox を作成するときに、ページコードを介して直接渡されます。 「[&#x200B; パラメーターをグローバル Mboxに渡す](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ja){target=_blank}」を参照してください。<P>**メモ**：[!DNL Target] には、mbox 呼び出しごとに 50 個の独自のプロファイル属性という制限があります。 50を超えるプロファイル属性を[!DNL Target]に渡す必要がある場合は、**[!UICONTROL Profile Update API]** メソッドを使用して渡します。 詳しくは、[&#x200B; プロファイルの更新](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=ja){target=_blank}を参照してください。 |
+| プロファイル | JavaScript コードスニペットにより直接定義されます。 これらのスニペットは、現在の合計数（消費者の支出合計額など）を保存することができ、mbox リクエストごとに実行されます。 [&#x200B; プロファイルスクリプト &#x200B;](#profile-scripts)を参照してください。 |
 
 ## プロファイルスクリプト {#profile-scripts}
 
@@ -135,7 +135,7 @@ if (mbox.name == 'Track_Interest') {
 * 未定義の変数が参照されています。
 * 無効な値が参照されている。 このエラーは、多くの場合、URL 値およびその他のユーザー入力データを適切な検証なしに参照することが原因です。
 * 使用される JavaScript 命令が多すぎる。 [!DNL Target]には、スクリプトごとに2,000件のJavaScript命令の制限がありますが、この制限は、JavaScriptを手動で読むことで計算することはできません。 例えば、Rhino は、すべての関数呼び出しと「新規」呼び出しを 100 個の命令として処理します。 任意の関数を呼び出すと、100 個の命令を消費します。 また、すべてのエントリデータのサイズ（URL 値など）は、命令数に影響を与える可能性があります。
-* [ ベストプラクティス ](#best) セクションで強調表示されている項目はフォローされません。
+* [&#x200B; ベストプラクティス &#x200B;](#best) セクションで強調表示されている項目はフォローされません。
 
 ## ベストプラクティス {#best}
 
@@ -198,7 +198,7 @@ if (mbox.name == 'Track_Interest') {
 
 ## データレイヤーからデータを取り込む {#data-layer}
 
-プロファイルスクリプトは、サーバーサイドで実行されるため、データレイヤーにあるページを含むページを直接読み取ることができません。 データは、mbox リクエストまたはTarget](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=ja){target=_blank}にデータを取得する他の[方法を通じて渡す必要があります。 データを [!DNL Target] に送信した後は、プロファイルスクリプトを使用して、データを mbox パラメーターまたはプロファイルパラメーターとして読み取ることができます。
+プロファイルスクリプトは、サーバーサイドで実行されるため、データレイヤーにあるページを含むページを直接読み取ることができません。 データは、mbox リクエストまたはTarget[&#128279;](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=ja){target=_blank}にデータを取得する他の方法を通じて渡す必要があります。 データを [!DNL Target] に送信した後は、プロファイルスクリプトを使用して、データを mbox パラメーターまたはプロファイルパラメーターとして読み取ることができます。
 
 ## スクリプトプロファイルパラメーターに関する JavaScript リファレンス {#javascript-reference}
 

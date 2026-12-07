@@ -71,7 +71,7 @@ ht-degree: 21%
 
 訪問者の位置情報は、[!DNL Target]の位置情報リクエスト（mbox リクエスト）の元のIP アドレスから決定されます。 IP-to-geo 解決は、新しいセッションの最初の呼び出しに対して行われます。 つまり、セッション中に訪問者のIP アドレスが変更された場合でも、位置情報は最初の呼び出しのIP アドレスに基づいています。
 
-**[!UICONTROL Mobile Carrier]**&#x200B;の場合、[!DNL Target]はIP アドレス登録データ（IP アドレスのブロックを所有するユーザー）を使用して、[Mobile Country Codes （MCC）とMobile Network Codes （MNC） ](https://www.mcc-mnc.com)を使用して、適切なモバイル キャリアを決定します。
+**[!UICONTROL Mobile Carrier]**&#x200B;の場合、[!DNL Target]はIP アドレス登録データ（IP アドレスのブロックを所有するユーザー）を使用して、[Mobile Country Codes （MCC）とMobile Network Codes （MNC） &#x200B;](https://www.mcc-mnc.com)を使用して、適切なモバイル キャリアを決定します。
 
 ## 精度 {#accuracy}
 

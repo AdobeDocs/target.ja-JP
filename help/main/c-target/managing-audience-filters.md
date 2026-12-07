@@ -57,7 +57,7 @@ ht-degree: 15%
 * **最初に2 ～ 4人のオーディエンスを作成します。** トラフィックソースのような、基本情報に重点を置きます。
 * **必要に応じてオーディエンス名を変更します。** データに影響を与えることなくオーディエンスの名前を変更して、アクティビティがアクティブであっても、収集される結果に対してオーディエンス名をより意味のあるものにすることができます。
 * **正確な値を入力してください。** オーディエンスフィルターの値では、大文字と小文字が区別されます。 例えば、都市でフィルタリングするオーディエンスの場合、「OR」条件を使用して、「Vienna」、「vienna」、「wien」、「Wien」など、スペルや大文字のバリエーションを含めることができます。
-* [!UICONTROL  オーディエンス ] リストから作成された&#x200B;**オーディエンスは再利用可能です。** アクティビティの一部として作成されたオーディエンスは再利用できません。
+* [!UICONTROL &#x200B; オーディエンス &#x200B;] リストから作成された&#x200B;**オーディエンスは再利用可能です。** アクティビティの一部として作成されたオーディエンスは再利用できません。
 
 ## オーディエンスの設定とレポート {#set-up-audiences}
 
@@ -68,7 +68,7 @@ ht-degree: 15%
 | 適切なアクティビティまたはテストを作成する。 | [アクティビティとテスト](/help/main/c-intro/target-key-concepts.md) |
 | 必要に応じて、オーディエンスを作成する。 | [オーディエンスの作成](/help/main/c-target/c-audiences/create-audience.md) |
 | 必要に応じて、複数のオーディエンスを組み合わせる。 | [複数のオーディエンスの結合](/help/main/c-target/combining-multiple-audiences.md) |
-| アクティビティの「目標と設定」ページでオーディエンスを適用します。 | A/B テスト、エクスペリエンスのターゲット設定、多変量テスト：[目標と設定](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)<br>Automated Personalization: [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>推奨事項：[推奨事項アクティビティ設定](/help/main/c-recommendations/t-create-recs-activity/recs-activity-settings.md)<br> アクティビティ設定：[ アクティビティ設定](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) |
+| アクティビティの「目標と設定」ページでオーディエンスを適用します。 | A/B テスト、エクスペリエンスのターゲット設定、多変量テスト：[目標と設定](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)<br>Automated Personalization: [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>推奨事項：[推奨事項アクティビティ設定](/help/main/c-recommendations/t-create-recs-activity/recs-activity-settings.md)<br> アクティビティ設定：[&#x200B; アクティビティ設定](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) |
 | オーディエンスフィルターに関する情報を含むレポートを表示します。 | [レポート設定](/help/main/c-reports/c-report-settings/report-settings.md) |
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-managing-audience-filters.md}}

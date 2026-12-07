@@ -27,11 +27,11 @@ ht-degree: 8%
 
 >[!BEGINSHADEBOX]
 
-**このページ：**&#x200B;では、[!UICONTROL  ターゲットライブラリ ] カテゴリの事前定義済みターゲティングルールを使用して訪問者をターゲティングする方法について説明します。
+**このページ：**&#x200B;では、[!UICONTROL &#x200B; ターゲットライブラリ &#x200B;] カテゴリの事前定義済みターゲティングルールを使用して訪問者をターゲティングする方法について説明します。
 
 >[!ENDSHADEBOX]
 
-オーディエンスビルダーの[!UICONTROL  ターゲットライブラリ ] カテゴリは、事前定義済みのターゲティングルールに基づいて[!DNL Adobe Target]のユーザーをターゲットにします。 このカテゴリの事前定義済みオーディエンスはレガシーオーディエンスであり、他のカテゴリに存在します。 詳細とベストプラクティスについては、[ ターゲットとオーディエンスのよくある質問](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#audiences-profiles)を参照してください。
+オーディエンスビルダーの[!UICONTROL &#x200B; ターゲットライブラリ &#x200B;] カテゴリは、事前定義済みのターゲティングルールに基づいて[!DNL Adobe Target]のユーザーをターゲットにします。 このカテゴリの事前定義済みオーディエンスはレガシーオーディエンスであり、他のカテゴリに存在します。 詳細とベストプラクティスについては、[&#x200B; ターゲットとオーディエンスのよくある質問](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md#audiences-profiles)を参照してください。
 
 1. [!DNL Target] インターフェイスで、「**[!UICONTROL オーディエンス]**」 > 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
 

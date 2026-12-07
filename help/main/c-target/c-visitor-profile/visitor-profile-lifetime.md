@@ -29,7 +29,7 @@ ht-degree: 35%
 
 >[!ENDSHADEBOX]
 
-デフォルトでは、[!DNL Adobe Target]の訪問者プロファイルは、その訪問者の非アクティブ状態が14日後に期限切れになります。 プロファイルの有効期間は、追加費用なしで90日まで延長できます。 この機能を拡張するには、[ クライアントケアまたはAdobe コンサルタントにお問い合わせください](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
+デフォルトでは、[!DNL Adobe Target]の訪問者プロファイルは、その訪問者の非アクティブ状態が14日後に期限切れになります。 プロファイルの有効期間は、追加費用なしで90日まで延長できます。 この機能を拡張するには、[&#x200B; クライアントケアまたはAdobe コンサルタントにお問い合わせください](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)。
 
 プロファイルの有効期間を延長するには、新しい[!DNL Platform Web SDK] ファイルまたはat.js ファイルをダウンロードする必要はありません。
 

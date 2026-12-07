@@ -42,7 +42,7 @@ ht-degree: 15%
 
 オーディエンスが1つのアクティビティでのみ必要な場合は、アクティビティのみのオーディエンスを作成します。これにより、**[!UICONTROL オーディエンスライブラリ]**&#x200B;に保存されず、組織内の他のユーザーが変更できないようにします。
 
-1. [ アクティビティ ](/help/main/c-activities/activities.md)の作成中、**[!UICONTROL ターゲティング]** ページで、オーディエンスを選択し、右側のペインメニューから「**[!UICONTROL オーディエンスを置換]**」をクリックします。
+1. [&#x200B; アクティビティ &#x200B;](/help/main/c-activities/activities.md)の作成中、**[!UICONTROL ターゲティング]** ページで、オーディエンスを選択し、右側のペインメニューから「**[!UICONTROL オーディエンスを置換]**」をクリックします。
 
    ![「オーディエンスを置換」オプション](assets/edit_audience.png)
 
@@ -50,13 +50,13 @@ ht-degree: 15%
 
 1. 「**[!UICONTROL このアクティビティのみ]**」をクリックします。
 
-   ![このアクティビティのみオプション ](assets/activity-only-aud.png)
+   ![このアクティビティのみオプション &#x200B;](assets/activity-only-aud.png)
 
 1. わかりやすいオーディエンスの名前を入力します。
 
 1. 必要な属性をオーディエンスビルダーにドラッグ&amp;ドロップします。
 
-   ルールを使用すると、サイト訪問者のサブセットにオーディエンスを制限できます。 各ルールタイプには、独自のパラメーターがあります。 詳しくは、「[ オーディエンスのカテゴリ ](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories)」を参照してください。
+   ルールを使用すると、サイト訪問者のサブセットにオーディエンスを制限できます。 各ルールタイプには、独自のパラメーターがあります。 詳しくは、「[&#x200B; オーディエンスのカテゴリ &#x200B;](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories)」を参照してください。
 
 1. 「**[!UICONTROL Done]**」をクリックします。
 
@@ -80,7 +80,7 @@ ht-degree: 15%
 * 複数のオーディエンスを[組み合わせ](/help/main/c-target/combining-multiple-audiences.md#combine-audiences)して、アクティビティのみのオーディエンスを作成できます。
 * アクティビティのみのオーディエンスは、除外ルールをサポートしていません。 次の代替案では、除外ルールを使用できます。
 
-  * [ アクティビティのみのオーディエンスの代わりに、ライブラリオーディエンス ](/help/main/c-target/c-audiences/create-audience.md)を作成して使用します。
+  * [&#x200B; アクティビティのみのオーディエンスの代わりに、ライブラリオーディエンス &#x200B;](/help/main/c-target/c-audiences/create-audience.md)を作成して使用します。
   * [複数の](/help/main/c-target/combining-multiple-audiences.md#combine-audiences) （最大20）ライブラリオーディエンスをアクティビティのみのオーディエンスに組み合わせます。 オーディエンスを組み合わせる場合、組み合わせたオーディエンスがアクティビティのみのオーディエンスとして保存されている場合でも、個々のライブラリオーディエンスのルールを含める/除外することができます。
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}

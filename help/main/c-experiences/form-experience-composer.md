@@ -50,7 +50,7 @@ ht-degree: 4%
 
    ![](assets/form_1.png)
 
-1. （条件付き） [!DNL Target Premium]のお客様の場合、「**[!UICONTROL Workspaceを選択]**」ドロップダウンリストから「[ ワークスペース ](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)」を選択します。
+1. （条件付き） [!DNL Target Premium]のお客様の場合、「**[!UICONTROL Workspaceを選択]**」ドロップダウンリストから「[&#x200B; ワークスペース &#x200B;](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)」を選択します。
 
    **[!UICONTROL Workspaceを選択]** オプションは[[!DNL Target Premium]](/help/main/c-intro/intro.md#premium)機能であり、[!DNL Target Standard] ライセンスで表示されない可能性があります。
 
@@ -64,7 +64,7 @@ ht-degree: 4%
 
 各アクティビティには、名前、少なくとも1つの場所、およびそれに該当するオーディエンスが必要です。
 
-1. **[!UICONTROL 名前変更]** アイコン （![名前変更アイコン ](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 名前変更]**&#x200B;をクリックし、アクティビティの名前を入力してから、**[!UICONTROL 保存]**&#x200B;をクリックします。
+1. **[!UICONTROL 名前変更]** アイコン （![名前変更アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 名前変更]**&#x200B;をクリックし、アクティビティの名前を入力してから、**[!UICONTROL 保存]**&#x200B;をクリックします。
 
    {{activity-name-rules}}
 
@@ -78,13 +78,13 @@ ht-degree: 4%
 
    ![](assets/form_2.png)
 
-1. 「**[!UICONTROL オーディエンスの絞り込みを追加]**」をクリックし、1つ以上の「[ オーディエンス ](/help/main/c-target/target.md#get-started-audiences)」を選択してから、「**[!UICONTROL 完了]**」をクリックします。
+1. 「**[!UICONTROL オーディエンスの絞り込みを追加]**」をクリックし、1つ以上の「[&#x200B; オーディエンス &#x200B;](/help/main/c-target/target.md#get-started-audiences)」を選択してから、「**[!UICONTROL 完了]**」をクリックします。
 
-   **[!UICONTROL フォームベースのExperience Composer]**&#x200B;では、すべてのオーディエンス機能が改良に置き換えられました。 既存のアクティビティの絞り込みが[ アクティビティのみのオーディエンス ](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)に移行されました。
+   **[!UICONTROL フォームベースのExperience Composer]**&#x200B;では、すべてのオーディエンス機能が改良に置き換えられました。 既存のアクティビティの絞り込みが[&#x200B; アクティビティのみのオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)に移行されました。
 
 ## 場所へのコンテンツの追加 {#add-content}
 
-「**[!UICONTROL コンテンツ]**」セクションの詳細メニュー（![詳細メニューアイコン ](/help/main/assets/icons/MoreSmallList.svg)）から、場所で配信するコンテンツのタイプを選択し、そのコンテンツを指定します。 使用可能なオプションは、アクティビティタイプによって異なります。
+「**[!UICONTROL コンテンツ]**」セクションの詳細メニュー（![詳細メニューアイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）から、場所で配信するコンテンツのタイプを選択し、そのコンテンツを指定します。 使用可能なオプションは、アクティビティタイプによって異なります。
 
 ![](assets/form_3.png)
 
@@ -100,10 +100,10 @@ ht-degree: 4%
   1. 画像を選択し、**[!UICONTROL リンクを編集]**&#x200B;をクリックします。
   1. URLを入力するか、サイトのページを選択し、**[!UICONTROL 更新]**&#x200B;をクリックします。
 
-* **[!UICONTROL エクスペリエンスフラグメントの変更]**: エクスペリエンスフラグメントを選択します。 [ エクスペリエンスフラグメント ](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)を参照してください。
-* **[!UICONTROL コンテンツフラグメントの変更]**: コンテンツフラグメントを選択します。 [ コンテンツフラグメント ](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)を参照してください。
-* **[!UICONTROL リダイレクトオファーの変更]**：既存のリダイレクトオファーを選択します。 [ リダイレクトオファーの作成](/help/main/c-experiences/c-manage-content/offer-redirect.md)を参照してください。
-* **[!UICONTROL リモートオファーの変更]**：既存のリモートオファーを選択します。 [ リモートオファーの作成](/help/main/c-experiences/c-manage-content/about-remote-offers.md)を参照してください。
+* **[!UICONTROL エクスペリエンスフラグメントの変更]**: エクスペリエンスフラグメントを選択します。 [&#x200B; エクスペリエンスフラグメント &#x200B;](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)を参照してください。
+* **[!UICONTROL コンテンツフラグメントの変更]**: コンテンツフラグメントを選択します。 [&#x200B; コンテンツフラグメント &#x200B;](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)を参照してください。
+* **[!UICONTROL リダイレクトオファーの変更]**：既存のリダイレクトオファーを選択します。 [&#x200B; リダイレクトオファーの作成](/help/main/c-experiences/c-manage-content/offer-redirect.md)を参照してください。
+* **[!UICONTROL リモートオファーの変更]**：既存のリモートオファーを選択します。 [&#x200B; リモートオファーの作成](/help/main/c-experiences/c-manage-content/about-remote-offers.md)を参照してください。
 
 ### 新しいコンテンツを作成
 
@@ -111,14 +111,14 @@ ht-degree: 4%
 
 **HTML オファーを作成：**
 
-1. **[!UICONTROL コンテンツ]** セクションの詳細メニュー（![詳細メニューアイコン ](/help/main/assets/icons/MoreSmallList.svg)）から、「**[!UICONTROL HTML オファーを作成]**」をクリックします。
+1. **[!UICONTROL コンテンツ]** セクションの詳細メニュー（![詳細メニューアイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）から、「**[!UICONTROL HTML オファーを作成]**」をクリックします。
 1. オファー名を入力します。
 1. HTML コードを&#x200B;**[!UICONTROL コード]** ボックスに入力するか、貼り付けます。
 1. 「**[!UICONTROL Save]**」をクリックします。
 
 **JSON オファーを作成：**
 
-1. **[!UICONTROL コンテンツ]** セクションの詳細メニュー（![詳細メニューアイコン ](/help/main/assets/icons/MoreSmallList.svg)）から、**[!UICONTROL JSON オファーの作成]**&#x200B;をクリックします。
+1. **[!UICONTROL コンテンツ]** セクションの詳細メニュー（![詳細メニューアイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）から、**[!UICONTROL JSON オファーの作成]**&#x200B;をクリックします。
 
 1. オファー名を入力します。
 
@@ -129,7 +129,7 @@ ht-degree: 4%
 ### レコメンデーションまたはオファー決定の追加
 
 * **[!UICONTROL Recommendation]**&#x200B;を追加：**[!UICONTROL Recommendations]**&#x200B;のアクティビティで使用できます。 ページタイプをSelectし、インターフェイスの手順に従います。 選択した基準カードには、これらの基準を編集するための直接リンクも含まれています。 [Recommendations アクティビティの作成](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)を参照してください。
-* **[!UICONTROL オファー決定を追加]**: 3段階のガイド付きワークフローの&#x200B;**[!UICONTROL ターゲティング]** ページで、手動の&#x200B;**[!UICONTROL A/B テスト]**&#x200B;および&#x200B;**[!UICONTROL エクスペリエンス ターゲティング]** （XT）アクティビティでのみ使用できます。 [!DNL Adobe Journey Optimizer]で作成されたオファーをアクティビティに追加して、最適な動的オファーとエクスペリエンスをオファー決定機能で提供します。 [ オファー決定の使用](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md)を参照してください。
+* **[!UICONTROL オファー決定を追加]**: 3段階のガイド付きワークフローの&#x200B;**[!UICONTROL ターゲティング]** ページで、手動の&#x200B;**[!UICONTROL A/B テスト]**&#x200B;および&#x200B;**[!UICONTROL エクスペリエンス ターゲティング]** （XT）アクティビティでのみ使用できます。 [!DNL Adobe Journey Optimizer]で作成されたオファーをアクティビティに追加して、最適な動的オファーとエクスペリエンスをオファー決定機能で提供します。 [&#x200B; オファー決定の使用](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md)を参照してください。
 
 ## アクティビティを完了
 
@@ -143,7 +143,7 @@ ht-degree: 4%
    * [エクスペリエンスのターゲット設定アクティビティの作成](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md#create-xt-activity)
    * [レコメンデーションアクティビティの作成](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)
 
-## トレーニングビデオ：フォームベースのコンポーザー![ チュートリアルバッジ ](/help/main/assets/tutorial.png)
+## トレーニングビデオ：フォームベースのコンポーザー![&#x200B; チュートリアルバッジ &#x200B;](/help/main/assets/tutorial.png)
 
 このビデオでは、次のトピックについて説明します。
 

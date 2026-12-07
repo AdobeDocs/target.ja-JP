@@ -60,7 +60,7 @@ ht-degree: 38%
 ### 前提条件とアップロード {#prerequisites-uploads}
 
 * **[!UICONTROL 顧客属性]** サービスを使用する前に、いくつかの前提条件を満たす必要があります。 詳しくは、[顧客属性](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=ja#section_BD38693AFBF34926BA28E964963B4EA0)を参照してください。
-* [顧客属性データファイルとソース ](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ja)に記載されているように、ファイルのアップロードに関する制限に注意してください。 ベストプラクティスは次のとおりです。
+* [顧客属性データファイルとソース &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ja)に記載されているように、ファイルのアップロードに関する制限に注意してください。 ベストプラクティスは次のとおりです。
 
   * 単一の大きなファイル（[指定された制限](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ja)の範囲内）をアップロードします。 複数の小さなファイルよりも、単一の大きなファイルの方が望ましいです。
   * アップロードを複数のファイルに分割する必要がある場合は、バッチで次のファイルを送信する前に、バッチ内の各ファイルが完全に処理されていることを確認してください。
@@ -86,9 +86,9 @@ ht-degree: 38%
 
 ![CRM ワークフロー](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-次の各タスクを完了するための詳細な手順については、[顧客属性ソースの作成とデータファイルのアップロード ](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=ja)を参照してください。
+次の各タスクを完了するための詳細な手順については、[顧客属性ソースの作成とデータファイルのアップロード &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=ja)を参照してください。
 
-1. [!DNL Experience Cloud]で、メニューアイコン（![ メニューアイコン ](/help/main/c-target/c-visitor-profile/assets/menu-icon.png)）をクリックし、**[!UICONTROL 顧客属性]**&#x200B;をクリックします。
+1. [!DNL Experience Cloud]で、メニューアイコン（![&#x200B; メニューアイコン &#x200B;](/help/main/c-target/c-visitor-profile/assets/menu-icon.png)）をクリックし、**[!UICONTROL 顧客属性]**&#x200B;をクリックします。
 
    ![人物](/help/main/c-target/c-visitor-profile/assets/people.png)
 
@@ -173,7 +173,7 @@ ht-degree: 38%
 
 Experience Cloud ID サービスを使用する場合は、ターゲティングで顧客属性を使用するように、顧客IDと認証状態を設定する必要があります。 詳しくは、[顧客IDと認証状態](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=ja)を参照してください。
 
-[!DNL Target]での顧客属性の使用について詳しくは、[顧客属性データの作成とアップロード ](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=ja)を参照してください。
+[!DNL Target]での顧客属性の使用について詳しくは、[顧客属性データの作成とアップロード &#x200B;](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=ja)を参照してください。
 
 ## 頻繁に発生する問題 {#issues}
 
@@ -186,7 +186,7 @@ Experience Cloud ID サービスを使用する場合は、ターゲティング
 | 属性に基づく配信が適切に機能しない | プロファイルがまだエッジで更新されていません。 解決策として、顧客属性チームにフィードの再公開を依頼します。 |
 | 実装に関する問題 | 訪問者IDが正しく渡されませんでした（IDは`setCustomerId`ではなく`mboxMCGVID`で渡されました）。または、訪問者IDが正しく渡されましたが、認証状態が認証済みに設定されていないか、`mbox3rdPartyId`が正しく渡されませんでした。 |
 | `mboxUpdate`が正しく実行されませんでした | `mboxUpdate`は`mbox3rdPartyId`で正しく実行されませんでした。 |
-| 顧客属性は[!DNL Target]にインポートされていません | 顧客属性データが[!DNL Target]に見つからない場合は、インポートが過去&#x200B;*x*&#x200B;日以内に行われたことを確認してください。ここで、*x*&#x200B;は[!DNL Target] [訪問者プロファイルのライフタイム ](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md)値（デフォルトでは14日）です。 |
+| 顧客属性は[!DNL Target]にインポートされていません | 顧客属性データが[!DNL Target]に見つからない場合は、インポートが過去&#x200B;*x*&#x200B;日以内に行われたことを確認してください。ここで、*x*&#x200B;は[!DNL Target] [訪問者プロファイルのライフタイム &#x200B;](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md)値（デフォルトでは14日）です。 |
 
 ## トレーニングビデオ {#training-video}
 

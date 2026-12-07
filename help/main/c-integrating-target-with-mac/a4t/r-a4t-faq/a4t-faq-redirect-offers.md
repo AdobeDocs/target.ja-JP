@@ -48,7 +48,7 @@ ht-degree: 14%
 
 +++ A4Tでのリダイレクトオファーのサポート
 
-[!DNL Analytics for Adobe Target] （A4T）は、次の実装で[ リダイレクトオファー](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers)をサポートしています。
+[!DNL Analytics for Adobe Target] （A4T）は、次の実装で[&#x200B; リダイレクトオファー](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers)をサポートしています。
 
 | 実装 | サポート |
 |---|---|
@@ -73,7 +73,7 @@ ht-degree: 14%
 
 はい。組み込みのリダイレクト オファーを使用している限り、[[!UICONTROL Visual Experience Composer]](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) （VEC）と[[!UICONTROL Form-Based Experience Composer]](/help/main/c-experiences/form-experience-composer.md)の両方が[!DNL at.js]および[!DNL Platform Web SDK]でサポートされます。
 
-カスタムコードをリダイレクトに使用する場合、[ リダイレクト URL パラメーター](#redirect-url-parameters)で説明されているリダイレクト URL （`adobe_mc_sdid`および`adobe_mc_ref`）に関連付けられている2つの新しいパラメーターを入力する必要があります。
+カスタムコードをリダイレクトに使用する場合、[&#x200B; リダイレクト URL パラメーター](#redirect-url-parameters)で説明されているリダイレクト URL （`adobe_mc_sdid`および`adobe_mc_ref`）に関連付けられている2つの新しいパラメーターを入力する必要があります。
 
 +++
 
@@ -163,7 +163,7 @@ A4Tとリダイレクトのオファーを使用すると、[!DNL Target]は`ado
 
 +++ 元のページとリダイレクトページでカウントされたページビュー
 
-at.js バージョン 1.6.3以降を使用する場合、両方のページのページビュー数は問題ありません。 この競合状態は、以前のバージョンを使用する顧客にのみ影響します。 [!DNL Target] チームは、現在のバージョンと2番目の最新バージョンの2つのバージョンのat.jsを管理しています。 [ サポートされているバージョン ](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}が実行されていることを確認するために、必要に応じてat.jsをアップグレードします。
+at.js バージョン 1.6.3以降を使用する場合、両方のページのページビュー数は問題ありません。 この競合状態は、以前のバージョンを使用する顧客にのみ影響します。 [!DNL Target] チームは、現在のバージョンと2番目の最新バージョンの2つのバージョンのat.jsを管理しています。 [&#x200B; サポートされているバージョン &#x200B;](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank}が実行されていることを確認するために、必要に応じてat.jsをアップグレードします。
 
 サポートされていない以前のバージョンのat.jsでは、最初のページでリダイレクトが実行される前に[!DNL Analytics]呼び出しが実行される競合状態が発生する可能性があります。 この場合、元のページとリダイレクトページのページビューがすべてカウントされる可能性があります。 その結果、訪問者がこの最初のページを実際に「見た」ことがない場合、最初のページに追加のページビューが表示されます。
 

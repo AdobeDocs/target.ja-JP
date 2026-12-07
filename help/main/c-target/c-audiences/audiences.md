@@ -38,7 +38,7 @@ ht-degree: 10%
 ターゲットを絞ったアクティビティでコンテンツとエクスペリエンスを見るユーザーは、[!DNL Adobe Target]のオーディエンスによって決まります。 オーディエンスは、ターゲット設定を利用できるあらゆる場所で使用されます。 アクティビティをターゲティングする場合は、次のオプションを使用できます。
 
 * **[!UICONTROL Audiences]** リストから再利用可能なオーディエンスをSelectします。
-* [ アクティビティ固有のオーディエンス ](/help/main/c-target/creating-activity-only-audience.md)を作成してターゲティングします。
+* [&#x200B; アクティビティ固有のオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md)を作成してターゲティングします。
 * [複数のオーディエンスを組み合わせて](/help/main/c-target/combining-multiple-audiences.md#combine-audiences)し、高度なオーディエンスを作成します。
 
 [!DNL Adobe Analytics]によって収集されたオーディエンスデータは、[!DNL Target]およびその他[!DNL Adobe Experience Cloud] アプリケーションでのリアルタイムのターゲティングとパーソナライゼーションにも使用できます。 詳しくは、[Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ja)を参照してください。
@@ -48,7 +48,7 @@ ht-degree: 10%
 * **オーディエンスのターゲティング**：異なるタイプの訪問者に異なるコンテンツを配信します。
 * **レポートオーディエンス**：テスト結果を分析できるように、異なるタイプの訪問者が同じコンテンツにどのように反応するかを決定します。
 
-[!DNL Target]では、[!DNL Target]がレポートソースである場合にのみ、レポートオーディエンスを設定できます。 [Adobe Analyticsがレポートソース ](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）の場合、レポートオーディエンスは[!DNL Analytics]内で設定する必要があります。
+[!DNL Target]では、[!DNL Target]がレポートソースである場合にのみ、レポートオーディエンスを設定できます。 [Adobe Analyticsがレポートソース &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）の場合、レポートオーディエンスは[!DNL Analytics]内で設定する必要があります。
 
 カスタムプロファイルパラメーターと`user.` パラメーターもターゲットにできます。 オーディエンスを作成する際に、アクティビティのターゲティングに使用する属性をオーディエンスビルダーウィンドウにドラッグします。 目的の属性が表示されない場合、その属性はmboxによって実行されていません。 他のカスタム mbox パラメーターは、**[!UICONTROL カスタムパラメーター]**&#x200B;ドロップダウンリストに表示されます。
 
@@ -56,7 +56,7 @@ ht-degree: 10%
 
 **[!UICONTROL オーディエンス]**&#x200B;のリストにアクセスするには、上部のメニューバーの&#x200B;**[!UICONTROL オーディエンス]**&#x200B;をクリックします。
 
-![[!UICONTROL  オーディエンス ] リスト ](assets/audiences_list.png)
+![[!UICONTROL &#x200B; オーディエンス &#x200B;] リスト &#x200B;](assets/audiences_list.png)
 
 **[!UICONTROL オーディエンス]**&#x200B;のリストには、アクティビティで使用できるオーディエンスが含まれています。 オーディエンスの作成、編集、複製、コピー、結合に使用できます。 [!DNL Adobe Target] APIまたは[[!DNL Adobe Target] MCP サーバー](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md)で作成されたオーディエンスを含め、あらゆるオーディエンスを編集できます。 このリストには、オーディエンスが作成されたソースも表示されます。
 
@@ -88,7 +88,7 @@ ht-degree: 10%
 
 * **フィルター：** 「**[!UICONTROL フィルター]**」ボタンを使用して、ソース：[!DNL Adobe Target]、[!DNL Adobe Target Classic]、[!DNL Experience Cloud]および[!DNL Adobe Experience Platform]でリストをフィルタリングします。
 
-  [!UICONTROL  オーディエンス ] リスト ](assets/filters.png)の![ フィルターオプション
+  [!UICONTROL &#x200B; オーディエンス &#x200B;] リスト ![&#128279;](assets/filters.png)の フィルターオプション
 
 * **検索：** 「**[!UICONTROL オーディエンスを検索]**」ボックスを使用して、リストを検索します。 オーディエンス名の任意の部分を検索するか、特定の文字列を引用符で囲みます。
 * **並べ替え：**&#x200B;列ヘッダーをクリックして、オーディエンス名でリストを並べ替えるか、最後に変更された日付でリストを並べ替え、昇順または降順を選択します。
@@ -107,7 +107,7 @@ ht-degree: 10%
 * **[!UICONTROL このオーディエンスが使用されている場所を確認する]**: [!DNL Coworker]にオーディエンスを使用するアクティビティを一覧表示し、オーディエンスへの変更が影響を与えるライブアクティビティにフラグを付けます。
 * **[!UICONTROL このオーディエンスについて同僚に質問]**：オーディエンスをコンテキストとして[!DNL Coworker]を開き、独自の質問を行います。
 
-詳しくは、「[Adobe Targetの共同作業スキル ](/help/main/c-intro/coworker-skills.md)」を参照してください。
+詳しくは、「[Adobe Targetの共同作業スキル &#x200B;](/help/main/c-intro/coworker-skills.md)」を参照してください。
 
 ## オーディエンス定義の表示 {#section_11B9C4A777E14D36BA1E925021945780}
 
@@ -123,9 +123,9 @@ ht-degree: 10%
 
 オーディエンス定義カードには、オーディエンスのタイプ、ソース、属性が表示されます。 「**[!UICONTROL 詳細を表示]**」をクリックして、そのオーディエンスを参照する他のアクティビティ（該当する場合）を表示します。 アクティビティの&#x200B;**[!UICONTROL 概要]** ページで、代わりに&#x200B;**[!UICONTROL オーディエンス使用状況]**&#x200B;をクリックします。
 
-オーディエンスの使用状況に関する情報は、オーディエンスの編集中に他のアクティビティに誤って影響を与えるのを防ぐのに役立ちます。 情報には、**[!UICONTROL ライブアクティビティ]**、**[!UICONTROL 非アクティブアクティビティ]**、**[!UICONTROL アーカイブ済みアクティビティ]**&#x200B;および&#x200B;**[!UICONTROL アクティビティの同期]**&#x200B;が含まれます。 この機能は、すべてのオーディエンス（ライブラリオーディエンスおよび[ アクティビティ専用オーディエンス ](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)）で使用できます。
+オーディエンスの使用状況に関する情報は、オーディエンスの編集中に他のアクティビティに誤って影響を与えるのを防ぐのに役立ちます。 情報には、**[!UICONTROL ライブアクティビティ]**、**[!UICONTROL 非アクティブアクティビティ]**、**[!UICONTROL アーカイブ済みアクティビティ]**&#x200B;および&#x200B;**[!UICONTROL アクティビティの同期]**&#x200B;が含まれます。 この機能は、すべてのオーディエンス（ライブラリオーディエンスおよび[&#x200B; アクティビティ専用オーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)）で使用できます。
 
-オーディエンスが[別のオーディエンス ](/help/main/c-target/combining-multiple-audiences.md)と結合され、結合されたオーディエンスを使用してアクティビティを作成する場合、両方のオーディエンスの使用情報には、新しく作成されたアクティビティが一覧表示されます。
+オーディエンスが[別のオーディエンス &#x200B;](/help/main/c-target/combining-multiple-audiences.md)と結合され、結合されたオーディエンスを使用してアクティビティを作成する場合、両方のオーディエンスの使用情報には、新しく作成されたアクティビティが一覧表示されます。
 
 <!--
 The following audience definition card is for an audience imported from the Adobe Experience Cloud. In this instance, the audience was imported from Adobe Audience Manager (AAM).

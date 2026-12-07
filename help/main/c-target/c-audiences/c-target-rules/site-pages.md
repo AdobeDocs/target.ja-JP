@@ -31,7 +31,7 @@ ht-degree: 9%
 
 >[!ENDSHADEBOX]
 
-オーディエンスビルダーの[!UICONTROL  サイトページ ] カテゴリは、サイト上の特定のページにアクセスする[!DNL Adobe Target]を使用する訪問者をターゲットにします。
+オーディエンスビルダーの[!UICONTROL &#x200B; サイトページ &#x200B;] カテゴリは、サイト上の特定のページにアクセスする[!DNL Adobe Target]を使用する訪問者をターゲットにします。
 
 ## サイトページをターゲットとするオーディエンスの作成 {#create}
 
@@ -45,11 +45,11 @@ ht-degree: 9%
 
    ![サイトページオーディエンス](assets/target_site_pages.png)
 
-1. **[!UICONTROL Select]** ドロップダウンリストをクリックし、[ サイトページオプション ](#site-page-options)で説明されているオプションのいずれかを選択し、必要に応じてルールを設定します。
+1. **[!UICONTROL Select]** ドロップダウンリストをクリックし、[&#x200B; サイトページオプション &#x200B;](#site-page-options)で説明されているオプションのいずれかを選択し、必要に応じてルールを設定します。
 
    ルールの後続のドロップダウンリストで使用できるオプションと評価者は、選択したオプションによって異なります。 次の図は、**[!UICONTROL 現在のページ]**&#x200B;が選択されている場合に使用できるオプションを示しています。
 
-   ![現在のページ ](assets/current-page.png)
+   ![現在のページ &#x200B;](assets/current-page.png)
 
 1. （オプション）オーディエンスの追加ルールを設定します。
 
@@ -66,7 +66,7 @@ ht-degree: 9%
 | **[!UICONTROL ランディングページ]** | 訪問者がサイトにアクセスする際に最初に表示されるページ。 | **[!UICONTROL URL]**、**[!UICONTROL ドメイン]**、**[!UICONTROL クエリ]**、**[!UICONTROL サブドメイン]**、**[!UICONTROL トップレベルドメイン]**、**[!UICONTROL パス]**、**[!UICONTROL ハッシュ（#）フラグメント]** |
 | **[!UICONTROL HTTP ヘッダー]** | [!DNL Target] リクエストのHTTP ヘッダー内の情報。 | [HTTP ヘッダー](#http-header)にリストされているHTTP ヘッダー |
 
-[!DNL Target]がURLを評価する方法について詳しくは、[ ターゲットとオーディエンスに関するFAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)を参照してください。
+[!DNL Target]がURLを評価する方法について詳しくは、[&#x200B; ターゲットとオーディエンスに関するFAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)を参照してください。
 
 ### 前のページ {#previous-page}
 
@@ -86,7 +86,7 @@ ht-degree: 9%
 
 +++ 使用可能なHTTP ヘッダー
 
-**[!UICONTROL Accept]**、**[!UICONTROL Accept-Charset]**、**[!UICONTROL Accept-Encoding]**、**[!UICONTROL Accept-Language]**、**[!UICONTROL Authorization]**、**[!UICONTROL Cache-Control]**、**[!UICONTROL Connection]**、**[!UICONTROL Content-Length]**、**[!UICONTROL Content-MDS]**、**[!UICONTROL Content-Type]**、**[!UICONTROL 日付]**、**[!UICONTROL Expect]**, **[!UICONTROL From]**, **[!UICONTROL Host]**, **[!UICONTROL If-Match]**, **[!UICONTROL If-Modified-Since]**, **[!UICONTROL If-None-Match]**, **[!UICONTROL If-Range]**, **[!UICONTROL If-Unmodified-Since]**, **[!UICONTROL Max-Forwards]**, **[!UICONTROL Pragma**[!UICONTROL , Proization **[!UICONTROL 範囲]**、**[!UICONTROL リファラー]**、**[!UICONTROL TE]**、**[!UICONTROL アップグレード]**、**[!UICONTROL ユーザーエージェント]**、**[!UICONTROL 経由]**&#x200B;および&#x200B;**[!UICONTROL 警告]**]**]**
+**[!UICONTROL Accept]**、**[!UICONTROL Accept-Charset]**、**[!UICONTROL Accept-Encoding]**、**[!UICONTROL Accept-Language]**、**[!UICONTROL Authorization]**、**[!UICONTROL Cache-Control]**、**[!UICONTROL Connection]**、**[!UICONTROL Content-Length]**、**[!UICONTROL Content-MDS]**、**[!UICONTROL Content-Type]**、**[!UICONTROL 日付]**、**[!UICONTROL Expect]**, **[!UICONTROL From]**, **[!UICONTROL Host]**, **[!UICONTROL If-Match]**, **[!UICONTROL If-Modified-Since]**, **[!UICONTROL If-None-Match]**, **[!UICONTROL If-Range]**, **[!UICONTROL If-Unmodified-Since]**, **[!UICONTROL Max-Forwards]**, **[!UICONTROL Pragma**&#x200B;[!UICONTROL , Proization **[!UICONTROL 範囲]**、**[!UICONTROL リファラー]**、**[!UICONTROL TE]**、**[!UICONTROL アップグレード]**、**[!UICONTROL ユーザーエージェント]**、**[!UICONTROL 経由]**&#x200B;および&#x200B;**[!UICONTROL 警告]**]&#x200B;**]**
 
 +++
 
@@ -113,8 +113,8 @@ ht-degree: 9%
   この動作が要件と一致しない場合は、次のいずれかの操作を実行することを検討してください。
 
   * ターゲティング目的で使用する[mbox パラメーター](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ja){target=_blank}を[!DNL Target]に渡します。
-  * ランディングページアクティビティの代わりに[A/B テスト アクティビティ ](/help/main/c-activities/t-test-ab/test-ab.md)を使用します。 A/B テスト アクティビティは、同じ訪問者のエクスペリエンスを切り替えません。
-  * 代わりに[訪問者プロファイル ](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md)を使用してください。
+  * ランディングページアクティビティの代わりに[A/B テスト アクティビティ &#x200B;](/help/main/c-activities/t-test-ab/test-ab.md)を使用します。 A/B テスト アクティビティは、同じ訪問者のエクスペリエンスを切り替えません。
+  * 代わりに[訪問者プロファイル &#x200B;](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md)を使用してください。
 
 * コンマを含む文字列に「starts/ends with」評価子を使用する場合、これらの文字列は値の配列として評価され、コンマで区切られた各値が評価されます。 例えば、ヘッダーの値`Accept-Language: en,zh;q=0.9,en-IN;q=0.8,zh-CN;q=0.7`は次のような条件に適合します。
 

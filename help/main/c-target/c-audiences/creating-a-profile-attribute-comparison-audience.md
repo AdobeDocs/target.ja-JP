@@ -33,11 +33,11 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]でオーディエンスを定義して、[ オーディエンスライブラリ ](/help/main/c-target/c-audiences/audiences.md)または[ アクティビティのみのオーディエンス ](/help/main/c-target/creating-activity-only-audience.md)の2つのプロファイル属性を比較します。 次のような演算子を使用すると、2つの異なるプロファイル属性の値を動的に比較できます。
+[!DNL Adobe Target]でオーディエンスを定義して、[&#x200B; オーディエンスライブラリ &#x200B;](/help/main/c-target/c-audiences/audiences.md)または[&#x200B; アクティビティのみのオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md)の2つのプロファイル属性を比較します。 次のような演算子を使用すると、2つの異なるプロファイル属性の値を動的に比較できます。
 
 >[!NOTE]
 >
->この機能は、[**[!UICONTROL 訪問者プロファイル ]**](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md#visitor-profile) カテゴリでのみ使用できます。
+>この機能は、[**[!UICONTROL 訪問者プロファイル &#x200B;]**](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md#visitor-profile) カテゴリでのみ使用できます。
 
 ## プロファイル属性の比較を使用する場合 {#when-to-use}
 

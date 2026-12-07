@@ -29,11 +29,11 @@ ht-degree: 24%
 
 >[!ENDSHADEBOX]
 
-オーディエンスビルダーの[!UICONTROL  オペレーティングシステム ] カテゴリは、特定のオペレーティングシステムを使用する[!DNL Adobe Target]の訪問者をターゲットにしています。
+オーディエンスビルダーの[!UICONTROL &#x200B; オペレーティングシステム &#x200B;] カテゴリは、特定のオペレーティングシステムを使用する[!DNL Adobe Target]の訪問者をターゲットにしています。
 
 1. [!DNL Target] インターフェイスで、「**[!UICONTROL オーディエンス]**」 > 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
 
-   ![Macintosh オペレーティング システムをターゲットとするオーディエンス ](../assets/create_audience.png)
+   ![Macintosh オペレーティング システムをターゲットとするオーディエンス &#x200B;](../assets/create_audience.png)
 
 1. オーディエンスに名前を付け、オプションの説明を追加します。
 
@@ -45,7 +45,7 @@ ht-degree: 24%
    * Macintosh
    * Windows
 
-   ![Macintosh オペレーティング システムをターゲットとするオーディエンス ](../assets/create_audience_2.png)
+   ![Macintosh オペレーティング システムをターゲットとするオーディエンス &#x200B;](../assets/create_audience_2.png)
 
 1. （オプション）オーディエンスの追加ルールを設定します。
 

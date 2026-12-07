@@ -29,7 +29,7 @@ ht-degree: 11%
 
 >[!ENDSHADEBOX]
 
-カスタムパラメーターは、[!DNL Adobe Target]のmbox パラメーターです。 mboxに渡されたmbox パラメーター、または`targetPageParams`関数で渡されたmbox パラメーターは、オーディエンスで使用するために&#x200B;**[!UICONTROL カスタム]** カテゴリに表示されます。 詳しくは、[ パラメーターをグローバル mboxに渡す](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ja){target=_blank}を参照してください。
+カスタムパラメーターは、[!DNL Adobe Target]のmbox パラメーターです。 mboxに渡されたmbox パラメーター、または`targetPageParams`関数で渡されたmbox パラメーターは、オーディエンスで使用するために&#x200B;**[!UICONTROL カスタム]** カテゴリに表示されます。 詳しくは、[&#x200B; パラメーターをグローバル mboxに渡す](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ja){target=_blank}を参照してください。
 
 mbox パラメーターに基づいてカスタムオーディエンスを作成する場合、`mboxParameter`は`mboxName`の入力を求めなくなりました。 mbox 名はオプションになりました。 この変更により、複数のmboxのパラメーターを使用したり、エッジにまだ記録されていないパラメーターを参照したりすることが可能になります。
 
@@ -67,7 +67,7 @@ mbox パラメーターに基づいてカスタムオーディエンスを作成
 
 ## オーディエンス定義カード {#definition-card}
 
-オーディエンスの[定義の詳細ポップアップカード ](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780)には、**[!UICONTROL ルール]** セクションにパラメーター名が表示されます。 フィルタリングに使用する mbox への参照はありません。
+オーディエンスの[定義の詳細ポップアップカード &#x200B;](/help/main/c-target/c-audiences/audiences.md#section_11B9C4A777E14D36BA1E925021945780)には、**[!UICONTROL ルール]** セクションにパラメーター名が表示されます。 フィルタリングに使用する mbox への参照はありません。
 
 >[!NOTE]
 >

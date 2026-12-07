@@ -1,6 +1,6 @@
 ---
 keywords: オーディエンス、オーディエンスルール、オーディエンスの作成、オーディエンスの作成
-description: カスタマイズしたオーディエンスを作成し、アクティビティで使用するために[!DNL Adobe Target] [!UICONTROL  オーディエンス ] ライブラリに保存する方法について説明します。
+description: カスタマイズしたオーディエンスを作成し、アクティビティで使用するために[!DNL Adobe Target] [!UICONTROL &#x200B; オーディエンス &#x200B;] ライブラリに保存する方法について説明します。
 title: オーディエンスの構築方法を教えてください。
 feature: Audiences
 role: User
@@ -61,7 +61,7 @@ ht-degree: 18%
 1. 「**[!UICONTROL オーディエンス]**」リストから、次のいずれかのオプションを選択します。
 
    * **新しいオーディエンスを作成：** 「**[!UICONTROL オーディエンスを作成]**」をクリックします。
-   * **既存のオーディエンスをコピー：** オーディエンスをコピーするには、**[!UICONTROL 詳細アクション]** アイコン（![詳細アクション アイコン ](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。 コピーを編集して、類似オーディエンスを作成できます。
+   * **既存のオーディエンスをコピー：** オーディエンスをコピーするには、**[!UICONTROL 詳細アクション]** アイコン（![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)）をクリックし、**[!UICONTROL 複製]**&#x200B;をクリックします。 コピーを編集して、類似オーディエンスを作成できます。
 
 1. 一意でわかりやすいオーディエンス名と、オプションの説明を入力します。 オーディエンス名は次のルールに従う必要があります。
 
@@ -72,15 +72,15 @@ ht-degree: 18%
 
 1. 左側の&#x200B;**[!UICONTROL 属性]** リストから目的の属性をオーディエンスビルダーペインにドラッグ&amp;ドロップします。
 
-   ![属性をドラッグ&amp;ドロップ ](assets/drag-attribute.png)
+   ![属性をドラッグ&amp;ドロップ &#x200B;](assets/drag-attribute.png)
 
-   各ルールタイプには、独自のパラメーターがあります。 詳しくは、「[ オーディエンスのカテゴリ ](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories)」を参照してください。
+   各ルールタイプには、独自のパラメーターがあります。 詳しくは、「[&#x200B; オーディエンスのカテゴリ &#x200B;](/help/main/c-target/c-audiences/c-target-rules/target-rules.md#get-started-categories)」を参照してください。
 
 1. ルールパラメーターを定義します。
 
    例えば、次のオーディエンスは、[!DNL Macintosh] オペレーティングシステムを使用してユタ州からの訪問者をターゲットにしています。
 
-   ![ ユタ州/Macintosh オーディエンス ](assets/adience-builder.png)
+   ![&#x200B; ユタ州/Macintosh オーディエンス &#x200B;](assets/adience-builder.png)
 
 1. （オプション）目的の属性の追加と定義を続行します。
 

@@ -29,7 +29,7 @@ ht-degree: 21%
 
 >[!ENDSHADEBOX]
 
-オーディエンスビルダーの[!UICONTROL  ブラウザー] カテゴリは、特定のブラウザーまたは特定のブラウザーオプションを使用するユーザーがページにアクセスしたときにターゲットを設定します。 次のブラウザーをターゲットに設定できます。
+オーディエンスビルダーの[!UICONTROL &#x200B; ブラウザー] カテゴリは、特定のブラウザーまたは特定のブラウザーオプションを使用するユーザーがページにアクセスしたときにターゲットを設定します。 次のブラウザーをターゲットに設定できます。
 
 * **[!UICONTROL Chrome]**
 * **[!UICONTROL Firefox]**
@@ -50,7 +50,7 @@ ht-degree: 21%
 
 アクティビティを設定する際に、ドロップダウンリストからブラウザーを選択します。 このオプションは、特定のブラウザーを使用する訪問者のみをアクティビティのターゲットにします。
 
-![Chrome ユーザーのターゲティング ](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+![Chrome ユーザーのターゲティング &#x200B;](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 ### カスタマイズしたブラウザーオーディエンスルール {#customized-rule}
 
@@ -62,9 +62,9 @@ ht-degree: 21%
 
 1. **[!UICONTROL ブラウザー]**&#x200B;をオーディエンスビルダーペインにドラッグ&amp;ドロップします。
 
-   ![ ルール > ブラウザー](assets/target_browser.png)
+   ![&#x200B; ルール > ブラウザー](assets/target_browser.png)
 
-1. 「**[!UICONTROL Select]**」をクリックし、次のいずれかのオプションを選択します。 詳しくは、[ ブラウザーオプション ](#browser-options)を参照してください。
+1. 「**[!UICONTROL Select]**」をクリックし、次のいずれかのオプションを選択します。 詳しくは、[&#x200B; ブラウザーオプション &#x200B;](#browser-options)を参照してください。
 
    * **タイプ：**&#x200B;特定のブラウザーをターゲットにするか除外します。
    * **言語：**&#x200B;特定の言語を使用するように設定されている特定のブラウザーをターゲットまたは除外します。
@@ -130,7 +130,7 @@ ht-degree: 21%
 
 * **For browser does not match iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL が]** **[!UICONTROL Apple]**&#x200B;と&#x200B;**[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]**&#x200B;のOr コンテナが&#x200B;**[!UICONTROL false]**&#x200B;に一致しません
 
-  ![ タブレットではありません](/help/main/r-release-notes/assets/tablet-false.png)
+  ![&#x200B; タブレットではありません](/help/main/r-release-notes/assets/tablet-false.png)
 
 ### プロファイルスクリプトを使用して作成されたオーディエンス {#profile-scripts}
 

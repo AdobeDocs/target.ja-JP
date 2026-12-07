@@ -93,8 +93,8 @@ ht-degree: 42%
 | profile.browserTime | 訪問者のブラウザーのローカル時間。 システム時間については、プロファイルスクリプトで新しい日付オブジェクトを作成します。 |
 | profile.averageDaysBetweenVisits |  |
 | profile.sessionCount |  |
-| profile.mobile.isTablet | 訪問者デバイスはタブレットです。<P>**メモ**：このプロファイルは、非推奨のレガシーブラウザーであるiPad オーディエンスカテゴリに置き換わります。 詳しくは、[ ブラウザー](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts)を参照してください。 |
-| profile.mobile.isMobilePhone | 訪問者デバイスは携帯電話です。<P>**メモ**：このプロファイルは、非推奨のレガシーブラウザーであるiPhone オーディエンスカテゴリに置き換わります。 詳しくは、[ ブラウザー](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts)を参照してください。 |
+| profile.mobile.isTablet | 訪問者デバイスはタブレットです。<P>**メモ**：このプロファイルは、非推奨のレガシーブラウザーであるiPad オーディエンスカテゴリに置き換わります。 詳しくは、[&#x200B; ブラウザー](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts)を参照してください。 |
+| profile.mobile.isMobilePhone | 訪問者デバイスは携帯電話です。<P>**メモ**：このプロファイルは、非推奨のレガシーブラウザーであるiPhone オーディエンスカテゴリに置き換わります。 詳しくは、[&#x200B; ブラウザー](/help/main/c-target/c-audiences/c-target-rules/browser.md#profile-scripts)を参照してください。 |
 | parameter= | mbox に渡された追加の値を示す一般的な用語で、通常は名前と値のペアです。 `profile.parameter` か `user.parameter` を使用しない限り、永続的ではありません。 |
 
 ## URL変数 {#url-variables}
@@ -138,7 +138,7 @@ ht-degree: 42%
 
 >[!NOTE]
 >
->`mboxOverride` パラメーターの使用は、アクティビティのテスト中にのみ実行し、実稼動中には実行しないでください。 `mboxOverride`個のパラメーターを使用すると、[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）を使用する際に、レポートの不一致が発生する可能性があります。 テスト中に[ アクティビティ QA モード ](/help/main/c-activities/c-activity-qa/activity-qa.md)を使用して、アクティビティをライブ環境にプッシュする前に、アクティビティが期待どおりに動作することを確認します。
+>`mboxOverride` パラメーターの使用は、アクティビティのテスト中にのみ実行し、実稼動中には実行しないでください。 `mboxOverride`個のパラメーターを使用すると、[Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）を使用する際に、レポートの不一致が発生する可能性があります。 テスト中に[&#x200B; アクティビティ QA モード &#x200B;](/help/main/c-activities/c-activity-qa/activity-qa.md)を使用して、アクティビティをライブ環境にプッシュする前に、アクティビティが期待どおりに動作することを確認します。
 
 ## 顧客属性 {#customer-attributes}
 

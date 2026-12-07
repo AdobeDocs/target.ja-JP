@@ -47,9 +47,9 @@ ht-degree: 20%
 
 **オーディエンス URL ターゲティング**
 
-アクティビティの作成中にオーディエンス URL ターゲティングを適用するには、**[!UICONTROL エクスペリエンス]** ページ（3段階のガイド付きワークフローの1つ）で、**[!UICONTROL 設定]** アイコン（![設定アイコン ](/help/main/assets/icons/Setting.svg)）をクリックし、**[!UICONTROL ページ配信]**&#x200B;をクリックしてから、目的のURLを指定します。
+アクティビティの作成中にオーディエンス URL ターゲティングを適用するには、**[!UICONTROL エクスペリエンス]** ページ（3段階のガイド付きワークフローの1つ）で、**[!UICONTROL 設定]** アイコン（![設定アイコン &#x200B;](/help/main/assets/icons/Setting.svg)）をクリックし、**[!UICONTROL ページ配信]**&#x200B;をクリックしてから、目的のURLを指定します。
 
-![ ページ配信URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/activity-url.png)
+![&#x200B; ページ配信URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/activity-url.png)
 
 オーディエンス URL ターゲティングでは、URLが完全に一致する必要があります。 URLが一致する場合、[!DNL Target]はそれ以上のロジックを考慮しません。 上記のURLでは、アクティビティが`www.example.com`に対して実行されるように設定されている場合、オーディエンス URL ターゲティングはクエリに依存しないため、URLは次のURLと一致します。
 
@@ -65,7 +65,7 @@ URLでのオーディエンスターゲティング以外にも、クエリに�
 
 URL ターゲティングを適用するには、オーディエンスを作成する際に、**[!UICONTROL サイトページ]**&#x200B;をドラッグして&#x200B;**[!UICONTROL オーディエンスを作成]** ペインにドロップし、**[!UICONTROL サイトページ]**&#x200B;をクリックし、最初のドロップダウンリスト（**[!UICONTROL 現在ページ]**、**[!UICONTROL 前ページ]**&#x200B;または&#x200B;**[!UICONTROL ランディングページ]**）からオプションを選択し、2番目のドロップダウンリストから&#x200B;**[!UICONTROL URL]**&#x200B;を選択して、目的URLを指定指定を指定します。
 
-![ サイトページ >現在のページ > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
+![&#x200B; サイトページ >現在のページ > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
 URL ターゲティングは、URLを評価する一連のルールに変換します。
 
@@ -138,7 +138,7 @@ URL ターゲティングは、URLを評価する一連のルールに変換し�
 
 +++ [!DNL Target] ユーザーインターフェイスにすべてのプロファイル パラメーターが表示されないのはなぜですか？
 
-[!DNL Target] には、mbox 呼び出しごとに 50 個の独自のプロファイル属性という制限があります。 50を超えるプロファイル属性を[!DNL Target]に渡す必要がある場合は、**[!UICONTROL Profile Update]** API メソッドを使用して渡します。 詳しくは、[ プロファイルの更新](https://developers.adobetarget.com/api/#authentication-tokens)を参照してください。
+[!DNL Target] には、mbox 呼び出しごとに 50 個の独自のプロファイル属性という制限があります。 50を超えるプロファイル属性を[!DNL Target]に渡す必要がある場合は、**[!UICONTROL Profile Update]** API メソッドを使用して渡します。 詳しくは、[&#x200B; プロファイルの更新](https://developers.adobetarget.com/api/#authentication-tokens)を参照してください。
 
 +++
 

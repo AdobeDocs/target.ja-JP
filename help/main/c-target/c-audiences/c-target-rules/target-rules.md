@@ -31,7 +31,7 @@ ht-degree: 11%
 
 [!DNL Adobe Target]は、複数のカテゴリ属性のいずれかをターゲットにできます。 各属性のターゲティングルール（またはグループ）を作成するには、目的の属性をオーディエンスビルダーペインにドラッグ&amp;ドロップします。
 
-![ オーディエンスの属性](/help/main/c-target/c-audiences/assets/attributes.png)
+![&#x200B; オーディエンスの属性](/help/main/c-target/c-audiences/assets/attributes.png)
 
 特定のカテゴリを選択すると、1つ以上のターゲット条件を適用できます。 例えば、**[!UICONTROL 地域]** カテゴリで、City=San Franciscoのようなルールを定義します。 ルールを作成したら、**[!UICONTROL 完了]**&#x200B;をクリックします。 ルールの概要が、ターゲットとなるレベルのターゲティングリンクの横に表示されます。
 
