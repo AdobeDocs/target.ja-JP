@@ -9,54 +9,46 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page lists common pitfalls of an optimization and personalization program with Adobe Target and gives a solution for each one.
+* **TL;DR:** This chapter of the Target welcome kit lists common testing and personalization pitfalls and gives a solution for each, so that they can be avoided or fixed.
 
 **Intents:**
 
-* Identify common pitfalls to avoid or remedy when testing and personalizing with Adobe Target.
-* Find the solution for a given testing or personalization pitfall.
-* Find the page with detailed information about A/B testing pitfalls.
-* Find the Adobe Target Sample Size Calculator to understand how long a test must run.
+* Recognize the common pitfalls of starting an optimization and personalization program.
+* Find the solution that goes with each pitfall.
+* Work out how long a test must run by using the Adobe Target Sample Size Calculator in advance.
+* Find the detailed article that this short list complements.
+
+**Glossary:**
+
+* **Pitfall:** A mistake that is easy to make when testing and personalizing, listed in the table with a matching solution.
+* **Sample Size Calculator:** The Adobe Target tool to use in advance to understand how long a test must run. *(product-specific)*
 
 **Terminology:**
 
-* Canonical name: Adobe Target
-* Variants: Target
+* Canonical name: Adobe Target — Acronym: AT — variants: Target
 
 **FAQ:**
 
+* **What is this page about?** It lists the common testing and personalization pitfalls and how to avoid or fix them.
+* **Where can I find detailed information on the pitfalls?** The page says that its short list complements "Ten common A/B testing pitfalls and how to avoid them", which gives detailed information.
 * **How can I avoid not having enough traffic to reach statistically significant results?** Use the Adobe Target Sample Size Calculator in advance to understand how long the test must run, and then run the test to completion.
-* **How can I avoid concluding an activity before the results are statistically significant?** Verify test duration using the Adobe Target Sample Size Calculator.
-* **How can I avoid making a change that is too small or unnoticeable?** Make the change substantial enough so that it can be visible when you stand a few feet away from the screen.
-* **What should I do when I receive negative or flat results from a Target activity?** Confirm that the activity is worth testing.
-* **Where can I find detailed information about A/B testing pitfalls?** See Ten common A/B testing pitfalls and how to avoid them.
-
-**Best practices:**
-
-* Failing to align activities with business objectives: increase focus on the prioritization methodology and communicate that methodology to internal stakeholders.
-* Having little or no testing backlog: engage with internal stakeholders and allow them to submit tests that are aligned with key business goals.
-* Extending activity launches past deadlines: improve documentation for activities and include specific details about the test setup.
-* Selecting activity success metrics data that do not help with decision making: document all primary test metrics and include additional metrics to gain additional insights.
-* Making changes during the test that could impact results: maintain a calendar of upcoming promotions and site changes, and clearly communicate Target activity launches to avoid conflicts.
-* Changing test experiences or criteria close to an activity launch: request sign-off from key stakeholders early in the test activity process.
-* Not hard coding the winning experience: use activity data to show value to get buy-in for hard-coding.
-* Not sharing results beyond the testing team: expand communications to include lunch and learns, develop a program dashboard, and schedule stakeholder meetings.
+* **How can I avoid concluding an activity before the results are statistically significant?** Verify the test duration using the Adobe Target Sample Size Calculator.
+* **What does the page suggest when a Target activity returns negative or flat results?** Confirm that the activity is worth testing.
 
 **Related pages:**
 
-* For detailed information about testing pitfalls: Ten common A/B testing pitfalls and how to avoid them (c-activities/t-test-ab/common-ab-testing-pitfalls.md)
-* To understand how long a test must run: Sample Size Calculator (c-activities/t-test-ab/sample-size-determination.md)
+* For detailed information on common A/B testing pitfalls: Ten common A/B testing pitfalls and how to avoid them (c-activities/t-test-ab/common-ab-testing-pitfalls.md)
 
 **Personas:**
 
-* **marketer:** Can look up each common pitfall of an optimization and personalization program in the Pitfall and Solution table and apply the listed solution. Can use the Adobe Target Sample Size Calculator in advance to understand how long a test must run, and then run the test to completion. Can make a change substantial enough so that it can be visible when standing a few feet away from the screen. Can maintain a calendar of upcoming promotions and site changes, and request sign-off from key stakeholders early in the test activity process. Can expand communications to include lunch and learns, develop a program dashboard, and schedule stakeholder meetings. Where: "Chapter 6: Easily avoidable pitfalls".
+* **marketer:** Can use the table of twelve pitfalls and solutions to avoid or fix common testing and personalization mistakes. For example, can use the Adobe Target Sample Size Calculator in advance to understand how long a test must run, and then run the test to completion. Can also verify the test duration with the calculator before concluding an activity. Can make the change substantial enough to be visible when standing a few feet away from the screen. Can confirm that an activity is worth testing after negative or flat results. Can maintain a calendar of upcoming promotions and site changes and request sign-off from key stakeholders early. The page states that its short list complements the article Ten common A/B testing pitfalls and how to avoid them, which gives detailed information. Where: "Chapter 6: Avoidable pitfalls".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Use the Adobe Target Sample Size Calculator in advance to understand how long the test must run.
-* **Next:** You want detailed information about common A/B testing pitfalls: Ten common A/B testing pitfalls and how to avoid them (c-activities/t-test-ab/common-ab-testing-pitfalls.md)
+* **First minimal step:** Use the Adobe Target Sample Size Calculator in advance to understand how long the test must run, and then run the test to completion.
+* **Next:** For detailed information on the pitfalls, which the short list on this page complements: Ten common A/B testing pitfalls and how to avoid them (c-activities/t-test-ab/common-ab-testing-pitfalls.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 7e52be1f -->
+<!-- ai-section-version: 1 | source-hash: 4cbb9845 -->

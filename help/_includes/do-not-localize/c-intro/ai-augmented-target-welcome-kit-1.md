@@ -9,48 +9,55 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page introduces Adobe Target and the Adobe Target welcome kit, which provides key information, tools, and resources to help you prepare for and launch your first Target activity.
+* **TL;DR:** This page explains why optimizing and personalizing digital experiences matters, shows results brands achieved with Adobe Target, and introduces the welcome kit that helps prepare for and launch a first Target activity.
 
 **Intents:**
 
-* Understand why optimizing and personalizing digital experiences with what you know about your customers helps increase revenue, conversion rates, and other key business metrics.
-* Understand that Target can be used on just about any touchpoint, using almost any source of data to understand customers.
-* See examples of results that brands realized by using Target to test and personalize their digital experiences.
-* Understand what the welcome kit offers to prepare for and launch your first Target activity.
+* Understand why optimizing and personalizing digital experiences helps distinguish a brand and increase revenue, conversion rates, and other key business metrics.
+* Identify the touch points to which optimization and personalization apply.
+* Review the results that brands achieved by testing and personalizing their digital experiences with Target.
+* Recognize Target as the solution for optimization and personalization within Adobe Experience Cloud.
+* Understand what the welcome kit provides and what it helps you do.
 
 **Glossary:**
 
-* **Welcome kit:** A set of key information, tools, and resources that helps you prepare for and launch your first Target activity and that provides the foundation for building a successful optimization and personalization program over the long term. *(product-specific)*
-* **Adobe Target:** A solution that is part of Adobe Experience Cloud and gives you the optimization and personalization capabilities you need to deliver highly relevant and timely experiences. *(product-specific)*
+* **Welcome kit** *(product-specific)*: Key information, tools, and resources to prepare for and launch a first Target activity and to use Target correctly from the start. Long term, its contents also provide the foundation for building a successful optimization and personalization program.
+* **Adobe Target** *(product-specific)*: The solution that works on nearly any touchpoint and uses almost any source of data to understand customers. It is part of Adobe Experience Cloud and provides the optimization and personalization capabilities needed to deliver highly relevant and timely experiences that yield more revenue and higher conversion.
+
+**Applicability:**
+
+* Applies: optimizing and personalizing digital experiences applies to traditional digital touch points (a website, mobile site, mobile app, or any other brand touchpoint).
+* Applies: it also applies to other touch points (kiosks, Internet of Things (IoT) devices, call center interactions, and voice assistants like Alexa).
 
 **Terminology:**
 
-* Canonical name: Adobe Target
-* Variant: Target
-* Acronym: IoT (Internet of Things)
+* Canonical name: Adobe Target — Acronym: AT — variants: Target.
+* Acronym: IoT (Internet of Things).
 
 **FAQ:**
 
-* **What is the welcome kit?** The welcome kit contains key information, tools, and resources to help you prepare for and launch your first Target activity.
-* **What is Adobe Target?** Adobe Target is part of Adobe Experience Cloud and gives you the optimization and personalization capabilities you need to deliver highly relevant and timely experiences that yield more revenue and higher conversion.
-* **On which touchpoints can Target be used?** Target can be used on just about any touchpoint, using almost any source of data to understand customers.
-* **Beyond traditional digital touch points, where might you extend optimization and personalization?** You might extend it to touch points like kiosks, Internet of Things (IoT) devices, call center interactions, and voice assistants like Alexa.
+* **What is the welcome kit for?** It provides key information, tools, and resources to prepare for and launch a first Target activity and to use Target correctly from the start.
+* **Which touch points does the approach apply to?** It applies to traditional digital touch points (a website, mobile site, mobile app, or any other brand touchpoint) and to other touch points (kiosks, Internet of Things (IoT) devices, call center interactions, and voice assistants like Alexa).
+* **What results did brands report with Target?** A major bank tripled application starts and increased application completes by more than 50 percent. A large B2B technology company increased asset clicks by more than 25 percent. A major hotel company doubled conversion rates compared to its mobile site, and its app drove over $1.5 billion in bookings.
+* **Which solution does the page present for this kind of engagement?** Adobe Target, part of Adobe Experience Cloud, which works on nearly any touchpoint and uses almost any source of data to understand customers.
+* **Does the welcome kit help beyond the first activity?** Yes. Long term, its contents also provide the foundation for building a successful optimization and personalization program.
 
 **Examples:**
 
-* A major bank tested and streamlined a loan application form: application starts tripled and application completes increased by more than 50 percent.
+* A major bank tested and streamlined a loan application form: application starts tripled, and application completes increased by more than 50 percent.
 * A large B2B technology company personalized product pages with assets such as guides and white papers: asset clicks increased by more than 25 percent.
 * A major hotel company personalized its mobile app content: conversion rates doubled compared to its mobile site, and the app drove over $1.5 billion in bookings.
 
 **Personas:**
 
-* **marketer:** Can use Target to test and personalize digital experiences with what you know about customers, on your website, mobile site, mobile app, or any other brand touchpoint. Can also use the welcome kit to prepare for and launch your first Target activity. Where: "Chapter 1: Introduction".
-* **decision-maker:** Can review the examples of results brands realized with Target: a bank whose application starts tripled, a B2B company whose asset clicks increased by more than 25 percent, and a hotel company whose app drove over $1.5 billion in bookings. The page states that Target can be used on just about any touchpoint, using almost any source of data. Where: "Chapter 1: Introduction".
+* **marketer:** Can use the welcome kit to prepare for and launch a first Target activity and to use Target correctly from the start. Can optimize and personalize a website, mobile site, mobile app, or any other brand touchpoint, as well as kiosks, Internet of Things (IoT) devices, call center interactions, and voice assistants like Alexa. Where: "FAQ".
+* **decision-maker:** Can review the results brands achieved with Target. A major bank tripled application starts and increased application completes by more than 50 percent. A large B2B technology company increased asset clicks by more than 25 percent. A major hotel company doubled conversion rates compared to its mobile site, and its app drove over $1.5 billion in bookings. Where: "Examples".
 
 **Onboarding:**
 
 * **Level:** Beginner
+* **First minimal step:** Use the welcome kit to prepare for and launch a first Target activity.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 2185c7a6 -->
+<!-- ai-section-version: 1 | source-hash: 4401fe1e -->

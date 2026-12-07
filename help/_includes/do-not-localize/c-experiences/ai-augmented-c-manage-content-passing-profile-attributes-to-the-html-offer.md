@@ -9,62 +9,75 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Explains how to pass dynamic data, such as visitor information stored in the Adobe Target profile and activity information, into offers so that a single offer returns personalized content.
+* **TL;DR:** Explains how to display visitor and activity information in Adobe Target offers with dynamic values that Adobe Target replaces on the server side, including the syntax, the available values, default values, and escaping.
 
 **Intents:**
 
-* Display visitor information that is stored in the Adobe Target profile in an offer.
-* Use activity information, such as the name of the activity or the name of the experience, in an offer.
-* Find which values can be "token replaced" and the syntax of each.
-* Specify a default value for a value exposed to offers.
-* Escape or unescape a value displayed in an offer.
-* Use dynamic attributes in a Recommendations design.
+* Display visitor information stored in the Adobe Target profile in an offer.
+* Display activity information, such as the name of the activity or of the experience, in an offer.
+* Pass a profile parameter in the page load request with at.js 2.x and use it in an offer.
+* Find which values can be replaced by their content in an offer.
+* Write a default value for an attribute that does not exist or is blank.
+* Escape or unescape a displayed value.
 
 **Glossary:**
 
-* **In-mbox profile parameters** *(product-specific)*: profile parameters passed into an mbox, written `${profile.parameter}`.
-* **Script profile parameters** *(product-specific)*: profile parameters created in a profile script, written `${user.parameter}`.
+* **Token replacement** *(product-specific)*: the replacement of a value, such as `${profile.age}`, by its content in an offer. The page states that the variables are replaced with their value on the server side, so the display requires no quotes or other JavaScript.
+* **In-mbox profile parameters** *(product-specific)*: values available for token replacement, for example `${profile.age}`.
+* **Profile parameters passed into an mbox:** use the syntax `${profile.parameter}`.
+* **Script profile parameters** *(product-specific)*: values available for token replacement, for example `${user.lifetimeSpend}`.
+* **Profile parameters created in a profile script:** use the syntax `${user.parameter}`.
+* **Mbox parameters** *(product-specific)*: values available for token replacement, for example `${mbox.favoriteColor}`.
+* **Campaign information** *(product-specific)*: `${campaign.name}`, `${campaign.recipe.name}`, `${campaign.id}`, `${campaign.recipe.id}`, and `${campaign.recipe.trafficType}`.
+* **Past behavior** *(product-specific)*: `${user.endpoint.lastPurchasedEntity}`, `${user.endpoint.lastViewedEntity}`, `${user.endpoint.mostViewedEntity}`, and `${user.endpoint.categoryAffinity}`.
+* **Unique visitor ID, unique session ID, first session of the visitor:** `${user.pcId}`, `${user.sessionId}`, and `${user.isFirstSession}` (true or false).
+* **default:** used in the token syntax to set the value written out when the attribute does not exist or is blank, for example `${user.testAttribute default="All Items!"}`.
+* **show_blank:** used in the token syntax, set with `show_blank="true"`, to write out an empty attribute value instead of the default when the empty value is valid.
+* **encode:** used in the token syntax with the values `"escape"` and `"unescape"` to escape and unescape displayed values.
+* **targetPageParams():** the function with which the profile parameter is passed in the page load request with at.js 2.x. Example parameter: `"profile.keyword": "World Cup"`.
 
 **Guardrails:**
 
-* In a Recommendations design, a backslash must be inserted before the dollar sign for the dynamic value to render properly, for example `\${user.endpoint.lastViewedEntity}`.
+* In a Recommendations design, a dynamic attribute renders properly only with a backslash before the dollar sign, for example `\${user.endpoint.lastViewedEntity}`.
+* Offer parameters (`offer.name`, `offer.id`) used in the content of an offer are evaluated at the experience level. When the offer is one of several offers set on an experience, the parameter takes the value of the last added offer.
+
+**Terminology:**
+
+* Page wording for the feature: "dynamic values", "dynamic text", "dynamic offers", "dynamic attribute", "dynamic data" (title of the page), "token replacement" (in the heading "Values available for token replacement").
+* Do not confuse: `${profile.parameter}` (profile parameters passed into an mbox) ≠ `${user.parameter}` (profile parameters created in a profile script).
 
 **FAQ:**
 
-* **Which values can be "token replaced"?** In-mbox profile parameters, script profile parameters, mbox parameters, campaign information, the unique visitor id, the unique session id, whether it is the visitor's first session (true or false), and past behavior.
-* **Do quotes or other JavaScript need to be added for the value to display?** No. These variables are replaced with the value on the server side, so no quotes or other JavaScript is required for the proper display.
-* **What is written out when an attribute does not exist or is blank?** The default value, when one is specified with `${user.testAttribute default="All Items!"}`; in that example, "All Items!" is written out.
-* **How can an empty attribute value be written out instead of the default?** When an empty attribute value is valid, use `${user.testAttribute default="All Items!" show_blank="true"}`.
-* **Which value populates an offer parameter such as offer.name or offer.id when the offer is one of several offers set on an experience?** The value of the last added offer populates the parameter's value, because these parameters are evaluated on the experience level.
+* **Which syntax do I use for a profile parameter passed into an mbox?** Use `${profile.parameter}`.
+* **Which syntax do I use for a profile parameter created in a profile script?** Use `${user.parameter}`.
+* **What is written out when the attribute does not exist or is blank?** The value of `default`, for example "All Items!" for `${user.testAttribute default="All Items!"}`.
+* **How do I write out an empty attribute value instead of the default?** Add `show_blank="true"`, as in `${user.testAttribute default="All Items!" show_blank="true"}`.
+* **Why can a value be escaped?** The page states that offers are written in JavaScript, so a single apostrophe can be confused with a quote. A value with an apostrophe can be escaped so that it does not break the JavaScript on the page.
+* **Which value does `offer.name` or `offer.id` take when several offers are set on an experience?** The value of the last added offer.
 
 **Examples:**
 
-* Business case: promote a discounted offer to "refill" or "replenish" the last product purchased, with one offer that has dynamic text that reads the "last product purchased" from the profile and displays a link in the offer, instead of a separate offer for every item in the catalog.
-* Business case: a visitor arrives on a landing page with `keyword=world` `cup`, and the term *World cup* is displayed in the offer.
-* Business case: personalize a recommendations label with the last item added to a visitor's cart (Nike Air Max 1000s), the visitor's color preference (black) and the visitor's favorite non-shoe category (hoodies), for example "Accessorize your 'Nike Air Max 1000s' with these cool 'black' 'hoodies'!"
-* Passing a profile parameter into an offer: `mboxCreate("landingpage"`, `"profile.keyword=World Cup");` with the HTML Offer code `Get your ${profile.keyword} information here!`, so that the visitor sees "Get your World Cup information here!".
-* Token replacement values and their examples: in-mbox profile parameters `${profile.age}`; script profile parameters `${user.lifetimeSpend}`; mbox parameters `${mbox.favoriteColor}`; campaign information `${campaign.name}`, `${campaign.recipe.name}`, `${campaign.id}`, `${campaign.recipe.id}` and `${campaign.recipe.trafficType}`; unique visitor id `${user.pcId}`; unique session id `${user.sessionId}`; visitor's first session (true or false) `${user.isFirstSession}`; past behavior `${user.endpoint.lastPurchasedEntity}`, `${user.endpoint.lastViewedEntity}`, `${user.endpoint.mostViewedEntity}` and `${user.endpoint.categoryAffinity}`.
-* Debugging: log information in the console for debugging purposes, such as `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}` and `${offer.id}`.
-* Default value: `${user.testAttribute default="All Items!"}`, so that "All Items!" is written out when `testAttribute` does not exist or is blank.
-* Default value with a blank value: `${user.testAttribute default="All Items!" show_blank="true"}`, for when an empty attribute value is valid and is to be written out instead of showing the default.
-* Escape and unescape: `${user.encodedValue encode="unescape"}` and `${user.unencodedValue encode="escape"}`, for example to escape a value that has an apostrophe so it does not break the JavaScript on the page (offers are written in JavaScript, so a single apostrophe can be confused for a quote).
+* Promote a discounted offer to "refill" or "replenish" the last product purchased: one offer with dynamic text reads the "last product purchased" from the profile and displays a link in the offer, instead of a separate offer for every item in the catalog.
+* A visitor arrives on the landing page with `keyword=world cup`. The offer displays the term *World cup*.
+* Personalize a recommendations label with the last item added to the cart of the visitor (Nike Air Max 1000s), the color preference of the visitor (black), and the favorite non-shoe category of the visitor (hoodies). Result: "Accessorize your 'Nike Air Max 1000s' with these cool 'black' 'hoodies'!"
+* With at.js 2.x, `targetPageParams` returns `"profile.keyword": "World Cup"`. The HTML offer code `Get your ${profile.keyword} information here!` displays "Get your World Cup information here!" to the visitor.
 
 **Related pages:**
 
-* For additional examples for Recommendations designs: Design Overview (c-recommendations/c-design-overview/design-overview.md)
+* Additional examples for Recommendations designs: Design Overview (c-recommendations/c-design-overview/design-overview.md)
 
 **Personas:**
 
-* **marketer:** Can create one offer with dynamic text that reads the "last product purchased" from the profile and displays a link in the offer, instead of a separate offer for every item in the catalog. Can display the term World cup in the offer when a visitor arrives on a landing page with `keyword=world` `cup`. Can personalize a recommendations label with information, such as the last item added to a visitor's cart, the visitor's color preference and the visitor's favorite non-shoe category. Where: "Business cases".
-* **developer:** Can use the syntax `${profile.parameter}` for profile parameters passed into an mbox and `${user.parameter}` for profile parameters created in a profile script. Can specify a default value with `${user.testAttribute default="All Items!"}` and, when an empty attribute value is valid, write it out instead of the default with `${user.testAttribute default="All Items!" show_blank="true"}`. Can escape and unescape values with `encode="escape"` and `encode="unescape"`. The page states that in a Recommendations design, a backslash must be inserted before the dollar sign for the dynamic value to render properly. Where: "Implementation".
+* **marketer:** Can display visitor information stored in the Adobe Target profile and activity information, such as the name of the activity or of the experience, in an offer. Can use `${campaign.name}`, `${user.isFirstSession}` or `${user.endpoint.lastPurchasedEntity}` so that one offer returns personalized content, for example a link to refill the last product purchased. The page states that in a Recommendations design, a dynamic attribute renders properly only with a backslash before the dollar sign. Where: "Business cases".
+* **developer:** Can pass a profile parameter such as `"profile.keyword": "World Cup"` with `targetPageParams()` in the page load request with at.js 2.x, then use `${profile.keyword}` in HTML offer code. Can use `${profile.parameter}` for in-mbox parameters and `${user.parameter}` for profile script parameters. Can set `default="All Items!"`, `show_blank="true"` and `encode="escape"` or `"unescape"` in the token syntax. The page states that `offer.name` and `offer.id` take the value of the last added offer when several offers are set on an experience. Where: "Implementation".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Pass a profile parameter into an mbox, such as `profile.keyword=World Cup`, and use `${profile.keyword}` in the HTML offer code.
-* **Success check:** The visitor sees "Get your World Cup information here!" for the HTML offer code `Get your ${profile.keyword} information here!`.
-* **Next:** See additional examples for Recommendations designs: Design Overview (c-recommendations/c-design-overview/design-overview.md)
+* **First minimal step:** Pass a profile parameter in the page load request with `targetPageParams()` in at.js 2.x, for example `"profile.keyword": "World Cup"`.
+* **Success check:** The offer code `Get your ${profile.keyword} information here!` displays the text "Get your World Cup information here!" to the visitor.
+* **Next:** For additional examples for Recommendations designs: Design Overview (c-recommendations/c-design-overview/design-overview.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c0fcb310 -->
+<!-- ai-section-version: 1 | source-hash: 1ed74ee8 -->

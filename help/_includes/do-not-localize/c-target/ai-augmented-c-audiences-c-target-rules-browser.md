@@ -9,89 +9,68 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** The page explains how to target or exclude visitors in Adobe Target based on their browser type, language, or version, either with a pre-built audience or with a customized Browser audience rule, and how the iPad and iPhone built-in audiences were updated and how to change profile scripts that use `user.browserType` to check for iPad or iPhone.
+* **TL;DR:** The Browser category of the audience builder lets you target or exclude visitors by browser type, language or version, and the page explains how the iPad and iPhone attributes were updated.
 
 **Intents:**
 
-* Target only visitors who use a specific browser with a pre-built audience.
-* Create a customized audience that targets or excludes browsers by Type, Language, or Version.
-* Exclude older versions of a browser with a rule on the browser type and a rule on the version.
-* Find the UI settings that can be used going forward for the `Browser:iPad` and `Browser:iPhone` built-in audiences.
-* Update profile scripts that use `user.browserType` to check for iPhone or iPad.
+* Target only visitors who use a specific browser by using the pre-built audience.
+* Create a customized browser audience rule that targets or excludes browser types, languages or versions.
+* Exclude older versions of a browser, for example Internet Explorer version 11 or earlier.
+* Target or exclude browsers set to specific languages.
+* Replace `user.browserType` conditions for iPhone and iPad in legacy Target Classic audiences or in profile scripts.
 
 **Glossary:**
 
-* **Pre-built Audience:** an audience used to target only visitors who use a specific browser to visit your site; the browser is selected from the drop-down list when setting up the activity. *(product-specific)*
-* **Customized Browser Audience Rule:** a customized audience that lets you target multiple browsers, or set up rules or exclusions for specific browsers, browser versions, or browser languages. *(product-specific)*
-* **Type, Language, Version:** the three options available after selecting Browser in the Audience Builder. *(product-specific)*
-* **Built-in audiences:** audiences created using the Target UI, such as `Browser:iPad` and `Browser:iPhone`. *(product-specific)*
-* **JavaScript audiences:** legacy audiences using Target expressions that were deprecated with the Target Classic UI; these audiences can be modified via API only. *(product-specific)*
+* **Browser (audience builder category)** *(product-specific)*: The category that targets users who use a specific browser or specific browser options when they visit a page.
+* **Pre-built audience** *(product-specific)*: Targets only visitors who use a specific browser; you select the browser from the drop-down list when setting up the activity.
+* **Customized browser audience rule** *(product-specific)*: A customized audience that targets multiple browsers, or sets up rules or exclusions for specific browsers, browser versions or browser languages.
+* **Type:** Option to target or exclude a certain browser; you select one or more browsers.
+* **Language:** Option to target or exclude certain browsers that are set to use specific languages; you select one or more languages.
+* **Version:** Option to target or exclude certain browser versions.
+* **Operators:** Equals and Does not equal for Type and Language. Equals, Does not equal, Is greater than, Is greater than or equal to, Is less than and Is less than or equal to for Version.
 
 **Guardrails:**
 
-* Browsers that can be targeted: Chrome, Firefox, Safari, Internet Explorer, Microsoft Edge, Opera, iPad, iPhone.
-* Browser languages that can be targeted or excluded: English, French, German, Japanese, Korean, Portuguese, Russian, Spanish, Traditional Chinese.
-* Version: only major versions can be entered in the text field. The specified version includes any minor version of that release (for example, specifying version 10 also includes visitors on version 10.1).
-* Type and Language: you can select one or more browsers or languages. For Type, Language, and Version, multiple options are connected with an OR.
-* JavaScript audiences: customers must update these audiences only if continuing to use legacy audiences in activities.
-
-**Applicability:**
-
-* Starting with Target Standard/Premium 24.3.1 (March 4-6, 2024), this applies to the built-in audiences created using the Target UI, such as `Browser:iPad` and `Browser:iPhone`: they are updated to perform proper targeting for iPad and iPhone using `profile.mobile.deviceVendor`, `profile.mobile.isMobilePhone`, and `profile.mobile.isTablet`.
+* Multiple browser options are connected with an OR.
+* Only major versions can be entered in the Version text field. The specified version includes any minor version of that release.
+* The browsers that can be targeted are Chrome, Firefox, Safari, Internet Explorer, Microsoft Edge, Opera, iPad and iPhone.
+* The browser languages that can be targeted or excluded are English, French, German, Japanese, Korean, Portuguese, Russian, Spanish and Traditional Chinese.
 
 **Terminology:**
 
-* Canonical name: Browser (the rule dragged into the Audience Builder to target on browser attributes).
+* Canonical name: Browser category of the audience builder. Option names: Type, Language, Version.
+* Do not confuse: "Pre-built audience" (targets only visitors who use a specific browser) ≠ "Customized browser audience rule" (targets multiple browsers, or sets up rules or exclusions for browsers, versions or languages).
+* Do not confuse: "Equals" (targets the selected values) ≠ "Does not equal" (excludes the selected values).
 
 **FAQ:**
 
-* **How do I target only visitors who use a specific browser?** Use the pre-built audience and select the browser from the drop-down list when setting up your activity.
-* **How do I target multiple browsers, or set up rules or exclusions for browser versions or languages?** Create a customized audience: click Audiences > Create Audience, drag and drop Browser into the Audience Builder, click Select, then select Type, Language, or Version.
-* **How do I exclude browsers with Type or Language?** Choose does not equal, which excludes the selected browsers or browser languages. Equals targets them.
-* **Which operators are available for Version?** Equals, Does not equal, Is greater than, Is greater than or equal to, Is less than, and Is less than or equal to.
-* **Can I enter a minor version?** No, only major versions can be entered in the text field, and the specified version includes any minor version of that release.
-* **Do I need to take action for the Browser:iPad and Browser:iPhone built-in audiences?** No, they are automatically moved over to the new Audience definition and require no action on the customers' side.
+* **Which browsers can be targeted?** Chrome, Firefox, Safari, Internet Explorer, Microsoft Edge, Opera, iPad and iPhone.
+* **How do I target only one browser?** Use the pre-built audience and select the browser from the drop-down list when setting up the activity.
+* **Can I enter a minor version?** Only major versions can be entered in the text field. The specified version includes any minor version of that release, so version 10 also includes visitors on version 10.1.
+* **How are multiple browser options combined?** Multiple options are connected with an OR.
+* **When is browser language more useful than geography?** The page states that including or excluding browser language can provide more accurate visitor targeting than targeting based on geography in cases where language is more important than location.
+* **What replaces `user.browserType` for iPhone and iPad?** In legacy Target Classic audiences or in profile scripts, replace the `user.browserType` conditions with `profile.mobile.deviceVendor` and `profile.mobile.isMobilePhone` or `profile.mobile.isTablet` conditions, as listed on the page.
 
 **Examples:**
 
-* Audience that includes Microsoft Edge users on versions 91 or 92 (customized Browser audience rule).
-* Language: if an offer is available only in English, you might target browsers with their language set to English; if your page is not double-byte enabled, you might exclude browsers set to East Asian languages.
-* Version: if your page does not appear correctly in Internet Explorer version 11 or earlier, create an audience with a rule where the browser type equals Internet Explorer and a second rule where the version is less than or equal to 11, to exclude those versions.
-* Pre-built audience: if you are offering a Chrome extension, you would target only Chrome users.
-* UI settings that can be used going forward for built-in audiences:
-  * Browser matches Apple: Mobile > Device Vendor matches Apple.
-  * Browser matches tablet: Mobile > is Tablet > true.
-  * Browser matches iPad: Mobile > Device Marketing Name matches iPad with an And container with Mobile > Is Tablet is true.
-  * Browser matches iPhone: Mobile > Device Marketing Name matches iPhone with an And container with Mobile > Is Mobile Phone is true.
-  * Browser does not match iPhone: Mobile > Device Vendor does not match Apple with an Or container with Mobile > Is Mobile Phone is false.
-  * Browser does not match iPad: Mobile > Device Vendor does not match Apple with an Or container with Mobile > Is Tablet is false.
-* Replacements in profile scripts or legacy Target Classic audiences that use `user.browserType`:
-  * BrowserType is iPhone: replace `user.browserType=="iphone"` with `profile.mobile.deviceVendor == "Apple" && profile.mobile.isMobilePhone`.
-  * BrowserType is not iPhone: replace `user.browserType!="iphone"` with `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isMobilePhone`.
-  * BrowserType is iPad: replace `user.browserType=="ipad"` with `profile.mobile.deviceVendor == "Apple" && profile.mobile.isTablet`.
-  * BrowserType is not iPad: replace `user.browserType!="ipad"` with `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`.
-
-**Best practices:**
-
-* Going forward, you should use the UI settings described on the page for the iPad and iPhone built-in audiences.
-* If you use `user.browserType` in any profile scripts to check if it is an iPhone or iPad (for example, `user.browserType == 'iphone'` or `user.browserType != 'ipad'`), those profile scripts should be changed before April 30, 2024 to ensure that these audiences continue to function as expected.
-
-**Related pages:**
-
-* For the labels in the Target UI that will be changed in the future: Target release notes (current) (r-release-notes/release-notes.md)
-* For targeting on any of several category attributes, including browser: target on any of several category attributes (c-target/c-audiences/c-target-rules/target-rules.md)
+* An audience that includes Microsoft Edge users on versions 91 or 92.
+* If a page does not appear correctly in Internet Explorer version 11 or earlier, set up a rule where the browser type equals Internet Explorer and add a second rule where the version is less than or equal to 11.
+* If an offer is available only in English, target browsers with their language set to English. If a page is not double-byte enabled, exclude browsers set to East Asian languages.
+* For a Chrome extension, target only Chrome users with the pre-built audience.
+* Profile script replacement for iPhone: replace `user.browserType=="iphone"` with `profile.mobile.deviceVendor == "Apple" && profile.mobile.isMobilePhone`.
+* Profile script replacement for iPad: replace `user.browserType=="ipad"` with `profile.mobile.deviceVendor == "Apple" && profile.mobile.isTablet`.
 
 **Personas:**
 
-* **marketer:** Can create a customized audience by selecting Audiences > Create Audience, dragging Browser into the Audience Builder, and selecting Type, Language, or Version. Can choose does not equal to exclude the selected browsers or browser languages, and equals to target them. Can use the Version operators Equals, Does not equal, Is greater than, Is greater than or equal to, Is less than, and Is less than or equal to. The page states that only major versions can be entered, and the specified version includes any minor version of that release. Where: "FAQ".
-* **developer:** Can replace `user.browserType=="iphone"` with `profile.mobile.deviceVendor == "Apple" && profile.mobile.isMobilePhone` in profile scripts or legacy Target Classic audiences. Can replace `user.browserType!="iphone"` with `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isMobilePhone`. Can replace `user.browserType=="ipad"` with `profile.mobile.deviceVendor == "Apple" && profile.mobile.isTablet`, and `user.browserType!="ipad"` with `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`. Where: "Examples".
+* **marketer:** Can use the pre-built audience to target only visitors who use a specific browser by selecting the browser from the drop-down list. Can also create a customized browser audience rule with the Type, Language or Version option and the Equals or Does not equal operators. Where: "Choose how to target browsers".
+* **developer:** Can apply the changes the page lists when `user.browserType` is used in legacy Target Classic audiences or in profile scripts: for iPhone, `profile.mobile.deviceVendor == "Apple" && profile.mobile.isMobilePhone` replaces `user.browserType=="iphone"`. For iPad, `profile.mobile.deviceVendor == "Apple" && profile.mobile.isTablet` replaces `user.browserType=="ipad"`. Where: "Audiences created using profile scripts".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Select Audiences > Create Audience in the Target interface, name the audience, and drag Browser into the Audience Builder.
-* **Next:** Target on other category attributes: target on any of several category attributes (c-target/c-audiences/c-target-rules/target-rules.md)
+* **First minimal step:** In the Target interface, select Audiences > Create Audience, name the audience and drag Browser into the audience builder pane.
+* **Success check:** The page states that the pre-built audience targets the activity only to visitors who use the specified browser.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 3797e096 -->
+<!-- ai-section-version: 1 | source-hash: b04eb0e1 -->

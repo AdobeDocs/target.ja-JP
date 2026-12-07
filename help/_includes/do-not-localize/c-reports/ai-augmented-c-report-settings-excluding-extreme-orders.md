@@ -9,52 +9,54 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Explains how to exclude extreme values from affecting reports in Adobe Target so a few unusual orders do not affect activity results.
+* **TL;DR:** Explains how Adobe Target flags extreme order values in reports and how to turn on the Exclude Extreme Values toggle in the report settings of an activity so that a few unusual orders do not affect the results.
 
 **Intents:**
 
-* Exclude extreme values from affecting reports in Adobe Target.
-* Understand when a value is considered extreme.
-* Understand when an activity has its extreme values excluded.
-* Understand what happens to the order value when a value is marked extreme.
-* Turn the Exclude Extreme Values toggle on or off in the Report Settings of an activity.
+* Understand why excluding extreme values prevents a few unusual orders from affecting the results of an activity in Adobe Target reports.
+* Understand how Target flags extreme values automatically.
+* Decide when to use the filter, in particular with RPV.
+* Find where an extreme order is marked in the Order Details report and in the CSV download for daily results.
+* Switch between displaying and excluding the flagged values in reports by setting the Exclude Extreme Values toggle to On or Off.
 
 **Glossary:**
 
-* **Extreme value** *(product-specific)*: a value that is more than +/- 3 standard deviations from the average order value, using the last month of data (up to the point in time in which the calculation was made).
-* **Exclude Extreme Values** *(product-specific)*: the flag, set with a toggle in the Settings dialog box of the Reports tab, that lets you toggle between seeing and excluding the extreme values from your reports.
+* **Extreme value** *(product-specific)*: an order value that is more than 3 standard deviations above or below the average order value. The calculation uses the last month of data, up to the time at which it is made.
+* **Unusual order:** an order that can affect the results of an activity in Adobe Target reports. The page gives the example of a coach who buys uniforms for an entire team, as opposed to individual shoppers who buy individual uniforms.
+* **Flagged order** *(product-specific)*: an order whose value Target flagged as extreme. Its order value is replaced with the average order value of the experience for the last month, excluding the extremes.
+* **Exclude Extreme Values** *(product-specific)*: the flag and toggle that you set to On or Off in the Settings dialog box, which you open from the Report Settings icon of the Reports tab.
+* **Order Details report** *(product-specific)*: the report in which a flagged order is marked as extreme.
 
-**Applicability:**
+**Guardrails:**
 
-* The Exclude Extreme Values flag applies to activities with Revenue and Engagement metric types only.
+* The Exclude Extreme Values flag is available only for activities with the Revenue and Engagement metric types.
+* The extreme values of an activity are excluded once the activity has run for one hour or has received 15 orders, whichever comes first.
 
 **Terminology:**
 
-* Canonical name: Exclude extreme values
-* Variants: extreme value filter, extreme order filter
+* Canonical name: Exclude Extreme Values (toggle in the Settings dialog box) — variants: "extreme values", "extreme order filter", "the filter".
+* Canonical name: Adobe Target — Acronym: AT — variants: "Target".
+* Do not confuse: "displaying" flagged values ≠ "excluding" flagged values. You can switch between the two in your reports.
 
 **FAQ:**
 
-* **When does an activity have its extreme values excluded?** An activity will have its extreme values excluded after the activity has run for an hour or after 15 orders, whichever comes first.
-* **How are extreme values flagged?** Extreme values are automatically flagged: a value is considered extreme if it is more than +/- 3 standard deviations from the average order value, using the last month of data (up to the point in time in which the calculation was made). You can toggle between seeing and excluding the extreme values from your reports.
-* **What happens to the order value when a value is marked extreme?** Its order value is replaced with the average order value of the experience for the last month, excluding the extremes.
-* **Where is an extreme order marked?** An order whose value is marked extreme is also marked as extreme in the Order Details report and in the CSV download for daily results.
-* **Which activities does the Exclude Extreme Values flag apply to?** It applies to activities with Revenue and Engagement metric types only.
-
-**Examples:**
-
-* An example of an unusual order is a coach buying uniforms for an entire team instead of individual shoppers buying individual uniforms.
-* The extreme value filter is often useful when using RPV, which combines conversion rate and average order value and often exposes the volatility of those metrics. If you use RPV and determine that orders do not appear to be distributed normally, you might see more normal results if you apply the extreme order filter.
+* **Why exclude extreme values?** Excluding extreme values prevents a few unusual orders from affecting the results of an activity in Adobe Target reports.
+* **Which activities can use the Exclude Extreme Values flag?** The flag is available only for activities with the Revenue and Engagement metric types.
+* **When does Target start excluding extreme values?** The extreme values of an activity are excluded once the activity has run for one hour or has received 15 orders, whichever comes first.
+* **What makes a value extreme?** A value is extreme when it is more than 3 standard deviations above or below the average order value, using the last month of data up to the time at which the calculation is made.
+* **What happens to the value of a flagged order?** It is replaced with the average order value of the experience for the last month, excluding the extremes. The order is also marked as extreme in the Order Details report and in the CSV download for daily results.
+* **When is the filter particularly useful?** The filter is particularly useful with RPV. If you use RPV and the orders do not appear to be normally distributed, applying the extreme order filter can produce more normal results.
 
 **Personas:**
 
-* **marketer:** Can toggle between seeing and excluding extreme values in the reports of an activity, by sliding the Exclude Extreme Values toggle on or off in the Settings dialog box of the Reports tab and selecting Save. The page states that the Exclude Extreme Values flag applies to activities with Revenue and Engagement metric types only. Where: "Exclude extreme values".
+* **marketer:** Can turn the Exclude Extreme Values toggle On or Off in the Settings dialog box. The dialog box opens from the Report Settings icon of the Reports tab. Excluding extreme values prevents a few unusual orders from affecting the results of an activity. The page states that the flag is available only for activities with the Revenue and Engagement metric types. Where: "Exclude extreme values from your reports".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Open an activity that includes Revenue or Engagement metric types, then select the Reports tab.
+* **First minimal step:** Open an activity with the Revenue or Engagement metric type, select the Reports tab, then select the Report Settings icon to open the Settings dialog box.
+* **Success check:** A flagged order is marked as extreme in the Order Details report and in the CSV download for daily results.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 5bb49cc8 -->
+<!-- ai-section-version: 1 | source-hash: a6a2f92b -->

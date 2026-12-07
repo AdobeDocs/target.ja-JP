@@ -9,80 +9,67 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Describes the interface and the options of the updated Adobe Target Visual Experience Composer (VEC), introduced in the Adobe Target Standard/Premium 25.2.1 release: the rails, the Design canvas, the editing options for images, text and HTML, and the DOM path.
+* **TL;DR:** This page describes the interface and options of the updated Adobe Target Visual Experience Composer (VEC): the rails, the Design canvas, the editing options for images, text and HTML, and the DOM path.
 
 **Intents:**
 
-* Identify the rails of the updated VEC (Experiences, Components, Modifications and Properties) and what each one does.
-* Switch between Design mode and Browse mode.
-* Add a component to an experience.
-* Edit images, text and HTML in an A/B Test activity.
+* Manage the experiences of an activity (view, add, rename, duplicate, delete or redirect them) from the Experiences rail.
+* Open the activity settings to assign properties, deliver the same experience on similar pages, add pages, or assign a single audience or multiple audiences.
+* Switch between Browse mode and Design mode, and use Undo and Redo.
+* Insert components into a web page from the Components rail, and review or add modifications in the Modifications rail.
+* Edit images, text and HTML, and set viewports and zoom in the Design canvas.
 * Navigate the page structure with the DOM path.
-* Open the activity properties menu to assign properties, deliver the same experience on similar pages, add pages or assign audiences.
 
 **Glossary:**
 
-* **Experiences rail** *(product-specific)*: The rail on the left side of the VEC that manages the experiences of the activity: it views, creates, renames and removes them.
-* **Components rail** *(product-specific)*: The rail that inserts components into the web page. The inserted components can be edited as needed.
+* **Visual Experience Composer (VEC)** *(product-specific)*: The Adobe Target tool that opens when an activity is created or edited. The updated version was introduced in the Adobe Target Standard/Premium 25.2.1 release.
+* **Experiences rail** *(product-specific)*: The rail on the left side of the VEC that views, creates, renames and removes the experiences of the activity.
+* **Design canvas** *(product-specific)*: The area of the VEC where the page is displayed and edited. It allows selecting viewports, including fit-to-screen, Desktop, Tablet, Mobile Landscape and Mobile Portrait.
+* **Design mode and Browse mode** *(product-specific)*: Browse mode navigates the site, to pick the view or page to update. Design mode adds or edits the changes.
+* **Components rail** *(product-specific)*: The rail that inserts components into the web page. The components are grouped into the logic containers Basic (Divider, HTML, Image), Text (Heading, Paragraph, Link) and Dynamic (Recommendation, Experience Fragment, HTML Offer).
 * **Modifications rail** *(product-specific)*: The rail that shows all the changes made to the page in the VEC and allows additional changes, such as CSS Selector, Mbox and Custom Code.
 * **Properties rail** *(product-specific)*: The rail that edits the properties of the selected element, whether it is an HTML element or an object specific to Target, such as a recommendation or an offer.
-* **Design canvas** *(product-specific)*: The canvas that allows selecting viewports (fit-to-screen, Desktop, Tablet, Mobile Landscape and Mobile Portrait); clicking a page element in it opens a menu with the options available for that element type.
-* **Design mode** *(product-specific)*: Adds or edits the changes.
-* **Browse mode** *(product-specific)*: Navigates the site, to pick the view or page to update.
-* **Page Delivery** *(product-specific)*: Option that delivers the same experience on similar pages of the site.
-* **DOM path** *(product-specific)*: Path shown at the bottom of the page that displays the type, ID and class of the selected element.
+* **DOM path** *(product-specific)*: The path shown at the bottom of the page when an element is clicked. It shows the type, ID and class of the selected element.
 
 **Guardrails:**
 
-* The following HTML5 tags can be nested, each with the listed nested tags only:
-  * `<a>`: `<h1-h6>`, `<p>`, `<ul>`, `<ol>`, `<menu>`, `<div>`, `<figure>`, `<figcaption>`
-  * `<ins>`: `<h1-h6>`, `<p>`, `<ul>`, `<ol>`, `<menu>`
-  * `<del>`: `<ul>`, `<ol>`, `<menu>`, `<h1-h6>`, `<p>`
-  * `<label>`: `<p>`
+* The available options vary with the activity type, and depend on the element that is created or edited. The page describes the options for an A/B Test activity.
+* A/B and Experience Targeting activities offer rich text formatting for text and HTML. When HTML is modified, the code view and the rich-editing view are both available.
+* The following HTML5 tags can be nested: `<a>` allows `<h1-h6>`, `<p>`, `<ul>`, `<ol>`, `<menu>`, `<div>`, `<figure>` and `<figcaption>`; `<ins>` allows `<h1-h6>`, `<p>`, `<ul>`, `<ol>` and `<menu>`; `<del>` allows `<ul>`, `<ol>`, `<menu>`, `<h1-h6>` and `<p>`; `<label>` allows `<p>`.
 
 **Prerequisites and permissions:**
 
 * The updated Visual Experience Composer requires the Adobe Experience Cloud Visual Editing Helper extension, which is available on the Chrome Web Store.
-* The Properties option of the activity properties menu is a Target Premium feature.
-
-**Applicability:**
-
-* The options on this page are described for an A/B Test activity. The available options vary with the activity type.
-* The available options also depend on the element that is created or edited.
-* A/B and Experience Targeting activities offer rich text formatting for text and HTML.
+* Properties (in the activity settings) is a Target Premium feature.
 
 **Terminology:**
 
-* Canonical name: Visual Experience Composer
-* Acronym: VEC (Visual Experience Composer)
+* Canonical name: Visual Experience Composer — Acronym: VEC — variants: updated VEC
+* Do not confuse: "updated VEC" ≠ "legacy VEC" (the page links to Visual Experience Composer changes for the differences)
+* Do not confuse: "Properties" in the activity settings (assigns properties to the activity or removes them) ≠ "Properties rail" (edits the properties of the selected element)
 
 **FAQ:**
 
-* **Which release introduced the updated Visual Experience Composer?** The updated Visual Experience Composer (VEC) was introduced in the Adobe Target Standard/Premium 25.2.1 release.
-* **What does the Experiences rail do?** The Experiences rail manages the experiences of the activity: it views, creates, renames and removes them.
-* **What does Browse mode do compared with Design mode?** Browse mode navigates the site, to pick the view or page to update. Design mode adds or edits the changes.
-* **What does the Components rail do?** The Components rail inserts components into the web page. The inserted components can be edited as needed.
-* **What does the HTML editor handle?** The HTML editor handles both HTML code and custom JavaScript, which can be edited and injected.
-* **What does the DOM path show?** The DOM path shows the type, ID and class of the selected element. Moving up or down the path selects the parent, sibling or child element that is needed.
-
-**Troubleshooting:**
-
-* The DOM path does not display: click the Show DOM icon.
-* The Modifications rail displays in the area instead of the Components rail: click the Show Components icon.
+* **Which extension does the updated VEC require?** The Adobe Experience Cloud Visual Editing Helper extension, which is available on the Chrome Web Store.
+* **When was the updated VEC introduced?** In the Adobe Target Standard/Premium 25.2.1 release.
+* **How do I switch between navigating the site and editing changes?** Use the Design/Browse toggles at the top of the Design canvas. Browse mode navigates the site, and Design mode adds or edits the changes.
+* **How do I show the Modifications rail instead of the Components rail?** Click the Show Modifications icon in the Components rail. The Show Components icon and the Show Modifications icon act as toggles.
+* **What can I do when the DOM path does not display?** Click the Show DOM icon.
+* **How do I enlarge the Design canvas?** Collapse the Properties rail with the Show/Hide Properties icon, or collapse the Components rail or the Modifications rail by clicking its Show icon while the rail is open.
 
 **Related pages:**
 
 * To learn how the updated VEC differs from the legacy VEC: Visual Experience Composer changes (c-experiences/c-visual-experience-composer/vec-changes.md)
-* The updated Visual Experience Composer requires this extension: Visual Editing Helper extension (c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)
-* For more information about Properties: Enterprise user permissions (administrating-target/c-user-management/property-channel/property-channel.md)
-* For more information about Page Delivery: Include the same experience on similar pages (c-experiences/c-visual-experience-composer/temtest.md)
-* For more information about Site Preferences and CSS selectors: Configure the Visual Experience Composer (administrating-target/visual-experience-composer-set-up.md)
-* For more information about Add Additional Pages: Multipage activity (c-experiences/c-visual-experience-composer/multipage-activity.md)
+* For the extension that the updated VEC requires: Visual Editing Helper extension (c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)
+* For the Properties option, which is a Target Premium feature: Target Premium (c-intro/intro.md)
+* For more information about the Properties option: Enterprise user permissions (administrating-target/c-user-management/property-channel/property-channel.md)
+* To deliver the same experience on similar pages with Page Delivery: Include the same experience on similar pages (c-experiences/c-visual-experience-composer/temtest.md)
+* To configure how Target generates CSS selectors (Site Preferences) and the viewports defined in Administration: Configure the Visual Experience Composer (administrating-target/visual-experience-composer-set-up.md)
+* To add pages to the activity with Add Additional Pages: Multipage activity (c-experiences/c-visual-experience-composer/multipage-activity.md)
 * For the Recommendation component: Recommendation (c-recommendations/recommendations-as-an-offer.md)
 * For the Experience Fragment component: Experience Fragment (c-integrating-target-with-mac/aem/experience-fragments-aem.md)
 * For the HTML Offer component: HTML Offer (c-experiences/c-manage-content/manage-content.md)
-* For replacing text content with an Experience Fragment: Experience Fragment (c-experiences/c-manage-content/aem-experience-fragments.md)
-* The DOM path feature is also available when setting up click tracking: click tracking (c-activities/r-success-metrics/click-tracking.md)
+* When setting up click tracking, where the DOM path feature is also available: click tracking (c-activities/r-success-metrics/click-tracking.md)
 * For a summary of the key UI changes for Activities, Recommendations and the VEC: Target Standard/Premium 25.2.1 (February 17, 2025) release notes (r-release-notes/release-notes-for-previous-releases.md)
 * For a summary of the key UI changes for the Offers Library: Target Standard/Premium 25.1.1 (January 9, 2025) release notes (r-release-notes/release-notes-for-previous-releases.md)
 * For a brief overview to get familiar with Target: Understand the Target UI (c-intro/understand-the-target-ui.md)
@@ -90,14 +77,15 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can switch between Design mode and Browse mode, add a component to an experience, edit images, text and HTML in an A/B Test activity, and use the DOM path. Where: "Intents".
+* **marketer:** Can manage the experiences of an activity in the Experiences rail (view, add, rename, duplicate, delete or redirect to URL). Can insert components such as Image, HTML, Heading, Paragraph, Link, Recommendation, Experience Fragment or HTML Offer. Can edit images, text and HTML in the Design canvas. Can switch between Browse and Design modes, select viewports, and use the DOM path to select parent, sibling or child elements. The page states that the available options vary with the activity type and that Properties is a Target Premium feature. Where: "VEC UI overview".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Select the Add icon in the Experiences rail to create an experience, then configure it as needed.
-* **Previous:** The updated VEC requires this extension: Visual Editing Helper extension (c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md); To learn how the updated VEC differs from the legacy VEC: Visual Experience Composer changes (c-experiences/c-visual-experience-composer/vec-changes.md)
+* **First minimal step:** Click the component to add, to highlight it. Drag it over an existing page element in the Design canvas, and choose to replace the selected element or to insert the component before or after it.
+* **Success check:** The changes appear in the Modifications rail, which shows all the changes made to the page in the VEC.
+* **Previous:** The updated VEC requires this extension, which is available on the Chrome Web Store: Visual Editing Helper extension (c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: dcba65b5 -->
+<!-- ai-section-version: 1 | source-hash: e14bcc5c -->

@@ -9,80 +9,80 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** The Target/Real-Time Customer Data Platform (RTCDP) integration lets you use audiences and profile attributes created in Adobe Experience Platform in Target to provide richer customer data and more impactful personalization.
+* **TL;DR:** The page explains how the Target/Real-Time Customer Data Platform (RTCDP) integration provides richer customer data and more impactful personalization, including implementation scenarios, segment evaluation time and sharing Real-Time CDP Profile Attributes with Target.
 
 **Intents:**
 
-* Find out which personalization use case (next-session or same-page) is available with each implementation method.
-* Find out the segment evaluation time for events coming from different implementation scenarios.
-* Understand what the Target/RTCDP integration provides.
+* Identify which personalization use case (next-session or same-page) is available for a combination of implementation method and solutions.
+* Find the segment evaluation time (Edge, Streaming, Batch) for events coming from a given implementation scenario.
+* Use audiences created in Adobe Experience Platform with Target.
 * Share Real-Time CDP Profile Attributes with Target for use in HTML offers and JSON offers.
-* Know the limitations and considerations of Real-Time CDP Profile Attributes.
+* Understand the feature limitations and considerations of Real-Time CDP Profile Attributes in offers.
 
 **Glossary:**
 
-* **Real-Time Customer Data Platform (RTCDP)** *(product-specific)*: Built on Adobe Experience Platform, it helps companies bring together known and anonymous data from multiple enterprise sources. It lets you create customer profiles that can be used to provide personalized customer experiences across all channels and devices in real time.
-* **Real-Time CDP Profile Attributes** *(product-specific)*: Attributes that can be shared with Target for use in HTML offers and JSON offers.
-* **Adobe Target destination** *(product-specific)*: The destination in Real-Time CDP that allows you to use Experience Platform segments in Adobe Target for same page-personalization and next-page personalization with governance and privacy support.
+* **Real-Time Customer Data Platform (RTCDP)** *(product-specific)*: built on Adobe Experience Platform, it helps companies bring together known and anonymous data from multiple enterprise sources and makes it possible to create customer profiles used to provide personalized customer experiences across all channels and devices in real time.
+* **Target Edge Destinations Card** *(product-specific)*: a key feature of the integration, listed with governance and policy enforcement.
+* **Real-Time CDP Profile Attributes** *(product-specific)*: attributes shared with Target for use in HTML offers and JSON offers. The value of an Experience Platform attribute can be displayed in a Target offer using token replace.
+* **Next-session personalization** and **Same-page personalization**: the two types of personalization use case shown in the implementation scenarios table. Same-page personalization appears as "Same-page personalization via Edge" for some scenarios.
+* **Same-page / Next Hit personalization** and **First-time / Unknown users personalization**: the two key use cases the integration unlocks with Real-Time CDP.
+* **Edge segment (millisecond evaluation)**, **Streaming segment (minute evaluation)** and **Batch segment evaluation**: the three columns of the segment evaluation time table.
+* **Select a profile sandbox name**, **Select a profile attribute** and **Insert a default value**: the lists used when creating a JSON offer that shares Experience Platform profile attributes.
 
 **Guardrails:**
 
-* Real-Time CDP Profile Attributes in an offer: attributes within a given offer must be from the same Experience Platform sandbox. An offer cannot contain attributes from different Experience Platform sandboxes.
-* Real-Time CDP Profile Attributes in an offer: Target supports only the "string" data type for Adobe Experience Platform profile attributes to be used in offers. "Map" and "Array" type attributes are not yet supported.
-* Real-Time CDP Profile Attributes in an offer: attributes within a given offer can come from different sources, namely the Target profile and the Experience Platform profile, so you can combine attributes whether they come from Target or from the Experience Platform profile.
-* Real-Time CDP Profile Attributes in an offer: when defining an offer, you can assign default values in case the attribute does not have an explicit value. For example, if a consent or governance policy blocks the attribute being used in the personalization service, the default value can be used instead.
+* Attributes within a given offer must be from the same Experience Platform sandbox. An offer cannot contain attributes from different Experience Platform sandboxes.
+* Attributes within a given offer can come from different sources, namely the Target profile and the Experience Platform profile, and can be combined.
+* Default values can be assigned for Real-Time CDP Profile Attributes when an offer is defined, in case the attribute does not have an explicit value. For example, if a consent or governance policy blocks the attribute being used in the personalization service, the default value can be used instead.
+* Target supports only the "string" data type for Adobe Experience Platform profile attributes to be used in offers. "Map" and "Array" type attributes are not yet supported.
 
 **Applicability:**
 
-* Personalization use case enabled with an at.js implementation: next-session personalization, with Adobe Audience Manager (AAM) and Target; with RTCDP (Premium or Ultimate) and Target; or with RTCDP (any SKU), AAM, and Target.
-* Personalization use cases enabled with an Adobe Experience Platform Web SDK or Experience Platform Server-Side API implementation, with RTCDP (any SKU) and Target: next-session personalization, same-page personalization via Edge, and governance enforced when sharing segments.
-* Personalization use cases enabled with an Adobe Experience Platform Web SDK or Experience Platform Server-Side API implementation, with RTCDP (any SKU), AAM, and Target: next-session personalization (AAM segments and 3rd-party segments via AAM) and same-page personalization via Edge (RTCDP segments and governance enforced when sharing segments).
-* Personalization use cases enabled with a mix of at.js and Platform Web SDK implementation, with RTCDP (any SKU) and Target: next-session personalization for all pages with at.js and same-page personalization for all pages with Platform Web SDK.
-* Personalization use cases enabled with a mix of at.js and Platform Web SDK implementation, with RTCDP (any SKU), AAM, and Target: next-session personalization for all pages with at.js, including AAM segments and 3rd-party segments via AAM.
-* Segment evaluation time, events/data from Adobe Experience Platform SDKs: Edge segment (millisecond evaluation) yes, Streaming segment (minute evaluation) yes, Batch segment evaluation N/A.
-* Segment evaluation time, events from at.js: Edge segment no, Streaming segment yes, Batch segment evaluation N/A.
-* Segment evaluation time, events from Target Mobile SDKs: Edge segment no, Streaming segment yes, Batch segment evaluation N/A.
-* Segment evaluation time, events from batch upload: Edge segment no, Streaming segment no, Batch segment evaluation yes.
-* Segment evaluation time, events from offline data (stream): Edge segment no, Streaming segment yes, Batch segment evaluation yes.
 * As of August 2026, the underlying Adobe Target destination in the Experience Platform destinations catalog is also available to organizations with Adobe Journey Optimizer that do not have Real-Time CDP.
+* Next-session personalization: applies to at.js with Adobe Audience Manager (AAM) and Target; to at.js with RTCDP (Premium or Ultimate) and Target; and to at.js with RTCDP (any SKU), AAM and Target.
+* Next-session personalization, same-page personalization via Edge and governance enforced when sharing segments: apply to Adobe Experience Platform Web SDK or Experience Platform Server-Side API with RTCDP (any SKU) and Target.
+* Adobe Experience Platform Web SDK or Experience Platform Server-Side API with RTCDP (any SKU), AAM and Target: next-session personalization applies to AAM segments and 3rd-party segments via AAM; same-page personalization via Edge applies to RTCDP segments, with governance enforced when sharing segments.
+* A mix of at.js and Platform Web SDK with RTCDP (any SKU) and Target: next-session personalization applies for all pages with at.js; same-page personalization applies for all pages with Platform Web SDK.
+* A mix of at.js and Platform Web SDK with RTCDP (any SKU), AAM and Target: next-session personalization applies for all pages with at.js, AAM segments and 3rd-party segments via AAM.
 
 **Terminology:**
 
-* Canonical name: Real-Time Customer Data Platform — Acronym: RTCDP (Real-Time Customer Data Platform) — variants: Real-Time CDP, Real-time CDP.
-* Canonical name: Adobe Experience Platform — Acronym: AEP (Adobe Experience Platform) — variants: Experience Platform.
-* Canonical name: Adobe Audience Manager — Acronym: AAM (Adobe Audience Manager).
+* Canonical name: Real-Time Customer Data Platform — Acronym: RTCDP — variants: Real-Time CDP
+* Canonical name: Adobe Audience Manager — Acronym: AAM
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Experience Platform, Platform
 
 **FAQ:**
 
-* What are the key features of the Target/RTCDP integration? Direct Target integration with Real-Time CDP/Adobe Experience Platform on the Edge (removing dependency on Audience Core services - AAM), Target Edge Destinations Card with governance and policy enforcement, and Real-time CDP Segments and Shared Profile Attributes.
-* Which key use cases does the integration unlock with Real-Time CDP? Same-page / Next Hit personalization, and First-time / Unknown users personalization.
-* What does connecting Target to the Real-Time Customer Data Platform let customers do? Customers can enrich their web personalization, and unlock new segments that might have been previously inaccessible to Target to enable real-time millisecond personalization on the first page of a customer's web visit.
-* Where can Real-Time CDP Profile Attributes be used in Target? They can be shared with Target for use in HTML offers and JSON offers.
-* Can an offer contain attributes from different Experience Platform sandboxes? No, attributes within a given offer must be from the same Experience Platform sandbox.
-* Which data types are supported for Adobe Experience Platform profile attributes used in offers? Target supports only the "string" data type.
+* **What does the Target/Real-Time Customer Data Platform integration provide?** It provides richer customer data and more impactful personalization. Key features include direct Target integration with Real-Time CDP/Adobe Experience Platform on the Edge, the Target Edge Destinations Card with governance and policy enforcement, and Real-Time CDP Segments and Shared Profile Attributes.
+* **Which implementation enables same-page personalization via Edge?** Adobe Experience Platform Web SDK or Experience Platform Server-Side API, with RTCDP (any SKU) and Target.
+* **Which events get Edge segment (millisecond evaluation)?** Events and data from Adobe Experience Platform SDKs. Events from at.js, Target Mobile SDKs, batch upload and offline data (stream) are marked No for Edge segment.
+* **Which events get Batch segment evaluation?** Events from batch upload and events from offline data (stream). Events and data from Adobe Experience Platform SDKs, events from at.js and events from Target Mobile SDKs are marked N/A for Batch segment evaluation.
+* **Can an offer contain attributes from different Experience Platform sandboxes?** No. Attributes within a given offer must be from the same Experience Platform sandbox.
+* **Which data type of Experience Platform profile attributes can be used in offers?** Only the "string" data type. "Map" and "Array" type attributes are not yet supported.
 
 **Examples:**
 
-* JSON offer sharing AEP/Unified Profile attributes, for real-time personalization: you can display the value of the Experience Platform attribute in a Target offer using token replace, for example `${aep.profile.favoriteColor}` for a customer's favorite color, or `${aep.loyalty.tier}` and `${aep.loyalty.points}` for their loyalty tier and loyalty point value.
+* JSON sample use case: an online marketer wants the AEP/Unified Profile to share attribute values with Target to provide real-time personalization. The value of the Experience Platform attribute is displayed in a Target offer using token replace: `${aep.profile.favoriteColor}` for the favorite color of a customer, and `${aep.loyalty.tier}` and `${aep.loyalty.points}` for the loyalty tier and loyalty point value.
 
 **Related pages:**
 
-* To use audiences created in Adobe Experience Platform for richer customer data: audiences (c-target/c-audiences/audiences.md)
-* To use Real-Time CDP Profile Attributes in offers: JSON offers (c-experiences/c-manage-content/create-json-offer.md)
+* For audiences created in Adobe Experience Platform: audiences (c-target/c-audiences/audiences.md)
+* For sharing Real-Time CDP Profile Attributes in JSON offers: JSON offers (c-experiences/c-manage-content/create-json-offer.md)
 
 **Personas:**
 
-* **marketer:** Can create a JSON offer that shares Experience Platform profile attributes with Target by selecting Adobe Experience Platform from the Select a source list, then a profile sandbox name and the desired attributes, and optionally default values. Can display an Experience Platform attribute in an offer using token replace. Where: "JSON sample use case".
-* **admin:** Can combine attributes from the Target profile and the Experience Platform profile in a given offer, and assign default values, for example when a consent or governance policy blocks an attribute. The page states that attributes within a given offer must be from the same Experience Platform sandbox, and that Target supports only the "string" data type. Where: "Guardrails".
-* **developer:** Can use token replace in a JSON offer to display Experience Platform attribute values, for example `${aep.profile.favoriteColor}`, `${aep.loyalty.tier}` and `${aep.loyalty.points}`. Where: "Examples".
+* **marketer:** Can create a JSON offer that shares Experience Platform profile attributes by selecting a sandbox from Select a profile sandbox name, attributes from Select a profile attribute, and optionally a value from Insert a default value, then selecting Add. Can display attribute values in an offer with token replace, for example `${aep.profile.favoriteColor}`, `${aep.loyalty.tier}` and `${aep.loyalty.points}`. The page states that Target supports only the "string" data type for Experience Platform profile attributes in offers. Where: "JSON sample use case".
+* **admin:** Can check which personalization use case, next-session or same-page, is available for each combination of implementation method and solutions, and which segment evaluation type (Edge, Streaming or Batch) applies to events from each implementation scenario. The page states that attributes within a given offer must be from the same Experience Platform sandbox, and that default values can be assigned in case a consent or governance policy blocks an attribute. Where: "Feature limitations and considerations".
+* **developer:** Can use Experience Platform Web SDK or Experience Platform Server-Side API with RTCDP (any SKU) and Target to get next-session personalization, same-page personalization via Edge and governance enforced when sharing segments. Can use the tokens `${aep.profile.favoriteColor}`, `${aep.loyalty.tier}` and `${aep.loyalty.points}` to display Experience Platform profile attribute values in a Target offer. The page states that events from at.js are not evaluated as Edge segments, while events from Experience Platform SDKs are. Where: "Segment evaluation time".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** While creating a JSON offer, select Adobe Experience Platform from the Select a source list.
-* **Success check:** The page shows an illustration in which the two profile attributes loyalty.tier and loyalty.points have been added to the JSON offer.
-* **Next:** To use Real-Time CDP Profile Attributes in offers: JSON offers (c-experiences/c-manage-content/create-json-offer.md); To use audiences created in Adobe Experience Platform: audiences (c-target/c-audiences/audiences.md)
+* **First minimal step:** Create a JSON offer and, from the Select a profile sandbox name list, select the desired sandbox.
+* **Success check:** The value of the Experience Platform attribute is displayed in the Target offer using token replace, for example with `${aep.profile.favoriteColor}`.
+* **Previous:** You want to use audiences created in Adobe Experience Platform with Target: audiences (c-target/c-audiences/audiences.md)
+* **Next:** You want to share Real-Time CDP Profile Attributes in a JSON offer: JSON offers (c-experiences/c-manage-content/create-json-offer.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 1d6086a6 -->
+<!-- ai-section-version: 1 | source-hash: 0ab63837 -->

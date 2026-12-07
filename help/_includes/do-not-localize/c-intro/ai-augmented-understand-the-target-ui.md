@@ -9,86 +9,86 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page gives a brief overview of the Adobe Target user interface (the header options and the Activities, Audiences, Offers, Recommendations and Administration tabs) with links to more in-depth information.
+* **TL;DR:** The page describes how the Adobe Target user interface is organized: the header tabs, the header options, and the Requests, Notifications, and Announcements panels.
 
 **Intents:**
 
-* Find what the options on the right side of the Target UI header do (organization, Beta Feedback, Coworker, Help, notifications, Apps switcher, profile).
-* Switch to another organization when the company has multiple organizations.
-* View Requests, Notifications and Announcements, and mark notifications as read or snooze them.
-* Edit the notification preferences (in-app, email or Slack, priority categories, browser alerts, email frequency).
-* Identify which tab of the Target UI to use for activities, audiences, offers, Recommendations or administration.
+* Identify the header tabs that give access to Activities, Audiences, Offers, Recommendations, and Administration.
+* Identify the options on the right side of the header: Organization, Beta Feedback, Coworker, Help, Notifications, Apps switcher, and Profile.
+* Find out which Target event notifications exist and who receives them by default.
+* Mark a notification as read or snooze it.
+* Configure how and when Target notifications are delivered.
 
 **Glossary:**
 
-* **Organization:** the entity that enables an administrator to configure groups and users, and to control single sign-on in the Adobe Experience Cloud. It functions like a log-in company that spans all the Experience Cloud products and solutions. Most often, an organization is your company name, and a company can have many organizations.
-* **Audience:** a group of similar activity entrants who see a targeted activity, that is, a group of people with the same characteristics, such as a new visitor, a returning visitor, or returning visitors from the Midwest.
-* **Experience:** an offer, image, text, button, video, combination of these various elements on a page, an entire web page, or a set of pages that perhaps form a purchase funnel or some other logical sequence of pages. It can also be the response of a voice assistant, a customer service script, or a personalized flavor from a drink machine. Experiences are tested or personalized in Target activities.
-* **Requests panel:** shows a request when someone sends you a request to approve an object or to grant access to an object.
-* **Announcements panel:** shows proactive announcements that alert you to outage events and maintenance events.
-* **Apps switcher:** lets you quickly access the Adobe Experience Cloud solutions that you have access to.
-* **Recommendations activities:** automatically display products or content that might interest your customers based on previous user activity or other algorithms.
-
-**Guardrails:**
-
-* "New releases" and "Updates on content" are the only notification categories that apply to Target. The other categories apply to other Adobe solutions.
+* **Activities** *(product-specific)*: the list that is the default view when Target opens.
+* **Audience** *(product-specific)*: a group of activity entrants with the same characteristics, such as a new visitor, a returning visitor, or returning visitors from the Midwest, who see a targeted activity. If a visitor is identified as part of a target audience, Target determines which experience to display, based on criteria defined during activity creation.
+* **Experience** *(product-specific)*: an offer, image, text, button, video, a combination of these elements on a page, an entire web page, or a set of pages that perhaps form a purchase funnel or some other logical sequence of pages. It can also be the response of a voice assistant, a customer service script, or a personalized flavor from a drink machine. Experiences are tested or personalized in Target activities.
+* **Recommendations activities** *(product-specific)*: activities that automatically display products or content that might interest customers, based on previous user activity or other algorithms.
+* **Administration** *(product-specific)*: the pages used to administer Target, including configuration settings for the Visual Experience Composer (VEC), reporting, Scene7 configuration, implementation, hosts, environments, response tokens, users, and recommendations.
+* **Organization**: the entity that enables an administrator to configure groups and users, and to control single sign-on in the Adobe Experience Cloud. It spans all the Experience Cloud products and solutions and is most often the company, but a company can have many organizations.
+* **Requests**: the panel that provides important information about Adobe products and solutions, collaboration with fellow users, and other relevant updates. A request to approve an object or to grant access to an object displays there.
+* **Notifications**: reports of the status of Adobe Experience Cloud solutions and Target events.
+* **Announcements**: alerts to outage events and maintenance events.
 
 **Prerequisites and permissions:**
 
-* Beta Feedback icon (conditional): if you are part of an official Target Beta program, you might see it.
-* Coworker icon (conditional): if your organization has granted you the rights to use Coworker, click the Coworker icon.
+* Coworker: the option is available if the organization has granted the rights.
+* Beta Feedback: the icon can display for participants in an official Target Beta program.
 
 **Applicability:**
 
-* Recommendations activities: apply to Target Premium; do not apply to Target Standard without a Target Premium license.
-* Recommendations feed notifications: configurable; by default received by product admins and approvers for Target Premium accounts. Recommendations is a Target Premium feature and is not available in Target Standard.
+* Recommendations activities: applies to Target Premium; they are not available in Target Standard without a Target Premium license.
+* Recommendations feeds notifications: apply to Target Premium accounts; Recommendations is a Target Premium feature and is not available in Target Standard.
+* Notification categories: New releases and Updates on content are the only notification categories that apply to Target; the other categories apply to other Adobe solutions.
 
 **Terminology:**
 
-* Canonical name: Adobe Target — variants: Target
-* Acronym: VEC (Visual Experience Composer)
-* Target Premium and Target Standard are the two account types named on the page.
+* Canonical name: Adobe Target — Acronym: AT — variants: Target.
+* Canonical name: Visual Experience Composer — Acronym: VEC.
+* The page names the options on the right side of the header "Header options" and the tabs on the left side of the header "tabs".
 
 **FAQ:**
 
-* **Which Target UI tab is the default view when I open Target?** The Activities list is the default view when you open Target.
-* **What do I do if my company has multiple organizations?** Select the desired organization from the Organization drop-down list.
-* **Where do I see a request to approve an object or to grant access to an object?** In the Requests panel.
-* **What happens when I select the Snooze icon on a notification?** You can set a reminder to be notified again, and then select when you want to be notified: 5 minutes, 15 minutes, one hour, or tomorrow.
-* **Which notification categories apply to Target?** "New releases" and "Updates on content".
-* **Can I use Recommendations in Target Standard?** Recommendations activities are not available in Target Standard without a Target Premium license.
+* **Which view is the default when Target opens?** The Activities list.
+* **Who receives an activity notification by default?** For Target Premium accounts, product admins, publishers, and approvers in the workspace of the activity. For Target Standard accounts, all publishers and approvers.
+* **Who receives profile script notifications by default?** Product admins and approvers, for both Target Premium and Target Standard accounts.
+* **How do I snooze a notification?** Hover over a notification, select the Snooze icon, then select when to be notified: 5 minutes, 15 minutes, one hour, or tomorrow.
+* **How can I be notified about Target notifications?** Under Target in the notification preferences, select In-app, Email, or Slack.
+* **Where can I find more information about outage and maintenance events?** On the Adobe Status page.
 
 **Examples:**
 
-* Notification formats for Target events, given on the page as samples of how notifications are formatted:
-  * Activities: `Activity {target.activity.name} has been activated`, `Activity {target.activity.name} has been deactivated`
-  * Profile scripts: `Profile Script {target.profileScript.name} has been activated`, `Profile Script {target.profileScript.name} has been deactivated`
-  * Recommendations feeds: `Feed  {target.feed.name} has been activated`, `Feed {target.feed.name} has been deactivated`, `Feed {target.feed.name} has failed`, `Feed {target.feed.name} has failed to import from source`
+* Activity notification sample messages: `Activity {target.activity.name} has been activated` and `Activity {target.activity.name} has been deactivated`.
+* Profile script notification sample messages: `Profile Script {target.profileScript.name} has been activated` and `Profile Script {target.profileScript.name} has been deactivated`.
+* Recommendations feed notification sample messages: `Feed {target.feed.name} has been activated`, `Feed {target.feed.name} has been deactivated`, `Feed {target.feed.name} has failed`, and `Feed {target.feed.name} has failed to import from source`.
 
 **Best practices:**
 
-* In addition to the Target UI, you should familiarize yourself with the VEC UI.
+* Familiarity with the VEC user interface is recommended, in addition to the Target UI.
 
 **Related pages:**
 
-* For the Coworker icon, when your organization has granted you the rights to use Coworker: Coworker skills for Adobe Target (c-intro/coworker-skills.md)
-* For in-depth information about the activity types available in Target and the Activity list's user interface: Activities (c-activities/activities.md)
-* For in-depth information about the audience types in Target and the Audience list's user interface: Create audiences (c-target/c-audiences/create-audience.md)
-* For in-depth information about the offer types in Target and the Offer list's user interface: Offers (c-experiences/c-manage-content/manage-content.md)
-* For in-depth information about Recommendations in Target and the Recommendations user interface: Recommendations (c-recommendations/recommendations.md)
-* For in-depth information about the Administration pages and their user interface: Administer Target overview (administrating-target/administrating-target.md)
-* For the VEC UI: Visual Experience Composer options (c-experiences/c-visual-experience-composer/viztarget-options.md)
+* For the Activities tab: Activities (c-activities/activities.md)
+* For creating and managing audiences: Create audiences (c-target/c-audiences/create-audience.md)
+* For creating and managing experiences and offers: Offers (c-experiences/c-manage-content/manage-content.md)
+* For the Recommendations tab: Recommendations (c-recommendations/recommendations.md)
+* For Recommendations availability in Target Premium: Target Premium (c-intro/intro.md)
+* For the Administration tab: Administer Target overview (administrating-target/administrating-target.md)
+* For the VEC user interface: Visual Experience Composer options (c-experiences/c-visual-experience-composer/viztarget-options.md)
+* For the Coworker option: Coworker skills for Adobe Target (c-intro/coworker-skills.md)
 
 **Personas:**
 
-* **marketer:** Can edit the notification preferences by selecting the Edit Preferences icon, then Notifications in the left rail. Under Target, can select how to be notified: In-app, Email or Slack. Can select the categories to be considered high priority, the notifications for which alerts display in the browser, and the frequency of notification emails: Do not send emails, Instant notifications, Daily digest or Weekly digest. Can configure Slack notifications for a workspace. The page states that "New releases" and "Updates on content" are the only notification categories that apply to Target. Where: "Configure notifications and announcements".
+* **marketer:** Can use the header tabs Activities, Audiences, Offers, Recommendations and Administration to reach each capability of Target. Can create and manage audiences in the Audiences list, and create and manage experiences and offers in the Offers list. Can mark a notification as read, snooze it for 5 minutes, 15 minutes, one hour or tomorrow, and choose In-app, Email or Slack delivery in the notification preferences. The page states that Recommendations activities are available as part of Target Premium and are not available in Target Standard without a Target Premium license. Where: "Intents".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Select the desired organization from the Organization drop-down list if your company has multiple organizations.
-* **Next:** For in-depth information about activity types and the Activity list: Activities (c-activities/activities.md); For in-depth information about audience types and the Audience list: Create audiences (c-target/c-audiences/create-audience.md)
+* **First minimal step:** Select the Notifications icon in the header to open the panel with the Requests, Notifications and Announcements tabs.
+* **Success check:** The Notifications panel opens with tabs for Requests, Notifications and Announcements, and Target opens on the Activities list by default.
+* **Next:** To get more in-depth information about the Activities tab: Activities (c-activities/activities.md); To create audiences and manage existing audiences: Create audiences (c-target/c-audiences/create-audience.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 88d39a5f -->
+<!-- ai-section-version: 1 | source-hash: 7ca6fddd -->

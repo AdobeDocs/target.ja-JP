@@ -9,28 +9,32 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** The page explains how to display and interpret the Auto-Target Summary reports in Adobe Target, and how to switch to the Automated Segments and Important Attributes reports.
+* **TL;DR:** The Auto-Target Summary report shows how the personalization algorithm of an Auto-Target activity performs compared with randomly served experiences, and how to display and interpret it.
 
 **Intents:**
 
-* Display the Auto-Target Summary reports for an Auto-Target activity.
-* Interpret the top two rows of the Table View, which compare the control with the personalization algorithm.
-* Interpret the experience-level rows and the green check and clock icons of the Table View.
-* Choose metrics and the counting methodology in the Graph View.
-* Switch to the Automated Segments report or the Important Attributes report.
+* Display the Auto-Target Summary report from the Reports tab of an Auto-Target activity.
+* Switch between Table View, Graph View, the Automated Segments report and the Important Attributes report.
+* Interpret the rows and columns of the table.
+* Interpret the model icons (green check and clock) shown next to experiences.
+* Interpret the lift of an experience.
+* Evaluate the results of an Auto-Target activity in Adobe Target.
 
 **Glossary:**
 
-* **Control** *(product-specific)*: the visitors who are served experiences randomly.
-* **Personalization algorithm** *(product-specific)*: the algorithm that serves experiences in an intelligent way, as opposed to the random way of the control.
-* **Green check icon**: indicates that a personalized machine-learning model has been generated for that experience.
-* **Clock icon**: indicates that not enough traffic has been served to build the model.
-* **Automated Segments** *(product-specific)*: the segments defined by the Target personalization models; the Automated Segments report shows how they responded to the offers/experiences in the activity.
-* **Important Attributes** *(product-specific)*: the top attributes that influenced the model, with their relative importance.
+* **Auto-Target Summary report** *(product-specific)*: report that compares the performance of the personalization algorithm of an Auto-Target activity with randomly served experiences.
+* **Auto-Target** *(product-specific)*: the type of activity whose results this report shows.
+* **Table View**: the report shown as a table.
+* **Graph View**: the report shown as a graph, with two drop-down lists to choose the metrics, the counting methodology, and more.
+* **Green check icon** *(product-specific)*: indicates that a personalized machine-learning model has been generated for that experience.
+* **Clock icon** *(product-specific)*: indicates that not enough traffic has been served to build the model.
+* **Automated Segments report** *(product-specific)*: shows how automated segments defined by the Target personalization models responded to the offers and experiences in the activity.
+* **Important Attributes report** *(product-specific)*: shows the top attributes that influenced the model and their relative importance.
+* **Personalization Insights reports**: the two reports opened by the Automated Segments and Important Attributes icons.
 
 **Guardrails:**
 
-* There must be at least two experiences with built models (green checkmark) for personalization to begin.
+* At least two experiences must have built models (green check) for personalization to begin.
 
 **Prerequisites and permissions:**
 
@@ -39,40 +43,45 @@ For complete understanding, this information should be combined with the documen
 **Terminology:**
 
 * Canonical name: Auto-Target Summary report
-* Related reports reachable from it: Automated Segments report, Important Attributes report
+* Canonical name: Adobe Target — Acronym: AT
 
 **FAQ:**
 
-* **What do the top two rows of the table on the reporting page show?** They show the results of an A/B test between the visitors who were assigned to the control (randomly served experiences) and the visitors who were assigned to the personalization algorithm, which measures how the personalization algorithm performed compared to the randomly served control.
-* **What do the remaining rows of the table show?** They show experience-level results: for each experience, a comparison between the average response of visitors who were shown that experience as a randomly served control and the average response of visitors who were shown the experience using the personalization algorithm.
-* **Why can some experiences show a green check icon and others a clock icon?** The model is built per experience, so it is possible to see a model for some experiences and not for others. To increase the speed of the activity having models built for all experiences, additional traffic is sent to experiences with unbuilt models.
-* **What can be understood from the experiences with the highest lift?** They can be understood as having the highest differentiation within the population, that is, the algorithm has found a segment that likes that particular experience the most.
-* **Which columns does the table show?** The number of visits, conversion rate, average lift and confidence level, and confidence.
-* **How do I filter the list of activities?** Click the Filter icon to filter the list by selecting options from the Type, Status, Reporting Source, Experience Composer, Metrics Type, and Activity Source drop-down lists.
+* **Where do I find the Auto-Target Summary report?** It is available from the Reports tab of the Auto-Target activity.
+* **What do the top two rows of the table show?** The results of an A/B test between the visitors assigned to the control (randomly served experiences) and the visitors assigned to the personalization algorithm.
+* **What do the remaining rows show?** Experience-level results. For each experience, they compare the average response of the visitors who were shown that experience as a randomly served control with the average response of the visitors who were shown the experience by the personalization algorithm.
+* **What does a clock icon next to an experience mean?** Not enough traffic has been served to build the model for that experience.
+* **How many experiences need a built model for personalization to begin?** At least two experiences must have built models (green check).
+* **How do I open the Automated Segments and Important Attributes reports?** Select the matching icon after selecting the Reports tab.
+* **Can experiences show different model icons?** Yes, the model is built per experience, so some experiences can display a green check and others a clock icon. In this case, additional traffic is sent to the experiences with unbuilt models, to speed up the building of models for all experiences.
+* **How do I interpret the highest lift?** Experiences with the highest lift can be understood as having the highest differentiation within the population. That is, the algorithm has found a segment that prefers that particular experience the most.
 
 **Best practices:**
 
-* Comparing the conversion rate of experience A with that of experience B is not the right comparison in Auto-Target. The question is whether experience A performs better when served in an intelligent way versus a random way (in other words, versus the control).
-* Marketers should use caution about interpreting the lifts of individual experiences because the personalization algorithm is attempting to optimize for the success metric over the entire activity, not over each individual experience.
+* Be cautious when you interpret the lift of individual experiences, because the personalization algorithm attempts to optimize the success metric over the entire activity, not over each individual experience.
 
 **Related pages:**
 
-* Target Premium license for Auto-Target: Target Premium license (c-intro/intro.md)
-* Columns of the table (visits, conversion rate, average lift, confidence level, confidence): Statistical calculations in A/B tests (c-reports/statistical-methodology/statistical-calculations.md)
-* Metrics and counting methodology in the Graph View: Report settings overview (c-reports/c-report-settings/report-settings.md)
-* Automated Segments report: Automated Segments report (c-reports/c-personalization-insights-reports/automated-segments-report.md)
-* Important Attributes report: Important Attributes report (c-reports/c-personalization-insights-reports/important-attributes-report.md)
+* Learn about the Target Premium license: Target Premium license (c-intro/intro.md)
+* Filter a long list of activities: Display a report (c-reports/reports.md)
+* Open the Automated Segments report: Automated Segments report (c-reports/c-personalization-insights-reports/automated-segments-report.md)
+* Open the Important Attributes report: Important Attributes report (c-reports/c-personalization-insights-reports/important-attributes-report.md)
+* Interpret the columns of the table: Statistical calculations in A/B tests (c-reports/statistical-methodology/statistical-calculations.md)
+* Choose metrics and counting methodology in Graph View: Get started with report settings (c-reports/c-report-settings/report-settings.md)
+* Learn more about the two Personalization Insights reports: Personalization Insights reports (c-reports/c-personalization-insights-reports/personalization-insights-reports.md)
 
 **Personas:**
 
-* **marketer:** Can interpret the Table View of the Auto-Target Summary reports. The top two rows show an A/B test between visitors assigned to the control (randomly served experiences) and visitors assigned to the personalization algorithm. The remaining rows show experience-level results. A green check icon indicates that a personalized machine-learning model has been generated for that experience, and a clock icon indicates that not enough traffic has been served to build the model. The page states that there must be at least two experiences with built models (green checkmark) for personalization to begin. Where: "Table View".
+* **marketer:** Can display the Auto-Target Summary report from the Reports tab of an Auto-Target activity and switch between Table View, Graph View, the Automated Segments report and the Important Attributes report. Can interpret the top two table rows, which show an A/B test between the randomly served control and the personalization algorithm, and the experience-level rows. Can read the green check and clock model icons and interpret the lift of each experience. The page states that at least two experiences must have built models (green check) for personalization to begin. Where: "Table View".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** From the Activities page, select the desired Auto-Target activity, then select the Reports tab.
-* **Next:** See how automated segments responded to the offers or experiences in the activity: Automated Segments report (c-reports/c-personalization-insights-reports/automated-segments-report.md); See the top attributes that influenced the model and their relative importance: Important Attributes report (c-reports/c-personalization-insights-reports/important-attributes-report.md)
+* **First minimal step:** From the Activities page, select the Auto-Target activity, then select the Reports tab and the icon of the view that you want to display.
+* **Success check:** A green check icon next to an experience indicates that a personalized machine-learning model has been generated for that experience.
+* **Previous:** Auto-Target is part of Target Premium and is not included with Target Standard without a Target Premium license: Target Premium license (c-intro/intro.md)
+* **Next:** Open the Automated Segments report from the icon in the Auto-Target Summary report: Automated Segments report (c-reports/c-personalization-insights-reports/automated-segments-report.md); Open the Important Attributes report from the icon in the Auto-Target Summary report: Important Attributes report (c-reports/c-personalization-insights-reports/important-attributes-report.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 3e1d9be3 -->
+<!-- ai-section-version: 1 | source-hash: f3230c8f -->

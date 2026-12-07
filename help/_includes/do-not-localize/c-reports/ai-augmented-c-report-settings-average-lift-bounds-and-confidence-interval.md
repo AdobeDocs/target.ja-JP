@@ -9,23 +9,26 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains the data points and visualization representations in Adobe Target reports (lift, lift bounds, boxplot graph and confidence) that help you understand the lift bounds and confidence level of your activity to more accurately determine a winner, and how lift bounds are calculated.
+* **TL;DR:** Explains how to read the lift, lift bounds, boxplot graph, and confidence information in Adobe Target reports, and how the lift bounds are calculated, so that you can more accurately determine a winner.
 
 **Intents:**
 
-* Interpret the lift, lift bounds, boxplot graph and confidence shown in a Target report.
-* Understand how the confidence interval is derived from the variance and the sample size.
-* Understand how lift bounds are calculated, with the formulas and an example calculation.
-* Know when lift bounds are not displayed.
+* Interpret the lift value and the arrow shown in an Adobe Target report.
+* Read the lift bounds as the 95% confidence interval of the lift.
+* Read the boxplot graph and its grey, green, and red colors.
+* Understand what the displayed confidence means.
+* Understand how the lift bounds are calculated, using the example calculation of the page.
+* Find out when lift bounds are not displayed.
 
 **Glossary:**
 
-* **Lift** *(product-specific)*: the large number and arrow in the report, which reflect the expected value of the lift. This number is the midpoint of the range of the lift bounds. The arrow displays in grey until the confidence passes 95%, then in red or green based on negative or positive lift, respectively.
-* **Lift bounds** *(product-specific)*: the 95% confidence interval of the lift, displayed as a range below the average lift. They represent the lift that the specific experience or offer has over the control experience or offer.
-* **Boxplot graph** *(product-specific)*: the graph in the Target interface that represents the expected value and 95% confidence interval of the success metric in question. It is a graphical way to view the lift and lift bounds information.
-* **Confidence**: the probability (expressed as a percentage) of obtaining a result less extreme than the one actually observed, if the null hypothesis is true, that is, if there is no difference in conversion rates between that experience or offer and the control experience or offer. In terms of p-values, the displayed confidence is `1 - p-value`.
-* **Lift variance**: the value calculated from the Standard Error of Experience N's success metric and the Standard Error of the Control Experience's success metric, used as an input to the lift bounds.
-* **t-value**: the critical statistic for the 95% confidence level, which is 1.96.
+* **Lift** *(product-specific)*: The large number and arrow in the report. It reflects the expected value of the lift and is the midpoint of the range of the lift bounds. The expected lift arrow displays in grey until the confidence passes 95%. After this threshold, the arrow displays as red or green based on negative or positive lift, respectively.
+* **Lift bounds** *(product-specific)*: The 95% confidence intervals of the lift that the specific experience or offer has over the control experience or offer, displayed as a range below the average lift. Loosely speaking, the actual lift has about a 95% chance of being between these bounds.
+* **Boxplot graph** *(product-specific)*: A graph in the Target interface that represents the expected value and 95% confidence interval of the success metric in question. It is a graphical way to view the lift and lift bounds information.
+* **Confidence:** The probability (expressed as a percentage) of obtaining a result less extreme than the one actually observed, if the null hypothesis is true, that is, if there is no difference in conversion rates between the experience or offer and the control experience or offer. In terms of p-values, the displayed confidence is `1 - p-value`.
+* **Confidence interval:** Derived from the variance and the sample size (number of visitors). The smaller the variance and the larger the sample size, the narrower the confidence interval.
+* **Lift variance:** Calculated from the Standard Error of the success metric of Experience N and the Standard Error of the success metric of the Control Experience.
+* **Standard error:** Calculated in the same way for Experience N and the Control. For activities with the revenue success metric, it is based on the sample variance of the revenue.
 
 **Guardrails:**
 
@@ -34,40 +37,44 @@ For complete understanding, this information should be combined with the documen
 
 **Applicability:**
 
-* Applies when viewing reports in Table View.
-* Does not apply to activities that use Analytics as the reporting source (A4T).
+* Applies only when viewing reports in Table View.
+* Does not apply: activities that use Analytics as the reporting source (A4T).
 
 **Terminology:**
 
-* Canonical name: Average Lift, Lift Bounds, and Confidence Interval
-* Acronym: A4T (Analytics as the reporting source)
+* Canonical name: Average Lift, Lift Bounds, and Confidence Interval.
+* Acronym: A4T = Analytics as the reporting source.
+* Synonyms: "experience or offer" = "experience/offer"; "control experience" = "control".
+* Do not confuse: "Lift" (the expected value, the midpoint of the lift bounds) ≠ "Lift bounds" (the 95% confidence interval of the lift).
 
 **FAQ:**
 
-* How is the confidence interval determined? The confidence interval is derived from the variance and the sample size (number of visitors): the smaller the variance and the larger the sample size, the narrower the confidence interval.
-* What does the length of the boxplot bar represent? The length of the boxplot bar represents how large the confidence interval is, and the bar shifts and changes as you collect more data in your activity.
-* What do the colors of the boxplot graph mean? The graph displays any overlap between the confidence interval of a specific experience and the confidence interval of the control in grey, and any range of the experience's confidence interval that is above or below that of the control as green or red, respectively.
-* When does the lift arrow turn red or green? The expected lift arrow displays in grey until the confidence passes 95%, then displays as red or green based on negative or positive lift, respectively.
-* Why can manual calculations differ from the numbers displayed in the report? Expect minor variances between manual calculations using the formulas and the numbers displayed in the report, because the page views numbers used in manual calculations are rounded off, while the lift shown in the Target report is based on the exact numbers obtained from the total engagement and the engagement count, which can be obtained via the performance report API.
-* How is the standard error calculated for revenue success metric activities? The standard error for revenue success metric activities is based on the sample variance of the revenue.
+* **What does the large number and arrow in the report show?** The expected value of the lift, which is the midpoint of the range of the lift bounds.
+* **Why is the expected lift arrow grey?** It displays in grey until the confidence passes 95%. After this threshold, it displays as red or green based on negative or positive lift, respectively.
+* **What do the colors of the boxplot graph mean?** Any overlap between the confidence interval of a specific experience and the confidence interval of the control displays in grey. Any range of the confidence interval of a specific experience that is above or below that of the control displays as green or red, respectively.
+* **What do the lift bounds represent?** The 95% confidence intervals of the lift that the specific experience or offer has over the control experience or offer.
+* **How can the confidence interval be narrower?** The smaller the variance and the larger the sample size, the narrower the confidence interval.
+* **Why do manual calculations differ from the report?** Expect minor variances. The page views numbers used in manual calculations are rounded off, while the lift shown in the Target report is based on the exact numbers obtained from the total engagement and the engagement count.
+* **When are lift bounds not displayed?** When the total number of visits or visitors is fewer than 30 for any activity, and for Auto-Allocate activities until one experience has attained 60% confidence.
 
 **Examples:**
 
-* Example calculation of lift bounds, with two experiences: Experience A (Control) with 219, 328 visitors, 2,466 conversions and a 1.12% conversion rate, and Experience B with 218, 362 visitors, 3,040 conversions and a 1.39% conversion rate. The page uses it to show how the standard errors, the lift variance and the lift bounds for Experience B are calculated.
+* Example activity with two experiences: Experience A (Control) has 2,466 conversions, and a 1.12% conversion rate. Experience B has 3,040 conversions, and a 1.39% conversion rate. The page uses these results to calculate the Standard Error of each experience, the Lift Variance for Experience B, and the Lift Bounds for Experience B.
 
 **Related pages:**
 
-* Activities that use Analytics as the reporting source, for which this feature is not available: Analytics as the reporting source (A4T) (c-integrating-target-with-mac/a4t/a4t.md)
+* Activities that use Analytics as the reporting source: Analytics as the reporting source (A4T) (c-integrating-target-with-mac/a4t/a4t.md)
 
 **Personas:**
 
-* **marketer:** Can interpret the lift, lift bounds and confidence information in a Target report. The page states that this feature is available only when viewing reports in Table View and is not available for activities that use Analytics as the reporting source (A4T). Where: "Average Lift, Lift Bounds, and Confidence Interval".
+* **marketer:** Can interpret the lift, lift bounds, boxplot graph and confidence in Target reports viewed in Table View to more accurately determine a winner. The page states that lift bounds are not displayed when the total number of visits or visitors is fewer than 30. Where: "Interpret the data".
 
 **Onboarding:**
 
 * **Level:** Intermediate, Experienced
-* **First minimal step:** View the report in Table View, the only view in which this feature is available, for an activity that does not use Analytics as the reporting source (A4T).
+* **First minimal step:** View the report in Table View and read the large lift number and arrow, then the lift bounds displayed as a range below it.
+* **Success check:** The lift bounds display as a range below the average lift, and the lift arrow displays as red or green instead of grey once the confidence passes 95%.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 677e8793 -->
+<!-- ai-section-version: 1 | source-hash: d161447e -->

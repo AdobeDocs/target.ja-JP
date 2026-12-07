@@ -9,42 +9,49 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to upload images to the Image Offers library of Adobe Target so that activities can use them as image offers, and how to delete image offers or folders that are no longer needed.
+* **TL;DR:** This page explains how to upload images to the Image Offers library of Adobe Target so that they become image offers for activities, and how to delete image offers or folders that are no longer needed.
 
 **Intents:**
 
-* Upload an image to the Image Offers library to add it as an image offer.
+* Upload an image to the Image Offers library so that it becomes an image offer.
 * Edit the filename of an image before uploading it.
-* Delete an image offer from the library.
-* Delete a folder from the library.
-* Switch between the Card View and the List View of the content library to select an image offer or a folder.
+* Switch between the Card View and the List View of the content library.
+* Select an image offer or a folder in either view.
+* Delete an image offer or a folder from the library.
 
 **Glossary:**
 
 * **Image offer** *(product-specific)*: an image uploaded to the Image Offers library, which activities can use.
+* **Card View** *(product-specific)*: a view of the content library, switched with the Card View icon in the upper right corner.
+* **List View** *(product-specific)*: a view of the content library, switched with the List View icon in the upper right corner.
+* **Select icon** *(product-specific)*: the icon shown when hovering over an image offer or folder in the Card View, used to select it.
 
 **Terminology:**
 
-* Canonical name: Image Offers library (reached with **Offers** > **Image Offers**)
+* Canonical name: Image Offers library (reached with Offers > Image Offers)
 * Product: Adobe Target
 
 **FAQ:**
 
-* **How do I add an image offer to the Image Offers library?** Upload an image: it is then added to the library as an image offer.
-* **How do I upload an image?** Click **Offers** > **Image Offers**, click **Create** > **Files**, browse to the image and click **Open**, then click **Upload**. If necessary, edit the filename of the image before clicking **Upload**.
-* **What can I delete from the Image Offers library?** Image offers and folders.
-* **How do I select an image offer or a folder to delete?** In the Card View, hover over it and click the **Select** icon. In the List View, click the thumbnail on the left side of the list.
-* **How do I switch between the Card View and the List View?** Click the Card View icon or the List View icon in the upper right corner of the content library.
+* **How do I add an image offer to the list?** Uploading an image adds it to the library as an image offer. Click Offers > Image Offers, click Create > Files, browse to the image, then click Open, and finally click Upload.
+* **Can I change the filename of an image when I upload it?** Yes. If necessary, edit the filename of the image, then click Upload.
+* **How do I select an image offer or a folder to delete?** In the Card View, hover over the image offer or folder, then click the Select icon. In the List View, click the thumbnail on the left side of the list. Then click the Delete icon.
+* **Can I delete a folder as well as an image offer?** Yes. Deleting removes an image offer or a folder from the library.
+
+**Related pages:**
+
+* Before deleting a folder: Considerations when deleting items (c-experiences/c-manage-content/assets-working.md)
 
 **Personas:**
 
-* **marketer:** Can upload an image to the Image Offers library to add it as an image offer. Select Offers > Image Offers, select Create > Files, browse to the image, select Open, then select Upload, editing the filename of the image if necessary. Can delete image offers and folders from the library. In the Card View, hover over the item and select the Select icon. In the List View, select the thumbnail on the left side of the list. Can switch between the Card View and the List View with the icons in the upper right corner of the content library. Where: "FAQ".
+* **marketer:** Can upload images to the Image Offers library so that they become image offers for activities. Can edit the filename before selecting Upload. Can delete image offers or folders after selecting them in the Card View or the List View. Where: "Add image offers to the list".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Select Offers > Image Offers, then select Create > Files to upload an image to the Image Offers library.
+* **First minimal step:** Select Offers > Image Offers, then select Create > Files to browse to the image to add.
+* **Next:** Before deleting a folder: Considerations when deleting items (c-experiences/c-manage-content/assets-working.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 3deb8c20 -->
+<!-- ai-section-version: 1 | source-hash: 47047d1e -->

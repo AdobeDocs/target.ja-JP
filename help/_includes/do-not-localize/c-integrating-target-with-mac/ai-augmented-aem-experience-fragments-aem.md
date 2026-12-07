@@ -9,89 +9,98 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Experience Fragments (XFs) created in Adobe Experience Manager (AEM) can be used in Target activities to aid optimization and personalization.
+* **TL;DR:** Explains how to set up Experience Fragments (XFs) created in Adobe Experience Manager (AEM) and how to use them in Target activities.
 
 **Intents:**
 
-* Set up Experience Fragments created in AEM so that they can be used in Target.
-* Consume Experience Fragments in Target activities using the Visual Experience Composer (VEC).
-* Consume Experience Fragments in Target activities using the Form-Based Experience Composer.
-* Filter and search by HTML XFs and JSON XFs to distinguish the Experience Fragment types exported to Target.
-* Use Experience Fragments for recommendations through an A/B Test or Experience Targeting (XT) activity.
+* Identify what is required to use AEM Experience Fragments in Target.
+* Set up AEM Experience Fragments for Target: integrate AEM with Target, create the Experience Fragment, configure AEM to share it with Target, then publish and export it.
+* Understand how Experience Fragments are imported into Target and how they are displayed in the list of offers.
+* Use Experience Fragments in Target activities with the Visual Experience Composer (VEC) or the Form-Based Experience Composer.
+* Choose between HTML and JSON Experience Fragments depending on the composer.
+* Prepare an Experience Fragment exported to Target so that it does not carry clientlibs or extraneous HTML.
 
 **Glossary:**
 
-* **Experience Fragments (XFs):** content created in AEM and used in Target activities. *(product-specific)*
-* **HTML XFs** and **JSON XFs:** the filters in Target to distinguish between the Experience Fragment types exported to Target. *(product-specific)*
+* **Experience Fragments (XFs):** Content created in Adobe Experience Manager (AEM) that can be used in Target activities to aid optimization and personalization. *(product-specific)*
+* **Primary version:** The version of the Experience Fragment that remains in AEM after it is imported into Target as an HTML or JSON offer.
+* **HTML XFs / JSON XFs:** The two Experience Fragment types exported to Target; the list of offers can be filtered and searched by these two values. *(product-specific)*
+* **Offers page:** The Target page on which the Experience Fragment is displayed after the setup tasks are performed.
+* **Replace Content > Experience Fragment:** The VEC option used to insert an Experience Fragment at a location on the page. *(product-specific)*
+* **Change Experience Fragment:** The Form-Based Experience Composer option, found under the More Details icon, used to insert an Experience Fragment. *(product-specific)*
+* **Cloud Service Configuration:** The drop-down list on the Cloud Services tab of the AEM Properties of an Experience Fragment or its containing folder, where Adobe Target is selected. *(product-specific)*
 
 **Guardrails:**
 
-* You cannot edit an Experience Fragment in Target; the Experience Fragment "primary" version remains in AEM.
-* You cannot create Experience Fragments using Adobe Developer; create them using AEM.
-* If you update an Experience Fragment in AEM, it must be published and exported to Target again so that Target can use the latest changes.
-* Experience Fragments exported as JSON in Target cannot be used in activities created using the VEC; only HTML Experience Fragments are supported in VEC-based activities. JSON Experience Fragments can be used in activities created using the Form-based experience composer.
-* In the VEC, the Replace Content option is not available for images; to use this option with an image, click the container element that contains the desired image.
+* Target currently looks for Experience Fragments to import every ten minutes; an imported Experience Fragment should be available in Target within ten minutes.
+* An Experience Fragment cannot be edited in Target.
+* Experience Fragments cannot be created using Adobe Developer; they are created using AEM.
+* If an Experience Fragment is updated in AEM, it must be published and exported to Target again so that Target can use the latest changes.
+* The Replace Content option is not available for images in the VEC; to use it with an image, select the container element that contains the image.
 
 **Prerequisites and permissions:**
 
-* You must be provisioned with the Experience Fragments functionality within Target.
-* You must be using AEM as a Cloud Service or AEM 6.4 (or later). AEM 6.3 and 6.4 have reached end-of-life and are no longer supported (except for customers who purchased extended support).
-* You need an Adobe Target Standard or Adobe Target Premium account.
-* Contact Adobe Target Customer Care to enable the integration and to provide you with authentication details.
-* Configuring AEM to share the Experience Fragment with Target assumes that someone in your organization has created the Adobe Target configuration.
+* An Adobe Experience Manager (AEM) customer account.
+* The Experience Fragments functionality must be provisioned within Target.
+* Adobe Experience Manager as a Cloud Service or Adobe Experience Manager 6.5 (or later).
+* An Adobe Target Standard or Adobe Target Premium account.
+* The steps to configure AEM to share the Experience Fragment assume that someone in the organization has created the Adobe Target configuration.
 
 **Applicability:**
 
-* Experience Fragments and Content Fragments are available for these activity types: A/B Test, Auto-Allocate, Auto-Target, Automated Personalization (AP), Experience Targeting (XT).
-* Experience Fragments and Content Fragments are not available for these activity types: Multivariate Test (MVT), Recommendations.
+* VEC-based activities: applies to HTML Experience Fragments only; JSON Experience Fragments exported in Target cannot be used.
+* Activities created using the Form-Based Experience Composer: Experience Fragments can be used, including JSON Experience Fragments.
+* Recommendations activities: does not apply; Experience Fragments are not supported. To use Experience Fragments for recommendations, create an A/B Test activity (including Auto-Allocate and Auto-Target) or an Experience Targeting (XT) activity and include recommendations as an offer.
 
 **Terminology:**
 
-* Canonical name: Experience Fragments
-* Acronym: XFs (Experience Fragments)
-* Acronym: AEM (Adobe Experience Manager)
-* Acronym: VEC (Visual Experience Composer)
-* Acronym: AP (Automated Personalization)
-* Acronym: XT (Experience Targeting)
-* Acronym: MVT (Multivariate Test)
+* Canonical name: Experience Fragments — Acronym: XF (plural XFs).
+* Canonical name: Adobe Experience Manager — Acronym: AEM.
+* Canonical name: Visual Experience Composer — Acronym: VEC.
+* Canonical name: Experience Targeting — Acronym: XT.
+* Canonical name: Automated Personalization — Acronym: AP.
+* Canonical name: Adobe Target — Acronym: AT; short form: Target.
+* Do not confuse: "HTML XFs" ≠ "JSON XFs" (two exported types with different composer support).
+* Do not confuse: "Experience Fragments" ≠ "Content Fragments" (two fragment types; the page links to an overview for the comparison).
 
 **FAQ:**
 
-* **Which activity types can use Experience Fragments?** Experience Fragments and Content Fragments are available for A/B Test, Auto-Allocate, Auto-Target, Automated Personalization (AP) and Experience Targeting (XT) activities, and are not available for Multivariate Test (MVT) and Recommendations activities.
-* **Where does an Experience Fragment display in Target after it is exported from AEM?** The Experience Fragment displays on the Offers page in Target.
-* **How often does Target import Experience Fragments?** Target currently looks for Experience Fragments to import every ten minutes, and the imported Experience Fragment should be available in Target within ten minutes.
-* **In which format is an Experience Fragment imported into Target?** The Experience Fragment is imported into Target as an HTML or JSON offer.
-* **Which composers can consume Experience Fragments in Target activities?** You can consume Experience Fragments in Target activities using the Visual Experience Composer (VEC) and the Form-Based Experience Composer.
-* **How can I use the Target AI and ML functionality with Experience Fragments?** To fully use the Target AI and ML functionality, you can select Auto-Allocate or Auto-Target while creating an activity.
+* **Where are Experience Fragments created?** In AEM; they cannot be created using Adobe Developer.
+* **Can an Experience Fragment be edited in Target?** No. It is imported as an HTML or JSON offer, and the "primary" version remains in AEM.
+* **How long does an exported Experience Fragment take to appear in Target?** Target currently looks for Experience Fragments to import every ten minutes, so the imported Experience Fragment should be available within ten minutes.
+* **What happens when an Experience Fragment is updated in AEM?** It must be published and exported to Target again so that Target can use the latest changes.
+* **Which composers support Experience Fragments?** The Visual Experience Composer (HTML Experience Fragments only) and the Form-Based Experience Composer.
+* **How can the AI and ML functionality of Target be used with Experience Fragments?** Select Auto-Allocate or Auto-Target while creating an activity.
 
-**Troubleshooting:**
+**Best practices:**
 
-* Symptom: entire HTML pages wrap the Experience Fragment and cause problems. Context: when using Experience Fragment offers with Target on a page delivered by AEM, the targeted page already contains the necessary Client Libraries, and extraneous HTML elements in the offer are not necessary. Fix: ensure that the Experience Fragment is a small piece of HTML and not a full HTML page with HTML, HEAD, BODY, and so forth.
+* Ensure that the Experience Fragment is a small piece of HTML and not a full HTML page with HTML, HEAD, BODY, and so forth, because entire HTML pages that wrap the Experience Fragment sometimes cause problems.
 
 **Related pages:**
 
-* More information about AEM Experience Fragments and Content Fragments: AEM Experience Fragments and Content Fragments overview (c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
-* Consuming Experience Fragments in Target activities: Visual Experience Composer (c-experiences/c-visual-experience-composer/visual-experience-composer.md)
-* Consuming Experience Fragments in Target activities, including JSON Experience Fragments: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
-* Configuring an A/B Test activity: Create an A/B Test (c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
-* Configuring an Auto-Allocate activity: Auto-Allocate (c-activities/automated-traffic-allocation/automated-traffic-allocation.md)
-* Configuring an Auto-Target activity: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
-* Configuring an Automated Personalization (AP) activity: Creating an Automated Personalization Activity (c-activities/t-automated-personalization/create-ap-activity.md)
-* Configuring an Experience Targeting (XT) activity: Create an Experience Targeting Activity (c-activities/t-experience-target/t-xt-create/xt-create.md)
-* Using recommendations in an A/B Test or XT activity: Recommendations as an offer (c-recommendations/recommendations-as-an-offer.md)
+* For the activity types and composers that support Experience Fragments and Content Fragments, and for the two fragment types: AEM Experience Fragments and Content Fragments overview (c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
+* To consume Experience Fragments in an activity with the VEC: Visual Experience Composer (c-experiences/c-visual-experience-composer/visual-experience-composer.md)
+* To consume Experience Fragments in an activity with the Form-Based Experience Composer, including JSON Experience Fragments: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
+* To finish configuring an A/B Test activity: Create an A/B Test (c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)
+* To finish configuring an Auto-Allocate activity: Auto-Allocate (c-activities/automated-traffic-allocation/automated-traffic-allocation.md)
+* To finish configuring an Auto-Target activity: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
+* To finish configuring an Automated Personalization activity: Creating an Automated Personalization Activity (c-activities/t-automated-personalization/create-ap-activity.md)
+* To finish configuring an Experience Targeting activity: Create an Experience Targeting Activity (c-activities/t-experience-target/t-xt-create/xt-create.md)
+* To use recommendations with Experience Fragments, in an A/B Test or XT activity: Recommendations as an offer (c-recommendations/recommendations-as-an-offer.md)
 
 **Personas:**
 
-* **marketer:** Can consume Experience Fragments in Target activities using the Visual Experience Composer (VEC) and the Form-Based Experience Composer. Can filter and search by HTML XFs and JSON XFs to distinguish the Experience Fragment types exported to Target. Can use Experience Fragments for recommendations through an A/B Test or Experience Targeting (XT) activity. Where: "Intents".
-* **admin:** Can set up Experience Fragments for Target by following the prerequisites. The page states that you must be provisioned with the Experience Fragments functionality within Target, and that you must be using AEM as a Cloud Service or AEM 6.4 (or later) and an Adobe Target Standard or Adobe Target Premium account. The page instructs you to contact Adobe Target Customer Care to enable the integration and to provide you with authentication details. Where: "Prerequisites and permissions".
+* **marketer:** Can use Experience Fragments in Target activities with the Visual Experience Composer (VEC) by selecting Replace Content > Experience Fragment, selecting the fragment and selecting Add. Can use the Form-Based Experience Composer by selecting Change Experience Fragment under the More Details icon. Can filter and search the list of offers by HTML XFs and JSON XFs, and select View Full Details to see the activities that reference an offer. The page states that only HTML Experience Fragments are supported in VEC-based activities and that Experience Fragments are not supported in Recommendations activities. Where: "Consume Experience Fragments in activities".
+* **admin:** Can set up Experience Fragments for Target by integrating AEM with Target, creating the Experience Fragment, and configuring AEM to share it through Properties, Cloud Services, Cloud Service Configuration and Adobe Target. Can then publish and export it. Can contact Adobe Target Customer Care to enable the integration and obtain the authentication details. The page states that the Experience Fragments functionality must be provisioned within Target. The page states that AEM as a Cloud Service or AEM 6.5 (or later) must be used. The page states that Target looks for Experience Fragments to import every ten minutes. Where: "Requirements".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Integrate AEM with Target by following the documentation for your AEM version, once you are provisioned with the Experience Fragments functionality within Target.
-* **Success check:** After you integrate AEM with Target, create the Experience Fragment, configure AEM to share it with Target, and publish and export it, the Experience Fragment displays on the Offers page in Target; it should be available within ten minutes.
-* **Next:** Finish configuring an A/B Test activity after adding the fragment: Create an A/B Test (c-activities/t-test-ab/t-test-create-ab/test-create-ab.md); Finish configuring an Experience Targeting activity after adding the fragment: Create an Experience Targeting Activity (c-activities/t-experience-target/t-xt-create/xt-create.md)
+* **First minimal step:** Contact Adobe Target Customer Care to enable the integration and to obtain the authentication details.
+* **Success check:** After the setup tasks are performed, the Experience Fragment displays on the Offers page in Target, and the imported Experience Fragment should be available within ten minutes.
+* **Previous:** To learn about the activity types and the composers that support Experience Fragments and Content Fragments, and about the two fragment types: AEM Experience Fragments and Content Fragments overview (c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
+* **Next:** To consume Experience Fragments in an activity with the VEC: Visual Experience Composer (c-experiences/c-visual-experience-composer/visual-experience-composer.md); To consume Experience Fragments in an activity with the Form-Based Experience Composer: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 0953433f -->
+<!-- ai-section-version: 1 | source-hash: afad0af0 -->

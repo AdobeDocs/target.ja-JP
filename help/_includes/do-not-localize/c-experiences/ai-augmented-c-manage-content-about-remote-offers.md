@@ -9,78 +9,72 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Remote offers host content outside of Adobe Target, for example in a content management system (CMS), so that Target can reference and deliver this content to user websites, and the page explains how to create and use them and how to choose between the Onsite Cached and Onsite Dynamic redirect URL types.
+* **TL;DR:** This page explains how to create remote offers that deliver content hosted outside of Target, how to choose between cached and dynamic remote offers, and how to use them in activities.
 
 **Intents:**
 
 * Create a remote offer from the Code Offers page.
-* Create a remote offer using the Form-Based Experience Composer.
-* Use a remote offer in an activity.
-* Choose between the Onsite Cached and Onsite Dynamic redirect URL types.
+* Create a remote offer in the Form-Based Experience Composer.
+* Choose between the Onsite Cached and Onsite Dynamic URL types.
 * Understand how dynamic remote offers work.
+* Use a remote offer in an activity with the Form-Based Experience Composer.
 
 **Glossary:**
 
-* **Remote offer** *(product-specific)*: content hosted outside of Adobe Target that Target references and delivers to user websites.
-* **Onsite Cached** *(product-specific)*: a redirect URL type for which the content of a cached remote offer is served from Target. Target fetches the content at the remote URL every two hours and stores it inside Target.
-* **Onsite Dynamic** *(product-specific)*: a redirect URL type for which a dynamic remote offer is served from the content management or other system rather than from Target.
+* **Remote offer** *(product-specific)*: An offer that holds content hosted outside of Adobe Target, for example in a content management system (CMS) or in another system. Target references this content and delivers it to websites.
+* **Onsite Cached** *(product-specific)*: URL type for which the content of the remote offer is served from Target. Every two hours, Target fetches the content at the remote URL and stores it inside Target. A user logged in to Target cannot change the content: changing it requires logging in to the CMS or other system. The offer URL is absolute or relative.
+* **Onsite Dynamic** *(product-specific)*: URL type for which the remote offer is served from the CMS or other system rather than from Target. The offer calls the system that hosts the content, and specific information can be passed in that call, so the returned offer can be different for each user. The offer URL is relative. Select Add Parameter to add one or more Target requests or request parameters.
+* **Remote offer selection matrix** *(product-specific)*: Table on the page that compares Onsite Cached and Onsite Dynamic remote offers to help choose a type. It compares updates on each visitor request, content updates, load time, whether JavaScript is visible on the page, whether offers can include JavaScript, offer URL, and requesting computer.
+* **Form-Based Experience Composer** *(product-specific)*: A non-visual interface for creating experiences and offers, used to apply remote offers.
 
 **Guardrails:**
 
-* You cannot create or apply remote offers in the Visual Experience Composer (VEC).
-* Content is injected in the Target request locations, so these locations are most likely not appropriate for a global Target request.
+* Remote offers cannot be created or applied in the Visual Experience Composer (VEC). The page explains that content is injected in the Target request locations, which are most likely not appropriate for a global Target request.
 
 **Applicability:**
 
 * Remote offers are supported in A/B activities, Experience Targeting (XT) activities, and form-based workflows.
-* Remote offers are not supported in Premium features.
-* Remote offers are not supported in Multivariate Testing (MVT), due to reliance on the VEC, which does not support remote offers.
 
 **Terminology:**
 
-* Canonical name: Remote offer; variants: cached remote offer (Onsite Cached), dynamic remote offer (Onsite Dynamic).
-* Canonical name: Form-Based Experience Composer; variant: Forms-Based Experience Composer.
-* Acronym: CMS (content management system)
-* Acronym: VEC (Visual Experience Composer)
-* Acronym: XT (Experience Targeting)
-* Acronym: AP (Automated Personalization)
+* Canonical name: Remote offer.
+* Canonical name: Adobe Target — Acronym: AT — variants: Target.
+* Acronyms used on the page: CMS (content management system), VEC (Visual Experience Composer), XT (Experience Targeting), AP (Automated Personalization), MVT (Multivariate Testing).
 
 **FAQ:**
 
-* Where can I create remote offers? Remote offers can be created on the Offers > Code Offers page or in the Form-Based Experience Composer.
-* Which option might be the right choice if my test involves data dynamically generated by my server? The Dynamic option might be the right choice.
-* How often does Target fetch the content of an Onsite Cached remote offer? Target fetches the content at the remote URL every two hours and then stores the content inside Target.
-* Why do cached remote offers provide enhanced security? Somebody logged in to Target cannot change the content; to change the content, someone would need to log in to the content management or other system and change the content there.
-* How do Onsite Cached and Onsite Dynamic differ for load time and updates? Onsite Cached does not update each time a visitor makes a request, caches content every two hours, and loads faster. Onsite Dynamic updates each time a visitor makes a request, updates immediately upon each request, and loads slower due to request processing.
-* How do dynamic remote offers work? Dynamic remote offers use your dynamic page technology to pass values to the offer, and an invisible iFrame gathers the data, copies it out of the frame, and inserts it on the page, loading your passed values.
+* **Where can a remote offer be created?** On the Offers > Code Offers page or in the Form-Based Experience Composer.
+* **Can a remote offer be created or applied in the Visual Experience Composer?** No. Remote offers cannot be created or applied in the VEC.
+* **How often does Target fetch the content of an Onsite Cached remote offer?** Every two hours, Target fetches the content at the remote URL and stores it inside Target.
+* **What URL types can a remote offer have?** Onsite Cached or Onsite Dynamic.
+* **Which type of URL does an Onsite Dynamic remote offer accept?** A relative URL, according to the remote offer selection matrix.
 
 **Examples:**
 
-* Examples of remote offers: different versions of your cross-sells, dynamic shopping cart messages, forms, calculators, interest rate updates, emails, kiosks, and voice assistants.
-* Onsite Dynamic: if a user logs in to a website for a credit card that includes an experience with a dynamic remote offer, you could pass parameters into the URL for the user's account information, and the website could then provide user-specific information, such as account balance.
+* Examples of remote offers: different versions of cross-sells, dynamic shopping cart messages, forms, calculators, interest rate updates, emails, kiosks, and voice assistants.
+* Onsite Dynamic: when a user logs in to a credit card website with an experience that includes a dynamic remote offer, parameters with the account information of the user can be passed into the URL. The website can then provide user-specific information, such as the account balance.
 
 **Best practices:**
 
-* If your offer resides in the same domain as the Target requests, using the Cached option lets you use relative URLs in describing your offer location, so the content is automatically accessible when you move your activity from your staging servers to production, without having to change the URL manually.
-* Use the Remote Offer Selection Matrix to help you choose the offer best suited for your specific case, and consult your account representative if you have questions.
+* Recommendation: for a test that involves data generated dynamically by the server, the Onsite Dynamic option might be the right choice.
+* Recommendation: to test only the appearance of existing remote offer content, use the Visual Experience Composer to change the look and feel of the content returned from the content management system.
 
 **Related pages:**
 
-* For creating remote offers and for applying them in an activity, and for detailed step-by-step instructions: Forms-Based Experience Composer (c-experiences/form-experience-composer.md)
-* For the list of Premium features in which remote offers are not supported, and for the Target Premium account that requires selecting a workspace: Premium features (c-intro/intro.md)
-* For selecting the desired workspace when you have a Target Premium account: workspace (administrating-target/c-user-management/property-channel/properties-overview.md)
+* Creating or editing an activity, and creating a remote offer while building an activity: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
+* Selecting the workspace for a Target Premium account when creating a remote offer: workspace (administrating-target/c-user-management/property-channel/properties-overview.md)
 
 **Personas:**
 
-* **marketer:** Can create remote offers on the Offers > Code Offers page or in the Form-Based Experience Composer. Can compare Onsite Cached, which Target fetches every two hours, with Onsite Dynamic, which updates immediately upon each request. Where: "FAQ".
-* **developer:** Can use dynamic remote offers, which use your dynamic page technology to pass values to the offer. An invisible iFrame gathers the data, copies it out of the frame, and inserts it on the page. Where: "FAQ".
+* **marketer:** Can create a remote offer from the Offers > Code Offers page or in the Form-Based Experience Composer, choosing Onsite Cached or Onsite Dynamic and entering the remote URL. Can apply it with Change Remote Offer in A/B Tests and Experience Targeting activities. The page states that remote offers cannot currently be applied in the Visual Experience Composer (VEC). Where: "Create remote offers".
+* **developer:** Can choose between Onsite Cached and Onsite Dynamic using the remote offer selection matrix. Onsite Cached accepts an absolute or relative URL, and Target fetches its content every two hours. Onsite Dynamic uses a relative URL and can pass Target requests or request parameters through Add Parameter. The mboxCreate call includes the parameters needed to render the dynamic content. Where: "How dynamic remote offers work".
 
 **Onboarding:**
 
 * **Level:** Intermediate
 * **First minimal step:** Select Offers, then the Code Offers tab, then select Create Offer > Remote Offer.
-* **Next:** To get detailed steps for creating or editing an activity: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
+* **Next:** To apply a remote offer in an activity, create or edit the activity in the Form-Based Experience Composer: Form-Based Experience Composer (c-experiences/form-experience-composer.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: f2b658d9 -->
+<!-- ai-section-version: 1 | source-hash: 0e8b491b -->

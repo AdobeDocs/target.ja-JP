@@ -9,75 +9,69 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Experience preview URLs can be generated for Target Automated Personalization activities to see experience content directly on your site before the activity is live, for preview and QA purposes.
+* **TL;DR:** Experience preview URLs let you view the experiences of an Automated Personalization activity directly on your site, before the activity is live, for preview and QA purposes.
 
 **Intents:**
 
 * Generate experience preview URLs for an Automated Personalization activity.
-* Specify the URLs to preview when using the Visual Experience Composer (VEC) or the Form-Based Experience Composer.
-* Share experiences with team members and QA experiences across browsers and environments.
-* Regenerate preview links after an experience is changed.
-* Find out how long preview links are valid and how many URLs can be generated automatically.
+* View an experience on your site before the activity is live.
+* Share experiences with team members, including colleagues who do not have access to Adobe Target.
+* QA experiences across browsers and environments without creating a separate QA activity.
+* Generate new preview links after an experience is changed.
 
 **Glossary:**
 
-* **Experience preview URL** *(product-specific)*: a URL generated for an Automated Personalization activity that bypasses targeting to force viewing of a particular experience.
+* **Experience preview URL** *(product-specific)*: A link that displays a particular experience of an activity on your site. It bypasses targeting to force viewing of that experience.
+* **View Experience URLs** *(product-specific)*: The option, available from the three vertical dots on the activity Overview page, that opens the experience preview URLs.
+* **Generate All** *(product-specific)*: The button that generates the preview links for the experiences.
+* **Renew Links** *(product-specific)*: The option in the modal window that returns new links after you change an experience.
+* **Visual Experience Composer (VEC)** *(product-specific)*: One of the two composers. The default URL specified for the activity is entered automatically and a link is generated for each experience.
+* **Form-Based Experience Composer** *(product-specific)*: The other composer. No default URL is entered automatically, so you specify all URLs you want to preview as well as a name for each URL.
 
 **Guardrails:**
 
-* A maximum of 300 experience URLs per activity can be generated automatically (hard limit). After that, you must generate the URLs manually.
-* The preview links generated are valid for two months. After this time, you must regenerate your preview URLs.
+* You can automatically generate a maximum of 300 experience URLs per activity (hard limit). After that, you must generate the URLs manually.
+* Depending on the number of experiences, it can take up to five minutes to generate the URLs. If you close the dialog, the generated URLs are lost.
+* The preview links are valid for two months. After this time, you must regenerate your preview URLs.
 * You must regenerate the preview URLs any time an experience is changed.
-* Depending on the number of experiences, it can take up to five minutes to generate the URLs. Do not close the dialog or the generated URLs are lost.
 * You cannot preview an experience that is in Draft status.
-* You must share the links from the message in the modal window to share the preview. Clicking a link and then copying the resulting URL from the page does not work, because the URL contains a parameter that only displays the page correctly when you access the page from the link in the message.
-
-**Prerequisites and permissions:**
-
 * Preview links open in new tabs and require that the pop-up blocker on your browser is disabled.
-
-**Applicability:**
-
-* Applies to Target Automated Personalization activities.
-* Experience preview URLs can also be created for other types of Target activities, but the process is slightly different.
+* You must share the links from the message in the modal window. Clicking a link and then copying the resulting URL from the page does not work, because that URL contains a parameter that only displays the page correctly when you access it from the link in the message.
 
 **Terminology:**
 
-* Canonical name: Experience preview URLs
-* Acronym: VEC (Visual Experience Composer)
+* Canonical name: Experience preview URLs — variants: experience URLs, preview links
+* Canonical name: Visual Experience Composer — Acronym: VEC
 
 **FAQ:**
 
-* **Does the activity have to be live to preview an experience?** No. The experience preview URL is available whether the activity is active or inactive.
-* **Do I have to be part of the targeted audience to preview an experience?** No. You can preview an experience even if you are not part of the targeted audience, because audience-level targeting does not affect the preview.
-* **Is the experience preview URL impacted by traffic division between experiences?** No. The experience preview URL is not impacted by traffic division between experiences.
-* **Is reporting impacted by viewing experience preview URLs?** No. Reporting is not impacted by viewing experience preview URLs.
-* **Can I share experience preview URLs with colleagues who do not have access to Adobe Target?** Yes. You can share experience preview URLs with colleagues who do not have access to Adobe Target.
-* **Which URLs do I specify in the Visual Experience Composer (VEC) and in the Form-Based Experience Composer?** With the VEC, the default URL you specified for the activity is entered automatically and a link is generated for each experience in your activity; you can change this URL and add others. With the Form-Based Experience Composer, no default URL is entered automatically, and you must specify all URLs you want to preview as well as a name for each URL.
+* **Does the activity have to be live to preview an experience?** No. The activity does not have to be live, and the experience preview URL is available whether the activity is active or inactive.
+* **Are targeting and traffic division applied to the preview?** No. Experience preview URLs bypass targeting, the preview is not impacted by traffic division between experiences, and audience-level targeting does not affect the preview.
+* **How do I share the preview with my team?** Copy the text in the modal window and email the whole text to your team.
+* **Does viewing an experience with a preview URL affect reporting?** No. Reporting is not impacted by viewing experience preview URLs.
+* **How long are the preview links valid?** The preview links are valid for two months, after which you must regenerate them.
 
 **Troubleshooting:**
 
-* **If you are not able to see the preview in the new tab**: the cause is the browser cache. Try refreshing two or three times, or copy the link and open it in a new browser, a new session, or in a private-browser mode.
-
-**Examples:**
-
-* Use experience preview URLs to share experiences with team members and to QA experiences across browsers and environments, without creating a separate QA activity. This is particularly useful if a site is complex, or if your security policies do not allow the site to be viewed in a simulator.
-* Add multiple URLs when running a multi-page test or a template test and you want to preview the activity on more than one page.
+* You are not able to see the preview in the new tab (due to browser cache): try refreshing two or three times, or copy the link and open it in a new browser, a new session, or a private-browser mode.
 
 **Related pages:**
 
-* Creating an Automated Personalization activity before generating experience preview URLs: Automated Personalization activity (c-activities/t-automated-personalization/create-ap-activity.md)
-* Creating experience preview URLs for other types of Target activities, where the process is slightly different: Activity QA (c-activities/c-activity-qa/activity-qa.md)
+* To create an Automated Personalization activity before generating preview URLs: Automated Personalization activity (c-activities/t-automated-personalization/create-ap-activity.md)
+* To create experience preview URLs for other types of Target activities: Activity QA (c-activities/c-activity-qa/activity-qa.md)
 
 **Personas:**
 
-* **marketer:** Can generate experience preview URLs for an Automated Personalization activity before it is live and share them with colleagues without Adobe Target access. The page states that you can automatically generate a maximum of 300 experience URLs per activity, and after that you must generate the URLs manually. Preview links are valid for two months. You cannot preview an experience that is in Draft status. Where: "Considerations".
+* **marketer:** Can generate experience preview URLs for an Automated Personalization activity, using View Experience URLs and Generate All, to view each experience on the site before the activity is live. Can share the links with team members, including colleagues who do not have access to Adobe Target, by copying the text in the modal window and emailing the whole text. Can select Renew Links to get new links after an experience changes. The page states that you can automatically generate a maximum of 300 experience URLs per activity and that the preview links are valid for two months. Where: "Considerations".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Open the Automated Personalization activity, then on the Overview page select the three vertical dots and select View Experience URLs.
+* **First minimal step:** Create an Automated Personalization activity or open an existing one, then on the activity Overview page select the three vertical dots and select View Experience URLs.
+* **Success check:** After you select Generate All and then an experience name, the page opens on your site and displays the activity.
+* **Previous:** To create an Automated Personalization activity before generating preview URLs: Automated Personalization activity (c-activities/t-automated-personalization/create-ap-activity.md)
+* **Next:** To create experience preview URLs for other types of Target activities, where the process is slightly different: Activity QA (c-activities/c-activity-qa/activity-qa.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: a734a729 -->
+<!-- ai-section-version: 1 | source-hash: 48900e58 -->

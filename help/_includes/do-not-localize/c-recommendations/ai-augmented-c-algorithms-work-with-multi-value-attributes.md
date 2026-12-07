@@ -9,62 +9,60 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Explains how to send multi-value data to Adobe Target Recommendations and how to use it in inclusion rules with the multi-value operators.
+* **TL;DR:** The page explains how to send multi-value data to Adobe Target Recommendations as a JSON array and how to use it in inclusion rules with the multi-value operators.
 
 **Intents:**
 
-* Understand what a multi-value field is and when to use one.
-* Send multi-value data to Target Recommendations as a JSON array, including in a CSV file.
-* Use the operators is contained in list and is not contained in list in inclusion rules.
-* Exclude recently watched items from recommendations with a profile script.
-* Recommend items from the favorites of a user.
+* Understand what a multi-value field is.
+* Send multi-value data to Recommendations as a JSON array, including in a CSV file.
+* Know that Recommendations automatically infers that a field is multi-value when an entity attribute, profile attribute, or mbox parameter is provided in the JSON array format.
+* Use the operators "is contained in list" and "is not contained in list" in inclusion rules.
 * Create criteria that use multi-value filtering rules through the Adobe Target APIs.
 
 **Glossary:**
 
-* **Multi-value field**: a field that holds several values for the same item or visitor.
-* **is contained in list** *(product-specific)*: an operator available for multi-value entity, profile, and mbox attributes.
-* **is not contained in list** *(product-specific)*: an operator available for multi-value entity, profile, and mbox attributes.
+* **Multi-value field:** A field that holds several values for the same item or visitor.
+* **Multi-value operators:** The operators available for multi-value entity, profile, and mbox attributes: "is contained in list" (`isContainedInList` in the JSON API representation) and "is not contained in list" (`isNotContainedInList` in the JSON API representation). *(product-specific)*
+* **JSON array:** The format in which multi-value data is sent to Recommendations.
 
 **Guardrails:**
 
 * Support for dynamic matching to multi-value attributes is currently available only in criteria that use a profile attribute matching or parameter (mbox) attribute matching rule that compares a single value on the left side to a multi-value on the right side.
-* Multi-value attributes are not currently supported in promotions, entity attribute matching, or for lists on the left side of inclusion rules.
+* Multi-value attributes are not currently supported in promotions, in entity attribute matching, or for lists on the left side of inclusion rules.
 
 **Terminology:**
 
-* Canonical name: multi-value attributes (variants: multi-value field, multi-value data)
-* Product name: Adobe Target Recommendations (variants: Target Recommendations, Recommendations)
+* Canonical name: Adobe Target Recommendations — variants: Target Recommendations, Recommendations
 
 **FAQ:**
 
-* How does Recommendations identify multi-value data? It should be sent as a JSON array, and when an entity attribute, profile attribute, or mbox parameter is provided as multi-value in this format, Recommendations automatically infers that the field is multi-value.
-* How is a multi-value entity attribute sent in a CSV file? As a JSON array in the cell of the attribute.
-* Which operators can be used with multi-value entity, profile, and mbox attributes? is contained in list and is not contained in list.
-* Can multi-value attributes be used in promotions? No, multi-value attributes are not currently supported in promotions.
-* Can criteria that use multi-value filtering rules be created through the APIs? Yes, they can be created through the Adobe Target APIs, like all criteria.
+* **How is multi-value data sent to Recommendations?** It is sent as a JSON array. In a CSV file, a multi-value entity attribute is sent as a JSON array in the cell of the attribute.
+* **How does Recommendations know that a field is multi-value?** When an entity attribute, profile attribute, or mbox parameter is provided as multi-value in the JSON array format, Recommendations automatically infers that the field is multi-value.
+* **Which operators work with multi-value attributes?** "is contained in list" and "is not contained in list", for multi-value entity, profile, and mbox attributes.
+* **Can multi-value attributes be used in promotions?** Multi-value attributes are not currently supported in promotions.
+* **Can criteria with multi-value filtering rules be created through the APIs?** Yes, they can be created through the Adobe Target APIs, like all criteria.
 
 **Examples:**
 
-* Exclude recently watched items: to prevent any movies in the last ten watched movies of the user from being recommended, write a profile script called `user.lastWatchedMovies` that tracks the last ten viewed movies as a JSON array, then use the inclusion rule Profile Attribute Matching `id - is not contained in list - user.lastWatchedMovies`. Its JSON API representation uses the operation `isNotContainedInList` with a source of type `PROFILE`.
-* Recommend items from the favorites of the user: to recommend concert tickets only when the band playing is one of the favorite bands of the user, two items are required, a profile variable called `profile.favoriteBands` and an attribute `entity.artistPerforming` in the catalog. The inclusion rule is Profile Attribute Matching `artistPerforming - is contained in list - profile.favoriteBands`. Its JSON API representation uses the operation `isContainedInList` with a source of type `PROFILE`.
-* API creation of criteria recommending items from the favorites of a user: an API call to `https://<serverhost>/api/recs/<client>/criteria/item` creates a criteria where the entity attribute `id` is contained in the mbox parameter list `favorites` (operation `isContainedInList`, source of type `MBOX`). This call is paired with JavaScript on the page that passes in the content of the favorites with `mboxCreate`, as a JSON array.
-* Scenarios for a multi-value field: movies offered to users (a given movie has multiple actors), tickets sold for concerts (a given user has multiple favorite bands), clothing sold (a shirt is available in multiple sizes).
+* Exclude recently watched items: write a profile script called `user.lastWatchedMovies` that tracks the last ten viewed movies as a JSON array, then use the rule `id - is not contained in list - user.lastWatchedMovies` under Profile Attribute Matching.
+* Recommend items from the favorites of the user: use a profile variable called `profile.favoriteBands` and an attribute `entity.artistPerforming` in the catalog, with the rule `artistPerforming - is contained in list - profile.favoriteBands` under Profile Attribute Matching.
+* API creation of criteria: the sample API call creates a criteria where the entity attribute `id` is contained in the mbox parameter list `favorites`, paired with JavaScript on the page that passes the mbox parameter "favorites" as a JSON array.
 
 **Related pages:**
 
-* For a multi-value parameter in JavaScript (`targetPageParams`): Implementing multi-value attributes (c-recommendations/c-products/custom-entity-attributes.md)
+* Multi-value parameter in JavaScript (`targetPageParams`): Implementing multi-value attributes (c-recommendations/c-products/custom-entity-attributes.md)
 
 **Personas:**
 
-* **marketer:** Can use the operators is contained in list and is not contained in list with multi-value entity, profile, and mbox attributes in inclusion rules. The page states that support for dynamic matching to multi-value attributes is currently available only in criteria that use a profile attribute matching or parameter (mbox) attribute matching rule that compares a single value on the left side to a multi-value on the right side. Where: "Use multi-value attributes in inclusion rules".
-* **developer:** Can send multi-value data to Recommendations as a JSON array, send a multi-value entity attribute in a CSV file as a JSON array in the cell of the attribute, and create criteria that use multi-value filtering rules through the Adobe Target APIs. The page states that Recommendations automatically infers that the field is multi-value when an entity attribute, profile attribute, or mbox parameter is provided in this format. Where: "FAQ".
+* **marketer:** Can use the operators is contained in list and is not contained in list with multi-value entity, profile, and mbox attributes in inclusion rules. One example excludes the last ten watched movies of a user. The page states that multi-value attributes are not currently supported in promotions, entity attribute matching, or for lists on the left side of inclusion rules. Where: "Use multi-value attributes in inclusion rules".
+* **developer:** Can send multi-value data to Recommendations as a JSON array, including in the cell of a multi-value entity attribute in a CSV file. Can create criteria with `isContainedInList` or `isNotContainedInList` inclusion rules through the Adobe Target APIs, with the mbox parameter `favorites` passed as a JSON array. Where: "Send multi-value data".
 
 **Onboarding:**
 
 * **Level:** Intermediate, Experienced
-* **First minimal step:** Send multi-value data to Recommendations as a JSON array.
+* **First minimal step:** Send the multi-value data to Recommendations as a JSON array, for example in the cell of the entity attribute in a CSV file.
+* **Success check:** When an entity attribute, profile attribute, or mbox parameter is provided as a JSON array, Recommendations automatically infers that the field is multi-value.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 4f353693 -->
+<!-- ai-section-version: 1 | source-hash: 67744769 -->

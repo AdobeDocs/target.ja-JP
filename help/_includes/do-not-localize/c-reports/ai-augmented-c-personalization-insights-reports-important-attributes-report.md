@@ -9,87 +9,68 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** The Important Attributes report, one of the two Personalization Insights reports for Automated Personalization (AP) and Auto-Target (AT) activities, shows the top attributes that influenced the personalization model and their relative importance.
+* **TL;DR:** The Important Attributes report shows the top attributes that influenced the personalization model of an Automated Personalization (AP) or Auto-Target (AT) activity and their relative importance, and the page explains how to access and interpret it.
 
 **Intents:**
 
-* Access the Important Attributes report of an Automated Personalization or Auto-Target activity.
-* Select a date range for the Important Attributes report.
+* Access the Important Attributes report for an AP or AT activity.
+* Choose among the available date ranges of 15 days, 30 days, and 60 days.
 * Interpret the bar graph and the Model Attribute Ranking chart.
-* Download the Important Attributes report in CSV format.
-* Exclude attributes from the models of Automated Personalization or Auto-Target activities with the Models API.
-* Use Personalization Insights to discover new audiences to target, test hypotheses about which visitors respond to which experiences, identify underperforming content, understand which attributes were most critical to how the model learned, or identify additional data points to pass into Target.
+* Understand what the importance score of an attribute means.
+* Download the report in CSV format to see the full list of the top 100 attributes.
+* Exclude attributes from being used by the models by using the Models API.
 
 **Glossary:**
 
-* **Important Attributes report:** One of the two Personalization Insights reports, together with Automated Segments. It shows the top attributes that influenced the model and their relative importance. *(product-specific)*
-* **Personalization Insights:** The set of reports made of Automated Segments and Important Attributes, available for Automated Personalization and Auto-Target activities. *(product-specific)*
-* **Attribute:** Information about a visitor or his or her specific visit used by the personalization algorithms to learn how to personalize traffic, for example browser type, location, or time of day of visit.
-* **Bar graph:** The multi-colored bar graph at the top of the report that visualizes the relative importance scores. Each color maps to the dot beside the respective attribute in the table.
-* **Model Attribute Ranking chart:** The part of the report that lists the attributes that were most important to how Target's personalization model decided what content to show each visitor. *(product-specific)*
-* **Importance score:** The percentage score assigned to each of the top 100 attributes used by the model. It shows, relative to the top 100 attributes, how important a specific attribute was to Target's personalization models in the activity. The importance scores across the top 100 attributes add to 100%. *(product-specific)*
-* **Models API:** Also called the Blocklist API. It lets users view and manage the list of attributes (also called features) used in machine learning models for Automated Personalization and Auto-Target activities. *(product-specific)*
-* **MAGIX:** Model Agnostic Globally Interpretable Explanations, the Adobe patent-pending technique used to create Personalization Insights. *(product-specific)*
+* **Important Attributes report** *(product-specific)*: one of the two Personalization Insights reports available to users of AP and AT activities. It shows the top attributes that influenced the model and their relative importance.
+* **Personalization Insights reports** *(product-specific)*: the two reports available to users of AP and AT activities, of which the Important Attributes report is one.
+* **Bar graph** *(product-specific)*: the multi-colored bar graph at the top of the screen that visualizes the relative importance scores. Each color maps to the dot beside the respective attribute in the table.
+* **Model Attribute Ranking chart** *(product-specific)*: the chart that includes the top 10 attributes that were most important to how the Target personalization model decided what content to show each visitor.
+* **Importance score** *(product-specific)*: a percentage score assigned to each of the top 100 attributes used by the model. It shows how important a specific attribute was to the personalization models in this activity, relative to the top 100 attributes.
+* **Models API** *(product-specific)*: also called the Blocklist API. It lets users view and manage the list of attributes (also called features) used in machine learning models for AP and AT activities.
 
 **Guardrails:**
 
-* Personalization Insights reports are available only for AP and AT activities that use a conversion optimization goal. Activities where the optimization goal was changed to conversion from revenue after the activity was already live are also not supported.
-* Personalization Insights reports are available only if the Primary Goal is selected from the Report Metric drop-down list.
-* Personalization Insights reports are supported in the default environment only.
-* Personalization Insights reports are generated only for activities that are in the Live status and have been activated and receiving traffic for at least 15 days.
-* Unlike the Summary report (performance reporting), Personalization Insights, including Important Attributes, is available only for fixed date ranges, not custom date ranges.
-* The UI report includes the top 10 attributes only. The CSV download includes the full list of the top 100 attributes. An attribute that is not on the report did not make the list for the top 100 attributes; that does not mean that the attribute did not influence the activity.
-
-**Prerequisites and permissions:**
-
-* AP and AT activities are available as part of the Target Premium solution. They are not included with Target Standard without a Target Premium license.
+* The report is not available until at least 15 days after you have activated the activity.
+* The available date ranges are 15 days, 30 days, and 60 days.
+* The report in the UI includes only the top 10 attributes. The CSV download includes the full list of the top 100 attributes.
+* The importance scores across the top 100 attributes add up to 100%.
+* An attribute that is not in the report did not necessarily fail to influence the activity: it only means that the attribute did not make the list of the top 100 attributes.
 
 **Terminology:**
 
-* Canonical name: Important Attributes report
-* Acronym: AP (Automated Personalization)
-* Acronym: AT (Auto-Target)
-* Acronym: MAGIX (Model Agnostic Globally Interpretable Explanations)
-* Synonyms: "Models API" = "Blocklist API"; "attributes" = "features" (in the Models API context)
+* Canonical name: Important Attributes report.
+* Canonical name: Automated Personalization — Acronym: AP.
+* Canonical name: Auto-Target — Acronym: AT.
+* Synonyms: "Models API" = "Blocklist API"; "attributes" = "features" (in the context of the attributes used in machine learning models).
 
 **FAQ:**
 
-* **What is an attribute?** An attribute is information about a visitor or his or her specific visit used by the personalization algorithms to learn how to personalize traffic.
-* **Can I see Personalization Insights for a custom date range?** No. Personalization Insights reporting (both Automated Segments and Important Attributes) is available only for fixed date ranges.
-* **Is the information in the Automated Segments and Important Attributes reports the same as in the CSV download?** No. The UI report contains select information and the CSV download contains additional details. The Important Attributes report includes the top 100 visitor attributes and their relative importance, while the UI only includes the top 10 visitor attributes.
-* **How is Personalization Insights created?** Personalization Insights is created using an Adobe patent-pending technique called MAGIX (Model Agnostic Globally Interpretable Explanations).
-* **Are Personalization Insights available for revenue-based modeling goals/primary goal?** At this time, Personalization Insights is available only for conversion optimization goal activities.
-* **I see one or more attributes that I do not want the model to use for training. Can I remove those attributes from the training model?** If you want to exclude one or more attributes from being used by the models for AP or AT activities, you can use the Models API to add those attributes to the "blocklist."
-
-**Troubleshooting:**
-
-* **Personalization Insights reports are not available yet for my activity.** One documented cause is that the activity has not had sufficient traffic during the specified time frame. After 15 days have passed, assuming there is sufficient personalized traffic in the activity to build the personalization models, the Automated Segments and Important Attributes reports will be available.
-* **Why are some offers/experiences with a lower conversion rate receiving a larger amount of traffic compared to other offers/experiences for a certain automated segment?** Potential reasons are a small number of views for some or all of the offers/experiences for that automated segment; lower-volume activities in which certain offers or experiences do not have models built; lower-volume activities in which models were built sooner for some offers/experiences than others; targeting rules on a specific offer that limit which visitors can see which offers/experiences; and the absence of confidence intervals in the insight reporting, so that if conversion rates are close enough, the model might serve traffic so that it is higher in the point amount although the numbers are not "statistically different". Each individual is served based on his or her total profile, while the Insights reports generalize this behavior, so segments are not mutually exclusive and the same person can appear in multiple segments.
-* **Adobe Experience Platform segment names do not display in the Important Attributes report for Automated Personalization (AP) and Auto-Target (AT) activities.** This is a known issue (TOP-3813) that is currently being investigated by the Target engineering team.
+* **What is the attribute importance score in the Important Attributes report?** It shows which variables the algorithm considered most important when it determined how to split all the visitors into the segments that it identified. A percentage score is assigned to each of the top 100 attributes used by the model.
+* **Can I remove an attribute that I do not want the model to use for training?** Yes. Use the Models API (also called the Blocklist API) to add those attributes to the blocklist.
+* **Why is an attribute that I am looking for not in the report?** It does not mean that the attribute did not influence the activity. It only means that the attribute did not make the list of the top 100 attributes.
+* **How many attributes does the report show?** The report in the UI includes only the top 10. The CSV download includes the full list of the top 100 attributes.
+* **When is the report available?** Not until at least 15 days after you have activated the activity.
 
 **Related pages:**
 
-* To use the default environment, in which Personalization Insights reports are supported: default environment (administrating-target/hosts.md)
-* To select an Automated Personalization activity from the Activities list: Automated Personalization (c-activities/t-automated-personalization/automated-personalization.md)
-* To select an Auto-Target activity from the Activities list: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
-* To check what sufficient personalized traffic is for building the personalization models: sufficient personalized traffic (c-activities/auto-target/auto-target-to-optimize.md)
-* To view the report that displays after clicking Reports for an Automated Personalization activity: Automated Personalization Summary (c-reports/personalization-reports/reports-ap.md)
-* To view the report that displays after clicking Reports for an Auto-Target activity: Auto-Target Summary (c-reports/personalization-reports/auto-target-summary-report.md)
-* To download the report in CSV format: download the report in CSV format (c-reports/c-report-settings/report-settings.md)
-* To add more attributes that Target's personalization models can use: Uploading Data for Target's Personalization Algorithms (c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)
-* To learn what attributes Target uses in its personalization models: Data Collection for Target's Personalization Algorithms (c-activities/t-automated-personalization/ap-data.md)
+* Requirements that an activity must meet to display the report: Considerations (c-reports/c-personalization-insights-reports/personalization-insights-reports.md)
+* Steps to access the reports: Access the reports (c-reports/c-personalization-insights-reports/personalization-insights-reports.md)
+* Questions that apply to both Personalization Insights reports: Frequently asked questions (c-reports/c-personalization-insights-reports/personalization-insights-reports.md)
+* Adding attributes that the Target personalization models can use: Uploading Data for the Target Personalization Algorithms (c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)
 
 **Personas:**
 
-* **marketer:** Can read the bar graph, which visualizes the relative importance scores and maps to the dot color beside each attribute in the table, and hover over a color to see the attribute it represents. Can use the Model Attribute Ranking chart, which includes the top 10 attributes that were most important to how Target's personalization model decided what content to show each visitor. The page states that the importance scores across the top 100 attributes add to 100%. Where: "Interpret the Important Attributes report".
+* **marketer:** Can access the Important Attributes report for an Automated Personalization (AP) or Auto-Target (AT) activity, choose a date range of 15 days, 30 days, or 60 days, and read the bar graph and the Model Attribute Ranking chart. Can download the report in CSV format to get the full list of the top 100 attributes, while the UI shows only the top 10. Can use the Models API, also called the Blocklist API, to add attributes to the blocklist so the models do not use them. The page states that the report is not available until at least 15 days after you have activated the activity. Where: "Access the report".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Select Activities, then select the desired Automated Personalization or Auto-Target activity from the list.
-* **Previous:** Select an Automated Personalization activity from the Activities list: Automated Personalization (c-activities/t-automated-personalization/automated-personalization.md); Select an Auto-Target activity from the Activities list: Auto-Target (c-activities/auto-target/auto-target-to-optimize.md)
-* **Next:** Download the report in CSV format: download the report in CSV format (c-reports/c-report-settings/report-settings.md); Add more attributes that Target's personalization models can use: Uploading Data for Target's Personalization Algorithms (c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)
+* **First minimal step:** Follow the steps in Access the reports and select the Important Attributes icon for your AP or AT activity.
+* **Success check:** The report shows a multi-colored bar graph and a Model Attribute Ranking chart with the top 10 attributes, each with an importance score.
+* **Previous:** To check the requirements that an activity must meet to display the report: Considerations (c-reports/c-personalization-insights-reports/personalization-insights-reports.md)
+* **Next:** To add attributes that the Target personalization models can use: Uploading Data for the Target Personalization Algorithms (c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 7ec6b98d -->
+<!-- ai-section-version: 1 | source-hash: f2238b1d -->

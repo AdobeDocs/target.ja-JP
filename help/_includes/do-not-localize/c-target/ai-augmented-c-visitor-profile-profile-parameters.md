@@ -9,101 +9,118 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Explains profile attributes in Adobe Target (parameters specific to a visitor, stored in the visitor's profile), how to create, view and debug profile scripts, the limits and best practices that apply to them, and a JavaScript reference for script profile parameters.
+* **TL;DR:** The page explains what profile attributes are in Adobe Target, the two attribute types (mbox and Profile), how to create, run, limit and debug profile scripts, and gives a JavaScript reference with examples for script profile parameters.
 
 **Intents:**
 
-* Set up profile attributes of the mbox type or the Profile type.
-* Create a profile script, or copy an existing one with Duplicate.
-* Refer to profile script attributes in code and save local variables with `user.setLocal`.
-* View the activities and audiences that reference a profile script with the profile script information card.
+* Identify the types of profile attributes that are available (mbox and Profile).
+* Create a profile script, either by writing a new one or by duplicating an existing one.
+* Understand how profile scripts run on each location request and how to refer to profile script attributes with `user.get('parameterName')`.
+* Open the profile script information cards to see which activities reference a profile script.
+* Recognize why Target disables profile scripts and write simple scripts that stay within the limits.
 * Debug a profile script with response tokens or with the mboxTrace debugging tool.
-* Identify why Target disables a profile script.
 
 **Glossary:**
 
-* **Profile attributes** *(product-specific)*: parameters that are specific to a visitor and are stored in the visitor's profile to provide information about the visitor that can be used in activities.
-* **mbox (parameter type)** *(product-specific)*: a profile attribute passed in directly through page code when creating the mbox.
-* **Profile (parameter type)** *(product-specific)*: a profile attribute defined directly with a JavaScript code snippet. These snippets can store running totals, such as total money spent by consumer, and are executed on each mbox request.
-* **Profile script** *(product-specific)*: a code snippet defined within Target using a form of server-side JavaScript, used to capture visitor attributes across multiple visits.
-* **Profile script attributes**: attributes defined with a profile script. They have the `user.` tag inserted before the attribute name.
-* **`user.get('parameterName')`**: refers to profile script attributes (including itself) in the code.
-* **`user.setLocal('variable_name', 'value')` and `user.getLocal('variable_name')`**: save a variable that can be accessed the next time the script is run (on the next mbox request), and reference it. These values persist just like a profile script, but access is limited to the script in which they were set.
-* **Profile script information card** *(product-specific)*: a pop-up card, similar to offer information cards, that lists the activities that reference the selected profile script along with other useful metadata.
+* **Profile attributes** *(product-specific)*: Parameters that are specific to a visitor. They are stored in the visitor's profile to provide information about the visitor that can be used in activities.
+* **User profile**: Contains demographic and behavioral information of a web page visitor, which can include age, gender, products purchased and last time of visit. Target uses this information to personalize the content served to that visitor.
+* **mbox (Parameter Type)**: A profile attribute type that is passed in directly through page code when creating the mbox.
+* **Profile (Parameter Type)**: A profile attribute type that is defined directly with a JavaScript code snippet. These snippets can store running totals, such as total money spent by consumer, and are executed on each mbox request.
+* **Profile script** *(product-specific)*: A code snippet defined within Target using a form of server-side JavaScript. Profile scripts capture visitor attributes across multiple visits.
+* **Profile parameters**: Capture information about visitors using the mbox code implementation of Target.
+* **`user.` tag**: Profile script attributes have the `user.` tag inserted before the attribute name.
+* **`user.setLocal('variable_name', 'value')` and `user.getLocal('variable_name')`**: Save a variable that can be accessed the next time the script is run (on the next mbox request), then reference it. These values persist just like a profile script, but they can be accessed only within the script in which they were set.
+* **Profile script information card**: A pop-up card, similar to offer information cards, that shows the activities that reference the selected profile script, along with other metadata. The Script Info tab contains the name, the description and the script code. The Script Usage tab shows the audiences and activities that reference the selected profile script.
+* **Objects and methods for script profile parameters**: `page.url`, `page.protocol`, `page.domain`, `page.query`, `page.param('<par_name>')`, `page.referrer`, `landing.url`, `landing.protocol`, `landing.query`, `landing.param`, `mbox.name`, `mbox.param('<par_name>')`, `profile.get('<par_name>')`, `user.get('<par_name>')`, `user.categoryAffinity`, `user.categoryAffinities`, `user.isFirstSession` and `user.browser`. For `profile.get('<par_name>')` and `user.get('<par_name>')`, null is returned if no value has been set.
 
 **Guardrails:**
 
-* Target has a limit of 50 unique profile attributes per mbox call. Profile attributes beyond 50 are passed using the Profile Update API method.
-* Target has a limit of 2,000 JavaScript instructions per script. This limit cannot simply be calculated by manually reading the JavaScript: Rhino treats all function calls and "new" calls as 100 instructions, any call to any function consumes 100 instructions, and the size of any entry data, such as URL values, can impact the instructions count. Scripts exceeding 2,000 instructions are automatically disabled.
-* Parameters and values are case-sensitive.
+* Target has a limit of 50 unique profile attributes per mbox call. If more than 50 profile attributes must be passed to Target, pass them using the Profile Update API method.
+* JavaScript instructions per script: Do not exceed 2,000 (hard limit). Scripts exceeding 2,000 instructions are automatically disabled.
+* The 2,000 limit cannot be calculated by manually reading the JavaScript. Rhino treats all function calls and "new" calls as 100 instructions, so any call to any function consumes 100 instructions. The size of any entry data, such as URL values, can also affect the instruction count.
+* Characters in a script: Do not exceed 1,300.
+* Loop iterations in a script: Do not exceed 50.
+* JavaScript instructions in total: Adobe recommends fewer than 5,000 (recommended).
+* Active profile scripts: should not exceed 300.
 * Profile scripts cannot be deleted while they are being used in an activity.
-* The Script Usage tab does not display activities that reference the selected profile script when the activity is in the Draft state, or when the content or offer used in the activity uses script variables (either an inline offer within the activity or an offer within the Offer library).
+* The parameter remains in the profile after disabling the script. Users whose profiles already contain a parameter that is used in the audience of an activity qualify in that activity.
+* Parameters and values are case-sensitive. Match the case of the parameters and values received during the activity or test.
+* Profile scripts are unable to read a page directly, including a page that resides in a data layer, because they are executed server side. The data must be passed in through an mbox request or through other methods of getting data into Target. After the data is in Target, profile scripts can read the data as an mbox parameter or profile parameter.
 * Using console.log within a profile script does not output the profile value, because profile scripts execute server-side.
+* The Script Usage tab does not display activities that reference the selected profile script when the activity is in the Draft state. It also does not display them when the content or offer used in the activity uses script variables (either an inline offer within the activity or an offer within the Offer library).
 
 **Prerequisites and permissions:**
 
-* Simple JavaScript knowledge is required to effectively use script profile parameters.
-* The mboxTrace debugging method requires an authorization token, generated with Target > Administration > Implementation > Generate Authorization Token in the Debugger tools section.
-* For the landing page URL (`landing.url`, `landing.protocol`, `landing.query` and `landing.param`) to work as expected, set `context` > `browser` > `host`.
+* Basic JavaScript knowledge is required to use script profile parameters effectively.
+* The mboxTrace debugging tool method requires an authorization token. It can be generated by selecting Target > Administration > Implementation > Generate Authorization Token in the Debugger tools section.
+* For the landing page URL to work as expected with `landing.url`, `landing.protocol`, `landing.query` and `landing.param`, set the `context` > `browser` > `host`.
 
 **Terminology:**
 
-* Canonical name: Profile attributes.
-* Do not confuse: "profile scripts" ≠ "profile parameters" (profile parameters capture information about visitors using the mbox code implementation of Target).
+* Canonical name: profile attributes (page heading: "Profile attributes"). Variants used on the page: "profile script attribute" and "script profile parameters" (heading: "JavaScript reference for script profile parameters").
+* Canonical name: Adobe Target — Acronym: AT — variants: Target.
+* Do not confuse: "profile scripts" ≠ "profile parameters". The page states that profile scripts are not the same as profile parameters, and that profile parameters capture information about visitors using the mbox code implementation of Target.
+* Do not confuse: the Parameter Type "mbox" (passed in directly through page code when creating the mbox) ≠ the Parameter Type "Profile" (defined directly with a JavaScript code snippet).
 
 **FAQ:**
 
-* **Is it possible to use profile scripts to capture information from a page that resides in a data layer?** Profile scripts are unable to read the page directly because they are executed server side. The data must be passed in through an mbox request or through other methods of getting data into Target. After the data is in Target, profile scripts can read the data as an mbox parameter or profile parameter.
-* **What happens to the parameter after the profile script is disabled?** The parameter remains in the profile after disabling the script. Users whose profiles already contain a parameter that is used in an activity's audience qualify in that activity.
-* **How do I copy an existing profile script?** From the Profile Scripts list, click the ellipsis icon for the desired script, then click Duplicate.
-* **How do I see the audiences and activities that reference a profile script?** Click the Info icon for the profile script in Audiences > Profile Scripts, then click View full details.
-* **How can I debug a profile script?** Add the profile script as a response token (Administration > Response Tokens), or use the mboxTrace debugging tool.
+* **What types of profile attributes are available?** The mbox type, which is passed in directly through page code when creating the mbox, and the Profile type, which is defined directly with a JavaScript code snippet.
+* **How do I create a profile script?** Select Audiences > Profile Scripts. Then either select Create Script and write the script, or open the advanced menu for an existing script in the Profile Scripts list and select Duplicate to edit the copy.
+* **How do I refer to a profile script attribute in the code?** Use `user.get('parameterName')`. This also applies to the script itself.
+* **Why was my profile script disabled?** Target automatically disables profile scripts in certain situations, such as if they take too long to execute or have too many instructions. A yellow alert icon displays next to the profile script in the Target UI.
+* **How can I debug a profile script?** Add the profile script as a response token (Administration > Response Tokens), or use the mboxTrace debugging tool by adding `mboxTrace=window&authorization=YOURTOKEN` to the page URL after the "?". The page states that mboxTrace is a little more informative than the response token, because it shows a before-executed snapshot and an after-snapshot of the profile, and all available profiles.
+* **Can a profile script read a data layer?** No, profile scripts are unable to read a page directly, including a page that resides in a data layer, because they are executed server side. The data must be passed in through an mbox request or through other methods of getting data into Target.
 
 **Troubleshooting:**
 
-* **A yellow alert icon displays next to the profile script in the Target UI:** Target automatically disables profile scripts in certain situations, such as if they take too long to execute or have too many instructions. On hover, details on the error display. Typical reasons for the system to disable profile scripts are an undefined variable referenced, an invalid value referenced (this error is often caused by referencing URL values and other user-inputted data without proper validation), too many JavaScript instructions used, or not following the best practices.
+* Symptom: a yellow alert icon displays next to the profile script in the Target UI, and details on the error display on hover. Cause: Target disabled the profile script automatically. Typical reasons for the system to disable profile scripts:
+  * An undefined variable is referenced.
+  * An invalid value is referenced. This error is often caused by referencing URL values and other user-inputted data without proper validation.
+  * Too many JavaScript instructions are used.
+  * The items highlighted in the best practices section are not followed.
 
 **Examples:**
 
-* Profile script attribute `user.recency`: used on the orderThankyouPage mbox to set a local (invisible) user profile attribute named `lastPurchaseTime`, then return the number of days since the last purchase.
-* Profile script attribute `user.frequency`: initializes `frequency` to the previous value or 0 and, if the mbox name is `orderThankyouPage`, returns the incremented value.
-* Profile script attribute `user.monetaryValue`: looks up the current value for a visitor (or 0 if there was no previous value) and, if the mbox name is `orderThankyouPage`, returns the previous value plus the value of the `orderTotal` parameter passed to the mbox.
-* Profile script attribute `adobeQA`: used to track a user for Activity QA.
-* A profile script can be used to capture how frequently a visitor visits the site, and when that visitor last visited.
-* `user.browser` can be used in an expression to target Safari users only.
+* Track_Interest sample: when `mbox.name == 'Track_Interest'` and `profile.get('model') == "A5"` and `profile.get('subcat') == "KS6"`, the script returns `(user.get('A5KS6') || 0) + 1`.
+* `user.recency`: if the mbox name is `orderThankyouPage`, sets a local (invisible) user profile attribute named `lastPurchaseTime` to the value of the current date and time. When `lastPurchaseTime` is defined, Target returns the time that has passed since it, divided by the number of milliseconds in a day, which results in the number of days since the last purchase.
+* `user.frequency`: creates a variable called `frequency`, initialized to the previous value or 0. If the mbox name is `orderThankyouPage`, the incremented value is returned.
+* `user.monetaryValue`: creates a variable called `monetaryValue`, set to the current value for the visitor or 0. If the mbox name is `orderThankyouPage`, the previous value plus the value of the `orderTotal` parameter passed to the mbox is returned.
+* `adobeQA`: creates a variable called `adobeQA` to track a user for Activity QA.
+* A profile script can capture how frequently a visitor visits the site, and when that visitor last visited.
 
 **Best practices:**
 
-The page presents these guidelines as best practices for profile scripts.
-
-* Set the current script value to a local variable in the user script, set a failover to a blank string, and validate the local variable by ensuring it is not a blank string.
-* Use string-based manipulation functions vs. regular expressions.
-* Use limited for loops vs. open ended for or while loops.
-* Do not exceed 1,300 characters or 50 loop iterations.
-* Adobe recommends fewer than 5,000 instructions in total across all scripts. The number of active profile scripts should not exceed 300. Each script is executed with every single mbox call, so run only as many scripts as needed.
-* In a regex, having dot-star at the beginning is almost never needed, and the script execution can be interrupted if such a regex is matched to a long enough input data.
-* If all fails, wrap the script in a try/catch.
-* Keep profile scripts small and as simple as possible, avoid regular expressions or use only simple regular expressions, and avoid recursion.
-* Profile scripts should be performance-tested before being added to Target, because all profile scripts execute on every mbox request.
-* Creating dependent profile scripts that use the result of one profile script in another profile script is not recommended, because the order of profile script execution is not guaranteed.
+* The following guidelines help write simplified profile scripts that fail gracefully, so that the scripts are processed without forcing a system-script-halt. They are to be applied alongside the principles and recommendations of the Rhino development community.
+* Set the current script value to a local variable in the user script, and set a failover to a blank string. Validate the local variable by ensuring it is not a blank string.
+* Use string-based manipulation functions instead of regular expressions.
+* Use limited for loops instead of open-ended for or while loops.
+* Keep profile scripts small and as simple as possible.
+* Avoid regular expressions or use only simple regular expressions. Even simple expressions can take many instructions to evaluate.
+* In a regex, having dot-star in the beginning (for example `/.*match/`, `/a|.*b/`) is almost never needed. The regex search starts from all positions in a string (unless bound with `^`), so dot-star is already assumed. The script execution can be interrupted if such a regex is matched to a long enough input data (which can be as low as several hundred characters).
+* Avoid recursion.
 * If profile scripts become too complex, consider using response tokens instead.
+* Be mindful of not only the performance of a script, but the combined performance of all scripts. Each script is executed with every single mbox call, so run only as many scripts as needed.
+* Performance-test profile scripts before adding them to Target. All profile scripts execute on every mbox request. If profile scripts do not execute correctly, mbox requests take longer to execute, which can impact traffic and conversion.
+* If all fails, wrap the script in a try/catch.
+* Creating dependent profile scripts that use the result of one profile script in another profile script is not recommended. The order of profile script execution is not guaranteed.
 
 **Related pages:**
 
-* If profile scripts become too complex: response tokens (administrating-target/response-tokens.md)
-* To track a user for Activity QA with the adobeQA profile script: Activity QA (c-activities/c-activity-qa/activity-qa.md)
+* When profile scripts become too complex: response tokens (administrating-target/response-tokens.md)
+* To track a user with the `adobeQA` profile script: Activity QA (c-activities/c-activity-qa/activity-qa.md)
 
 **Personas:**
 
-* **marketer:** Can add a profile script by selecting the Profile Scripts tab and Create Script, then writing the script. Can also copy an existing profile script by selecting the ellipsis icon for the script and then Duplicate. Where: "Create profile scripts".
-* **developer:** Can refer to profile script attributes in the code with `user.get('parameterName')`. Can save variables for the next mbox request with `user.setLocal('variable_name', 'value')` and reference them with `user.getLocal('variable_name')`. The page states that parameters and values are case-sensitive. Where: "Create profile scripts".
+* **marketer:** Can create a profile script by selecting Audiences > Profile Scripts, then Create Script, or copy an existing script with Duplicate from its advanced menu. Can select the Info icon to open the information card, whose Script Usage tab shows the audiences and activities that reference the script. The page states that profile scripts cannot be deleted while they are being used in an activity. Where: "Create a profile script".
+* **developer:** Can refer to profile script attributes with `user.get('parameterName')` and save variables with `user.setLocal('variable_name', 'value')`, then reference them with `user.getLocal('variable_name')`. The page states that parameters and values are case-sensitive. Where: "How profile scripts run".
 
 **Onboarding:**
 
 * **Level:** Intermediate, Experienced
-* **First minimal step:** Select Audiences > Profile Scripts, then select Create Script.
-* **Next:** Profile scripts become too complex: response tokens (administrating-target/response-tokens.md); Track a user with the adobeQA profile script: Activity QA (c-activities/c-activity-qa/activity-qa.md)
+* **First minimal step:** Select Audiences > Profile Scripts, then select Create Script and write the script.
+* **Success check:** When a page of the site with Target on it is loaded and the profile script is enabled as a response token, the response from Target contains the value for the given profile script.
+* **Next:** When profile scripts become too complex: response tokens (administrating-target/response-tokens.md); To track a user with the adobeQA profile script: Activity QA (c-activities/c-activity-qa/activity-qa.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 9b31fe70 -->
+<!-- ai-section-version: 1 | source-hash: a2e0e7c2 -->

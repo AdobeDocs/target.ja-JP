@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 6%
@@ -152,7 +152,7 @@ ht-degree: 6%
 
    フロー図では、アクティビティのオーディエンス、エクスペリエンス、成功指標をカバーしています。 図から、次の変更を行うことができます。
 
-   * **オーディエンス**：すべての訪問者にデフォルトで推奨事項が表示されますが、代わりに既存のオーディエンスを選択できます。 新しいオーディエンスを作成する代わりに、[&#x200B; アクティビティのみのオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)を作成するか、[複数のオーディエンスを組み合わせて](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) アドホックオーディエンスを構築することができます。
+   * **オーディエンス**：すべての訪問者にデフォルトで推奨事項が表示されますが、代わりに既存のオーディエンスを選択できます。 新しいオーディエンスを作成する代わりに、[&#x200B; アクティビティのみのオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)を作成するか、[複数のオーディエンスを組み合わせて](/help/main/c-target/combining-multiple-audiences.md#combine) アドホックオーディエンスを構築することができます。
    * **条件**：条件を表示するか、コレクションを変更します（**[!UICONTROL 条件]** ラベルの横）。
    * **コントロール グループ**：コントロール エクスペリエンスを表示する参加者の割合を変更します。 [!DNL Recommendations] アクティビティで、コントロールグループはレコメンデーションなしでページを表示します。
    * **デザイン**: デザイン コードを表示するか、デザインを変更または削除します。

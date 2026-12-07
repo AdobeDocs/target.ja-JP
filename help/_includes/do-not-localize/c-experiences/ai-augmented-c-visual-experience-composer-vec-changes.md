@@ -13,27 +13,26 @@ For complete understanding, this information should be combined with the documen
 
 **Intents:**
 
-* Understand the differences between the previous and updated versions of the VEC.
-* Find where the Experiences, Modifications, and Properties rails are located in the updated VEC.
-* Create, rename, or remove experiences using the Experiences rail.
-* Add a component to the web page using the Components rail.
-* Switch between Design mode and Browse mode.
-* Select viewports and zoom in or out on the Design canvas.
+* Identify the rails of the updated VEC (Experiences, Components, Modifications, Properties) and what each one does.
+* Add a component to a web page with the Components rail.
+* Change the properties of a selected element with the Properties rail.
+* Open the activity properties menu with the Configure icon.
+* Switch between Design mode and Browse mode, and use Undo and Redo.
+* Select a viewport or zoom in and out on the Design canvas.
 
 **Glossary:**
 
-* **Experiences rail:** the rail on the left side of the VEC, used to create, rename, or remove experiences.
-* **Components rail**: a new rail that adds a number of components to the web page, which can then be edited as needed.
-* **Modifications rail:** the rail that shows all changes that have been made to the page in the VEC, and that allows additional changes (such as CSS Selector, Mbox, and Custom Code). It changed position from the right side to the left side of the editing canvas.
-* **Properties rail**: a new rail that changes the properties of selected elements on the page, whether these elements are HTML elements or objects specific to Target, such as recommendations or offers.
-* **Design mode / Browse mode:** Browse mode is used to navigate the site and to pick the view or page to update; Design mode is used to add or edit changes.
-* **Design canvas:** the canvas on which viewports can be selected and where the updated VEC allows zooming in or out.
-* **Configure icon:** the icon displayed on top of the design canvas that displays the activity properties menu.
+* **Experiences rail:** Rail on the left side of the VEC where experiences are created, renamed, or removed. *(product-specific)*
+* **Components rail (new):** Rail that adds components to the web page, which can then be edited as needed. *(product-specific)*
+* **Modifications rail:** Rail that shows all changes made to the page in the VEC and allows additional changes (such as CSS Selector, Mbox, and Custom Code). Its position changed from the right side to the left side of the editing canvas. *(product-specific)*
+* **Properties rail (new):** Rail that changes the properties of selected elements on the page, whether HTML elements or objects specific to Target, such as recommendations or offers. *(product-specific)*
+* **Configure icon:** Icon displayed on top of the design canvas that opens the activity properties menu. *(product-specific)*
+* **Design mode / Browse mode:** Design mode is used to add or edit changes. Browse mode is used to navigate the site and to pick the view or page to update. *(product-specific)*
+* **Design canvas:** Area where viewports are selected (fit-to-screen, Desktop, Tablet, Mobile Landscape, Mobile Portrait) and where zooming in or out is available. *(product-specific)*
 
 **Guardrails:**
 
 * The Experiences rail cannot be collapsed.
-* Assign Properties is a Target Premium feature.
 
 **Prerequisites and permissions:**
 
@@ -41,42 +40,39 @@ For complete understanding, this information should be combined with the documen
 
 **Terminology:**
 
-* Canonical name: Visual Experience Composer
-* Acronym: VEC (Visual Experience Composer)
+* Canonical name: Visual Experience Composer — Acronym: VEC — variants: updated VEC, previous VEC.
+* Do not confuse: "Design mode" ≠ "Browse mode".
 
 **FAQ:**
 
-* **Which release introduces the updated VEC?** The Adobe Target Standard/Premium 25.2.1 release (February 17, 2025) introduces the updated Visual Experience Composer.
-* **Does the updated VEC require an extension?** Yes, the updated Visual Experience Composer requires the Adobe Experience Cloud Visual Editing Helper extension available in the Chrome Web Store.
-* **Where did the Modifications rail move?** The Modifications rail changed position from the right side to the left side of the editing canvas.
-* **Where are the Design and Browse toggles?** The Design/Browse toggles are displayed on top of the Properties rail.
-* **How do I undo and redo changes in the VEC?** Click the Undo icon to undo changes; to redo an action, expand the Undo/Redo button group and choose Redo.
-* **Which viewports can be selected on the Design canvas?** The Design canvas allows selecting viewports, including fit-to-screen, Desktop, Tablet, Mobile Landscape, and Mobile Portrait.
-
-**Troubleshooting:**
-
-* **The Modifications rail displays instead of the Components rail:** click the Show Components icon. The Show Components icon and the Show Modifications icon act as toggles that show the appropriate options.
+* **Which extension does the updated VEC require?** The Adobe Experience Cloud Visual Editing Helper extension, available in the Chrome Web Store.
+* **Where did the Modifications rail move?** It changed position from the right side to the left side of the editing canvas.
+* **How do I add a component to a page?** Select the component from the Components rail, hover over an existing element in the page, then choose to insert the component before or after the selected element.
+* **How do I show the Components rail again when the Modifications rail is displayed?** Click the Show Components icon. The Show Components icon and the Show Modifications icon act as toggles.
+* **How do I redo an action?** Expand the Undo/Redo button group and choose Redo.
+* **Can the Experiences rail be collapsed?** No, the Experiences rail cannot be collapsed.
 
 **Related pages:**
 
-* Visual Editing Helper extension required by the updated Visual Experience Composer: Visual Editing Helper extension (c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)
-* Assign Properties being a Target Premium feature: Target Premium (c-intro/intro.md)
-* Summary of the key UI changes in Target for Activities, Recommendations, and the Visual Experience Composer (VEC): Target Standard/Premium 25.2.1 (February 17, 2025) release notes (r-release-notes/release-notes-for-previous-releases.md)
-* Summary of the key UI changes in Target for the Offers Library: Target Standard/Premium 25.1.1 (January 9, 2025) release notes (r-release-notes/release-notes-for-previous-releases.md)
+* Extension that the updated VEC requires: Visual Editing Helper extension (c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)
+* Summary of the key UI changes for Activities, Recommendations, and the VEC: Target Standard/Premium 25.2.1 (February 17, 2025) release notes (r-release-notes/release-notes-for-previous-releases.md)
+* Summary of the key UI changes for the Offers Library: Target Standard/Premium 25.1.1 (January 9, 2025) release notes (r-release-notes/release-notes-for-previous-releases.md)
 * Brief overview of Target, with links for more in-depth information and step-by-step instructions: Understand the Target UI (c-intro/understand-the-target-ui.md)
 * Explanation of the updated VEC UI and its options: Visual Experience Composer options (c-experiences/c-visual-experience-composer/viztarget-options.md)
-* Common questions about the new Target UI and VEC, including navigation changes, feature locations, and the deprecation of the temporary UI version toggle: Target UI update FAQs (c-intro/updated-ui-faq.md)
+* Common questions about the new Target UI and the VEC, including navigation changes, feature locations, and the deprecation of the temporary UI version toggle: Target UI update FAQs (c-intro/updated-ui-faq.md)
 
 **Personas:**
 
-* **marketer:** Can select the Undo icon to undo changes, expand the Undo/Redo button group and choose Redo to redo an action, and select viewports including fit-to-screen, Desktop, Tablet, Mobile Landscape, and Mobile Portrait on the Design canvas. The page states that the updated Visual Experience Composer requires the Adobe Experience Cloud Visual Editing Helper extension available in the Chrome Web Store. Where: "FAQ".
+* **marketer:** Can use the updated Visual Experience Composer (VEC) to create, rename, or remove experiences in the Experiences rail, and to duplicate, delete, or redirect an experience with the More Actions icon. Can add a component by selecting it in the Components rail, hovering over an existing element, and inserting it before or after that element. Can change the properties of a selected element in the Properties rail, review changes in the Modifications rail, and switch between Design and Browse modes. Can select a viewport (fit-to-screen, Desktop, Tablet, Mobile Landscape, Mobile Portrait), zoom in or out, and use Undo and Redo. The page states that the Experiences rail cannot be collapsed and that the updated VEC requires the Adobe Experience Cloud Visual Editing Helper extension. Where: "Major changes to the VEC".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Select the Add icon in the Experiences rail to add a new experience.
-* **Next:** Learn the updated VEC UI and its options: Visual Experience Composer options (c-experiences/c-visual-experience-composer/viztarget-options.md)
+* **First minimal step:** Install the Adobe Experience Cloud Visual Editing Helper extension from the Chrome Web Store, which the updated Visual Experience Composer requires.
+* **Success check:** The VEC displays when an activity is created or an existing activity is edited, with the Experiences rail on the left side. Changes made with the Properties rail appear in the Modifications rail.
+* **Previous:** The updated VEC requires this extension, which is available in the Chrome Web Store: Visual Editing Helper extension (c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)
+* **Next:** To learn more about the updated VEC UI and its options: Visual Experience Composer options (c-experiences/c-visual-experience-composer/viztarget-options.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 323e29ad -->
+<!-- ai-section-version: 1 | source-hash: 36f7d5a5 -->

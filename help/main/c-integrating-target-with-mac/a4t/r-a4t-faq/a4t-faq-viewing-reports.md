@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '2627'
 ht-degree: 29%
@@ -140,7 +140,7 @@ A/B テストを実行すると、[Welchのt-test](https://en.wikipedia.org/wiki
 次の理由により、同じ訪問者を[!DNL Analytics]の複数のエクスペリエンスでカウントできます。
 
 * [!DNL Target] プロファイルの有効期限が切れているが、[!DNL Analytics] の Cookie がまだ残っている場合、 [!DNL Target] は該当の訪問者を別のユーザーであると判定しますが、[!DNL Analytics] は同一のユーザーであると判定します。
-* 訪問者が `mbox3rdPartyId` を使用している場合、その匿名の訪問者がサードパーティの ID プロファイルと結合されると、[!DNL Target] はサードパーティの ID と照合するために、訪問者に別のエクスペリエンスを割り当てることがあります。 詳しくは、[mbox3rdPartyID のリアルタイムプロファイル同期](/help/main/c-target/c-visitor-profile/3rd-party-id.md#concept_BF4113593F614987B1D3E359AE1C5732)を参照してください。
+* 訪問者が `mbox3rdPartyId` を使用している場合、その匿名の訪問者がサードパーティの ID プロファイルと結合されると、[!DNL Target] はサードパーティの ID と照合するために、訪問者に別のエクスペリエンスを割り当てることがあります。 詳しくは、[mbox3rdPartyID のリアルタイムプロファイル同期](/help/main/c-target/c-visitor-profile/3rd-party-id.md#real-time-profile-syncing)を参照してください。
 * [!DNL Analytics]は、同じ訪問者として異なるデバイスを[!DNL Target]とは異なる方法で追跡する可能性があります。これらのデバイスを追跡する方法は、[!DNL Target]の3rd パーティ ID設定が[!DNL Analytics]と異なります。
 
 +++

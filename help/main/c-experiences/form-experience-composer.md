@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -78,9 +78,9 @@ ht-degree: 4%
 
    ![](assets/form_2.png)
 
-1. 「**[!UICONTROL オーディエンスの絞り込みを追加]**」をクリックし、1つ以上の「[&#x200B; オーディエンス &#x200B;](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)」を選択してから、「**[!UICONTROL 完了]**」をクリックします。
+1. 「**[!UICONTROL オーディエンスの絞り込みを追加]**」をクリックし、1つ以上の「[&#x200B; オーディエンス &#x200B;](/help/main/c-target/target.md#get-started-audiences)」を選択してから、「**[!UICONTROL 完了]**」をクリックします。
 
-   **[!UICONTROL フォームベースのExperience Composer]**&#x200B;では、すべてのオーディエンス機能が改良に置き換えられました。 既存のアクティビティの絞り込みが[&#x200B; アクティビティのみのオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)に移行されました。
+   **[!UICONTROL フォームベースのExperience Composer]**&#x200B;では、すべてのオーディエンス機能が改良に置き換えられました。 既存のアクティビティの絞り込みが[&#x200B; アクティビティのみのオーディエンス &#x200B;](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)に移行されました。
 
 ## 場所へのコンテンツの追加 {#add-content}
 
@@ -128,7 +128,7 @@ ht-degree: 4%
 
 ### レコメンデーションまたはオファー決定の追加
 
-* **[!UICONTROL Recommendation]**&#x200B;を追加：**[!UICONTROL Recommendations]**&#x200B;のアクティビティで使用できます。 ページタイプを選択し、インターフェイスの手順に従います。 選択した基準カードには、これらの基準を編集するための直接リンクも含まれています。 [Recommendations アクティビティの作成](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)を参照してください。
+* **[!UICONTROL Recommendation]**&#x200B;を追加：**[!UICONTROL Recommendations]**&#x200B;のアクティビティで使用できます。 ページタイプをSelectし、インターフェイスの手順に従います。 選択した基準カードには、これらの基準を編集するための直接リンクも含まれています。 [Recommendations アクティビティの作成](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity)を参照してください。
 * **[!UICONTROL オファー決定を追加]**: 3段階のガイド付きワークフローの&#x200B;**[!UICONTROL ターゲティング]** ページで、手動の&#x200B;**[!UICONTROL A/B テスト]**&#x200B;および&#x200B;**[!UICONTROL エクスペリエンス ターゲティング]** （XT）アクティビティでのみ使用できます。 [!DNL Adobe Journey Optimizer]で作成されたオファーをアクティビティに追加して、最適な動的オファーとエクスペリエンスをオファー決定機能で提供します。 [&#x200B; オファー決定の使用](/help/main/c-integrating-target-with-mac/ajo/offer-decision.md)を参照してください。
 
 ## アクティビティを完了

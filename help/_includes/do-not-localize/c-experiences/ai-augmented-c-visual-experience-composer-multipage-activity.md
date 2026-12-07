@@ -13,57 +13,52 @@ For complete understanding, this information should be combined with the documen
 
 **Intents:**
 
-* Create a story over multiple pages with a design that is specific to each page.
-* Show the same offer with a different size and in a different location on each page type.
+* Understand what a multipage activity is and when to use it.
+* Add pages to an activity.
+* Specify the page name and URL of each page, and set the default page.
+* Design the way the offer looks on each page with the Visual Experience Composer.
 * Define different layouts for desktop and non-responsive mobile sites in the same experience.
-* Add pages to an activity by specifying the page name and URL.
-* Specify template rules for each page in a multipage test.
 
 **Glossary:**
 
-* **Multipage activity** *(product-specific)*: an activity in Adobe Target that creates a story over multiple pages, with a design that is specific to each page.
-* **Pages pane** *(product-specific)*: the pane that displays on the left of the screen after you click Add Additional Pages.
-
-**Applicability:**
-
-* Applies: activities where the same offer has a different appearance on multiple pages.
-* Applies: different layouts for desktop and non-responsive mobile sites.
+* **Multipage activity** *(product-specific)*: An activity in Adobe Target that creates a story over multiple pages, with a design that is specific to each page.
+* **Pages pane** *(product-specific)*: The pane that displays on the left of the screen after you select Add Additional Pages.
+* **Visual Experience Composer** *(product-specific)*: The tool used to design the way the offer looks on each page of the activity.
 
 **Terminology:**
 
-* Canonical name: Multipage activity
-* Variant: "multipage test"
-* Do not confuse: "multipage activity" ≠ "template test". A multipage activity is designed for activities where the same offer has a different appearance on multiple pages. If the offer appears the same on all pages, a template test is more efficient.
+* Canonical name: Multipage activity — variants: "multipage test"
 
 **FAQ:**
 
-* **When is a multipage activity used?** A multipage activity is used to create a story over multiple pages, with a design that is specific to each page.
-* **Can the same offer look different on each page?** Yes. For example, a prominent offer can be displayed on the home page, then reinforced with smaller offers on other relevant pages.
-* **Can a multipage activity define different layouts for desktop and mobile?** Yes, for desktop and non-responsive mobile sites.
-* **Can template rules be specified in a multipage test?** Yes. Template rules can be specified for each page in the multipage test.
+* **When is a multipage activity a good fit?** When the same offer has a different appearance on multiple pages, for example a free shipping offer with a different size and location on the landing page, a category page, and certain product pages.
+* **What if the offer appears the same on all pages?** The page states that a template test is more efficient.
+* **Can a multipage activity define different layouts for desktop and mobile?** Yes, for non-responsive mobile sites. If the site has a separate mobile site such as m.mysite.com, create a multipage activity, add m.mysite.com as separate pages, then apply mobile editing to make appropriate changes on the desktop version and the mobile version in the same experience.
+* **Can template rules be used in a multipage test?** Yes, template rules can be specified for each page in the multipage test.
 
 **Examples:**
 
-* Free shipping offer: an offer for free shipping with purchases above a certain amount can be tested. The offer can appear on the landing page, a category page, and certain product pages, with a different size and in a different location on each page type.
-* Separate mobile site such as m.mysite.com instead of `www.mysite.com`: create a multipage activity, add m.mysite.com as separate pages, then apply mobile editing to make appropriate changes on the desktop version and the mobile version in the same experience.
-* Template rules in a multipage test: a multipage test can run across the home page and all category pages by applying template rules to the category page in the multipage test.
+* An offer for free shipping with purchases above a certain amount can be tested. The offer can appear on the landing page, a category page, and certain product pages, with a different size and in a different location on each page type.
+* A prominent offer can be displayed on the home page, then reinforced with smaller offers on other relevant pages.
+* A multipage test can run across the home page and all category pages by applying template rules to the category page in the multipage test.
 
 **Related pages:**
 
 * Responsive mobile sites: mobile experience editing (c-experiences/c-visual-experience-composer/mobile-viewports.md)
-* Offer appears the same on all pages: template test (c-experiences/c-visual-experience-composer/temtest.md)
-* Template rules for each page in the multipage test: Include the same experience on similar pages (c-experiences/c-visual-experience-composer/temtest.md)
+* Offer that appears the same on all pages: template test (c-experiences/c-visual-experience-composer/temtest.md)
+* Template rules for each page in a multipage test: Include the same experience on similar pages (c-experiences/c-visual-experience-composer/temtest.md)
 
 **Personas:**
 
-* **marketer:** Can add pages to a multipage activity by selecting the Configure icon, then Add Additional Pages, which displays a Pages pane on the left of the screen. Can select Add Page to add an additional page, specify the page name and URL, then select Save. Can use the Visual Experience Composer to design the way the offer looks on each page, since each page added to the activity can have its own design of the offer. Where: "Add pages to an activity".
+* **marketer:** Can add pages to a multipage activity by selecting Configure and Add Additional Pages. Can specify the page name and URL of each page and set the default page. Can design the offer on each page with the Visual Experience Composer. Where: "Add pages to an activity".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Select the Configure icon, then select Add Additional Pages.
-* **Success check:** A Pages pane displays on the left of the screen.
+* **First minimal step:** Select the Configure icon, then select Add Additional Pages to open the Pages pane.
+* **Success check:** A Pages pane displays on the left of the screen, where you can add each page with its name and URL.
+* **Next:** The site is a responsive mobile site: mobile experience editing (c-experiences/c-visual-experience-composer/mobile-viewports.md); The offer appears the same on all pages, where a template test is more efficient: template test (c-experiences/c-visual-experience-composer/temtest.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: e4c149f1 -->
+<!-- ai-section-version: 1 | source-hash: 563fc766 -->

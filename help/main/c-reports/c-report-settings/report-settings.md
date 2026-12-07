@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 15%
@@ -103,7 +103,7 @@ ht-degree: 15%
 | 1 | **[!UICONTROL プリセット]** | Select ドロップダウンリストから保存されたプリセット。 [&#x200B; プリセットの作成と管理](#create-and-manage-presets)を参照してください。 |
 | 2 | **[!UICONTROL その他のオプション]** （![その他のオプション アイコン &#x200B;](/help/main/assets/icons/MoreSmallListVert.svg)） | **[!UICONTROL 新しい名前で保存]**&#x200B;および&#x200B;**[!UICONTROL 削除]** オプションにアクセスします。 |
 | 3 | **[!UICONTROL レポート指標]** | グラフとグラフに表示する別の[成功指標](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)または複数の指標をSelectします。 デフォルトでは、アクティビティの作成時に成功指標の設定で決定される指標が、主な指標になります。 設定を変更してアクティビティを再度保存すると、レポート用のプライマリ指標が更新されます。 複数の指標の選択について詳しくは、[&#x200B; レポートで複数の指標を表示](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics)を参照してください。 |
-| 4 | **[!UICONTROL オーディエンス]** | レポートに表示されるオーディエンスを変更します。 詳しくは、[オーディエンス](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)を参照してください。 |
+| 4 | **[!UICONTROL オーディエンス]** | レポートに表示されるオーディエンスを変更します。 詳しくは、[オーディエンス](/help/main/c-target/target.md#get-started-audiences)を参照してください。 |
 | 5 | **[!UICONTROL プリセット日付範囲]** | プリセットの日付範囲を選択します。 [日付範囲](#date-range)を参照してください。 |
 | 6 | **[!UICONTROL 開始日]** | レポートの現在の日付範囲の開始日を表示します。 |
 | 7 | **[!UICONTROL 終了日]** | レポートの現在の日付範囲の終了日を表示します。 **[!UICONTROL カレンダー]** （![&#x200B; カレンダーアイコン &#x200B;](/help/main/assets/icons/Calendar.svg)）アイコンをクリックして、新しい&#x200B;**[!UICONTROL 開始]**&#x200B;および&#x200B;**[!UICONTROL 終了]**&#x200B;日を選択します。 |

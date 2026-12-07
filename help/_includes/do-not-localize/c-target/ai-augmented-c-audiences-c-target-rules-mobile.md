@@ -9,64 +9,77 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** The page explains how to create audiences in Adobe Target (AT) that target mobile devices based on parameters such as mobile device, type of device, device vendor, and screen dimensions, and which considerations apply to iOS 12.2 or later, Safari 14.0.2 or later, and custom scripts.
+* **TL;DR:** The page explains how to create an Adobe Target audience that targets mobile devices with the Mobile category of the audience builder, how DeviceAtlas-based mobile targeting works, and what to consider for iOS, Safari and custom scripts.
 
 **Intents:**
-* Create an audience that targets mobile devices with the Mobile option in the audience builder.
-* Choose a mobile device property, such as Device Model, Device Vendor, Is Mobile Phone, Is Tablet, OS, Screen Height (px), or Screen Width (px).
-* Understand why iPhone models are detected with additional parameters.
-* Understand the limits of targeting devices running iOS 12.2 or later and Safari 14.0.2 (or later).
-* Check whether custom scripts on the page modify `navigator.userAgent` when mobile device targeting does not behave as expected.
+
+* Create an audience that targets mobile devices based on the device that visitors use.
+* Choose among the mobile device properties offered by the Mobile category.
+* Understand how mobile targeting works through DeviceAtlas and User-Agent string analysis.
+* Understand which parameters Target collects to detect iPhones and other Apple devices.
+* Identify the considerations for devices running iOS 12.2 or later and Safari 14.0.2 or later.
+* Check why mobile device targeting is not behaving as expected.
 
 **Glossary:**
-* **Mobile** (audience option): the option dragged and dropped into the audience builder pane to target mobile devices. *(product-specific)*
-* **Mobile device property options:** Device Marketing Name, Device Model, Device Vendor, Is Mobile Device, Is Mobile Phone, Is Tablet, OS, Screen Height (px), Screen Width (px). *(product-specific)*
-* **DeviceAtlas:** a service of DotMobi that delivers mobile targeting; a comprehensive database of mobile devices built on data compiled from numerous sources, including manufacturers and network operators.
-* **devicePixelRatio:** a String parameter, the ratio between physical pixels and device-independent pixels (dips) on the browser, for example "1.5" or "2". *(product-specific)*
-* **screenOrientation:** a String parameter; the device and the browser's JavaScript engine support Device Orientation; can be Landscape or Portrait. *(product-specific)*
-* **webGLRenderer:** a String parameter, the browser renderer of the graphics driver. *(product-specific)*
+
+* **Mobile (audience builder category)** *(product-specific)*: Category of the audience builder that targets mobile devices based on parameters such as mobile device, type of device, device vendor, screen dimensions and more.
+* **DeviceAtlas:** Service of DotMobi that delivers mobile targeting. It is a comprehensive database of mobile devices built on data compiled from numerous sources, including manufacturers and network operators, then verified, cross-referenced and validated.
+* **User-Agent string (UA):** The string that device detection analyzes to identify the device.
+* **devicePixelRatio:** Parameter of type String. Ratio between physical pixels and device-independent pixels (dips) on the browser, for example "1.5" or "2".
+* **screenOrientation:** Parameter of type String. The device and the browser's JavaScript engine support Device Orientation. Can be Landscape or Portrait.
+* **webGLRenderer:** Parameter of type String. Browser renderer of the graphics driver.
 
 **Guardrails:**
-* iOS 12.2 or later: audiences with rules defined by Device Marketing Name and Device Model that specify iPhone models are impacted. Target can no longer target users who have iPhones with iOS 12.2 (or later) installed on them. If those users do not have iOS 12.2 (or later), the iPhone Model targeting continues to work correctly.
+
+* More than one mobile device property can be chosen, and multiple selections are joined with an OR operator.
+* Some device manufacturers, such as Apple, disable device detection by not providing enough information in the UA. Apple devices do not share device model-specific tokens in the UA, so it is not possible to detect iPhone models (such as iPhone 12 Pro, iPhone 12 and iPhone 11 Pro Max) using a simple keyword-based method.
+* Rules defined by Device Marketing Name and Device Model that specify iPhone Models are impacted by the changes introduced in iOS 12.2. Target can no longer target users who have iPhones with iOS 12.2 (or later) installed. If those users do not have iOS 12.2 (or later), the iPhone Model targeting continues to work correctly.
 * The iOS 12.2 (or later) update does not affect the identification of these models, because they do not support upgrading to iOS 12.2: iPhone, iPhone 3G, iPhone 3GS, iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPad, iPad 2, iPad / Retina display, iPad Retina (4th Generation), iPod Touch 4, and iPod Touch 5.
-* Safari 14.0.2 (or later) on macOS: because of a known issue involving Apple's user agents and DeviceAtlas, Target incorrectly identifies Safari on Mac and iPad devices when mobile rules are used.
+* When mobile rules target devices running Safari version 14.0.2 (or later) on macOS, Target incorrectly identifies Safari on Mac and iPad devices, due to a known issue involving Apple's user agents and DeviceAtlas. The page states that this issue will be addressed in the future.
 
 **Prerequisites and permissions:**
-* To use the additional parameters (devicePixelRatio, screenOrientation, webGLRenderer) that Target collects to detect iPhones and other Apple devices, customers using at.js must upgrade to at.js version 1.5.0 (or later).
+
+* Customers using at.js must upgrade to at.js version 1.5.0 (or later) to collect the additional parameters used to detect iPhones and other Apple devices.
 
 **Terminology:**
-* Canonical name: Mobile (audience option)
-* Acronym: AT (Adobe Target)
+
+* Canonical name: Mobile (category of the audience builder) — variants: Mobile audience.
+* Canonical name: Adobe Target — Acronym: AT — variants: Target.
+* Option labels: Device Marketing Name, Device Model, Device Vendor, Is Mobile Device, Is Mobile Phone, Is Tablet, OS, Screen Height (px), Screen Width (px).
 
 **FAQ:**
-* Which options can I select after I click Select on the Mobile audience? You can select one of these options: Device Marketing Name, Device Model, Device Vendor, Is Mobile Device, Is Mobile Phone, Is Tablet, OS, Screen Height (px), or Screen Width (px).
-* Can I choose more than one mobile device property? Yes, you can choose more than one mobile device property, and multiple selections are joined with an OR operator.
-* How can I target by mobile device carrier? You can target by mobile device carrier using the Geo settings.
-* Why does Target collect additional data to detect iPhones? Device detection is accomplished by analyzing User-Agent strings, and Apple devices do not share device model-specific tokens in the UA, so it is not possible to detect iPhone models using a simple keyword-based method.
-* Can Target target users who have iPhones with iOS 12.2 (or later) by iPhone model? No, Target can no longer target users who have iPhones with iOS 12.2 (or later) installed on them with rules defined by Device Marketing Name and Device Model that specify iPhone models.
-* What must customers using the Mobile SDK do to apply the detection of iPhones and other Apple devices? Customers using the Mobile SDK do not need to do anything to apply this functionality.
+
+* **How do I create an audience that targets mobile devices?** In the Target interface, select Audiences > Create Audience, name the audience, drag and drop Mobile into the audience builder pane, select one of the options, optionally set up additional rules, then select Done.
+* **Can I select more than one mobile device property?** Yes. More than one mobile device property can be chosen, and multiple selections are joined with an OR operator.
+* **Which service delivers mobile targeting?** DeviceAtlas, a service of DotMobi, delivers mobile targeting. Device detection is accomplished by analyzing User-Agent strings.
+* **Can Target target iPhones with iOS 12.2 or later by iPhone model?** No. Target can no longer target users who have iPhones with iOS 12.2 (or later) installed when the rules are defined by Device Marketing Name and Device Model that specify iPhone Models.
+* **Where is targeting by mobile device carrier available?** In the Geo settings.
 
 **Troubleshooting:**
-* Mobile device targeting is not behaving as expected: any custom script on the page that modifies `navigator.userAgent` before Target reads it can cause device targeting to fail, because mobile device targeting relies on the User-Agent string. A custom script that listens for all events instead of the specific event it needs could unintentionally intercept a Web SDK event and overwrite `navigator.userAgent`; as a result, Target receives incorrect device information instead of the visitor's actual device, and the expected experience is not delivered. Check whether any custom scripts or event listeners on the page modify `navigator.userAgent`, and scope those listeners as narrowly as possible so they do not unintentionally intercept Target or Web SDK events.
+
+* Mobile device targeting is not behaving as expected, or the expected experience is not delivered: mobile device targeting relies on the User-Agent string, so any custom script on the page that modifies `navigator.userAgent` before Target reads it can cause device targeting to fail. If a website has a custom script that listens for all events instead of the specific event it needs, the script could unintentionally intercept a Web SDK event and overwrite `navigator.userAgent`, so Target receives incorrect device information instead of the actual device of the visitor. The page says to check whether any custom scripts or event listeners on the page modify `navigator.userAgent`, and to scope those listeners as narrowly as possible so that they do not unintentionally intercept Target or Web SDK events.
 
 **Examples:**
-* To show different content to users who visit a page using a phone than to users who visit using a computer, select the Mobile audience, then select the Is Mobile Phone option, and add any specific details that are important, such as the type of phone and the size of the screen (in pixels).
-* The page illustrates an audience that targets visitors using devices manufactured by Google that are mobile devices.
+
+* To show different content to users who visit a page using a phone than to users who visit using a computer, select the Mobile audience, then select the Is Mobile Phone option. Specific details that are important for the activity can then be added, such as the type of phone and the size of the screen (in pixels).
+* The page illustrates an audience targeting visitors using devices manufactured by Google that are mobile devices.
 
 **Related pages:**
+
 * Targeting by mobile device carrier: Geo settings (c-target/c-audiences/c-target-rules/geo.md)
 
 **Personas:**
 
-* **marketer:** Can create an audience in the Target interface by selecting Audiences > Create Audience, naming it with an optional description, and dragging and dropping Mobile into the audience builder pane. Can select Device Marketing Name, Device Model, Device Vendor, Is Mobile Device, Is Mobile Phone, Is Tablet, OS, Screen Height (px) or Screen Width (px), set up additional rules as an option, and select Done. The page states that multiple mobile device property selections are joined with an OR operator. Where: "Mobile".
-* **developer:** Can collect the devicePixelRatio, screenOrientation and webGLRenderer parameters and pass them as mbox parameters when using a custom integration (not using at.js or the Mobile SDK). The page states that, for the additional data Target collects to detect iPhones and other Apple devices, customers using at.js must upgrade to at.js version 1.5.0 (or later) and customers using the Mobile SDK do not need to do anything to apply this functionality. Where: "Mobile".
+* **marketer:** Can create an audience with Audiences > Create Audience, drag and drop Mobile into the audience builder pane. Can select options such as Device Marketing Name, Device Model, Device Vendor, Is Mobile Device, Is Mobile Phone, Is Tablet, OS, Screen Height (px) and Screen Width (px). The page states that more than one mobile device property can be chosen and that multiple selections are joined with an OR operator. Where: "Create an audience that targets mobile devices".
+* **developer:** Can collect the devicePixelRatio, screenOrientation and webGLRenderer parameters, all of type String, and pass them as mbox parameters in a custom integration that does not use at.js or the Mobile SDK. Can check whether custom scripts or event listeners modify `navigator.userAgent`. The page states that customers using at.js must upgrade to at.js version 1.5.0 (or later). Where: "Parameters collected for Apple devices".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** In the Target interface, select Audiences > Create Audience, then name the audience and drag and drop Mobile into the audience builder pane.
-* **Next:** To target by mobile device carrier: Geo settings (c-target/c-audiences/c-target-rules/geo.md)
+* **First minimal step:** In the Target interface, select Audiences > Create Audience, name the audience, and drag and drop Mobile into the audience builder pane.
+* **Success check:** The page shows an audience that targets visitors using devices manufactured by Google that are mobile devices.
+* **Next:** To target by mobile device carrier, which is available in the Geo settings: Geo settings (c-target/c-audiences/c-target-rules/geo.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 2ca45818 -->
+<!-- ai-section-version: 1 | source-hash: 275f52e2 -->

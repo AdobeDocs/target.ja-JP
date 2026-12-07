@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -217,25 +217,25 @@ ht-degree: 23%
 
 +++ 特定のアクティビティ専用のオーディエンスセグメントを作成できますか？ このようなオーディエンスは、再利用がないので、オーディエンスライブラリで作成しないでください。
 
-[&#x200B; アクティビティ専用オーディエンス機能](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)は、アクティビティにローカルなオーディエンスを定義します。
+[&#x200B; アクティビティ専用オーディエンス機能](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)は、アクティビティにローカルなオーディエンスを定義します。
 
 +++
 
 +++ 場所を基準にユーザーをターゲットに設定するには、どうすればよいですか？
 
-場所に基づいて[地域オーディエンス &#x200B;](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670)がユーザーをターゲティングします。 このページでは、この機能の精度レベルについても説明します。
+場所に基づいて[地域オーディエンス &#x200B;](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo)がユーザーをターゲティングします。 このページでは、この機能の精度レベルについても説明します。
 
 +++
 
 +++ セッション内で、ページ上の属性を基準にユーザーをターゲットに設定することはできますか？
 
-最適な方法は、mboxと[&#x200B; カスタムオーディエンス &#x200B;](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)を使用して、適切なエクスペリエンスを提供することです。
+最適な方法は、mboxと[&#x200B; カスタムオーディエンス &#x200B;](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters)を使用して、適切なエクスペリエンスを提供することです。
 
 +++
 
 +++ 複数の訪問にまたがり、訪問者属性を基にしてエクスペリエンスを提供することはできますか？ 2 つのグループにランダムでトラフィックを分割することはできますか？
 
-[&#x200B; プロファイルスクリプト機能](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)は、エクスペリエンスをパーソナライズするための強力な方法ですが、コードを記述する必要があります。
+[&#x200B; プロファイルスクリプト機能](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts)は、エクスペリエンスをパーソナライズするための強力な方法ですが、コードを記述する必要があります。
 
 +++
 
@@ -403,7 +403,7 @@ CSS セレクターはサイズ セレクターです。 このセクション�
 
 +++ [!DNL Target]の利用可能状況を知るにはどうすればよいですか？
 
-[Adobe システムのステータス ページ &#x200B;](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)には、[!DNL Adobe]製品と[!DNL Target]を含む[!DNL Experience Cloud]製品のステータスが表示されます。 このページは、問題がシステムの更新によるものか、定期的なメンテナンスによるものかを判断するのに役立ちます。
+[Adobe システムのステータス ページ &#x200B;](/help/main/r-release-notes/system-status-updates.md)には、[!DNL Adobe]製品と[!DNL Target]を含む[!DNL Experience Cloud]製品のステータスが表示されます。 このページは、問題がシステムの更新によるものか、定期的なメンテナンスによるものかを判断するのに役立ちます。
 
 +++
 

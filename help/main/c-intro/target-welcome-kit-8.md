@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: 696be0b630b9d9519623ea6198ca15b98ccfba0f
 workflow-type: tm+mt
 source-wordcount: '230'
 ht-degree: 10%
@@ -53,3 +53,5 @@ ht-degree: 10%
 ウェルカムキットには、Microsoft PowerPointの[&#x200B; エグゼクティブサマリー結果テンプレート &#x200B;](/help/main/assets/executive-summary.zip)が含まれています。 組織のカラースキームとロゴを使用してテンプレートをリブランディングし、最初のテストまたはパーソナライゼーションアクティビティの結果を表示します。 アクティビティプランナーと同様に、テンプレートはスタンドアロンファイルとしてウェルカムキットに含まれます。 次の画像は、テンプレートと、各領域に含める情報のタイプの例を示しています。
 
 ![エグゼクティブサマリーレポート](/help/main/c-intro/assets/executive-summary-report.png)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-8.md}}

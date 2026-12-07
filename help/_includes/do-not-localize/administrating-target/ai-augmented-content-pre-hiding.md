@@ -9,50 +9,61 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Explains how content pre-hiding reduces flicker by hiding only the parts of the page that your Adobe Target activities personalize during page loading, using an account-level setting, the Content pre-hiding library on the page, and a per-activity option.
+* **TL;DR:** Content pre-hiding reduces flicker by hiding only the parts of the page that the activities personalize during page loading, and it is enabled for the account and then controlled for each activity.
 
 **Intents:**
-* Enable content pre-hiding for the instance in Administration > Implementation.
-* Update the Pre-hiding timeout in seconds.
+
+* Understand how content pre-hiding reduces flicker and empty screen time.
+* Enable content pre-hiding for the account and set the Pre-hiding timeout.
 * Download the Content pre-hiding library and add it to the page `<head>`.
-* Enable or disable content pre-hiding for an individual activity in Goals & Settings.
-* Understand how the rule set is built and kept aligned with the activities that are live.
+* Opt an individual activity in or out of content pre-hiding in Goals & Settings.
+* Identify which activity types content pre-hiding supports.
 
 **Glossary:**
-* **Flicker:** the brief appearance of default content that is then replaced by personalized content from Adobe Target when a visitor loads a page.
-* **Content pre-hiding** *(product-specific)*: hiding only the parts of the page that your activities personalize during page loading.
-* **Rule set** *(product-specific)*: the list of selectors and regions that delivery may change, which Target builds from live activities.
-* **Content pre-hiding library** *(product-specific)*: the file that you download and add to the page `<head>`; it fetches the rule set from the Adobe CDN and pre-hides matching elements only while personalized content is still loading.
+
+* **Flicker:** the visible switch when default content appears briefly and is then replaced by personalized content from Adobe Target.
+* **Content pre-hiding** *(product-specific)*: the feature that manages flicker by hiding only the parts of the page that the activities personalize during page loading.
+* **Rule set** *(product-specific)*: the list of the selectors and regions that delivery may change, built by Adobe Target from live activities.
+* **Content pre-hiding library** *(product-specific)*: the library added to the page `<head>`; it fetches the rule set from the Adobe CDN on each page load and pre-hides the matching elements only while personalized content is still loading.
+* **Pre-hiding timeout** *(product-specific)*: a setting in Administration > Implementation, expressed in seconds.
+* **Visual Experience Composer (VEC)** and **Enhanced Experience Composer**: the activity types from which the rule set is built.
+
+**Guardrails:**
+
+* Content pre-hiding is off by default for the account and for the instance until it is enabled.
+* The rule set is built from live Visual Experience Composer and Enhanced Experience Composer activities. Form-Based Composer activities, custom code, and redirect experiences are not supported.
+* In Goals & Settings, Content pre-hiding can be disabled for an individual activity only if it is enabled at the account level.
 
 **Prerequisites and permissions:**
-* To enable content pre-hiding for the instance, you must be an **Administrator**.
-* The Content pre-hiding library must be added to the `<head>` of all the pages where you run personalization activities, so that it loads before at.js or the Web SDK.
-* Content pre-hiding must be enabled at the account level before you can disable it for individual activities.
 
-**Applicability:**
-* Does not apply: Form-Based Composer activities (not supported).
+* Only an Administrator can enable content pre-hiding for the instance.
 
 **Terminology:**
-* Canonical name: Content pre-hiding — variants: pre-hiding
+
+* Canonical name: Content pre-hiding
 * Acronym: VEC (Visual Experience Composer)
+* Synonyms: "account" = "instance" (the page uses both words for the level at which content pre-hiding is enabled)
+* Do not confuse: the account-level setting (Administration > Implementation, Content pre-hiding menu) ≠ the activity-level setting (Goals & Settings, Enable content pre-hiding option)
 
 **FAQ:**
-* Is content pre-hiding on by default? No. It is off by default, and it is off for your instance until you enable it.
-* Who can enable content pre-hiding for the instance? An Administrator.
-* Where do I enable content pre-hiding for the instance? In Administration > Implementation, from the Content pre-hiding menu; then click Save.
-* Where do I add the downloaded file? Add it to the page `<head>` so it loads before at.js or the Web SDK.
-* Can I disable content pre-hiding for an individual activity? Yes, in Goals & Settings, but only if it is enabled at the account level.
-* Do I need to edit my page code each time an activity goes live? No. After you save and as activities go live or are deactivated, the rule set is updated so pre-hiding stays aligned with what is actually delivering, without edits to your page code for each launch.
+
+* **What does content pre-hiding do?** It hides only the parts of the page that the activities personalize during page loading, so customers see less flicker and less empty screen time.
+* **Is content pre-hiding on by default?** No. It is off by default and is off for the instance until it is enabled.
+* **Who can enable it for the account?** Only an Administrator can enable content pre-hiding for the instance.
+* **Where do I place the downloaded file?** Add it to the page `<head>` so that it loads before at.js or the Web SDK.
+* **Which activities are supported?** Live Visual Experience Composer and Enhanced Experience Composer activities. Form-Based Composer activities, custom code, and redirect experiences are not supported.
+* **Do I need to edit the page code for each launch?** No. As activities go live or are deactivated, the rule set is updated without edits to the page code for each launch.
 
 **Personas:**
 
-* **admin:** Can enable content pre-hiding for the instance in Administration > Implementation, from the Content pre-hiding menu, then select Save. Can add the downloaded file to the page `<head>` so it loads before at.js or the Web SDK. Can disable content pre-hiding for an individual activity in Goals & Settings, but only if it is enabled at the account level. Where: "FAQ".
+* **admin:** Can enable content pre-hiding for the account in Administration > Implementation, update the Pre-hiding timeout in seconds, and select Save to apply the settings to the instance. Can select Download and add the file to the page `<head>` so that it loads before at.js or the Web SDK. The page states that only an Administrator can enable content pre-hiding for the instance. Where: "Enable content pre-hiding for the account".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** To enable content pre-hiding for the instance, you must be an Administrator. Select Administration > Implementation, then enable content pre-hiding from the Content pre-hiding menu and select Save.
+* **First minimal step:** In Target, select Administration > Implementation, and enable the Content pre-hiding option from the Content pre-hiding menu.
+* **Success check:** The instance uses the saved content pre-hiding and timeout settings as the default for the activities that opt in.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 04dab723 -->
+<!-- ai-section-version: 1 | source-hash: 7cf3afc5 -->
