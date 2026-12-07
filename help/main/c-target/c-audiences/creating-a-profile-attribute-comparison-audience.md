@@ -89,7 +89,7 @@ ht-degree: 25%
 
 詳しくは、次のビデオと、この機能を使用できるシナリオを参照してください。
 
->[!VIDEO](https://video.tv.adobe.com/v/23218/)
+>[!VIDEO](https://video.tv.adobe.com/v/328272?captions=jpn)
 
 +++
 
