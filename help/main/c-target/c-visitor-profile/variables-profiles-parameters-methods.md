@@ -131,7 +131,7 @@ ht-degree: 42%
 | mbox.param(&#39;param_name&#39;) |  |
 | リクエストごとに自動的に渡されるパラメーター：<ul><li>mbox.param(&#39;browserHeight&#39;)</li><li>mbox.param(&#39;browserTimeOffset&#39;)</li><li>mbox.param(&#39;browserWidth&#39;)</li><li>mbox.param(&#39;colorDepth&#39;)</li><li>mbox.param(&#39;mboxXDomain&#39;)</li><li>mbox.param(&#39;mboxTime&#39;)</li><li>mbox.param(&#39;screenHeight&#39;)</li><li>mbox.param(&#39;screenWidth&#39;)</li></ul> |  |
 | 発注 mbox と共に渡されるパラメーター：<ul><li>mbox.param(&#39;orderId&#39;)</li><li>mbox.param(&#39;orderTotal&#39;)</li><li>mbox.param(&#39;productPurchasedId&#39;)</li></ul> |  |
-| mbox3rdPartyId | 顧客 ID と Target の mboxPCID を同期するための mbox パラメーター。 顧客IDとは、CRM ID、メンバーシップ IDなど、企業が訪問者を追跡するために使用するIDです。 このIDを使用して、プロファイル APIと[顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank}を介して情報を追加できます。 |
+| mbox3rdPartyId | 顧客 ID と Target の mboxPCID を同期するための mbox パラメーター。 顧客IDとは、CRM ID、メンバーシップ IDなど、企業が訪問者を追跡するために使用するIDです。 このIDを使用して、プロファイル APIと[顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ja){target=_blank}を介して情報を追加できます。 |
 | mboxPageValue | mbox の呼び出しごとに、ページに値が割り当てられます。 |
 | mboxDebug | デバッグ情報にのみ使用されます。 at.jsが検索するページ URLに追加されました。 |
 | mboxOverride.browserIp | 実際の場所とは異なる地域を設定し、別の場所でどのように見えるかをテストします。 以下のメモを参照してください。 |

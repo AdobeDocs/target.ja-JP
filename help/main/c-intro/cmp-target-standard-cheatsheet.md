@@ -90,7 +90,7 @@ ht-degree: 23%
 
 +++ [!DNL Adobe]には、[!DNL Target]に関する回答や詳細情報を見つけることができるコミュニティ/フォーラムがありますか？
 
-[Target コミュニティフォーラム &#x200B;](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}は、[!DNL Target]人の実務担当者を結び付けます。 メンバーは専門知識を共有し、質問し、[!DNL Target]を使用してパーソナライゼーションと実験を推進する他のユーザーと共同作業を行います。 コミュニティの成功は、積極的な参加にかかっています。そのため、インサイトと体験を提供することは、他のメンバーの成功に役立ちます。
+[Target コミュニティフォーラム &#x200B;](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ja){target=_blank}は、[!DNL Target]人の実務担当者を結び付けます。 メンバーは専門知識を共有し、質問し、[!DNL Target]を使用してパーソナライゼーションと実験を推進する他のユーザーと共同作業を行います。 コミュニティの成功は、積極的な参加にかかっています。そのため、インサイトと体験を提供することは、他のメンバーの成功に役立ちます。
 
 +++
 
@@ -348,7 +348,7 @@ CSS セレクターはサイズ セレクターです。 このセクション�
 統合の次の側面は、主な機能を提供します。
 
 * [Analytics for Target（A4T）](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
+* [顧客属性](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ja)
 * [オーディエンス](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
