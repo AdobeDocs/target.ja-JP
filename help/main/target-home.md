@@ -80,7 +80,7 @@ ht-degree: 20%
 
 ::::landing-cards-container
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=ja)
 
 Target の概要
 
@@ -90,7 +90,7 @@ Target の概要
 :::
 
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
 
 Target の UI について
 
@@ -100,7 +100,7 @@ Target の UI について
 :::
 
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/vial.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/vial.svg?lang=ja)
 
 アクティビティ
 
@@ -110,7 +110,7 @@ Target の UI について
 :::
 
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg?lang=ja)
 
 エクスペリエンスとオファー
 
@@ -125,7 +125,7 @@ Target の UI について
 
 ::::landing-cards-container
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/users.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/users.svg?lang=ja)
 
 オーディエンス
 
@@ -135,7 +135,7 @@ Target の UI について
 :::
 
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/bullseye.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/bullseye.svg?lang=ja)
 
 レコメンデーション
 
@@ -150,7 +150,7 @@ Target の UI について
 
 ::::landing-cards-container
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/chart-line.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/chart-line.svg?lang=ja)
 
 レポート
 
@@ -160,7 +160,7 @@ Target の UI について
 :::
 
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg?lang=ja)
 
 Adobe Experience Cloudとの統合
 
@@ -175,7 +175,7 @@ Adobe Experience Cloudとの統合
 
 ::::landing-cards-container
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/gear.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/gear.svg?lang=ja)
 
 Target の管理
 
@@ -185,7 +185,7 @@ Target の管理
 :::
 
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=ja)
 
 Adobe Target開発者ガイド
 
@@ -195,7 +195,7 @@ Adobe Target開発者ガイド
 :::
 
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg?lang=ja)
 
 Target のトラブルシューティング
 
@@ -205,7 +205,7 @@ Target のトラブルシューティング
 :::
 
 :::
-![アイコン](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg?lang=ja)
 
 リソースおよび連絡先情報
 
@@ -220,4 +220,4 @@ Target のトラブルシューティング
 
 | Adobe [!DNL Target] ソリューションに関するヘルプ | [!DNL Adobe Experience Cloud] リソース |
 |--- |--- |
-| <ul><li>[[!DNL Adobe Target] 学習とサポート &#x200B;](https://helpx.adobe.com/jp/support/target.html)</li><li>[&#x200B; プレミアム  [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API ドキュメント](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=ja){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target コミュニティフォーラム &#x200B;]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community)</li><li>[[!DNL Experience Cloud] リリースノート](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja)</li><li>[[!DNL Experience Cloud] ヘルプホーム](https://helpx.adobe.com/jp/support/experience-cloud.html)</li><li>[[!DNL Adobe]  トレーニングとチュートリアル &#x200B;](https://helpx.adobe.com/jp/learning.html?promoid=KAUDK)</li></ul> |
+| <ul><li>[[!DNL Adobe Target] 学習とサポート &#x200B;](https://helpx.adobe.com/jp/support/target.html)</li><li>[&#x200B; プレミアム  [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API ドキュメント](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=ja){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target コミュニティフォーラム &#x200B;]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ja)</li><li>[[!DNL Experience Cloud] リリースノート](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja)</li><li>[[!DNL Experience Cloud] ヘルプホーム](https://helpx.adobe.com/jp/support/experience-cloud.html)</li><li>[[!DNL Adobe]  トレーニングとチュートリアル &#x200B;](https://helpx.adobe.com/jp/learning.html?promoid=KAUDK)</li></ul> |
