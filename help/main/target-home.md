@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: d44b2c82b8bfc1c0467879ba8e7a411f1affdcfd
 workflow-type: tm+mt
-source-wordcount: '728'
-ht-degree: 28%
+source-wordcount: '665'
+ht-degree: 20%
 ---
 # [!DNL Adobe Target]業務担当者ガイド
 
@@ -38,37 +38,31 @@ ht-degree: 28%
 
 **最終更新日：2026年6月17日（[変更内容を見る](r-release-notes/doc-change.md)）**
 
+## 新機能 {#whats-new}
+
+[!DNL Adobe Target]製品およびドキュメントの最新の機能強化を確認します。 機能、改善点、修正点の包括的なリストについては、[&#x200B; リリースノート &#x200B;](r-release-notes/release-notes.md)を参照してください。
+
 >[!BEGINTABS]
 
->[!TAB 最新情報]
+>[!TAB Adobe Targetの 同僚]
 
-**[!DNL Adobe Target]MCP サーバー（パブリック Beta）**
+組織が[!DNL Coworker]へのアクセス権を持っている場合、**オーディエンス** ライブラリと&#x200B;**オファー** ライブラリには、各オーディエンスと各コードオファーに対する&#x200B;**同僚に質問** メニューが追加されるようになりました。 **アクティビティ**&#x200B;のリストには、各アクティビティに「**ライブテストを確認**」ボタンと「**同僚に質問**」メニューが含まれています。
 
-[!DNL Adobe Target]は、Claude、Cursor、ChatGPTなど、MCP互換アプリケーション内で実験、パーソナライゼーション、およびレポート操作を直接表示するMCP （Model Context Protocol） サーバーを提供するようになりました。
-
-[![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md)
-
->[!TAB 更新されたターゲット UI]
-
-**簡単に[!DNL Target]を探索**
-
-UIは明瞭性と効率性を考慮して設計されており、[!DNL Target]を最大限に活用できます。 詳細な記事やステップバイステップの説明への直接リンクなど、迅速な対応に役立つリソースをご確認ください。
-
-[![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/c-intro/understand-the-target-ui.md)
-
-*[!DNL *Targe]t UIの更新に関するFAQ**
-
-このFAQでは、ナビゲーションの変更、機能の場所、一時的なUI バージョンの廃止トグルなど、新しい[!DNL Target] UIと&#x200B;**[!UICONTROL Visual Experience Composer]** （VEC）に関する一般的な質問に対応しています。 マーケター、開発者、管理者のいずれであっても、このFAQは、スムーズに移行し、更新されたUIを最大限に活用するのに役立ちます。
-
-[![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/c-intro/updated-ui-faq.md)
-
->[!TAB AI共同作業者]
-
-**[!DNL Adobe Experience Platform]**&#x200B;で[!DNL Coworker]に会う
-
-[!DNL Coworker]は[!DNL Adobe Experience Cloud]を操作するためのスマート ガイドです。 [!DNL Target]や[!DNL Coworker]などの製品で利用できるため、主要な概念や機能をインターフェイスから素早く理解できます。
+詳しくは、「[&#x200B; オーディエンスリストからCoworkerを使用する](/help/main/c-target/c-audiences/audiences.md#coworker)」、「[&#x200B; コードオファーライブラリからCoworkerを使用する](/help/main/c-experiences/c-manage-content/assets-working.md#coworker)」および「[&#x200B; アクティビティ リストからCoworkerを使用する](/help/main/c-activities/activities.md#coworker)」を参照してください。
 
 [![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/c-intro/coworker-skills.md)
+
+>[!TAB  サンプルサイズ計算（Beta） ]
+
+[!DNL Adobe Target] サンプルサイズ計算ツールを使用して、A/B テストのトラフィック、期間、エクスペリエンス数、または検出可能な最小効果を推定します。
+
+[![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/c-activities/sample-size-calculator.md)
+
+>[!TAB AI インサイト （Beta） ]
+
+**[!UICONTROL アクティビティの概要]**&#x200B;の&#x200B;**[!UICONTROL AI インサイト]** メニューを使用して、実験の学習内容を確認し、処理を比較し、最適化の機会を特定します。
+
+[![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/c-activities/ai-insights.md)
 
 >[!TAB  ターゲットリソース ]
 
@@ -80,52 +74,147 @@ UIは明瞭性と効率性を考慮して設計されており、[!DNL Target]�
 
 >[!ENDTABS]
 
-以下のセクションでは、このガイドに記載されている便利なリンクを示しています。一般的な職務に基づいて、オーディエンス別に分かれています。
+## トピック別に見る {#explore}
 
-- [すべての Target ユーザー](#all)
-- [マーケター](#marketers)
-- [開発者](#developers)
-- [Target と Adobe Experience Cloud の管理者](#admins)
-- [アナリスト](#analysts)
-- [QA エンジニア](#qa)
+### 基本を学ぶ {#build}
 
-## [!DNL Target] のすべてのユーザー {#all}
+::::landing-cards-container
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=ja)
 
-マーケター、デベロッパー、管理者、アナリスト、品質保証エンジニア。
+Target の概要
 
-- [[!DNL Target]  リリースノート &#x200B;](r-release-notes/release-notes.md)：現在のリリースに関する情報、既知の問題[!DNL Target]に影響する情報、このドキュメントに対する重要な変更のリスト、過去のリリースノートのアーカイブが含まれます。
-- [はじめに [!DNL Target]](c-intro/intro.md): [!DNL Target]のコアコンセプトについて説明します。
-- [&#x200B; [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md)について：[!DNL Target]に慣れるのに役立ち、より詳細な情報と手順ごとの説明を示すリンクが提供されます。
-- [Adobe Targetの共同作業スキル &#x200B;](/help/main/c-intro/coworker-skills.md): アクティビティとオーディエンスの探索、テストの作成、パフォーマンスの分析、および[!DNL Adobe Target]のレコメンデーションのトラブルシューティングに関する共同作業スキルについて説明します。
-- [!DNL Target]を[!DNL Adobe Experience Cloud]と統合：[!DNL Target]をTarget [&#128279;](/help/main/c-integrating-target-with-mac/a4t/a4t.md) （A4T）、[[!DNL Experience Cloud Audiences]](/help/main/c-integrating-target-with-mac/mmp.md)および[[!DNL Adobe Campaign]](/help/main/c-integrating-target-with-mac/campaign-and-target.md)のAnalyticsを含む他の[!DNL Experience Cloud] ソリューションと統合する方法について説明します。
-- [[!DNL Adobe Target]  チュートリアル &#x200B;](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=ja): [!DNL Target]を最大限に活用するためのチュートリアルとビデオを提供します。
-- [&#x200B; トラブルシューティング  [!DNL Target]](r-troubleshooting-target/troubleshooting-target.md)：このガイドに含まれるトラブルシューティング情報へのリンクを提供します。これには、文字の制限およびその他の制限（オファーサイズ、オーディエンス、プロファイル、値、パラメーターなど）に関する情報が含まれ、[!DNL Target]のアクティビティやその他の要素に影響します。
-- [[!DNL Target]  モバイルアプリの場合](https://experienceleague.adobe.com/docs/target-dev/developer/mobile-apps/overview.html?lang=ja){target=_blank}: [!DNL Target]をモバイルアプリの最適化とパーソナライゼーションに使用する方法を説明します。
-- [リソースと連絡先情報](cmp-resources-and-contact-information.md)： [!DNL Target] の機能を学ぶ際に役立つ追加の資料や、[!DNL Adobe] への問い合わせ方法についての情報を提供します。
+[!DNL Target]の基本概念について説明します。
 
-## マーケター {#marketers}
+[概要を見る（英語）](c-intro/intro.md)
+:::
 
-- [[!UICONTROL &#x200B; アクティビティ &#x200B;]](c-activities/activities.md): [!DNL Target] アクティビティの設定、管理、およびQA方法について説明します。
-- [[!UICONTROL &#x200B; オーディエンス &#x200B;]](c-target/target.md)：ターゲットアクティビティでコンテンツとエクスペリエンスを誰が見るかを決定する方法を説明します。
-- [エクスペリエンスとオファー](c-experiences/experiences.md)：訪問者がアクティビティのオーディエンス条件を満たすときに表示できるコンテンツの指定方法について説明します。
-- [[!DNL Recommendations]](c-recommendations/recommendations.md): [!DNL Recommendations]のアクティビティが、以前のユーザーのアクティビティやその他のアルゴリズムに基づいて、顧客が興味を持つ可能性のある製品またはコンテンツを自動的に表示する方法について説明します。
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
 
-## 開発者 {#developers}
+Target の UI について
 
-- [[!UICONTROL Adobe Target開発者ガイド &#x200B;]](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}：このガイドでは、[!DNL Target]を実装するためのAPIおよびSDK ドキュメントなど、[!DNL Adobe Target]の開発者に関するリソースとガイドを提供します。
+[!DNL Target]について理解するのに役立ち、より詳細な情報と手順を説明するリンクを提供します。
 
-## [!DNL Target]さんと[!DNL Adobe Experience Cloud]人の管理者 {#admins}
+[UIについて](c-intro/understand-the-target-ui.md)
+:::
 
-- [管理者 [!DNL Target]](administrating-target/administrating-target.md): ユーザーを追加し、[!DNL Target] アカウントを設定する方法について説明します。
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/vial.svg?lang=ja)
 
-## アナリスト {#analysts}
+アクティビティ
 
-- [[!UICONTROL &#x200B; オーディエンス &#x200B;]](c-target/target.md)：ターゲットアクティビティでコンテンツとエクスペリエンスを誰が見るかを決定する方法を説明します。
-- [[!UICONTROL &#x200B; レポート &#x200B;]](c-reports/reports.md)：アクティビティのパフォーマンスの解釈の方法を説明します。
+[!DNL Target] アクティビティのセットアップ、管理、およびQAの方法について説明します。
 
-## QA エンジニア {#qa}
+[アクティビティを見る](c-activities/activities.md)
+:::
 
-- [[!UICONTROL &#x200B; アクティビティ &#x200B;]](c-activities/activities.md): [!DNL Target] アクティビティの設定、管理、およびQA方法について説明します。
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg?lang=ja)
+
+エクスペリエンスとオファー
+
+訪問者がアクティビティのオーディエンス基準を満たす場合に表示するコンテンツを指定する方法について説明します。
+
+[さらに詳しく](c-experiences/experiences.md)
+:::
+
+::::
+
+### パーソナライゼーションとターゲティング {#personalize}
+
+::::landing-cards-container
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/users.svg?lang=ja)
+
+オーディエンス
+
+ターゲットを絞ったアクティビティでコンテンツとエクスペリエンスを誰が見るかを決定する方法を説明します。
+
+[オーディエンスを探索](c-target/target.md)
+:::
+
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/bullseye.svg?lang=ja)
+
+レコメンデーション
+
+[!DNL Recommendations]のアクティビティが、以前のユーザーのアクティビティやその他のアルゴリズムに基づいて、顧客が興味を持つ可能性のある製品やコンテンツを自動的に表示する方法について説明します。
+
+[レコメンデーション](c-recommendations/recommendations.md)
+:::
+
+::::
+
+### レポートと統合 {#report}
+
+::::landing-cards-container
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/chart-line.svg?lang=ja)
+
+レポート
+
+アクティビティのパフォーマンスを解釈する方法を説明します。
+
+[レポートを見る](c-reports/reports.md)
+:::
+
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg?lang=ja)
+
+Adobe Experience Cloudとの統合
+
+[!DNL Target]をTarget （A4T）、[!DNL Experience Cloud Audiences]および[!DNL Adobe Campaign]のAnalyticsを含む他の[!DNL Experience Cloud] ソリューションと統合する方法について説明します。
+
+[Adobe Analytics for Targetについて詳しく見る](c-integrating-target-with-mac/a4t/a4t.md)
+:::
+
+::::
+
+### 管理、開発、サポートを受ける {#admin}
+
+::::landing-cards-container
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/gear.svg?lang=ja)
+
+Target の管理
+
+ユーザーを追加し、[!DNL Target] アカウントを設定する方法について説明します。
+
+[Target の管理](administrating-target/administrating-target.md)
+:::
+
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=ja)
+
+Adobe Target開発者ガイド
+
+[!DNL Target]を実装するためのAPIおよびSDK ドキュメントなど、[!DNL Adobe Target]開発者のためのリソースとガイドを提供します。
+
+[開発者向けガイドを見る](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ja){target=_blank}
+:::
+
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg?lang=ja)
+
+Target のトラブルシューティング
+
+このガイドに含まれるトラブルシューティング情報へのリンクを提供します。これには、[!DNL Target]のアクティビティやその他の要素に影響を与える文字制限やその他の制限に関する情報が含まれます。
+
+[Target のトラブルシューティング](r-troubleshooting-target/troubleshooting-target.md)
+:::
+
+:::
+![アイコン](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg?lang=ja)
+
+リソースおよび連絡先情報
+
+[!DNL Target]の機能に関する詳細なリソースと、サポートが必要な場合に[!DNL Adobe]に連絡する方法に関する情報を提供します。
+
+[リソースを見る](cmp-resources-and-contact-information.md)
+:::
+
+::::
 
 ## その他のリソース {#additional}
 
