@@ -40,29 +40,29 @@ ht-degree: 20%
 
 ## 新機能 {#whats-new}
 
-[!DNL Adobe Target]製品およびドキュメントの最新の機能強化を確認します。 機能、改善点、修正点の包括的なリストについては、[ リリースノート ](r-release-notes/release-notes.md)を参照してください。
+[!DNL Adobe Target]製品およびドキュメントの最新の機能強化を確認します。 機能、改善点、修正点の包括的なリストについては、[&#x200B; リリースノート &#x200B;](r-release-notes/release-notes.md)を参照してください。
 
 >[!BEGINTABS]
 
->Adobe Targetの[!TAB 同僚]
+>[!TAB Adobe Targetの 同僚]
 
 組織が[!DNL Coworker]へのアクセス権を持っている場合、**オーディエンス** ライブラリと&#x200B;**オファー** ライブラリには、各オーディエンスと各コードオファーに対する&#x200B;**同僚に質問** メニューが追加されるようになりました。 **アクティビティ**&#x200B;のリストには、各アクティビティに「**ライブテストを確認**」ボタンと「**同僚に質問**」メニューが含まれています。
 
-詳しくは、「[ オーディエンスリストからCoworkerを使用する](/help/main/c-target/c-audiences/audiences.md#coworker)」、「[ コードオファーライブラリからCoworkerを使用する](/help/main/c-experiences/c-manage-content/assets-working.md#coworker)」および「[ アクティビティ リストからCoworkerを使用する](/help/main/c-activities/activities.md#coworker)」を参照してください。
+詳しくは、「[&#x200B; オーディエンスリストからCoworkerを使用する](/help/main/c-target/c-audiences/audiences.md#coworker)」、「[&#x200B; コードオファーライブラリからCoworkerを使用する](/help/main/c-experiences/c-manage-content/assets-working.md#coworker)」および「[&#x200B; アクティビティ リストからCoworkerを使用する](/help/main/c-activities/activities.md#coworker)」を参照してください。
 
-[![詳細情報のアイコン ](/help/main/assets/learn-more.svg)](/help/main/c-intro/coworker-skills.md)
+[![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/c-intro/coworker-skills.md)
 
 >[!TAB  サンプルサイズ計算（Beta） ]
 
 [!DNL Adobe Target] サンプルサイズ計算ツールを使用して、A/B テストのトラフィック、期間、エクスペリエンス数、または検出可能な最小効果を推定します。
 
-[![詳細情報のアイコン ](/help/main/assets/learn-more.svg)](/help/main/c-activities/sample-size-calculator.md)
+[![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/c-activities/sample-size-calculator.md)
 
 >[!TAB AI インサイト （Beta） ]
 
 **[!UICONTROL アクティビティの概要]**&#x200B;の&#x200B;**[!UICONTROL AI インサイト]** メニューを使用して、実験の学習内容を確認し、処理を比較し、最適化の機会を特定します。
 
-[![詳細情報のアイコン ](/help/main/assets/learn-more.svg)](/help/main/c-activities/ai-insights.md)
+[![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/c-activities/ai-insights.md)
 
 >[!TAB  ターゲットリソース ]
 
@@ -70,7 +70,7 @@ ht-degree: 20%
 
 複数の形式の[!DNL Target] ドキュメント：ステップバイステップ UI ガイド、開発者リソース（SDKとAPIを含む）、チュートリアル、ビデオ、ウェビナー、活気のあるコミュニティフォーラム。
 
-[![詳細情報のアイコン ](/help/main/assets/learn-more.svg)](/help/main/r-release-notes/target-documentation.md)
+[![詳細情報のアイコン &#x200B;](/help/main/assets/learn-more.svg)](/help/main/r-release-notes/target-documentation.md)
 
 >[!ENDTABS]
 
@@ -164,7 +164,7 @@ Target の UI について
 
 Adobe Experience Cloudとの統合
 
-[!DNL Target]をTarget] （A4T）、[!DNL Experience Cloud Audiences]および[!DNL Adobe Campaign]の[!UICONTROL Analyticsを含む他の[!DNL Experience Cloud] ソリューションと統合する方法について説明します。
+[!DNL Target]をTarget （A4T）、[!DNL Experience Cloud Audiences]および[!DNL Adobe Campaign]のAnalyticsを含む他の[!DNL Experience Cloud] ソリューションと統合する方法について説明します。
 
 [Adobe Analytics for Targetについて詳しく見る](c-integrating-target-with-mac/a4t/a4t.md)
 :::
@@ -220,4 +220,4 @@ Target のトラブルシューティング
 
 | Adobe [!DNL Target] ソリューションに関するヘルプ | [!DNL Adobe Experience Cloud] リソース |
 |--- |--- |
-| <ul><li>[[!DNL Adobe Target] 学習とサポート ](https://helpx.adobe.com/jp/support/target.html)</li><li>[ プレミアム  [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API ドキュメント](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=ja){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target コミュニティフォーラム ]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community)</li><li>[[!DNL Experience Cloud] リリースノート](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja)</li><li>[[!DNL Experience Cloud] ヘルプホーム](https://helpx.adobe.com/jp/support/experience-cloud.html)</li><li>[[!DNL Adobe]  トレーニングとチュートリアル ](https://helpx.adobe.com/jp/learning.html?promoid=KAUDK)</li></ul> |
+| <ul><li>[[!DNL Adobe Target] 学習とサポート &#x200B;](https://helpx.adobe.com/jp/support/target.html)</li><li>[&#x200B; プレミアム  [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API ドキュメント](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=ja){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target コミュニティフォーラム &#x200B;]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community)</li><li>[[!DNL Experience Cloud] リリースノート](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja)</li><li>[[!DNL Experience Cloud] ヘルプホーム](https://helpx.adobe.com/jp/support/experience-cloud.html)</li><li>[[!DNL Adobe]  トレーニングとチュートリアル &#x200B;](https://helpx.adobe.com/jp/learning.html?promoid=KAUDK)</li></ul> |
