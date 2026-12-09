@@ -165,7 +165,7 @@ Adobe AnalyticsまたはCustomer Journey Analytics データに依存するA/B �
 
    * **[!UICONTROL 分散]**：指標の値の広がり方。 一般的に、クリック率の変動は小さく、ユーザーあたりの売上ははるかに高くなります。 わからない場合は、デフォルト値の「1」のままにしておきます。
 
-     **[!UICONTROL 分散]**&#x200B;の計算方法については、[Analytics ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)を参照してください
+     **[!UICONTROL 分散]**&#x200B;の計算方法については、[Analytics ドキュメント ](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)を参照してください
 
      ![](assets/calculator-cja-analytics-2.png)
 
@@ -175,7 +175,7 @@ Adobe AnalyticsまたはCustomer Journey Analytics データに依存するA/B �
 
    * **[!UICONTROL 統計的検出力]**：実際の効果を検出する可能性。 80%の電力は偽陰性を減らしますが、より多くのトラフィックや時間が必要です。
 
-1. 「**[!UICONTROL 計算を実行]**」を選択して、見積もりを生成します。 「**[!UICONTROL リセット]**」を選択して、現在の入力をクリアし、もう一度開始します。
+1. Select **[!UICONTROL 計算]**&#x200B;を実行して見積もりを生成します。 Select **[!UICONTROL リセット]**&#x200B;を実行して、現在の入力をクリアし、もう一度開始します。
 
 必須フィールドを入力して計算を実行すると、**[!UICONTROL 結果]** パネルに見積もりが表示されます。 必須フィールドが不完全な場合、パネルは欠落している値の入力を求めるプロンプトを表示します。
 
