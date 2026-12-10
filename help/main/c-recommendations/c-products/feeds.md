@@ -347,7 +347,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * フィードの目的の説明
 * フィードの値の説明
 
->[!VIDEO](https://video.tv.adobe.com/v/27695)
+>[!VIDEO](https://video.tv.adobe.com/v/33951?captions=jpn)
 
 +++
 
@@ -358,7 +358,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * フィードの設定
 * 使用するフィードのタイプの説明
 
->[!VIDEO](https://video.tv.adobe.com/v/27696)
+>[!VIDEO](https://video.tv.adobe.com/v/33950?captions=jpn)
 
 +++
 
