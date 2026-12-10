@@ -1,7 +1,7 @@
 ---
 keywords: レコメンデーションフィード；SAINT;ftp;sftp;csv;classifications;analytics classifications
 description: フィードが、CSV ファイル、[!DNL Google Product Search] フィード形式、[!DNL Analytics]製品の分類を使用して[!DNL Adobe Target] [!DNL Recommendations]にエンティティを読み込む方法について説明します。
-title: '[!DNL Target Recommendations]で[!UICONTROL &#x200B; フィード &#x200B;]を使用するにはどうすればよいですか？'
+title: '[!DNL Target Recommendations]で[!UICONTROL  フィード ]を使用するにはどうすればよいですか？'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ja#premium newtab=true" tooltip="Target Premium に含まれる機能を確認してください。"
 feature: Recommendations
 role: User, Developer
@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
-source-wordcount: '1996'
-ht-degree: 25%
+source-wordcount: '2141'
+ht-degree: 24%
 ---
 # フィード {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**このページ：** フィードが[!DNL Adobe Target Recommendations]にエンティティを読み込む方法、使用可能なソースタイプ、フィードを作成およびテストする方法について説明します。
+**このページ：** フィードが[!DNL Adobe Target Recommendations]にエンティティを読み込む方法、使用可能なソースタイプ、フィードの作成、テスト、診断またはトラブルシューティング方法について説明します。
 
 >[!ENDSHADEBOX]
 
@@ -41,7 +41,7 @@ ht-degree: 25%
 
 ## フィードの概要 {#concept_D1E9C7347C5D4583AA69B02E79607890}
 
-フィードを使用すると、[&#x200B; エンティティ &#x200B;](/help/main/c-recommendations/c-products/products.md)を渡したり、ページ上で利用できない情報や、ページから直接送信できない情報でmbox データを拡張したりできます。 たとえば、マージン、売上原価（COGS）などがあります。 フィードでは、製品ID、カテゴリ、名前、メッセージ、その他の属性など、詳細な項目情報を[!DNL Recommendations]に渡すこともできます。
+フィードを使用すると、[ エンティティ ](/help/main/c-recommendations/c-products/products.md)を渡したり、ページ上で利用できない情報や、ページから直接送信できない情報でmbox データを拡張したりできます。 たとえば、マージン、売上原価（COGS）などがあります。 フィードでは、製品ID、カテゴリ、名前、メッセージ、その他の属性など、詳細な項目情報を[!DNL Recommendations]に渡すこともできます。
 
 [!DNL Target]製品分類ファイルまたは[!DNL Google Product Search] ファイルから、[!DNL Recommendations] サーバーに送信する列を選択できます。
 
@@ -69,15 +69,15 @@ ht-degree: 25%
 | 列 | 説明 |
 |---|---|
 | **Name** | 作成時に指定されたフィードの名前。 フィードの名前を編集するには、フィード自体を編集する必要があります。 新しい名前でフィードを保存すると、フィードが更新されます。 |
-| **ステータス** | フィードの現在のステータス。 問題が表示されたフィード **[!UICONTROL アップロードに失敗しました]**&#x200B;または&#x200B;**[!UICONTROL 部分的に読み込まれました]**。 フィードをSelectして詳細ダイアログを開きます。<!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **ステータス** | フィードの現在の[ ステータス ](/help/main/c-recommendations/c-products/feed-statuses.md)。 問題が表示されたフィード **[!UICONTROL アップロードに失敗しました]**&#x200B;または&#x200B;**[!UICONTROL 部分的に読み込まれました]**。 フィードをSelectして詳細ダイアログを開きます。 [ フィードが失敗した理由を確認する](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors)。 |
 | **タイプ** | タイプには、[CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA)、[[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF)、および[Analytics Classifications](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A)が含まれます。 |
 | **項目** | フィード内の項目数を表示します。 |
 | **スケジュール** | フィードの更新スケジュールが表示されます：**[!UICONTROL 毎日]**、**[!UICONTROL 毎週]**、**[!DNL Every 2 Weeks]**、または&#x200B;**[!UICONTROL なし]**。 |
 | **最終更新日** | フィードが最後に更新された日時と、フィードを更新したユーザーの名前が表示されます。 |
 
-* **[!UICONTROL 表をカスタマイズ]** アイコン （![表をカスタマイズ アイコン &#x200B;](/help/main/assets/icons/ColumnSetting.svg)）をクリックして、表示する列を選択または選択解除します。
-* **[!UICONTROL 情報]** アイコン （![情報アイコン &#x200B;](/help/main/assets/icons/InfoOutline.svg)）をクリックすると、最後のアップロード日とフィードのURLを表示するカードが表示されます。
-* **[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックして、次のアクションにアクセスします。**[!UICONTROL 非アクティブ化]**、**[!DNL Edit]**、**[!UICONTROL アップロード履歴を表示]**、**[!UICONTROL コピー]**、**[!UICONTROL 削除]**。
+* **[!UICONTROL 表をカスタマイズ]** アイコン （![表をカスタマイズ アイコン ](/help/main/assets/icons/ColumnSetting.svg)）をクリックして、表示する列を選択または選択解除します。
+* **[!UICONTROL 情報]** アイコン （![情報アイコン ](/help/main/assets/icons/InfoOutline.svg)）をクリックすると、最後のアップロード日とフィードのURLを表示するカードが表示されます。
+* **[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン ](/help/main/assets/icons/MoreSmallList.svg)）をクリックして、次のアクションにアクセスします。**[!UICONTROL 非アクティブ化]**、**[!DNL Edit]**、**[!UICONTROL アップロード履歴を表示]**、**[!UICONTROL コピー]**、**[!UICONTROL 削除]**。
 
 ## Source タイプ {#source-types}
 
@@ -141,7 +141,7 @@ na3457,RipCurl Watch with Black Dial,Watches & Sport,Cutting edge matte black wi
 
 [!DNL Google Product Search] フィードの種類は、[!DNL Adobe]独自のCSV形式ではなく[!DNL Google]形式を使用します。 既存の[!DNL Google Product Feed]を再利用して、商品データを[!DNL Recommendations]にインポートできます。
 
-[!DNL Recommendations]は、[!DNL Google] フィード仕様に従い、Google[&#128279;](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)によって定義された属性を使用する.xml、.txt、および.tsv ファイルを受け入れます。 フィードのURLまたはFTPの場所を指定して、[!DNL Recommendations] サーバーがファイルを取得し、カタログを構築できるようにします。
+[!DNL Recommendations]は、[!DNL Google] フィード仕様に従い、Google](https://support.google.com/merchants/answer/188494?hl=en&topic=2473824&ctx=topic#US)によって定義された[属性を使用する.xml、.txt、および.tsv ファイルを受け入れます。 フィードのURLまたはFTPの場所を指定して、[!DNL Recommendations] サーバーがファイルを取得し、カタログを構築できるようにします。
 
 [!DNL Google] フィードをホストしているサーバーは、POST メソッドを許可する必要があります。
 
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics]製品の分類 {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-[!DNL Adobe Analytics]製品分類は、推奨事項に使用できる唯一の分類です。 この分類ファイルについて詳しくは、[分類について](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=ja)を参照してください。 レコメンデーションに必要なすべての情報が現在の実装で使用できるわけではないので、分類ファイルに追加する場合は、このユーザーガイドに従ってください。
+[!DNL Adobe Analytics]製品分類は、推奨事項に使用できる唯一の分類です。 この分類ファイルについて詳しくは、[分類について](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html)を参照してください。 レコメンデーションに必要なすべての情報が現在の実装で使用できるわけではないので、分類ファイルに追加する場合は、このユーザーガイドに従ってください。
 
 >[!IMPORTANT]
 >
@@ -252,7 +252,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. [!DNL Target] インターフェイス内から、**[!UICONTROL Recommendations]** > **[!UICONTROL Feeds]** > **[!UICONTROL Create Feed]**&#x200B;をクリックします。
 
-   ![&#x200B; フィード ページの作成](../assets/feeds_1.png)
+   ![ フィード ページの作成](../assets/feeds_1.png)
 
 1. フィードにわかりやすい名前を指定します。
 
@@ -262,9 +262,9 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
    * **[!UICONTROL Google製品フィード]**
    * **[!UICONTROL Analytics分類]**
 
-   **[!UICONTROL CSV]**&#x200B;および&#x200B;**[!UICONTROL Google Product Feed]**&#x200B;のフィードの種類について詳しくは、[Source types](#source-types)を参照してください。 また、[&#x200B; モデル CSV ガイドをダウンロード &#x200B;](/help/main/c-recommendations/c-products/assets/EntityFileUploadTemplate.csv)して、フィードを正しくフォーマットできます。
+   **[!UICONTROL CSV]**&#x200B;および&#x200B;**[!UICONTROL Google Product Feed]**&#x200B;のフィードの種類について詳しくは、[Source types](#source-types)を参照してください。 また、[ モデル CSV ガイドをダウンロード ](/help/main/c-recommendations/c-products/assets/EntityFileUploadTemplate.csv)して、フィードを正しくフォーマットできます。
 
-   ![&#x200B; フィード ページの作成](../assets/feeds_2.png)
+   ![ フィード ページの作成](../assets/feeds_2.png)
 
 1. （条件付き） **[!UICONTROL CSV]**&#x200B;または&#x200B;**[!UICONTROL Google Product Feed]**&#x200B;を選択した場合は、フィードにアクセスできる場所を指定します。
 
@@ -297,13 +297,11 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. （条件付き） **[!UICONTROL Analytics Classifications]**&#x200B;を選択した場合は、ドロップダウンリストからレポートスイートを選択します。
 
-<!--
-1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+1. フィードへの接続をテストします。 デフォルトでは、[!DNL Target]はフィードへの接続をURL、FTP、またはSFTPでテストしてから続行できます。 フィード設定が無効な場合は、次の手順に進むことができないため、誤ったフィードを作成できません。 **[!UICONTROL 接続をテスト]**&#x200B;をクリックして、自分でテストを実行することもできます。
 
-    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+   テストはフィードを保存しないので、フィードが失敗し始める前に、URLまたは資格情報に関する問題を見つけて修正できます。
 
-    ![Create Feed page](../assets/feeds_9.png)
--->
+   ![ フィード ページの作成](../assets/feeds_9.png)
 
 1. **[!UICONTROL 次]**&#x200B;の矢印をクリックして、**[!UICONTROL スケジュール]** オプションを表示し、更新オプションを選択します。
 
@@ -312,7 +310,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
    * **[!UICONTROL 2週間ごとに]**
    * **[!UICONTROL なし]**：更新をスケジュールしません。 このフィードを実行したくない場合に、これを選択します。
 
-   ![&#x200B; フィード ページの作成](../assets/feeds_3.png)
+   ![ フィード ページの作成](../assets/feeds_3.png)
 
 1. フィードを実行する時間を指定します。
 
@@ -320,7 +318,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. **[!UICONTROL 次]**&#x200B;矢印をクリックして&#x200B;**[!UICONTROL マッピング]** オプションを表示し、データを[!DNL Target]定義にマッピングする方法を指定します。
 
-   ![&#x200B; フィード ページの作成](../assets/feeds_4.png)
+   ![ フィード ページの作成](../assets/feeds_4.png)
 
 1. （オプション）フィードを環境（ホストグループ）に所属させたい場合、ホストグループを選択します。
 
@@ -328,9 +326,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. 「**[!UICONTROL Save]**」をクリックします。
 
-<!--
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
--->
+フィードを作成または編集すると、すぐに実行され、設定に従って更新されます。 フィードは、データが使用可能になる前に同期、処理、およびインデックスを作成する必要があります。 [!DNL Target]を閉じても処理は続行され、**[!UICONTROL フィード]** リストの進行状況を[ フィードの状態](/help/main/c-recommendations/c-products/feed-statuses.md#status)で追跡できます。
 
 索引付け時には、製品とフィードのヘッダーが個々の値の前に表示されるため、既に製品を検索し、コレクション、除外、デザイン、アクティビティを作成できます。
 
@@ -347,7 +343,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * フィードの目的の説明
 * フィードの値の説明
 
->[!VIDEO](https://video.tv.adobe.com/v/33951?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/27695)
 
 +++
 
@@ -358,7 +354,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * フィードの設定
 * 使用するフィードのタイプの説明
 
->[!VIDEO](https://video.tv.adobe.com/v/33950?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/27696)
 
 +++
 
