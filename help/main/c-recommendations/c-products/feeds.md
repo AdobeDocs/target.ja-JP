@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
 workflow-type: tm+mt
-source-wordcount: '2805'
-ht-degree: 26%
+source-wordcount: '1996'
+ht-degree: 25%
 ---
 # フィード {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**このページ：** フィードが[!DNL Adobe Target Recommendations]にエンティティを読み込む方法、使用可能なソースタイプ、フィードを作成および監視する方法について説明します。
+**このページ：** フィードが[!DNL Adobe Target Recommendations]にエンティティを読み込む方法、使用可能なソースタイプ、フィードを作成およびテストする方法について説明します。
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ ht-degree: 26%
 | 列 | 説明 |
 |---|---|
 | **Name** | 作成時に指定されたフィードの名前。 フィードの名前を編集するには、フィード自体を編集する必要があります。 新しい名前でフィードを保存すると、フィードが更新されます。 |
-| **ステータス** | フィードの現在の[&#x200B; ステータス &#x200B;](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0)。 |
+| **ステータス** | フィードの現在のステータス。 問題が表示されたフィード **[!UICONTROL アップロードに失敗しました]**&#x200B;または&#x200B;**[!UICONTROL 部分的に読み込まれました]**。 フィードをSelectして詳細ダイアログを開きます。<!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **タイプ** | タイプには、[CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA)、[[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF)、および[Analytics Classifications](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A)が含まれます。 |
 | **項目** | フィード内の項目数を表示します。 |
 | **スケジュール** | フィードの更新スケジュールが表示されます：**[!UICONTROL 毎日]**、**[!UICONTROL 毎週]**、**[!DNL Every 2 Weeks]**、または&#x200B;**[!UICONTROL なし]**。 |
@@ -77,7 +77,7 @@ ht-degree: 26%
 
 * **[!UICONTROL 表をカスタマイズ]** アイコン （![表をカスタマイズ アイコン &#x200B;](/help/main/assets/icons/ColumnSetting.svg)）をクリックして、表示する列を選択または選択解除します。
 * **[!UICONTROL 情報]** アイコン （![情報アイコン &#x200B;](/help/main/assets/icons/InfoOutline.svg)）をクリックすると、最後のアップロード日とフィードのURLを表示するカードが表示されます。
-* **[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックして、次のアクションにアクセスします。**[!UICONTROL 無効化]**、**[!DNL Edit]**、**[!UICONTROL コピー]**、**[!UICONTROL 削除]**。
+* **[!UICONTROL 詳細アクション]** アイコン （![詳細アクション アイコン &#x200B;](/help/main/assets/icons/MoreSmallList.svg)）をクリックして、次のアクションにアクセスします。**[!UICONTROL 非アクティブ化]**、**[!DNL Edit]**、**[!UICONTROL アップロード履歴を表示]**、**[!UICONTROL コピー]**、**[!UICONTROL 削除]**。
 
 ## Source タイプ {#source-types}
 
@@ -297,6 +297,14 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. （条件付き） **[!UICONTROL Analytics Classifications]**&#x200B;を選択した場合は、ドロップダウンリストからレポートスイートを選択します。
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. **[!UICONTROL 次]**&#x200B;の矢印をクリックして、**[!UICONTROL スケジュール]** オプションを表示し、更新オプションを選択します。
 
    * **[!UICONTROL 日別]**
@@ -320,74 +328,13 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. 「**[!UICONTROL Save]**」をクリックします。
 
-フィードを作成または編集すると、すぐに実行され、設定に従って更新されます。 フィードは、データが使用可能になる前に同期、処理、およびインデックスを作成する必要があります。 [!DNL Target]を閉じても処理は続行され、**[!UICONTROL フィード]** リストの進行状況を[&#x200B; フィードの状態](/help/main/c-recommendations/c-products/feeds.md#status)で追跡できます。
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 索引付け時には、製品とフィードのヘッダーが個々の値の前に表示されるため、既に製品を検索し、コレクション、除外、デザイン、アクティビティを作成できます。
 
 「Success」ステータスは、ファイルが正しく見つけて解析されたことを意味します。 そのデータはインデックス作成の後にのみ使用できます。大きなファイルの場合は時間がかかります。 エラーは、誤ったURLまたはFTP情報、不足しているファイル、または解析エラーが原因で発生する可能性があります。
-
-## フィードのステータスと指標 {#concept_E475986720D1400999868B3DFD14A7A0}
-
-この節では、可能なフィードのステータスとその指標について説明します。
-
-### フィードステータス {#status}
-
-次に、フィードのステータスを示します。
-
-| ステータス | 説明 |
-|--- |--- |
-| **[!UICONTROL 同期中]** | フィード設定の詳細は[!DNL Target]に保存されています。 |
-| **[!UICONTROL 同期失敗]** | フィード設定の詳細を[!DNL Target]に保存できませんでした。 再試行する。 |
-| **[!UICONTROL フィード実行なし]** | フィードを作成しましたが、スケジュールされていません（頻度は「なし」に設定されています）。 |
-| *スケジュールされた日時* | フィードは実行されていませんが、特定の日時に実行するようスケジュールされています。 |
-| **[!UICONTROL ダウンロード待ち]** | [!DNL Target]はフィード ファイルのダウンロードを準備しています。 |
-| **[!UICONTROL フィードファイルのダウンロード]** | [!DNL Target]がフィード ファイルをダウンロードしています。 |
-| **[!UICONTROL 項目の読み込み]** | [!DNL Target]はフィード ファイルから項目を読み込んでいます。 |
-| フィードを正常に読み込みました：*時間* | [!DNL Target]は、フィード ファイルをコンテンツ配信システムに読み込みました。 コンテンツ配信システムでアイテム属性が変更され、近日中に配信レコメンデーションに反映される予定です。 予想される変更が表示されない場合は、もう一度試して、推奨事項を含むページを更新します。<br> メモ：<ul><li>アイテムの属性に対する変更により、アイテムがレコメンデーションから除外された場合、除外はすぐに反映されます。 アイテムが新しく追加された場合、または属性に変更を加えた結果、アイテムが&#x200B;*もはや* レコメンデーションから除外されなくなった場合、次のアルゴリズムの更新（24時間以内に発生）まで反映されません。</li><li>このステータスが表示されている場合、更新が&#x200B;**[!UICONTROL カタログ検索]** UIにまだ反映されていない可能性があります。 **[!UICONTROL カタログ検索]**&#x200B;には、検索可能なカタログが最後に更新された日時を示す別のステータスが一覧表示されます。</li></ul> |
-| 部分的な読み込みに失敗しました | フィードファイルのすべての行がアップロードされたわけではありません。 [部分的な読み込みに失敗しました](#partial-import-failed)を参照してください。 |
-| **[!UICONTROL インデックスを作成できませんでした]** | インデックス操作が失敗しました。 再試行する。 |
-| **[!UICONTROL サーバーが見つかりません]** | FTP、SFTP、またはURLの場所が無効であるか、その他の方法でアクセスできません。 |
-
-#### 部分的な読み込みに失敗しました {#partial-import-failed}
-
-以前は、すべての行がアップロードされたわけではなく、フィードはまだ成功としてマークされていました。 これは、すべての行がアップロードされたという誤った印象を与えました。 メッセージに、何が起こったのかが示されるようになりました。フィードは成功ではなく部分的な読み込みに失敗とマークされています。
-
-次のシナリオは、部分的なフィードの読み込みが発生する理由を示しています。
-
-* 実稼動環境用のフィードファイル（100行など）をアップロードしました。
-* フィードは、それらの行のうち80行を実行してアップロードし、誤った書式設定、フィールドが文字を超えているなどの理由で20行をドロップしました。
-* フィードはUIで成功とマークされ、100行がすべてアップロードされたという印象を与えます。
-* これらの20の製品のいくつかをアクティビティの配信に期待していますが、実行されていません。
-* アップロードしたフィードには、該当する製品の製品の詳細が含まれていますが、Entity APIを介してクエリを実行すると、バックエンドに表示されません。
-
-フィードを更新するには（例えば、フィード構成やフィードファイルを変更する場合など）、フィードを開き、必要な変更をおこなってから、「**[!UICONTROL 保存]**」をクリックします。 アップロードしたエンティティは 61 日後に有効期限切れになります。 アップロード頻度については、[&#x200B; フィードの概要](#concept_D1E9C7347C5D4583AA69B02E79607890)のメモを参照してください。
-
-### フィードのステータス指標 {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-次のフィードステータスのインジケーターは、**[!UICONTROL ステータス]**&#x200B;列に表示されます。
-
-| ステータスのインジケーター | 説明 |
-|--- |--- |
-| 緑のステータスインジケーター | フィードのインデックス作成が正常に完了すると、緑の点でフィードが成功状態にあることを示します。 |
-| 黄色のステータスインジケーター | フィードまたはフィードインデックスで、フィードの頻度の 25％の遅れが生じると、黄色い点のステータスインジケーターが表示されます。 例えば、インデックスがスケジュールされた時間から6時間経過しても完了しない場合、フィードが毎日実行されるように設定された場合、黄色のドットが表示されます。 注意：フィードのステータスが「索引キュー待ち」になると、新しく更新された値が配信および条件処理で使用できるようになります。 |
-| 白のステータスインジケーター | フィードのスケジュールが設定されていない場合は、白の点でフィードがまだ実行されていないことを示します。 |
-| 赤のステータスインジケーター | フィードでデータをサーバーにアップロードできない場合は、赤いステータスインジケーターが表示されます。 |
-
-次の例をご覧ください。
-
-**例 1:**
-
-* 初日：午前9時（太平洋標準時）から毎日の給餌プロセス。
-* 2日目：午後3時30分で、フィードは昨日の午前9時から実行されていません。
-
-インデックスは約 6.5 時間前に実行されているはずだったので、ステータスは黄色になります。 6.5 時間 +24 はフィード期間の 127％です。
-
-**例 2:**
-
-* 1月1日：PSTの午前9時に毎月のフィード処理。
-* 2月3日午前10時で、フィードは1か月、1日、1時間前に実行されていません。
-
-インデックスは約 1 日と 1 時間前に実行されているはずだったので、ステータスは黄色になります。 これは、わずか（31+（1/25））/30 = 1.03％の頻度設定にもかかわらず、1 日の遅延の最大値を上回ります。
 
 ## トレーニングビデオ
 
