@@ -6,8 +6,6 @@ badgePremium: label="Premium" type="Positive" url="https://experienceleague.adob
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
-hide: true
-hidefromtoc: true
 exl-id: 2068cbdb-da07-4013-94fe-e28d8c1b4d68
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -25,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
 source-wordcount: '1039'
 ht-degree: 6%

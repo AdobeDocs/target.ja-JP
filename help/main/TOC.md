@@ -3,7 +3,7 @@ user-guide-title: Adobe Target ビジネス実践者ガイド
 breadcrumb-title: Target ガイド
 user-guide-description: Web サイト、アプリ、ソーシャルチャネルをまたいで顧客体験をパーソナライズし、収益を増やす方法について説明します。
 feature-set: Target
-source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
+source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
 workflow-type: tm+mt
 source-wordcount: '1328'
 ht-degree: 70%
@@ -291,7 +291,7 @@ ht-degree: 70%
     + [カスタムエンティティの属性](c-recommendations/c-products/custom-entity-attributes.md)
     + フィード {#feeds}
       + [フィードを作成](c-recommendations/c-products/feeds.md)
-      + {hide-from-toc}[&#x200B; ステータスのフィードとエラーのアップロード &#x200B;](c-recommendations/c-products/feed-statuses.md)
+      + [ステータスのフィードとアップロードエラー](c-recommendations/c-products/feed-statuses.md)
     + [カタログ検索](c-recommendations/c-products/catalog-search.md)
     + [コレクション](c-recommendations/c-products/collections.md)
     + [除外](c-recommendations/c-products/exclusions.md)
