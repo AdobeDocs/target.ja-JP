@@ -6,10 +6,10 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 35%
+source-wordcount: '881'
+ht-degree: 31%
 ---
 # AI インサイト {#ai-insights}
 
@@ -26,6 +26,16 @@ ht-degree: 35%
 >「**[!UICONTROL AI インサイト]**」セクションは、**[!UICONTROL 手動]** トラフィック割り当てのある&#x200B;**[!UICONTROL A/B テスト]** アクティビティでのみ使用できます。
 
 **[!UICONTROL アクティビティの概要]**&#x200B;の&#x200B;**[!UICONTROL AI インサイト]** メニューでは、インサイトと最適化の機会にアクセスできます。 このタブは、実験の学習内容を確認したり、処理を比較したり、コンバージョン率を向上させる可能性のある変更を特定したりするために使用します。
+
+「**[!UICONTROL AI インサイト]**」タブの&#x200B;**[!UICONTROL アクティビティステータス]** バナーには、アクティビティのステータス、推奨事項、警告が表示され、次の手順を決定するのに役立ちます。
+
+* **ステータス**：統計的有意性、先行エクスペリエンス、および推定有意性までの時間。
+* **[!UICONTROL 推奨事項]**：次のステップ（アクティビティの停止と勝者エクスペリエンスのデプロイ、有意性に達する可能性が低いアクティビティの停止など）を提案します。
+* **警告**：ビューまたは結果の欠落、トラフィックの遅延、負の上昇率の高さなどの問題。
+
+推奨事項は情報提供のみです。 [!DNL Target]は、アクティビティを停止したり、エクスペリエンスを自動的にデプロイしたりしません。
+
+![](assets/ai-insights-activity-status.png)
 
 ## AI インサイトとオポチュニティの設定
 

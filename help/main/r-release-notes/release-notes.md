@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1231'
+ht-degree: 13%
 ---
 # [!DNL Target] リリースノート（最新）
 
@@ -40,7 +40,81 @@ ht-degree: 20%
 
 TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されます。
 
-## [!DNL Target Standard/Premium] 26.12.1 （2026年12月10日（PT））
+## [!DNL Target Standard/Premium] 26.12.2 （2026年12月11日（PT））
+
+<table>
+<thead>
+<tr>
+<th><strong>アクティビティメニューに追加された実用的な優先度</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>新しい<strong>実施可能な優先度</strong> ページでは、決定またはアクションが必要な[!DNL Target] アカウントの状況を一元化するため、各アクティビティを個別に確認する必要がなくなります。 [!DNL Target]はアカウントのデータを毎日分析し、検出された各状況を説明するカードとして表示し、次の手順を推奨します。</p>
+<ul>
+<li>「<strong>要注意</strong>」タブは、決定の準備が整っているライブテスト、勝者に傾いているライブテスト、または決定的な結果を生み出す可能性が低いライブテストを識別します。</li>
+<li>「<strong> テスト候補</strong>」タブには、アクティビティが使用しないトラフィックの多い場所と、アカウントがまだ使用していないパーソナライゼーション機能が表示されます。</li>
+<li>「<strong> クリーンアップ </strong>」タブには、変更または使用されなくなった保存されたオーディエンスが一覧表示され、再利用または削除できます。</li>
+<li>カードから、テストの診断、テストの設計、未使用のオーディエンスのレビューを[!DNL Coworker]で行うことができます。</li>
+</ul>
+<p>このページにアクセスするには、<strong> アクティビティ </strong> &gt; <strong>実行可能な優先度</strong>を選択します。</p>
+<p>詳しくは、<a href="../c-activities/actionable-priorities.md">実施可能な優先度ページ </a>を参照してください。</p>
+<p>問題リファレンス：TGT-56868</p>
+<img src="../r-release-notes/assets/actionable.gif">
+</td>
+</tr>
+</tbody>
+</table>
+
+
+<table>
+<thead>
+<tr>
+<th><strong>AI インサイトバナーに追加されたレコメンデーション</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>適格な手動A/B アクティビティの「<strong>AI インサイト </strong>」タブの<strong> アクティビティステータス </strong> バナーに、アクティビティのステータス、推奨事項、警告が表示され、次に何をすべきかを決定するのに役立つようになりました。 </p>
+<p>アドバイスは情報提供のみです。 [!DNL Target]は、アクティビティを停止したり、エクスペリエンスを自動的にデプロイしたりしません。</p>
+<p>詳しくは、<a href="../c-activities/ai-insights.md">AI インサイトページ </a>を参照してください。</p>
+<img src="../r-release-notes/assets/activity-status-banner.png">
+<p>問題リファレンス：TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations フィードに追加された接続のテストとエラーメッセージのアップロード</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] [!DNL Recommendations]件のフィードのアップロードに関する詳細なフィードバックが提供されるようになりました。 アップロードが失敗した場合、または部分的にしか読み込まれなかった場合は、[!DNL Target] UIに問題の原因と次の手順の推奨事項が示されます。これにより、フィードの問題が推奨事項に影響を与える前に解決できます。</p>
+<ul>
+<li><strong>接続をテスト </strong> ボタンは、[!DNL Target]が保存される前にフィードに到達できるかどうかを確認します。</li>
+<li>フィードの詳細には、最後のアップロード試行、各失敗の理由を含む部分的なインポートの失敗した項目、フィードのアップロード履歴が表示されます。</li>
+<li>組織が[!DNL Coworker]へのアクセス権を持っている場合、<strong>同僚にヘルプを依頼</strong>すると、エラーの修正に役立ちます。</li>
+</ul>
+<p>詳細については、<a href="../c-recommendations/c-products/feed-statuses.md#upload-errors"> フィードが失敗した理由を確認する</a>を参照してください。</p>
+<p>問題リファレンス：TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| 面グラフ | 変更 | 問題 |
+|---|---|---|
+| [!UICONTROL レポート] | 自動セグメントレポートのサイドパネルで&#x200B;**セグメントが重なる**<br>&#x200B;自動セグメントレポートのサイドパネルのセグメントの詳細が重なり、読みづらくなる問題を修正しました。 | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1 （2026年12月3日）
 
 <table>
 <thead>

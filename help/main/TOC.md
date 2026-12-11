@@ -3,9 +3,9 @@ user-guide-title: Adobe Target ビジネス実践者ガイド
 breadcrumb-title: Target ガイド
 user-guide-description: Web サイト、アプリ、ソーシャルチャネルをまたいで顧客体験をパーソナライズし、収益を増やす方法について説明します。
 feature-set: Target
-source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
+source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
 workflow-type: tm+mt
-source-wordcount: '1328'
+source-wordcount: '1330'
 ht-degree: 70%
 ---
 
@@ -117,6 +117,7 @@ ht-degree: 70%
 + アクティビティ {#activities}
   + [アクティビティの概要](c-activities/activities.md)
   + [インサイトダッシュボード](c-activities/insights-dashboard.md)
+  + [実践的な優先事項](c-activities/actionable-priorities.md)
   + [サンプルサイズ計算ツール](c-activities/sample-size-calculator.md)
   + [Target のアクティビティタイプ](c-activities/target-activities-guide.md)
   + [アクティビティの編集](c-activities/edit-activity.md)
@@ -156,7 +157,7 @@ ht-degree: 70%
     + [Target の Automated Personalization オファー](c-activities/t-automated-personalization/ap-target-offers.md)
     + [除外の管理](c-activities/t-automated-personalization/managing-exclusions.md)
     + [Automated Personalization のオファーレポートグループ](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)
-    + [コントロールエクスペリエンスの選択](c-activities/t-automated-personalization/experience-as-control.md)
+    + [Selectでエクスペリエンスをコントロール](c-activities/t-automated-personalization/experience-as-control.md)
     + [Automated Personalization に関する FAQ](c-activities/t-automated-personalization/automated-personalization-faq.md)
     + [Automated Personalization のトラブルシューティング](c-activities/t-automated-personalization/ap-trouble.md)
   + エクスペリエンスのターゲット設定 {#experience-targeting}
