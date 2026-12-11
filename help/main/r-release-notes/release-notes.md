@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1165'
+ht-degree: 14%
 ---
 # [!DNL Target] リリースノート（最新）
 
@@ -40,7 +40,84 @@ ht-degree: 20%
 
 TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されます。
 
-## [!DNL Target Standard/Premium] 26.12.1 （2026年12月10日（PT））
+## [!DNL Target Standard/Premium] 26.12.2 （2026年12月11日（PT））
+
+<table>
+<thead>
+<tr>
+<th><strong>アクティビティメニューに追加された実用的な優先度</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>新しい<strong>実施可能な優先度</strong> ページでは、決定またはアクションが必要な[!DNL Target] アカウントの状況を一元化するため、各アクティビティを個別に確認する必要がなくなります。 [!DNL Target]はアカウントのデータを毎日分析し、検出された各状況を説明するカードとして表示し、次の手順を推奨します。</p>
+<ul>
+<li>「<strong>要注意</strong>」タブは、決定の準備が整っているライブテスト、勝者に傾いているライブテスト、または決定的な結果を生み出す可能性が低いライブテストを識別します。</li>
+<li>「<strong> テスト候補</strong>」タブには、アクティビティが使用しないトラフィックの多い場所と、アカウントがまだ使用していないパーソナライゼーション機能が表示されます。</li>
+<li>「<strong> クリーンアップ </strong>」タブには、変更または使用されなくなった保存されたオーディエンスが一覧表示され、再利用または削除できます。</li>
+<li>カードから、テストの診断、テストの設計、未使用のオーディエンスのレビューを[!DNL Coworker]で行うことができます。</li>
+</ul>
+<p>このページにアクセスするには、<strong> アクティビティ </strong> &gt; <strong>実行可能な優先度</strong>を選択します。</p>
+<p>詳しくは、<a href="../c-activities/actionable-priorities.md">実施可能な優先度ページ </a>を参照してください。</p>
+<p>問題リファレンス：TGT-56868</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<!--
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
+<ul>
+<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
+<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
+<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
+</ul>
+<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
+<p>Issue reference: TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+-->
+
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations フィードに追加された接続のテストとエラーメッセージのアップロード</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] [!DNL Recommendations]件のフィードのアップロードに関する詳細なフィードバックが提供されるようになりました。 アップロードが失敗した場合、または部分的にしか読み込まれなかった場合は、[!DNL Target] UIに問題の原因と次の手順の推奨事項が示されます。これにより、フィードの問題が推奨事項に影響を与える前に解決できます。</p>
+<ul>
+<li><strong>接続をテスト </strong> ボタンは、[!DNL Target]が保存される前にフィードに到達できるかどうかを確認します。</li>
+<li>フィードの詳細には、最後のアップロード試行、各失敗の理由を含む部分的なインポートの失敗した項目、フィードのアップロード履歴が表示されます。</li>
+<li>組織が[!DNL Coworker]へのアクセス権を持っている場合、<strong>同僚にヘルプを依頼</strong>すると、エラーの修正に役立ちます。</li>
+</ul>
+<p>詳細については、<a href="../c-recommendations/c-products/feed-statuses.md#upload-errors"> フィードが失敗した理由を確認する</a>を参照してください。</p>
+<p>問題リファレンス：TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| 面グラフ | 変更 | 問題 |
+|---|---|---|
+| [!UICONTROL レポート] | 自動セグメントレポートのサイドパネルで&#x200B;**セグメントが重なる**<br>&#x200B;自動セグメントレポートのサイドパネルのセグメントの詳細が重なり、読みづらくなる問題を修正しました。 | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1 （2026年12月3日）
 
 <table>
 <thead>
@@ -113,7 +190,7 @@ TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されま�
 
 | 面グラフ | 変更 | 問題 |
 |---|---|---|
-| [!UICONTROL &#x200B; ターゲットの分析] | **A4T レポートが「エラーが発生しました」というエラーで失敗する**<br>&#x200B;新しく追加されたレポートスイートを使用する[!DNL A4T]のアクティビティで、結果ではなく[!DNL Target] レポートに「エラーが発生しました」というエラーが表示される問題を修正しました。 Analytics **で**&#x200B;表示をクリックすると、[!DNL Analytics for Target]分類情報が欠落している「互換性のないレポートスイート」メッセージも表示されました。 | TGT-56389 |
+| [!UICONTROL  ターゲットの分析] | **A4T レポートが「エラーが発生しました」というエラーで失敗する**<br>&#x200B;新しく追加されたレポートスイートを使用する[!DNL A4T]のアクティビティで、結果ではなく[!DNL Target] レポートに「エラーが発生しました」というエラーが表示される問題を修正しました。 Analytics ]**で**[!UICONTROL &#x200B;表示をクリックすると、[!DNL Analytics for Target]分類情報が欠落している「互換性のないレポートスイート」メッセージも表示されました。 | TGT-56389 |
 | [!UICONTROL Visual Experience Composer] （VEC） | **Mboxを介して配信された[!DNL Experience Fragments]のオファー名の代わりにRaw HTMLが表示される**<br> Mboxを介して[!DNL Experience Fragment]が配信された場合に、**[!UICONTROL 変更]** パネルがオファー名の代わりにRaw HTML/コードを表示する問題を修正しました。 | TGT-56241 |
 
 ## 知っておく必要がある時間的制約のある更新 {#time-sensitive}
@@ -133,8 +210,8 @@ TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されま�
 | [リリースノート：Adobe Target Platform Experience Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=ja) | Platform Web SDK の各バージョンの変更点に関する詳細です。 |
 | [at.js のバージョンの詳細](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=ja){target=_blank} | [!DNL Adobe Target] at. js JavaScript ライブラリの各バージョンの変更点についての詳細です。 |
 | [ドキュメントの変更点](/help/main/r-release-notes/doc-change.md) | このリリースノートに含まれていない、このガイドのアップデートに関する詳細情報。 |
-| 以前のリリースの[&#x200B; リリースノート &#x200B;](/help/main/r-release-notes/release-notes-for-previous-releases.md) | Target StandardおよびTarget Premiumの以前のリリースの新機能と機能強化について説明します。 |
-| [Adobe Experience Cloud リリースノート &#x200B;](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja){target=_blank} | Adobe Experience Cloud ソリューションの最新のリリースノート。 |
+| 以前のリリースの[ リリースノート ](/help/main/r-release-notes/release-notes-for-previous-releases.md) | Target StandardおよびTarget Premiumの以前のリリースの新機能と機能強化について説明します。 |
+| [Adobe Experience Cloud リリースノート ](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ja){target=_blank} | Adobe Experience Cloud ソリューションの最新のリリースノート。 |
 
 ## プレリリース情報 {#section_5D588F0415A2435B851A4D0113ACA3A0}
 
@@ -142,5 +219,5 @@ TGT-12345などのイシュー番号は、内部[!DNL Adobe]で使用されま�
 
 | リソース | 詳細 |
 |---|---|
-| [Adobe 優先製品のアップデート](https://www.adobe.com/jp/subscription/priority-product-update.html){target=_blank} | [!DNL Target] およびその他の [!DNL Adobe Experience Cloud] ソリューションに対する今後の製品の機能強化に関する事前通知を受信します。 |
+| [Adobe 優先製品のアップデート](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | [!DNL Target] およびその他の [!DNL Adobe Experience Cloud] ソリューションに対する今後の製品の機能強化に関する事前通知を受信します。 |
 | [Target リリースノート - プレリリース](/help/main/r-release-notes/target-release-notes.md){target=_blank} | プレリリース情報を含む、今月の[!DNL Target] リリースに関する情報。 |
