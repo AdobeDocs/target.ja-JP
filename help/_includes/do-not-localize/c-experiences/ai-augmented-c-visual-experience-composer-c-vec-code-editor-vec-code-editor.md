@@ -39,6 +39,7 @@ For complete understanding, this information should be combined with the documen
 * If the HTML for `<BODY>` contains `<SCRIPT>` and `<DIV>`, then `<DIV>` is appended to `<BODY>` and `<SCRIPT>` is executed in `<HEAD>`. A `<SCRIPT>` that loads an external file is also appended to `<HEAD>`.
 * If at.js is used, all offers deliver asynchronously.
 * The execution of multiple custom codes in an activity is not guaranteed to happen in the sequence in which they were created.
+* For an Mbox modification, the selector shown by the Info option of the More Actions menu differs from the one shown by the Edit option. This difference is expected.
 
 **Applicability:**
 
@@ -56,6 +57,7 @@ For complete understanding, this information should be combined with the documen
 * **How do I add a new modification?** If no previous modifications exist for the experience, select Add Modification from the Modifications panel. Otherwise, access the Modifications menu advanced menu and select Add a modification.
 * **How do I open the Modifications panel in the Form-based Experience Composer?** Create or edit an HTML offer.
 * **What can I do if I use at.js 2.*x* and need an Mbox modification?** Add a CSS Selector modification instead and add the content on the selector that the mbox was using. Other workarounds are to use form-based activities or to use at.js 1.*x* in the VEC.
+* **Why does an Mbox modification show a different selector with the Info and Edit options?** Info shows the saved selector (the auto-generated DOM path), while Edit shows the mbox name. This difference is expected.
 * **Can I add more than one custom code?** Yes, more than one custom code can be added, and each one can optionally be named.
 * **Who is custom code intended for?** Advanced users who are comfortable with HTML, JavaScript, and CSS.
 
