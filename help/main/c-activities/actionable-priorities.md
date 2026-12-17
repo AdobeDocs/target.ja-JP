@@ -5,9 +5,9 @@ title: 実践的な優先事項
 feature: Activities
 role: User
 level: Beginner
-source-git-commit: 91c48fd0d121dae107bf3e278118363cfc9be304
+source-git-commit: 1380dfccf4f09fe66e5ff00072d43a6cc24cf69f
 workflow-type: tm+mt
-source-wordcount: '1801'
+source-wordcount: '1803'
 ht-degree: 0%
 ---
 # 実践的な優先事項 {#actionable-priorities}
@@ -43,7 +43,8 @@ ht-degree: 0%
 * ライブ状態で、少なくとも14日前に最初にアクティブ化され、終了日や終了日が未設定の手動A/B テスト。
 * 標準の[!DNL Target]統計的手法を使用するテスト。 ベイズ レポートを使用するテストは除外されます。
 * コンバージョンまたは売上目標指標を使用してテストします。
-* [[!DNL Analytics for Target]  （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md)をレポートソースとして使用するテストは、[!DNL Analytics] データで評価されます。 [!DNL Customer Journey Analytics]をレポートソースとして使用するテストは除外されます。
+* [[!DNL Analytics for Target]  （A4T） &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4t.md)をレポートソースとして使用するテストは、[!DNL Analytics] データで評価されます。
+* レポートソースとして[[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md)を使用するテストは、[!DNL Customer Journey Analytics] データで評価されます。
 
 エクスペリエンスとコントロールは、少なくとも1,000人の訪問者を受け取った場合にのみ比較されます。
 

@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 9278d86974eaa7ae441b4a2f8da62d22f93f1e39
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -128,15 +128,21 @@ ht-degree: 12%
 例えば、次の`recsAttributeRegion`という名前のスクリプトは、訪問者の地域に関する推奨事項をベースにしています。
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 同様に、`recsAttributeLoyaltyTier`という名前の次のスクリプトは、訪問者のロイヤルティ層に関する推奨事項をベースにしています。
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 スクリプトを作成してアクティブ化すると、対応する&#x200B;**[!UICONTROL 地域]**&#x200B;または&#x200B;**[!UICONTROL ロイヤルティ層]** エントリが、条件を作成ウィンドウのプロファイル属性ドロップダウンで使用できるようになります。 `recsAttribute` プレフィックス自体はドロップダウンに表示されません。

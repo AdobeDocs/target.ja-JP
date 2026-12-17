@@ -3,10 +3,10 @@ user-guide-title: Adobe Target ビジネス実践者ガイド
 breadcrumb-title: Target ガイド
 user-guide-description: Web サイト、アプリ、ソーシャルチャネルをまたいで顧客体験をパーソナライズし、収益を増やす方法について説明します。
 feature-set: Target
-source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
+source-git-commit: 4aa71bce89324a399e57298fc8362a3792ba1fb2
 workflow-type: tm+mt
-source-wordcount: '1330'
-ht-degree: 70%
+source-wordcount: '1348'
+ht-degree: 69%
 ---
 
 # Adobe Target ビジネス実践者ガイド {#using}
@@ -33,7 +33,11 @@ ht-degree: 70%
     + [用語集](c-intro/glossary.md)
   + 基本を学ぶ {#get-started}
     + [Adobe Experience Cloud からの Target へのアクセス](c-intro/target-access-from-mac.md)
-    + [Adobe Adobe Targetの共同作業スキル](c-intro/coworker-skills.md)
+    + Coworker {#coworker}
+      + [Adobe Targetでの共同作業の使用](c-intro/coworker-skills.md)
+      + {hide-from-toc}[Adobe Targetで共同作業者を使用](c-intro/coworker-skills-gs.md)
+      + {hide-from-toc}[Adobe Targetの共同作業者](c-intro/coworker-target-plugin-skills.md)
+      + {hide-from-toc}[&#x200B; エクスペリエンス最適化のための同僚](c-intro/coworker-experience-optimization-skills.md)
     + Adobe Target ウェルカムキット {#welcome}
       + [Target ウェルカムキットの基本を学ぶ](/help/main/c-intro/target-welcome-kit.md)
       + [第 1 章：はじめに](/help/main/c-intro/target-welcome-kit-1.md)
@@ -157,7 +161,7 @@ ht-degree: 70%
     + [Target の Automated Personalization オファー](c-activities/t-automated-personalization/ap-target-offers.md)
     + [除外の管理](c-activities/t-automated-personalization/managing-exclusions.md)
     + [Automated Personalization のオファーレポートグループ](/help/main/c-activities/t-automated-personalization/offer-reporting-groups-in-automated-personalization.md)
-    + [Selectでエクスペリエンスをコントロール](c-activities/t-automated-personalization/experience-as-control.md)
+    + [コントロールエクスペリエンスの選択](c-activities/t-automated-personalization/experience-as-control.md)
     + [Automated Personalization に関する FAQ](c-activities/t-automated-personalization/automated-personalization-faq.md)
     + [Automated Personalization のトラブルシューティング](c-activities/t-automated-personalization/ap-trouble.md)
   + エクスペリエンスのターゲット設定 {#experience-targeting}
@@ -323,6 +327,7 @@ ht-degree: 70%
     + [レコメンデーションアクティビティの設定](c-recommendations/t-create-recs-activity/recs-activity-settings.md)
     + {hide-from-toc}[レコメンデーションアクティビティのプレビューと起動](/help/main/c-recommendations/t-create-recs-activity/previewing-and-launching-your-recommendations-activity.md)
   + [オファーとしてのレコメンデーション](c-recommendations/recommendations-as-an-offer.md)
+  + {hide-from-toc}[市場固有のレコメンデーションの提供](c-recommendations/deliver-market-specific-recommendations.md)
   + よくある質問 {#recommendations-faq}
     + [レコメンデーション FAQ](c-recommendations/c-recommendations-faq/recommendations-faq.md)
     + [レコメンデーションとメールの統合](c-recommendations/c-recommendations-faq/integrating-recs-email.md)
