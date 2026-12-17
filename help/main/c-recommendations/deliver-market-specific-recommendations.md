@@ -52,8 +52,8 @@ ht-degree: 1%
 |---|---|---|
 | 製品には、市場を名付ける属性が設定されており、その市場で人気のある製品が必要です | [項目属性による人気度](#item-attribute) | 製品グループ内でのランキング |
 | 各市場には、`example.co.uk`や`example.fr`など、独自のドメインがあります | [個別の環境](#environments) | 各環境で独自の結果が計算されるため、適格性とランキング |
-| 特定の市場では一部の商品のみが販売され、その市場の訪問者をターゲットにすることができます | [ オーディエンスを含むコレクション ](#collections) | 実施要件のみ |
-| 消費者は、商品の由来にかかわらず、市場の買い物客に人気のある商品を求めています | [ プロファイル属性による人気](#profile-attribute) | 買い物客別ランキング |
+| 特定の市場では一部の商品のみが販売され、その市場の訪問者をターゲットにすることができます | [&#x200B; オーディエンスを含むコレクション &#x200B;](#collections) | 実施要件のみ |
+| 消費者は、商品の由来にかかわらず、市場の買い物客に人気のある商品を求めています | [&#x200B; プロファイル属性による人気](#profile-attribute) | 買い物客別ランキング |
 
 2つの人気アプローチは、グループによって異なります。 例えば、ある商品が英国とフランスの両方で販売され、フランスの買い物客がはるかに多く購入するとします。 **[!UICONTROL 項目別の人気度]**&#x200B;では、英国の商品グループ内のどの商品が全体的に人気があるかを尋ね、フランスの行動は引き続きカウントされます。 **[!UICONTROL プロファイル属性による人気]**&#x200B;では、どの製品が英国の買い物客に人気があるかを尋ねるため、英国の行動のみがカウントされます。 コレクションはランキングを変えることはありません。 市場に出せない商品を排除するだけです。
 
@@ -98,7 +98,7 @@ ht-degree: 1%
 
 * 2つの属性は異なる部分を果たします。item属性は製品にラベルを付け、profile属性はラベルが一致する必要がある値を提供します。
 
-* ：グループ化は、商品を閲覧または購入した買い物客の市場ではなく、商品の市場に従います。 市場の買い物客の行動でランク付けするには、代わりに[ プロファイル属性](#profile-attribute)による人気度を使用します。
+* ：グループ化は、商品を閲覧または購入した買い物客の市場ではなく、商品の市場に従います。 市場の買い物客の行動でランク付けするには、代わりに[&#x200B; プロファイル属性](#profile-attribute)による人気度を使用します。
 
 * 実装チームと協力して、複数の市場に属する製品の保存方法とマッチング方法を確認します。
 
@@ -106,7 +106,7 @@ ht-degree: 1%
 
 * ランキングは、設定したルックバックウィンドウをカバーし、データソースが更新する頻度を決定します。 したがって、リストを変更するには時間がかかります。
 
-この条件タイプについて詳しくは、[ レコメンデーションキーに基づいてレコメンデーションを作成する](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md)を参照してください。
+この条件タイプについて詳しくは、[&#x200B; レコメンデーションキーに基づいてレコメンデーションを作成する](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md)を参照してください。
 
 ## オプション 2：別の環境を使用する {#environments}
 
@@ -124,11 +124,11 @@ ht-degree: 1%
 
    ![](assets/uc-reco-1.png)
 
-1. 次に、**[!UICONTROL 管理]** > **[!UICONTROL ホスト]**&#x200B;の下にホストを割り当てます。 [ ホスト ](/help/main/administrating-target/hosts.md)を参照してください。
+1. 次に、**[!UICONTROL 管理]** > **[!UICONTROL ホスト]**&#x200B;の下にホストを割り当てます。 [&#x200B; ホスト &#x200B;](/help/main/administrating-target/hosts.md)を参照してください。
 
 1. アイテムを各環境に到達させる方法を決定します。 新しい項目は、作成または更新時に環境IDを指定しない限り、すべてのホストグループで使用できるので、実装チームと協力して市場固有の取り込みを設定します。
 
-1. **[!UICONTROL Recommendations]** > **[!UICONTROL カタログ検索]**&#x200B;にアクセスし、環境を選択して、想定される項目が含まれていることを確認します。 [ カタログ検索](/help/main/c-recommendations/c-products/catalog-search.md)を参照してください。
+1. **[!UICONTROL Recommendations]** > **[!UICONTROL カタログ検索]**&#x200B;にアクセスし、環境を選択して、想定される項目が含まれていることを確認します。 [&#x200B; カタログ検索](/help/main/c-recommendations/c-products/catalog-search.md)を参照してください。
 
    ![](assets/uc-reco-2.png)
 
@@ -150,7 +150,7 @@ ht-degree: 1%
 
 ## オプション 3：オーディエンスでコレクションを使用する {#collections}
 
-このアプローチは、カタログによって各製品の市場が既に特定されており、各市場の訪問者を把握できる場合に選択します。 オーディエンスは、エクスペリエンスの配信者を選択します。 [ コレクション ](/help/main/c-recommendations/c-products/collections.md)は、対象となる製品を選択します。
+このアプローチは、カタログによって各製品の市場が既に特定されており、各市場の訪問者を把握できる場合に選択します。 オーディエンスは、エクスペリエンスの配信者を選択します。 [&#x200B; コレクション &#x200B;](/help/main/c-recommendations/c-products/collections.md)は、対象となる製品を選択します。
 
 1. 製品を市場で使用可能としてマークするカタログ属性を特定し、実際のカタログ項目に対してルールをチェックします。
 
@@ -186,7 +186,7 @@ ht-degree: 1%
 
 1. 市場を捉えたプロファイルスクリプトを作成し、実行します。 スクリプト名は`recsAttribute`で始める必要があります。例：`recsAttributeRegion`、結果は[!DNL Target]に`user.recsAttributeRegion`として保存されます。 値は、リクエストパラメーター、cookie、またはスクリプトが読み取れる他のソースから取得できます。 一貫した値を返します。
 
-1. 値がリクエストパラメーターから得られる場合は、[ プロファイル属性アルゴリズム ](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#profile-attribute-algorithms)のスクリプト例を適応させます。
+1. 値がリクエストパラメーターから得られる場合は、[&#x200B; プロファイル属性アルゴリズム &#x200B;](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#profile-attribute-algorithms)のスクリプト例を適応させます。
 
 1. **[!UICONTROL Recommendations]** > **[!UICONTROL Criteria]** メニューにアクセスし、**[!UICONTROL 条件の作成]**&#x200B;を選択します。
 
@@ -243,14 +243,14 @@ ht-degree: 1%
 
 次の表は、**[!UICONTROL 部分デザインレンダリング]**&#x200B;および&#x200B;**[!UICONTROL バックアップコンテンツを表示]** オプションの各組み合わせの結果を示しています。
 
-| [!UICONTROL 部分的なデザイン レンダリング ] | [!UICONTROL  バックアップ コンテンツを表示] | 結果 |
+| [!UICONTROL 部分的なデザイン レンダリング &#x200B;] | [!UICONTROL &#x200B; バックアップ コンテンツを表示] | 結果 |
 |---|---|---|
 | 無効 | 無効 | プライマリレコメンデーションがデザインに埋まらない場合は、代わりにデフォルトコンテンツが表示されます。 |
 | 有効 | 無効 | デザインは、使用可能な推奨事項を使用してレンダリングされ、空白を含めることができます。 |
 | 有効 | 有効 | バックアップは、可能な限り残りのスロットを埋めます。 インクルージョンルールでバックアップが少なすぎると、デザインは部分的にレンダリングされます。 プライマリレコメンデーションがなく、インクルージョンルールでバックアップがゼロの場合、デフォルトのコンテンツが表示されます。 |
 | 無効 | 有効 | バックアップは、可能な限り残りのスロットを埋めます。 インクルージョンルールでデザインを埋めるにはバックアップが少なすぎると、代わりにデフォルトコンテンツが表示されます。 |
 
-部分的な結果を許容するか、市場にデフォルトコンテンツを提供するデザインを選択します。 [条件の作成](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)および[ バックアップの推奨事項の使用](/help/main/c-recommendations/c-algorithms/backup-recs.md)を参照してください。
+部分的な結果を許容するか、市場にデフォルトコンテンツを提供するデザインを選択します。 [条件の作成](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)および[&#x200B; バックアップの推奨事項の使用](/help/main/c-recommendations/c-algorithms/backup-recs.md)を参照してください。
 
 ## 起動前にテストする
 
