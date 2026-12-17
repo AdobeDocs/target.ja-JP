@@ -146,7 +146,7 @@ ht-degree: 1%
 
 * サイトで、ホストではなく配信API呼び出しでIDを持つ環境が選択されている場合は、そのルーティングを自分で検証します。
 
-カタログとプレビューの動作については、[推奨事項の設定](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations#configure-recommendations-settings)を参照してください。
+カタログとプレビューの動作については、[推奨事項の設定](https://experienceleague.adobe.com/ja/docs/target-dev/developer/recommendations#configure-recommendations-settings)を参照してください。
 
 ## オプション 3：オーディエンスでコレクションを使用する {#collections}
 
