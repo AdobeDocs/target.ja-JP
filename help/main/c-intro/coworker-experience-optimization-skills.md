@@ -38,12 +38,12 @@ ht-degree: 0%
 | [最適化Portfolio](#optimization-portfolio) | 最適化プログラムがどのように実行されているかを示します。 |
 | [最適化の評決](#optimization-verdict) | テストを送信、待機、停止、修正、または終了するかどうかを示します。 |
 | [最適化の根本原因](#optimization-root-cause) | アクティビティまたは実験の異常値と指標の変更の原因を見つけます。 |
-| [最適化サイズ ](#optimization-sizing) | テストのサイズを変更し、その期間を計画します。 |
+| [最適化サイズ &#x200B;](#optimization-sizing) | テストのサイズを変更し、その期間を計画します。 |
 | [最適化の設計図](#optimization-blueprint) | 次にテストすべきものを提案し、準備完了。 |
-| [最適化ガイド ](#optimization-guide) | では、テストの構築と起動について説明します。 |
-| [最適化ハイジーン ](#optimization-hygiene) | 衝突、混乱、クリーンアップの機会に対してプログラムを監査します。 |
-| [最適化ナレッジベース ](#optimization-knowledge-base) | チームが学んだことを検索し、新しい結果を追加します。 |
-| [最適化CJA クエリ ](#optimization-cja-query) | テストでCustomer Journey Analytics レポートを実行します。 |
+| [最適化ガイド &#x200B;](#optimization-guide) | では、テストの構築と起動について説明します。 |
+| [最適化ハイジーン &#x200B;](#optimization-hygiene) | 衝突、混乱、クリーンアップの機会に対してプログラムを監査します。 |
+| [最適化ナレッジベース &#x200B;](#optimization-knowledge-base) | チームが学んだことを検索し、新しい結果を追加します。 |
+| [最適化CJA クエリ &#x200B;](#optimization-cja-query) | テストでCustomer Journey Analytics レポートを実行します。 |
 
 ## Optimization Explorer {#optimization-explorer}
 
