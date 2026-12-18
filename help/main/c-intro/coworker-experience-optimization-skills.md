@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '2361'
 ht-degree: 0%
@@ -28,7 +28,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->いくつかのスキルの名前が変更され、結合または分割されました。 以前のスキルに代わるスキルを見つけるには、[以前のスキルとその置き換え](/help/main/c-intro/coworker-skills.md#previous-skills)を参照してください。
+>いくつかのスキルの名前が変更され、結合または分割されました。 以前のスキルに代わるスキルを見つけるには、[以前のスキルとその置き換え](/help/main/c-intro/coworker-skills-gs.md#previous-skills)を参照してください。
 
 **Experience Optimization** プラグインのスキルを使用して、Adobe TargetおよびExperimentation Accelerator（Adobe Journey Optimizer実験）全体でテストを計画、評価、改善します。 Coworker Chatでタスクを説明し、返された推奨事項や分析を確認してから対応します。
 
@@ -38,12 +38,12 @@ ht-degree: 0%
 | [最適化Portfolio](#optimization-portfolio) | 最適化プログラムがどのように実行されているかを示します。 |
 | [最適化の評決](#optimization-verdict) | テストを送信、待機、停止、修正、または終了するかどうかを示します。 |
 | [最適化の根本原因](#optimization-root-cause) | アクティビティまたは実験の異常値と指標の変更の原因を見つけます。 |
-| [最適化サイズ &#x200B;](#optimization-sizing) | テストのサイズを変更し、その期間を計画します。 |
+| [最適化サイズ ](#optimization-sizing) | テストのサイズを変更し、その期間を計画します。 |
 | [最適化の設計図](#optimization-blueprint) | 次にテストすべきものを提案し、準備完了。 |
-| [最適化ガイド &#x200B;](#optimization-guide) | では、テストの構築と起動について説明します。 |
-| [最適化ハイジーン &#x200B;](#optimization-hygiene) | 衝突、混乱、クリーンアップの機会に対してプログラムを監査します。 |
-| [最適化ナレッジベース &#x200B;](#optimization-knowledge-base) | チームが学んだことを検索し、新しい結果を追加します。 |
-| [最適化CJA クエリ &#x200B;](#optimization-cja-query) | テストでCustomer Journey Analytics レポートを実行します。 |
+| [最適化ガイド ](#optimization-guide) | では、テストの構築と起動について説明します。 |
+| [最適化ハイジーン ](#optimization-hygiene) | 衝突、混乱、クリーンアップの機会に対してプログラムを監査します。 |
+| [最適化ナレッジベース ](#optimization-knowledge-base) | チームが学んだことを検索し、新しい結果を追加します。 |
+| [最適化CJA クエリ ](#optimization-cja-query) | テストでCustomer Journey Analytics レポートを実行します。 |
 
 ## Optimization Explorer {#optimization-explorer}
 

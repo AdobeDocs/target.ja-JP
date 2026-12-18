@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '1848'
 ht-degree: 2%
@@ -26,17 +26,17 @@ ht-degree: 2%
 * [Coworker for Experience Optimization](/help/main/c-intro/coworker-experience-optimization-skills.md)
 * **Adobe Targetの共同作業者**
 
-**Adobe Target** プラグインのスキルを使用して、Target リソースを参照し、アクティビティレポートを取得し、アクティビティ、オーディエンス、オファーおよびレコメンデーションを管理します。 Coworker Chatでタスクを説明し、返される推奨事項、設定、分析を確認してからアクションを実行します。 以前のスキルに代わるスキルを見つけるには、[以前のスキルとその置き換え](/help/main/c-intro/coworker-skills.md#previous-skills)を参照してください。
+**Adobe Target** プラグインのスキルを使用して、Target リソースを参照し、アクティビティレポートを取得し、アクティビティ、オーディエンス、オファーおよびレコメンデーションを管理します。 Coworker Chatでタスクを説明し、返される推奨事項、設定、分析を確認してからアクションを実行します。 以前のスキルに代わるスキルを見つけるには、[以前のスキルとその置き換え](/help/main/c-intro/coworker-skills-gs.md#previous-skills)を参照してください。
 
 | スキル | 機能 |
 | --- | --- |
-| [&#x200B; ターゲットブラウズ &#x200B;](#target-browse) | アクティビティ、オーディエンス、オファー、レポートを検索します。 |
-| [&#x200B; ターゲット分析](#target-analyze) | 1つのアクティビティのパフォーマンスに関するレポート。 |
+| [ ターゲットブラウズ ](#target-browse) | アクティビティ、オーディエンス、オファー、レポートを検索します。 |
+| [ ターゲット分析](#target-analyze) | 1つのアクティビティのパフォーマンスに関するレポート。 |
 | [Target Configure](#target-configure) | プレビューをレビューした後、アクティビティ、オファー、オーディエンスを作成および更新し、ライブページからアクティビティを構築します。 |
-| [&#x200B; ターゲットオーディエンスを作成](#compose-target-audience) | 説明からオーディエンスを作成および編集します。 |
-| [&#x200B; ターゲットレコメンデーションを参照](#browse-target-recommendations) | Recommendationsの条件、コレクション、デザイン、カタログを参照します。 |
-| [&#x200B; ターゲットレコメンデーションの管理](#manage-target-recommendations) | Recommendationsの基準、デザイン、フィード、およびアクティビティを作成および設定します。 |
-| [&#x200B; ターゲットの推奨事項を診断](#diagnose-target-recommendations) | レコメンデーションが空、古い、または表示されない理由を説明します。 |
+| [ ターゲットオーディエンスを作成](#compose-target-audience) | 説明からオーディエンスを作成および編集します。 |
+| [ ターゲットレコメンデーションを参照](#browse-target-recommendations) | Recommendationsの条件、コレクション、デザイン、カタログを参照します。 |
+| [ ターゲットレコメンデーションの管理](#manage-target-recommendations) | Recommendationsの基準、デザイン、フィード、およびアクティビティを作成および設定します。 |
+| [ ターゲットの推奨事項を診断](#diagnose-target-recommendations) | レコメンデーションが空、古い、または表示されない理由を説明します。 |
 
 ## Target Browse {#target-browse}
 
@@ -95,7 +95,7 @@ Visual Experience Composer アクティビティを含む、Adobe Targetのア�
 * **保存する前にプレビュー**: チャットには、元のエクスペリエンスと変更されたエクスペリエンスが表示され、変更のたびに長方形が表示されます。 共同作業者は、プランを承認するまで[!DNL Target]に何も保存しません。
 * **続行した後**：共同作業者がアクティビティを作成し、そのタイプを選択し、地域に基づいたオーディエンスなど、リクエストに必要なオーディエンスを作成します。 レビューリンクが表示され、[!DNL Target] UIでアクティビティを開くことができます。
 * **複数のエクスペリエンス**：共同作業者がエクスペリエンスを提案し、コントロールを変更せず、トラフィックの分割方法を提案します。
-* **現在サポートされていません**: Automated Personalization アクティビティを作成しています。 Adobe Target[&#128279;](/help/main/c-intro/coworker-skills.md)の同僚のスキルの比較表を参照してください。
+* **現在サポートされていません**: Automated Personalization アクティビティを作成しています。 Adobe Target](/help/main/c-intro/coworker-skills.md)の[同僚のスキルの比較表を参照してください。
 
 >[!ENDSHADEBOX]
 
