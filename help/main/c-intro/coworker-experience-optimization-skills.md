@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '2361'
 ht-degree: 0%
@@ -28,7 +28,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->いくつかのスキルの名前が変更され、結合または分割されました。 以前のスキルに代わるスキルを見つけるには、[以前のスキルとその置き換え](/help/main/c-intro/coworker-skills.md#previous-skills)を参照してください。
+>いくつかのスキルの名前が変更され、結合または分割されました。 以前のスキルに代わるスキルを見つけるには、[以前のスキルとその置き換え](/help/main/c-intro/coworker-skills-gs.md#previous-skills)を参照してください。
 
 **Experience Optimization** プラグインのスキルを使用して、Adobe TargetおよびExperimentation Accelerator（Adobe Journey Optimizer実験）全体でテストを計画、評価、改善します。 Coworker Chatでタスクを説明し、返された推奨事項や分析を確認してから対応します。
 
